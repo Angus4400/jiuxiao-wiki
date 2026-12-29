@@ -49,6 +49,8 @@ const KNOWN_FRONTMATTER_KEYS = [
   'persona_chinese_name',
   'candidate_human_name',
   'category',
+  'subcategory',
+  'canon_index',
   'group',
   'domain',
   'mech_type',
@@ -89,7 +91,7 @@ const IMAGE_EXTENSIONS = new Set(['.png', '.jpg', '.jpeg', '.webp', '.avif']);
 const PRIVATE_MARKER_COMMENT_RE = /<!--\s*visibility\s*:\s*private\s*-->/i;
 const PRIVATE_HEADING_RE = /^#{1,6}\s+.*(?:作者私密|防劇透)/m;
 const WIKILINK_RE = /\[\[([A-Za-z0-9_-]+)(?:\|([^\]]+))?\]\]/g;
-const ENTRY_ID_RE = /\b((?:CHAR|BEAST|ASI|MECH|LOC|SECT|ART|ITEM|ERA)_\d{3})\b/g;
+const ENTRY_ID_RE = /\b((?:CHAR|BEAST|ASI|MECH|LOC|SECT|ART|ITEM|ERA|LIFE)_\d{3})\b/g;
 const ENDGAME_TEXT_RE = /(?:卷八|卷九|終卷|終局|三十年後|離世|身亡|第\s*147\s*章|第\s*156\s*章|第\s*157\s*章|結局註記|永久代價)/;
 const MAIN_TEXT_RE = /^(?:正傳出場|正傳紀錄|正傳依據|正傳投影|正傳時期|正傳)/;
 
@@ -555,29 +557,35 @@ function resolveImagesForEntry(
   canonImages: Array<{ filename: string; webPath: string }>,
 ): { imagePath: string | null; storycardPath: string | null; imageMissing: boolean } {
   const upperId = id.toUpperCase();
-  const idPrefixMatches = canonImages.filter((img) =>
-    img.filename.toUpperCase().startsWith(`${upperId}_`),
-  );
+  const idPrefixMatches = canonImages
+    .filter((img) => {
+      const upperName = img.filename.toUpperCase();
+      return upperName.startsWith(`${upperId}_`) || upperName.startsWith(`${upperId}.`);
+    })
+    .sort((a, b) => {
+      const aPng = a.filename.toLowerCase().endsWith('.png') ? 0 : 1;
+      const bPng = b.filename.toLowerCase().endsWith('.png') ? 0 : 1;
+      if (aPng !== bPng) return aPng - bPng;
+      return a.filename.localeCompare(b.filename, 'en');
+    });
 
-  // Primary portrait: strictly prefer *_portrait.<ext> matching entry ID
   const portraitBySuffix = idPrefixMatches.find((img) =>
     /_portrait\.(png|jpe?g|webp|avif)$/i.test(img.filename),
   );
   const portraitByRequest = requestedPortrait
     ? canonImages.find(
         (img) =>
-          img.filename === requestedPortrait ||
-          img.filename.toLowerCase() === requestedPortrait.toLowerCase(),
+          (img.filename === requestedPortrait ||
+            img.filename.toLowerCase() === requestedPortrait.toLowerCase()) &&
+          !/_storycard\.(png|jpe?g|webp|avif)$/i.test(img.filename),
       )
     : undefined;
   const conceptBySuffix = idPrefixMatches.find((img) =>
     /_concept\.(png|jpe?g|webp|avif)$/i.test(img.filename),
   );
-  const nonStorycardFallback = idPrefixMatches.find(
-    (img) => !/_storycard\.(png|jpe?g|webp|avif)$/i.test(img.filename),
+  const emblemBySuffix = idPrefixMatches.find((img) =>
+    /_emblem\.(png|jpe?g|webp|avif)$/i.test(img.filename),
   );
-
-  // Storycard: strictly prefer *_storycard.<ext> matching entry ID
   const storycardBySuffix = idPrefixMatches.find((img) =>
     /_storycard\.(png|jpe?g|webp|avif)$/i.test(img.filename),
   );
@@ -588,20 +596,22 @@ function resolveImagesForEntry(
           img.filename.toLowerCase() === requestedStorycard.toLowerCase(),
       )
     : undefined;
+  const anyPrefixFallback = idPrefixMatches[0];
 
   const storycardPath = storycardBySuffix?.webPath ?? storycardByRequest?.webPath ?? null;
   const imagePath =
     portraitBySuffix?.webPath ??
     portraitByRequest?.webPath ??
     conceptBySuffix?.webPath ??
-    nonStorycardFallback?.webPath ??
+    emblemBySuffix?.webPath ??
     storycardPath ??
+    anyPrefixFallback?.webPath ??
     null;
 
   return {
     imagePath,
     storycardPath,
-    imageMissing: !imagePath && !storycardPath,
+    imageMissing: !imagePath,
   };
 }
 
@@ -706,7 +716,7 @@ async function main(): Promise<void> {
     }
 
     const filenameBase = path.basename(filePath, '.md');
-    const idFromFile = filenameBase.match(/^((?:CHAR|BEAST|ASI|MECH|LOC|SECT|ART|ITEM|ERA)_\d{3})/i)?.[1]?.toUpperCase();
+    const idFromFile = filenameBase.match(/^((?:CHAR|BEAST|ASI|MECH|LOC|SECT|ART|ITEM|ERA|LIFE)_\d{3})/i)?.[1]?.toUpperCase();
     const id = (asString(data.id) ?? idFromFile ?? filenameBase).toUpperCase();
     const name = asString(data.name) ?? filenameBase;
 
@@ -821,6 +831,8 @@ async function main(): Promise<void> {
       candidateHumanName: asString(data.candidate_human_name),
       category,
       rawCategory,
+      subcategory: asString(data.subcategory),
+      canonIndex: asStringArray(data.canon_index).join('、') || undefined,
       group: displayGroup,
       domain: asString(data.domain),
       mechType: asString(data.mech_type),
@@ -873,10 +885,11 @@ async function main(): Promise<void> {
     mech: 4,
     featured_character: 5,
     location: 6,
-    polity: 7,
-    item: 8,
-    martial_art: 9,
-    chronicle: 10,
+    myriad_life: 7,
+    polity: 8,
+    item: 9,
+    martial_art: 10,
+    chronicle: 11,
   };
   tempRecords.sort((a, b) => {
     const pa = pillarOrder[a.entry.category] ?? 99;

@@ -1,4 +1,4 @@
-import { Shield, Sparkles, Cpu, Flame, Compass, MapPin, Landmark, Swords, Gem, Users, ScrollText } from 'lucide-react';
+import { Shield, Sparkles, Cpu, Flame, Compass, MapPin, Landmark, Swords, Gem, Users, ScrollText, Feather } from 'lucide-react';
 import type { WikiCategoryKey } from '@/lib/wiki-types';
 
 export function PillarIcon({
@@ -21,6 +21,8 @@ export function PillarIcon({
       return <Cpu className={className} strokeWidth={1.75} aria-hidden="true" />;
     case 'location':
       return <MapPin className={className} strokeWidth={1.75} aria-hidden="true" />;
+    case 'myriad_life':
+      return <Feather className={className} strokeWidth={1.75} aria-hidden="true" />;
     case 'polity':
       return <Landmark className={className} strokeWidth={1.75} aria-hidden="true" />;
     case 'martial_art':
@@ -48,6 +50,8 @@ export function getPillarCssColor(category: WikiCategoryKey): string {
       return 'var(--pillar-mech)';
     case 'location':
       return 'var(--pillar-location)';
+    case 'myriad_life':
+      return 'var(--pillar-myriad)';
     case 'polity':
       return 'var(--pillar-polity)';
     case 'item':

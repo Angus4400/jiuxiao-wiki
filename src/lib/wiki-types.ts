@@ -5,6 +5,7 @@ export type WikiCategoryKey =
   | 'asi'
   | 'mech'
   | 'location'
+  | 'myriad_life'
   | 'polity'
   | 'martial_art'
   | 'item'
@@ -81,6 +82,8 @@ export interface WikiEntry {
   candidateHumanName?: string;
   category: WikiCategoryKey;
   rawCategory: string;
+  subcategory?: string;
+  canonIndex?: string;
   group: string;
   domain?: string;
   mechType?: string;

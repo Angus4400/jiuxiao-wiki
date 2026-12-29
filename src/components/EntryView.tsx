@@ -8,6 +8,7 @@ import { HastRenderer } from './HastRenderer';
 import { SpoilerVeil } from './SpoilerVeil';
 import { LocalMiniGraph } from './LocalMiniGraph';
 import { PillarIcon, getPillarCssColor } from './PillarIcon';
+import { getCategoryQueryValue } from '@/lib/wiki-constants';
 import type { EntrySummaryLite } from './WikiLinkChip';
 
 interface EntryViewProps {
@@ -33,7 +34,13 @@ export function EntryView({ entry, siblings, entryMap, graph, authorMode }: Entr
           <span>返回萬世藏經閣</span>
         </Link>
         <span aria-hidden="true" className="text-[var(--fg-muted)]">/</span>
-        <span style={{ color: accent }} className="font-medium">{entry.group}</span>
+        <Link
+          href={`/?category=${getCategoryQueryValue(entry.category)}`}
+          style={{ color: accent }}
+          className="font-medium underline-offset-4 hover:underline"
+        >
+          {entry.group}
+        </Link>
         <span aria-hidden="true" className="text-[var(--fg-muted)]">/</span>
         <span className="font-medium text-[var(--fg-primary)]">{entry.name}</span>
       </nav>

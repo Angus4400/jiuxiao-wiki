@@ -1,11 +1,23 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu, X, Network, BookOpen, ShieldCheck, ShieldAlert, Eye } from 'lucide-react';
+import {
+  Menu,
+  X,
+  Network,
+  BookOpen,
+  ShieldCheck,
+  ShieldAlert,
+  Eye,
+  ChevronDown,
+  LayoutGrid,
+} from 'lucide-react';
 import { ThemeToggle } from './ThemeToggle';
 import { SPOILER_OPTIONS, useSpoilerShield } from './SpoilerProvider';
+import { PillarIcon, getPillarCssColor } from './PillarIcon';
+import { CATEGORY_NAV_ITEMS } from '@/lib/wiki-constants';
 import type { SpoilerLevel } from '@/lib/wiki-types';
 
 function SpoilerIcon({ value, className }: { value: SpoilerLevel; className?: string }) {
@@ -18,9 +30,40 @@ export function SiteHeader({ authorMode = false }: { authorMode?: boolean }) {
   const pathname = usePathname();
   const { level, setLevel } = useSpoilerShield();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [categoryMenuOpen, setCategoryMenuOpen] = useState(false);
+  const dropdownRef = useRef<HTMLDivElement>(null);
 
   const isHome = pathname === '/' || pathname === '';
   const isGraph = pathname.startsWith('/graph');
+
+  useEffect(() => {
+    if (!categoryMenuOpen) return;
+    const onPointerDown = (e: PointerEvent) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) {
+        setCategoryMenuOpen(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setCategoryMenuOpen(false);
+    };
+    document.addEventListener('pointerdown', onPointerDown);
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.removeEventListener('pointerdown', onPointerDown);
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [categoryMenuOpen]);
+
+  const handleCategoryClick = (e: React.MouseEvent<HTMLAnchorElement>, queryValue: string) => {
+    setCategoryMenuOpen(false);
+    setMobileMenuOpen(false);
+    if (isHome) {
+      e.preventDefault();
+      window.dispatchEvent(
+        new CustomEvent('jiuxiao:select-category', { detail: { category: queryValue } }),
+      );
+    }
+  };
 
   return (
     <header className="sticky top-0 z-40 border-b border-[var(--border-subtle)] bg-[var(--bg-header)] backdrop-blur-md">
@@ -68,6 +111,52 @@ export function SiteHeader({ authorMode = false }: { authorMode?: boolean }) {
             <BookOpen className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
             <span>藏經總覽</span>
           </Link>
+
+          <div ref={dropdownRef} className="relative">
+            <button
+              type="button"
+              onClick={() => setCategoryMenuOpen((o) => !o)}
+              aria-expanded={categoryMenuOpen}
+              aria-haspopup="menu"
+              className={`transition-surface inline-flex min-h-11 items-center gap-1.5 rounded-lg px-3.5 text-sm font-medium ${
+                categoryMenuOpen
+                  ? 'bg-[var(--bg-elevated)] text-[var(--accent-gold)]'
+                  : 'text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--fg-primary)]'
+              }`}
+            >
+              <LayoutGrid className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+              <span>分類導覽</span>
+              <ChevronDown
+                className={`h-3.5 w-3.5 transition-transform ${categoryMenuOpen ? 'rotate-180' : ''}`}
+                strokeWidth={1.75}
+                aria-hidden="true"
+              />
+            </button>
+
+            {categoryMenuOpen && (
+              <div
+                role="menu"
+                aria-label="快速分類跳轉"
+                className="absolute top-full left-0 z-50 mt-2 grid w-[440px] grid-cols-2 gap-1 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] p-2 shadow-2xl"
+              >
+                {CATEGORY_NAV_ITEMS.map((item) => (
+                  <Link
+                    key={item.key}
+                    role="menuitem"
+                    href={`/?category=${item.queryValue}`}
+                    onClick={(e) => handleCategoryClick(e, item.queryValue)}
+                    className="transition-surface flex min-h-10 items-center gap-2 rounded-lg px-3 py-2 text-sm text-[var(--fg-primary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--accent-gold)]"
+                  >
+                    <span style={{ color: getPillarCssColor(item.key) }} className="shrink-0">
+                      <PillarIcon category={item.key} className="h-4 w-4" />
+                    </span>
+                    <span className="truncate font-medium">{item.label}</span>
+                  </Link>
+                ))}
+              </div>
+            )}
+          </div>
+
           <Link
             href="/graph/"
             className={`transition-surface inline-flex min-h-11 items-center gap-1.5 rounded-lg px-3.5 text-sm font-medium ${
@@ -136,7 +225,7 @@ export function SiteHeader({ authorMode = false }: { authorMode?: boolean }) {
       {mobileMenuOpen && (
         <div
           id="mobile-header-panel"
-          className="border-t border-[var(--border-subtle)] bg-[var(--bg-surface)] px-4 py-4 lg:hidden"
+          className="max-h-[82dvh] overflow-y-auto border-t border-[var(--border-subtle)] bg-[var(--bg-surface)] px-4 py-4 lg:hidden"
         >
           <div className="flex flex-col gap-4">
             <nav aria-label="行動版主導覽" className="grid grid-cols-2 gap-2 md:hidden">
@@ -165,6 +254,27 @@ export function SiteHeader({ authorMode = false }: { authorMode?: boolean }) {
                 <span>互動圖譜</span>
               </Link>
             </nav>
+
+            <div>
+              <p className="mb-2 text-xs font-medium text-[var(--fg-secondary)]">
+                快速分類跳轉
+              </p>
+              <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+                {CATEGORY_NAV_ITEMS.map((item) => (
+                  <Link
+                    key={item.key}
+                    href={`/?category=${item.queryValue}`}
+                    onClick={(e) => handleCategoryClick(e, item.queryValue)}
+                    className="transition-surface flex min-h-10 items-center gap-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-3 py-2 text-xs font-medium text-[var(--fg-primary)] hover:border-[var(--border-strong)] hover:text-[var(--accent-gold)]"
+                  >
+                    <span style={{ color: getPillarCssColor(item.key) }} className="shrink-0">
+                      <PillarIcon category={item.key} className="h-3.5 w-3.5" />
+                    </span>
+                    <span className="truncate">{item.label}</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
 
             <div>
               <p className="mb-2 text-xs font-medium text-[var(--fg-secondary)]">

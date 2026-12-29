@@ -1,9 +1,16 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { RotateCcw, Network, EyeOff, BookMarked } from 'lucide-react';
-import type { BookCover, EraCount, PillarMeta, TagCount, WikiCategoryKey, WikiEntry } from '@/lib/wiki-types';
+import type { BookCover, EraCount, PillarMeta, TagCount, WikiEntry } from '@/lib/wiki-types';
+import {
+  type CategoryFilterKey,
+  getCategoryDescriptor,
+  getCategoryQueryValue,
+  matchesCategoryFilter,
+  resolveCategoryQueryParam,
+} from '@/lib/wiki-constants';
 import { WikiSearch } from './WikiSearch';
 import { MonogramCard } from './MonogramCard';
 import { PillarIcon, getPillarCssColor } from './PillarIcon';
@@ -21,10 +28,84 @@ interface HomeDashboardProps {
 
 export function HomeDashboard({ totalEntries, pillars, eras, tags, covers, entries }: HomeDashboardProps) {
   const { shouldMaskStatus } = useSpoilerShield();
-  const [selectedCategory, setSelectedCategory] = useState<WikiCategoryKey | 'all'>('all');
+  const [selectedCategory, setSelectedCategory] = useState<CategoryFilterKey>('all');
   const [selectedEra, setSelectedEra] = useState<string>('all');
   const [selectedTag, setSelectedTag] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
+  const entriesSectionRef = useRef<HTMLElement>(null);
+
+  const scrollToEntries = useCallback(() => {
+    window.requestAnimationFrame(() => {
+      const target = entriesSectionRef.current;
+      if (!target) return;
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    });
+  }, []);
+
+  const syncCategoryUrl = useCallback((next: CategoryFilterKey) => {
+    const url = new URL(window.location.href);
+    if (next === 'all') {
+      url.searchParams.delete('category');
+    } else {
+      url.searchParams.set('category', getCategoryQueryValue(next));
+    }
+    const qs = url.searchParams.toString();
+    const nextUrl = `${url.pathname}${qs ? `?${qs}` : ''}${url.hash}`;
+    window.history.replaceState(null, '', nextUrl);
+  }, []);
+
+  const selectCategory = useCallback(
+    (nextRaw: string, options?: { scroll?: boolean; updateUrl?: boolean }) => {
+      const next = resolveCategoryQueryParam(nextRaw);
+      setSelectedCategory(next);
+      if (next !== 'all') {
+        setSelectedEra('all');
+        setSelectedTag(null);
+        setSearchQuery('');
+      }
+      if (options?.updateUrl !== false) {
+        syncCategoryUrl(next);
+      }
+      if (options?.scroll !== false && next !== 'all') {
+        scrollToEntries();
+      }
+    },
+    [scrollToEntries, syncCategoryUrl],
+  );
+
+  // Sync URL ?category= on initial load, browser back/forward, and SiteHeader quick-jump events
+  useEffect(() => {
+    const applyFromUrl = (shouldScroll: boolean) => {
+      const params = new URLSearchParams(window.location.search);
+      const param = params.get('category');
+      if (param) {
+        const resolved = resolveCategoryQueryParam(param);
+        if (resolved !== 'all') {
+          selectCategory(param, { scroll: shouldScroll, updateUrl: false });
+          return;
+        }
+      }
+      setSelectedCategory('all');
+    };
+
+    applyFromUrl(true);
+
+    const onPopState = () => applyFromUrl(true);
+    const onCustomCategory = (ev: Event) => {
+      const detail = (ev as CustomEvent<{ category?: string }>).detail;
+      if (detail?.category) {
+        selectCategory(detail.category, { scroll: true, updateUrl: true });
+      }
+    };
+
+    window.addEventListener('popstate', onPopState);
+    window.addEventListener('jiuxiao:select-category', onCustomCategory);
+    return () => {
+      window.removeEventListener('popstate', onPopState);
+      window.removeEventListener('jiuxiao:select-category', onCustomCategory);
+    };
+  }, [selectCategory]);
 
   const searchEntries = useMemo(
     () =>
@@ -52,7 +133,7 @@ export function HomeDashboard({ totalEntries, pillars, eras, tags, covers, entri
   const filteredEntries = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return entries.filter((entry) => {
-      if (selectedCategory !== 'all' && entry.category !== selectedCategory) return false;
+      if (!matchesCategoryFilter(entry, selectedCategory)) return false;
       if (selectedEra !== 'all' && !entry.era.includes(selectedEra)) return false;
       if (selectedTag && !entry.tags.includes(selectedTag) && !entry.attributes.includes(selectedTag)) return false;
       if (q) {
@@ -64,6 +145,7 @@ export function HomeDashboard({ totalEntries, pillars, eras, tags, covers, entri
           entry.englishName ?? '',
           entry.personaChineseName ?? '',
           entry.faction ?? '',
+          entry.subcategory ?? '',
           ...entry.tags,
           ...entry.attributes,
           entry.summary,
@@ -85,10 +167,36 @@ export function HomeDashboard({ totalEntries, pillars, eras, tags, covers, entri
     setSelectedEra('all');
     setSelectedTag(null);
     setSearchQuery('');
+    syncCategoryUrl('all');
   };
 
   const extraPillars = pillars.filter((p) => !p.isCorePillar);
   const corePillars = pillars.filter((p) => p.isCorePillar);
+
+  const allCharacterCount = useMemo(
+    () => entries.filter((e) => e.category === 'character' || e.category === 'featured_character').length,
+    [entries],
+  );
+  const mainCharacterCount = useMemo(
+    () => entries.filter((e) => e.category === 'character').length,
+    [entries],
+  );
+  const featuredCharacterCount = useMemo(
+    () => entries.filter((e) => e.category === 'featured_character').length,
+    [entries],
+  );
+
+  const activeCategoryLabel =
+    selectedCategory === 'all'
+      ? null
+      : selectedCategory === 'all_characters'
+        ? '全部人物'
+        : getCategoryDescriptor(selectedCategory).label;
+
+  const showCharacterTabs =
+    selectedCategory === 'character' ||
+    selectedCategory === 'featured_character' ||
+    selectedCategory === 'all_characters';
 
   return (
     <div className="mx-auto max-w-[1400px] px-4 sm:px-6">
@@ -154,7 +262,7 @@ export function HomeDashboard({ totalEntries, pillars, eras, tags, covers, entri
           {selectedCategory !== 'all' && (
             <button
               type="button"
-              onClick={() => setSelectedCategory('all')}
+              onClick={resetFilters}
               className="text-sm font-medium text-[var(--accent-gold)] underline-offset-4 hover:underline"
             >
               顯示全部典籍
@@ -170,7 +278,7 @@ export function HomeDashboard({ totalEntries, pillars, eras, tags, covers, entri
               <button
                 key={pillar.key}
                 type="button"
-                onClick={() => setSelectedCategory(active ? 'all' : pillar.key)}
+                onClick={() => selectCategory(pillar.key, { scroll: true, updateUrl: true })}
                 aria-pressed={active}
                 className={`transition-surface group flex min-h-32 flex-col justify-between rounded-xl border p-4 text-left ${
                   active
@@ -214,7 +322,7 @@ export function HomeDashboard({ totalEntries, pillars, eras, tags, covers, entri
                 <button
                   key={pillar.key}
                   type="button"
-                  onClick={() => setSelectedCategory(active ? 'all' : pillar.key)}
+                  onClick={() => selectCategory(pillar.key, { scroll: true, updateUrl: true })}
                   aria-pressed={active}
                   className={`transition-surface flex min-h-18 items-center justify-between gap-4 rounded-xl border px-4 py-3.5 text-left ${
                     active
@@ -324,15 +432,66 @@ export function HomeDashboard({ totalEntries, pillars, eras, tags, covers, entri
       </section>
 
       {/* Entry Index Grid */}
-      <section aria-labelledby="entries-heading" className="pt-8">
-        <div className="mb-5 flex flex-wrap items-baseline justify-between gap-2">
-          <h2 id="entries-heading" className="font-display text-xl font-bold text-[var(--fg-primary)] sm:text-2xl">
-            典籍索引
-          </h2>
+      <section
+        id="entries-list"
+        ref={entriesSectionRef}
+        aria-labelledby="entries-heading"
+        className="scroll-mt-24 pt-8"
+      >
+        <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
+          <div className="flex flex-wrap items-center gap-2.5">
+            <h2 id="entries-heading" className="font-display text-xl font-bold text-[var(--fg-primary)] sm:text-2xl">
+              {activeCategoryLabel ? `典籍索引 · ${activeCategoryLabel}` : '典籍索引'}
+            </h2>
+            {hasActiveFilter && (
+              <button
+                type="button"
+                onClick={resetFilters}
+                className="transition-surface inline-flex min-h-9 items-center gap-1.5 rounded-full border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-3 text-xs font-medium text-[var(--accent-gold)] hover:opacity-90"
+              >
+                <RotateCcw className="h-3 w-3" strokeWidth={1.75} aria-hidden="true" />
+                <span>顯示全部條目</span>
+              </button>
+            )}
+          </div>
           <p className="tabular-nums text-sm text-[var(--fg-secondary)]">
             顯示 {filteredEntries.length} ／ {totalEntries} 筆條目
           </p>
         </div>
+
+        {showCharacterTabs && (
+          <div
+            role="tablist"
+            aria-label="人物範圍快速切換"
+            className="mb-4 inline-flex flex-wrap items-center gap-1 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-1"
+          >
+            {(
+              [
+                { key: 'character', label: `正傳六俠（${mainCharacterCount}）` },
+                { key: 'featured_character', label: `重點人物（${featuredCharacterCount}）` },
+                { key: 'all_characters', label: `全部人物（${allCharacterCount}）` },
+              ] as const
+            ).map((tab) => {
+              const active = selectedCategory === tab.key;
+              return (
+                <button
+                  key={tab.key}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => selectCategory(tab.key, { scroll: false, updateUrl: true })}
+                  className={`transition-surface min-h-9 rounded-md px-3 text-xs font-medium whitespace-nowrap ${
+                    active
+                      ? 'bg-[var(--accent-gold-soft)] text-[var(--accent-gold)] ring-1 ring-[var(--border-strong)]'
+                      : 'text-[var(--fg-secondary)] hover:text-[var(--fg-primary)]'
+                  }`}
+                >
+                  {tab.label}
+                </button>
+              );
+            })}
+          </div>
+        )}
 
         {filteredEntries.length === 0 ? (
           <div className="rounded-xl border border-dashed border-[var(--border-strong)] bg-[var(--bg-surface)] px-6 py-12 text-center">

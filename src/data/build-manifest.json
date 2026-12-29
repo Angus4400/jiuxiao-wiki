@@ -1,18 +1,19 @@
 {
-  "generatedAt": "2026-12-29T15:30:30.306Z",
+  "generatedAt": "2026-12-29T17:08:42.393Z",
   "authorMode": false,
-  "totalParsedEntries": 99,
+  "totalParsedEntries": 121,
   "countsByPillar": {
     "character": 6,
     "creature": 9,
     "featured_character": 30,
     "asi": 9,
     "mech": 9,
-    "location": 6,
+    "location": 16,
     "polity": 12,
     "item": 9,
     "martial_art": 1,
-    "chronicle": 8
+    "chronicle": 8,
+    "myriad_life": 12
   },
   "skippedPrivateFilesCount": 0,
   "skippedFolders": [],
@@ -20,7 +21,7 @@
   "matchedPortraitCount": 69,
   "matchedStorycardCount": 68,
   "coverCount": 19,
-  "missingImageCount": 30,
+  "missingImageCount": 52,
   "missingImages": [
     {
       "id": "MECH_001",
@@ -57,6 +58,94 @@
     {
       "id": "MECH_009",
       "name": "銀河巡狩者"
+    },
+    {
+      "id": "LOC_007",
+      "name": "大胤皇城"
+    },
+    {
+      "id": "LOC_008",
+      "name": "洛川與醉月樓"
+    },
+    {
+      "id": "LOC_009",
+      "name": "寒石鎮與鎮北堡"
+    },
+    {
+      "id": "LOC_010",
+      "name": "長夜城與萬人之墓"
+    },
+    {
+      "id": "LOC_011",
+      "name": "黑石鎮與白石關"
+    },
+    {
+      "id": "LOC_012",
+      "name": "青石鎮與永夜村"
+    },
+    {
+      "id": "LOC_013",
+      "name": "百花谷與斷劍山"
+    },
+    {
+      "id": "LOC_014",
+      "name": "萬生之都"
+    },
+    {
+      "id": "LOC_015",
+      "name": "沉珠港與碧潮城"
+    },
+    {
+      "id": "LOC_016",
+      "name": "聚海天宮與海天之界"
+    },
+    {
+      "id": "LIFE_001",
+      "name": "龍族與龍裔"
+    },
+    {
+      "id": "LIFE_002",
+      "name": "鮫人"
+    },
+    {
+      "id": "LIFE_003",
+      "name": "白虎族"
+    },
+    {
+      "id": "LIFE_004",
+      "name": "月狐族"
+    },
+    {
+      "id": "LIFE_005",
+      "name": "幽淵族"
+    },
+    {
+      "id": "LIFE_006",
+      "name": "幽燼與阿墨"
+    },
+    {
+      "id": "LIFE_007",
+      "name": "空空與同行六小生靈總覽"
+    },
+    {
+      "id": "LIFE_008",
+      "name": "東海裂海玄鰲與滄海生靈"
+    },
+    {
+      "id": "LIFE_009",
+      "name": "西荒沙獸與九州凡獸總覽"
+    },
+    {
+      "id": "LIFE_010",
+      "name": "天地草木與百花本草圖志"
+    },
+    {
+      "id": "LIFE_011",
+      "name": "百花谷生命工程與特殊花木"
+    },
+    {
+      "id": "LIFE_012",
+      "name": "天淵五域生態系統與生命五層模型"
     },
     {
       "id": "SECT_001",

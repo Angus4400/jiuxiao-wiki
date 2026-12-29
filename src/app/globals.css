@@ -43,6 +43,8 @@
   --pillar-featured-dark: #d19b63;
   --pillar-location-light: #2b4f7a;
   --pillar-location-dark: #6c98c9;
+  --pillar-myriad-light: #1c7560;
+  --pillar-myriad-dark: #52c9ad;
   --pillar-polity-light: #6e3e7b;
   --pillar-polity-dark: #b584c8;
   --pillar-item-light: #934b32;
@@ -84,6 +86,7 @@
   --pillar-mech: var(--pillar-mech-light);
   --pillar-featured: var(--pillar-featured-light);
   --pillar-location: var(--pillar-location-light);
+  --pillar-myriad: var(--pillar-myriad-light);
   --pillar-polity: var(--pillar-polity-light);
   --pillar-item: var(--pillar-item-light);
   --pillar-martial: var(--pillar-martial-light);
@@ -118,6 +121,7 @@
     --pillar-mech: var(--pillar-mech-dark);
     --pillar-featured: var(--pillar-featured-dark);
     --pillar-location: var(--pillar-location-dark);
+    --pillar-myriad: var(--pillar-myriad-dark);
     --pillar-polity: var(--pillar-polity-dark);
     --pillar-item: var(--pillar-item-dark);
     --pillar-martial: var(--pillar-martial-dark);
@@ -149,6 +153,7 @@
     --pillar-mech: light-dark(var(--pillar-mech-light), var(--pillar-mech-dark));
     --pillar-featured: light-dark(var(--pillar-featured-light), var(--pillar-featured-dark));
     --pillar-location: light-dark(var(--pillar-location-light), var(--pillar-location-dark));
+    --pillar-myriad: light-dark(var(--pillar-myriad-light), var(--pillar-myriad-dark));
     --pillar-polity: light-dark(var(--pillar-polity-light), var(--pillar-polity-dark));
     --pillar-item: light-dark(var(--pillar-item-light), var(--pillar-item-dark));
     --pillar-martial: light-dark(var(--pillar-martial-light), var(--pillar-martial-dark));
@@ -189,6 +194,7 @@
     --pillar-mech: var(--pillar-mech-dark);
     --pillar-featured: var(--pillar-featured-dark);
     --pillar-location: var(--pillar-location-dark);
+    --pillar-myriad: var(--pillar-myriad-dark);
     --pillar-polity: var(--pillar-polity-dark);
     --pillar-item: var(--pillar-item-dark);
     --pillar-martial: var(--pillar-martial-dark);
@@ -217,6 +223,7 @@
     --pillar-mech: var(--pillar-mech-light);
     --pillar-featured: var(--pillar-featured-light);
     --pillar-location: var(--pillar-location-light);
+    --pillar-myriad: var(--pillar-myriad-light);
     --pillar-polity: var(--pillar-polity-light);
     --pillar-item: var(--pillar-item-light);
     --pillar-martial: var(--pillar-martial-light);

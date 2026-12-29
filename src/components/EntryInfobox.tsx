@@ -24,19 +24,29 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
   );
   const accent = getPillarCssColor(entry.category);
 
-  const primaryLabel =
-    entry.category === 'location'
-      ? '場景原圖'
-      : entry.category === 'polity'
-        ? '勢力徽記'
-        : entry.category === 'item'
-          ? '神兵原圖'
-          : entry.category === 'martial_art'
-            ? '武學圖譜'
-            : entry.category === 'chronicle'
-              ? '時代概念圖'
-              : '定妝原圖';
-  const hasBothImages = Boolean(entry.imagePath && entry.storycardPath);
+  const lowerImg = (entry.imagePath ?? '').toLowerCase();
+  const primaryLabel = lowerImg.includes('_emblem.')
+    ? '勢力徽記'
+    : lowerImg.includes('_concept.')
+      ? entry.category === 'chronicle'
+        ? '時代概念圖'
+        : '概念原圖'
+      : entry.category === 'location'
+        ? '場景原圖'
+        : entry.category === 'polity'
+          ? '勢力徽記'
+          : entry.category === 'item'
+            ? '神兵原圖'
+            : entry.category === 'martial_art'
+              ? '武學圖譜'
+              : entry.category === 'chronicle'
+                ? '時代概念圖'
+                : entry.category === 'myriad_life'
+                  ? '萬靈圖鑑'
+                  : '定妝原圖';
+  const hasBothImages = Boolean(
+    entry.imagePath && entry.storycardPath && entry.imagePath !== entry.storycardPath,
+  );
   const activeImagePath =
     artView === 'storycard' && entry.storycardPath
       ? entry.storycardPath
@@ -109,6 +119,8 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
 
       <dl className="divide-y-0">
         {entry.seat !== undefined && <InfoRow label="席位" value={`第 ${entry.seat} 席`} />}
+        {entry.subcategory && <InfoRow label="子類別" value={entry.subcategory} />}
+        {entry.canonIndex && <InfoRow label="萬靈編號" value={<span className="font-mono-id">{entry.canonIndex}</span>} />}
         {entry.codename && <InfoRow label="系統代號" value={<span className="font-mono-id">{entry.codename}</span>} />}
         {entry.modelCode && <InfoRow label="型號編號" value={<span className="font-mono-id">{entry.modelCode}</span>} />}
         {entry.englishName && <InfoRow label="英文譯名" value={entry.englishName} />}

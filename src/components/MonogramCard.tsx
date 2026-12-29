@@ -117,7 +117,9 @@ export function MonogramCard({
             ? '官方武學圖待補'
             : category === 'chronicle'
               ? '官方時代概念圖待補'
-              : '官方定妝圖待補';
+              : category === 'myriad_life'
+                ? '官方萬靈圖鑑待補'
+                : '官方定妝圖待補';
 
   if (variant === 'card') {
     return (
