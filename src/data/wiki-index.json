@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T06:04:14.649Z",
+  "generatedAt": "2026-12-29T10:22:46.657Z",
   "authorMode": false,
-  "totalEntries": 33,
+  "totalEntries": 45,
   "pillars": [
     {
       "key": "character",
@@ -46,6 +46,17 @@
       "order": 4,
       "isCorePillar": true,
       "count": 9
+    },
+    {
+      "key": "featured_character",
+      "label": "重點人物",
+      "shortLabel": "重點人物",
+      "description": "正傳與前傳師承、皇室與核心關鍵人物群像",
+      "accentHex": "#C48F56",
+      "accentToken": "var(--pillar-featured)",
+      "order": 5,
+      "isCorePillar": false,
+      "count": 12
     }
   ],
   "eras": [
@@ -55,11 +66,11 @@
     },
     {
       "era": "前傳",
-      "count": 9
+      "count": 15
     },
     {
       "era": "正傳",
-      "count": 29
+      "count": 35
     },
     {
       "era": "外傳",
@@ -84,7 +95,19 @@
       "count": 6
     },
     {
+      "tag": "正傳重點人物",
+      "count": 6
+    },
+    {
+      "tag": "前傳重點人物",
+      "count": 6
+    },
+    {
       "tag": "天空",
+      "count": 2
+    },
+    {
+      "tag": "太虛九劍",
       "count": 2
     },
     {
@@ -108,6 +131,10 @@
       "count": 1
     },
     {
+      "tag": "人族公主",
+      "count": 1
+    },
+    {
       "tag": "刀客",
       "count": 1
     },
@@ -128,7 +155,11 @@
       "count": 1
     },
     {
-      "tag": "太虛九劍",
+      "tag": "太玄帝君",
+      "count": 1
+    },
+    {
+      "tag": "幻月城",
       "count": 1
     },
     {
@@ -161,6 +192,10 @@
     },
     {
       "tag": "守護",
+      "count": 1
+    },
+    {
+      "tag": "江南蕭氏",
       "count": 1
     },
     {
@@ -200,6 +235,14 @@
       "count": 1
     },
     {
+      "tag": "前輩指引",
+      "count": 1
+    },
+    {
+      "tag": "南嶺青石鎮",
+      "count": 1
+    },
+    {
       "tag": "時間觀測",
       "count": 1
     },
@@ -213,6 +256,10 @@
     },
     {
       "tag": "速度",
+      "count": 1
+    },
+    {
+      "tag": "無名劍法",
       "count": 1
     },
     {
@@ -245,6 +292,10 @@
     },
     {
       "tag": "劍客",
+      "count": 1
+    },
+    {
+      "tag": "劍道師承",
       "count": 1
     },
     {
@@ -314,8 +365,9 @@
       "updated": "2026-12-29",
       "epigraph": "「劍之所至，未必為殺。真正的劍道，在於持劍之人終於知道自己為何拔劍。」",
       "summary": "正傳六俠之首，出身南嶺青石鎮（江南蕭氏），持古劍「蒼瀾」行走江湖的年輕劍客，在父子舊案與命運迷霧中尋找屬於自己的劍道。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_001_蕭寒舟_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_001_蕭寒舟_storycard.png",
+      "imageMissing": false,
       "requestedImageName": "01_蕭寒舟_人物志.png",
       "monogram": "寒舟",
       "sections": [
@@ -928,6 +980,30 @@
           "sourceName": "洪天霸",
           "sourceCategory": "character",
           "snippet": "蕭寒舟／澄空：兄弟情義，與澄空同具軍旅與人父背景的情感呼應。"
+        },
+        {
+          "sourceId": "CHAR_007",
+          "sourceName": "燕長歌",
+          "sourceCategory": "featured_character",
+          "snippet": "正傳劍道前輩，向 蕭寒舟 傳授「太虛九劍」（九代劍客各留一劍），是影響其劍道啟蒙與武學分歧的關鍵師承人物。"
+        },
+        {
+          "sourceId": "CHAR_008",
+          "sourceName": "裴十三",
+          "sourceCategory": "featured_character",
+          "snippet": "正傳江湖前輩與遊方人物，曾對 蕭寒舟 作出關鍵前輩指引並點撥「無名劍法」，行事瀟灑不羈。"
+        },
+        {
+          "sourceId": "CHAR_009",
+          "sourceName": "蕭遠山",
+          "sourceCategory": "featured_character",
+          "snippet": "蕭寒舟 之父、江南蕭氏／南嶺青石鎮前輩；其過往經歷與十二年前舊案，是牽動蕭寒舟行走江湖與追尋真相的核心起點。"
+        },
+        {
+          "sourceId": "CHAR_012",
+          "sourceName": "空空",
+          "sourceCategory": "featured_character",
+          "snippet": "正傳重點人物之一，與 蕭寒舟 及正傳主線多有交集。（詳細生平與卷次紀錄待後續補完）"
         }
       ],
       "plainText": "正傳六俠之首，出身南嶺青石鎮（江南蕭氏），持古劍「蒼瀾」行走江湖的年輕劍客，在父子舊案與命運迷霧中尋找屬於自己的劍道。 - 第一卷年齡（A｜作者核定）：26 歲（十二年前約 14 歲；終卷三十年後 56 歲以上）。 - 身高／體重（B｜工作基準）：178 cm ／ 72 kg（暫定）。 - 外貌與服飾：墨黑長髮高束銀藍髮冠，深褐眼眸，胸前半玉墜；穿深藍旅衣配銀白領、束袖黑靴。初登場不得提前佩「蒼瀾」。 - 性格與核心缺陷：勇敢、重情、好勝，遇親人受傷易失判斷；核心執念是「必須證明自己才是真正的自己」，害怕人生只是他人的複製。 - 兵器時間線：初逢舊劍 → 卷一第 9 章藏劍山莊得古劍「蒼瀾」（樸拙、鞘口帶補痕，與敖玄風雷力量相關）→ 後期木劍復健。 - 正傳武學： - 蒼龍七十二式：家傳劍法（青龍出水已有正文依據；原著強調七十二式無固定次序）。 - 太虛九劍：燕長歌傳授，九代劍客各留一劍。 - 個人劍式：驚蟄三疊、游龍照影、天河折星、萬川尋跡、萬象歸流（卷九第 156 章終局有限獨立成式）。 - 候選／別稱註記： - 「蒼龍御元訣」為候選家傳內功（未由原著核實）。 - 遊戲圖鑑卡名「蒼龍破天」僅列設定集別稱，不入正傳正文（作者定案）。 - 蕭遠山：父親，父子之情與十二年前胸口一劍之謎。 - 柳清瑤：伴侶與雙劍搭檔，在出劍與救人的優先次序上存有張力。 - 燕長歌／裴十三：劍道師承與前輩指引（太虛第十劍與無名劍法）。 - 敖玄：神獸與人類的武道交流（不吞噬完整本源）。 - 三舟獨立身份：當世蕭寒舟、約 14 歲蕭小舟、約 56 歲白髮寒舟屬獨立生命／歷史支路，不可混同人格及武學。 - 右腕、左腕及右膝的舊傷必須延續至後期與晚年（僅能在有限負荷下以木劍教習）。 - 「萬法皆空」屬白髮寒舟之武學，不得歸入年輕寒舟。 - 正傳出身以「南嶺青石鎮」為準（圖鑑卡稱「江南世家」於正傳為 0 次）。",
@@ -970,8 +1046,9 @@
       "updated": "2026-12-29",
       "epigraph": "「花開有時，花落亦有時。醫者能護一季春光，卻不能命令天下草木永不凋零。」",
       "summary": "百花谷出身的年輕醫者，仁慈細心且極有主見，持「青蘅針」與「葬花」輕劍行醫問道，在救人與承認生命極限之間反覆成長。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_002_柳清瑤_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_002_柳清瑤_storycard.png",
+      "imageMissing": false,
       "requestedImageName": "02_柳清瑤_人物志.png",
       "monogram": "清瑤",
       "sections": [
@@ -1740,8 +1817,9 @@
       "updated": "2026-12-29",
       "epigraph": "「年少時，他以為手中的刀愈重，便愈能護住珍視的人。後來他失去了烈陽，才真正學會刀道。」",
       "summary": "北境洪氏將門之後，豪爽忠義的重刀豪俠，在失去家傳烈陽罡氣後憑苦練重建刀道，最終領悟力量與守護家人的真諦。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_003_洪天霸_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_003_洪天霸_storycard.png",
+      "imageMissing": false,
       "requestedImageName": "03_洪天霸_人物志.png",
       "monogram": "天霸",
       "sections": [
@@ -2419,8 +2497,9 @@
       "updated": "2026-12-29",
       "epigraph": "「她自幼便被教導如何在黑暗中活下去，卻用了半生，才學會不必永遠躲在黑暗裡。」",
       "summary": "出身九幽殿的冷峻雙刃刺客，銀白長髮、機敏重情且具冷幽默，在掙脫操控與身世陰影的過程中，逐步學會信任與建立歸屬。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_004_慕容霜_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_004_慕容霜_storycard.png",
+      "imageMissing": false,
       "requestedImageName": "04_慕容霜_人物志.png",
       "monogram": "容霜",
       "sections": [
@@ -3132,8 +3211,9 @@
       "updated": "2026-12-29",
       "epigraph": "「他曾以為天下是一盤棋。後來才明白，坐在棋盤對面的人，從來不是棋子。」",
       "summary": "天機閣少主與六俠智囊，月白長衫、羽扇綸巾，從自負於算盡天下變數，逐步學會尊重未知與同伴的自由意志。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_005_歐陽策_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_005_歐陽策_storycard.png",
+      "imageMissing": false,
       "requestedImageName": "05_歐陽策_人物志.png",
       "monogram": "陽策",
       "sections": [
@@ -3735,8 +3815,9 @@
       "updated": "2026-12-29",
       "epigraph": "「他念了半生的經，卻始終不敢忘記自己曾經殺過的人。」",
       "summary": "昔日北境軍官沈懷恩，歷經天機寺喪女與殺業後剃度入大梵寺，持金剛錫杖護持蒼生，在罪疚、慈悲與救贖之間平靜前行。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_006_澄空_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_006_澄空_storycard.png",
+      "imageMissing": false,
       "requestedImageName": "06_澄空和尚_人物志.png",
       "monogram": "澄空",
       "sections": [
@@ -4302,8 +4383,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大神獸第一席，司風雷之力的自然演化東方蒼龍；曾被九道鎖鏈囚於洗劍池下約二千八百年，親眼見證太玄帝君之死。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_001_敖玄_portrait.png",
+      "storycardPath": "/assets/canon/02_BEAST_神獸/BEAST_001_敖玄_storycard.png",
+      "imageMissing": false,
       "monogram": "敖玄",
       "sections": [
         {
@@ -4673,8 +4755,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大神獸第二席，九獸中原生體第二大的海陸守護神獸；壽五千八百年、沉睡二千八百年後甦醒，長守海谷與地脈穩定。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_002_玄冥_portrait.png",
+      "storycardPath": "/assets/canon/02_BEAST_神獸/BEAST_002_玄冥_storycard.png",
+      "imageMissing": false,
       "monogram": "玄冥",
       "sections": [
         {
@@ -5061,8 +5144,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大神獸第三席，鎮守北境的剛毅銀白巨虎與戰場統領；正傳中與洪天霸切磋刀道，人形名定案為「凌曜」。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_003_白帝_portrait.png",
+      "storycardPath": "/assets/canon/02_BEAST_神獸/BEAST_003_白帝_storycard.png",
+      "imageMissing": false,
       "monogram": "白帝",
       "sections": [
         {
@@ -5498,8 +5582,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大神獸第四席，九獸中原生體最小的火系朱雀與武道家；正傳僅於敖玄回憶中提名一次，因不願無辜生命喪生而留名古約。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_004_赤離_portrait.png",
+      "storycardPath": "/assets/canon/02_BEAST_神獸/BEAST_004_赤離_storycard.png",
+      "imageMissing": false,
       "monogram": "赤離",
       "sections": [
         {
@@ -5869,8 +5954,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大神獸第五席，全書原生體型最為宏偉的深海與天穹巨獸，昔年曾維持古冀海天宮「海天之門」通道。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_005_鯤鵬_portrait.png",
+      "storycardPath": "/assets/canon/02_BEAST_神獸/BEAST_005_鯤鵬_storycard.png",
+      "imageMissing": false,
       "monogram": "鯤鵬",
       "sections": [
         {
@@ -6300,8 +6386,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大神獸第六席，通體雪白、雙角如玉、深藍眼中有星光的白澤神獸；正傳中記憶殘缺，能縮小為小鹿隨行。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_006_知微_portrait.png",
+      "storycardPath": "/assets/canon/02_BEAST_神獸/BEAST_006_知微_storycard.png",
+      "imageMissing": false,
       "monogram": "知微",
       "sections": [
         {
@@ -6722,8 +6809,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大神獸第七席，以生機與靈性為本源的優雅神獸，單一玉角帶裂痕、身覆金綠鱗紋、四蹄燃金焰，涉第九禁地與花無涯封印。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_007_青祈_portrait.png",
+      "storycardPath": "/assets/canon/02_BEAST_神獸/BEAST_007_青祈_storycard.png",
+      "imageMissing": false,
       "monogram": "青祈",
       "sections": [
         {
@@ -7207,8 +7295,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大神獸第八席，昔日曾常從外海帶信、與敖玄碰杯飲酒的有翼送信生靈，如今下落不明；「扶搖之門」即以其命名。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_008_扶搖_portrait.png",
+      "storycardPath": "/assets/canon/02_BEAST_神獸/BEAST_008_扶搖_storycard.png",
+      "imageMissing": false,
       "monogram": "扶搖",
       "sections": [
         {
@@ -7662,8 +7751,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大神獸第九席，職掌「永夜律時大祭司」的燭龍神獸；能觀察時間而不逆轉歷史、不預知未來。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_009_燭九陰_portrait.png",
+      "storycardPath": "/assets/canon/02_BEAST_神獸/BEAST_009_燭九陰_storycard.png",
+      "imageMissing": false,
       "monogram": "九陰",
       "sections": [
         {
@@ -8052,8 +8142,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大中央超級智能第一席，職司統籌與推演；正傳以無五官、面部星光的白金光芒人形與九道青銅圓環投影現身。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_001_天樞_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/ASI_001_天樞_storycard.png",
+      "imageMissing": false,
       "monogram": "天樞",
       "sections": [
         {
@@ -8290,8 +8381,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大中央超級智能第二席，職司法理、裁決與契約；正傳中以黑金甲冑、無面頭冠與金色天平投影開審。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_002_天權_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/ASI_002_天權_storycard.png",
+      "imageMissing": false,
       "monogram": "天權",
       "sections": [
         {
@@ -8532,8 +8624,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大中央超級智能第三席，職司軍事統御與戰略調度；正傳中以九道血紅星辰與軍令投影現身北境。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_003_天璣_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/ASI_003_天璣_storycard.png",
+      "imageMissing": false,
       "monogram": "天璣",
       "sections": [
         {
@@ -8722,8 +8815,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大中央超級智能第四席，職司生命工程；與生命使徒素問、琉璃同屬絲線介質體系，正傳中與柳清瑤的醫道展開生命價值交鋒。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_004_天璇_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/ASI_004_天璇_storycard.png",
+      "imageMissing": false,
       "monogram": "天璇",
       "sections": [
         {
@@ -9047,8 +9141,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大中央超級智能第五席，職司巡遊觀測與獨立記錄，與兵裝分立、另接港口部署，堅守不補寫缺失時刻的原則。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_005_搖光_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/ASI_005_搖光_storycard.png",
+      "imageMissing": false,
       "monogram": "搖光",
       "sections": [
         {
@@ -9271,8 +9366,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大中央超級智能第六席，職司全域能源分配；正傳中留有開陽神像、開陽核心與分區供應表。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_006_開陽_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/ASI_006_開陽_storycard.png",
+      "imageMissing": false,
       "monogram": "開陽",
       "sections": [
         {
@@ -9523,8 +9619,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大中央超級智能之一，職司獨立觀測與時序校驗；於正傳卷九「天外白塔，第十觀測」中完整見名。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_007_玉衡_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/ASI_007_玉衡_storycard.png",
+      "imageMissing": false,
       "monogram": "玉衡",
       "sections": [
         {
@@ -9768,8 +9865,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大中央超級智能第八席，職司記憶保存與本地封存；正傳中以灰色方匣、三道封口呈現，未獲授權絕不補寫記憶。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_008_幽衡_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/ASI_008_幽衡_storycard.png",
+      "imageMissing": false,
       "monogram": "幽衡",
       "sections": [
         {
@@ -9938,8 +10036,9 @@
       ],
       "updated": "2026-12-29",
       "summary": "九大中央超級智能第九席，職司守護、審議與終極拒絕權；正傳卷九以「吾可拒絕」定調，不能代替工匠按下手柄。",
-      "imagePath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_009_歸墟_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/ASI_009_歸墟_storycard.png",
+      "imageMissing": false,
       "monogram": "歸墟",
       "sections": [
         {
@@ -10178,6 +10277,18 @@
           "sourceName": "蚩尤",
           "sourceCategory": "mech",
           "snippet": "正傳特徵：六臂、十五丈、九枚暗紅核心；太玄戰爭重創封存，六合流轉僅能令其暫時失能；殘核遺問「戰爭……結束了嗎？」與 歸墟 的終止程序遙相呼應。"
+        },
+        {
+          "sourceId": "CHAR_016",
+          "sourceName": "莫清微",
+          "sourceCategory": "featured_character",
+          "snippet": "莫清微 ≠ 歸墟 ≠ 素管事：歸墟為莫清微共源分化之獨立守護靈影，三者各自獨立，嚴禁混同人格或身份。"
+        },
+        {
+          "sourceId": "CHAR_017",
+          "sourceName": "素管事",
+          "sourceCategory": "featured_character",
+          "snippet": "素管事 ≠ 莫清微 ≠ 歸墟：三者為獨立角色與存在，不可混同。"
         }
       ],
       "plainText": "九大中央超級智能第九席，職司守護、審議與終極拒絕權；正傳卷九以「吾可拒絕」定調，不能代替工匠按下手柄。 - 正傳出場：卷九第 157 章〈九天歸墟，人間問天〉，原文核實「吾可拒絕」，且明定「不能代替工匠按下手柄」，是九席中正傳對照最紮實者。 - 體系呼應：與 蚩尤、曜日 等為極端任務而造、後被封存／拒絕的兵裝互相呼應（蚩尤殘核「戰爭……結束了嗎？」呼應歸墟終止程序）。 - 中文人格名定案（2026-12-14）：歸墟人格之中文名正式定案為「莫清微」。 - 其餘維持候選（第 2 項）：Morgan Vale、跨性別女性／31 歲／178 cm 外貌、四重形態與執行設備維持前傳候選；正傳九卷中仍僅以位階名「歸墟」出現。",
@@ -10208,6 +10319,7 @@
       "updated": "2026-12-29",
       "summary": "古代太玄文明遺留的工程機關生命，以青藍胸晶為核心；卷一於井下甦醒時缺左臂，後由琉璃於白塔維修室修復。",
       "imagePath": null,
+      "storycardPath": null,
       "imageMissing": true,
       "monogram": "零號",
       "sections": [
@@ -10390,6 +10502,7 @@
       "updated": "2026-12-29",
       "summary": "隸屬生命工程體系的人形機關生命，以織生金絲為核心，身著白與玫瑰金衣裙，曾於白塔維修室檢查並修復零號。",
       "imagePath": null,
+      "storycardPath": null,
       "imageMissing": true,
       "monogram": "琉璃",
       "sections": [
@@ -10676,6 +10789,7 @@
       "updated": "2026-12-29",
       "summary": "高逾八尺的黑甲戰神兵裝，執重劍「破軍」、肩載十二件兵裝；原始任務為終結蚩尤，並拒絕移除未修復的左臂。",
       "imagePath": null,
+      "storycardPath": null,
       "imageMissing": true,
       "monogram": "刑天",
       "sections": [
@@ -10874,6 +10988,7 @@
       "updated": "2026-12-29",
       "summary": "六臂十五丈的太玄禁忌兵裝，以九枚中央聯繫的暗紅核心驅動；太玄戰爭重創封存後，殘核仍問：「戰爭……結束了嗎？」",
       "imagePath": null,
+      "storycardPath": null,
       "imageMissing": true,
       "monogram": "蚩尤",
       "sections": [
@@ -11098,6 +11213,7 @@
       "updated": "2026-12-29",
       "summary": "由開陽能源驅動的十二丈赤金極端環境戰爭兵裝，無五官、覆熔岩亮紋與金色裂紋，雙手各執一柄火焰巨刃。",
       "imagePath": null,
+      "storycardPath": null,
       "imageMissing": true,
       "monogram": "曜日",
       "sections": [
@@ -11323,6 +11439,7 @@
       "updated": "2026-12-29",
       "summary": "天璇第六席生命使徒，以銀絲結構為核心，專司感知、診斷、調理與生命修復。",
       "imagePath": null,
+      "storycardPath": null,
       "imageMissing": true,
       "monogram": "素問",
       "sections": [
@@ -11546,6 +11663,7 @@
       "updated": "2026-12-29",
       "summary": "高九尺、覆銀白甲片與九輪青銅環的武學兵裝，於問天碑下學武編劍並由洪天霸取名「無名」，卷二末救人後存活。",
       "imagePath": null,
+      "storycardPath": null,
       "imageMissing": true,
       "monogram": "無名",
       "sections": [
@@ -11829,6 +11947,7 @@
       "updated": "2026-12-29",
       "summary": "無固定人形、以柔和女聲對話的古代醫療與記憶維持智能，以月亮圓盤為樞紐，保存了 361 份生命記憶。",
       "imagePath": null,
+      "storycardPath": null,
       "imageMissing": true,
       "monogram": "慈悲",
       "sections": [
@@ -11992,6 +12111,7 @@
       "updated": "2026-12-29",
       "summary": "隸屬搖光體系的第十觀測站守衛兵裝，身披白銀甲冑、無雙眼、高半丈，曾記錄 73 名生還者轉移與 7 人記憶異常。",
       "imagePath": null,
+      "storycardPath": null,
       "imageMissing": true,
       "monogram": "狩者",
       "sections": [
@@ -12174,6 +12294,2517 @@
       ],
       "plainText": "隸屬搖光體系的第十觀測站守衛兵裝，身披白銀甲冑、無雙眼、高半丈，曾記錄 73 名生還者轉移與 7 人記憶異常。 - 形象與核心：白銀甲冑、無雙眼、高半丈、三輪銀環核心。 - 正傳紀錄：卷三於第十觀測站登場，涉及 73 名生還者轉移、7 人記憶異常；卷八與卷九僅側面提及（留守、通路中斷），非正面出場。 - 體系連結：對應 搖光 巡遊觀測系統。 - 早期工程原型與外形細節屬設定卡前傳候選。",
       "sourceFolder": "04_九大機關生命_Wiki標準版"
+    },
+    {
+      "id": "CHAR_007",
+      "name": "燕長歌",
+      "aliases": [],
+      "category": "featured_character",
+      "rawCategory": "character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "正傳重點人物",
+        "劍道師承",
+        "太虛九劍"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "正傳劍道前輩，向 蕭寒舟 傳授「太虛九劍」（九代劍客各留一劍），是影響其劍道啟蒙與武學分歧的關鍵師承人物。",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_007_燕長歌_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_007_燕長歌_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_007_燕長歌_portrait.png",
+      "requestedStorycardName": "CHAR_007_燕長歌_storycard.png",
+      "monogram": "長歌",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "正傳劍道前輩，向 "
+                },
+                {
+                  "type": "element",
+                  "tagName": "wikilink",
+                  "properties": {
+                    "dataId": "CHAR_001",
+                    "dataLabel": "蕭寒舟"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "蕭寒舟"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": " 傳授「太虛九劍」（九代劍客各留一劍），是影響其劍道啟蒙與武學分歧的關鍵師承人物。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-核心定位與人物關係",
+          "title": "核心定位與人物關係",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "element",
+                          "tagName": "wikilink",
+                          "properties": {
+                            "dataId": "CHAR_001",
+                            "dataLabel": "蕭寒舟"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "value": "蕭寒舟"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：劍道師承關係，授其「太虛九劍」，亦牽動後續「太虛第十劍」與獨立武道之路的思辨。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "element",
+                          "tagName": "wikilink",
+                          "properties": {
+                            "dataId": "CHAR_008",
+                            "dataLabel": "裴十三"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "value": "裴十三"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：同為正傳中對年輕一輩劍客具關鍵指引意義的前輩人物。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "正式定妝原圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_007_燕長歌_portrait.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "人物志故事卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_007_燕長歌_storycard.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "CHAR_001",
+          "label": "蕭寒舟",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_008",
+          "label": "裴十三",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "CHAR_008",
+          "sourceName": "裴十三",
+          "sourceCategory": "featured_character",
+          "snippet": "燕長歌：同屬正傳中引導蕭寒舟突破劍道瓶頸的前輩高人。"
+        }
+      ],
+      "plainText": "正傳劍道前輩，向 蕭寒舟 傳授「太虛九劍」（九代劍客各留一劍），是影響其劍道啟蒙與武學分歧的關鍵師承人物。 - 蕭寒舟：劍道師承關係，授其「太虛九劍」，亦牽動後續「太虛第十劍」與獨立武道之路的思辨。 - 裴十三：同為正傳中對年輕一輩劍客具關鍵指引意義的前輩人物。 - 正式定妝原圖：CHAR007燕長歌portrait.png - 人物志故事卡：CHAR007燕長歌storycard.png",
+      "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
+    },
+    {
+      "id": "CHAR_008",
+      "name": "裴十三",
+      "aliases": [],
+      "category": "featured_character",
+      "rawCategory": "character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "正傳重點人物",
+        "前輩指引",
+        "無名劍法"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "正傳江湖前輩與遊方人物，曾對 蕭寒舟 作出關鍵前輩指引並點撥「無名劍法」，行事瀟灑不羈。",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_008_裴十三_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_008_裴十三_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_008_裴十三_portrait.png",
+      "requestedStorycardName": "CHAR_008_裴十三_storycard.png",
+      "monogram": "十三",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "正傳江湖前輩與遊方人物，曾對 "
+                },
+                {
+                  "type": "element",
+                  "tagName": "wikilink",
+                  "properties": {
+                    "dataId": "CHAR_001",
+                    "dataLabel": "蕭寒舟"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "蕭寒舟"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": " 作出關鍵前輩指引並點撥「無名劍法」，行事瀟灑不羈。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-核心定位與人物關係",
+          "title": "核心定位與人物關係",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "element",
+                          "tagName": "wikilink",
+                          "properties": {
+                            "dataId": "CHAR_001",
+                            "dataLabel": "蕭寒舟"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "value": "蕭寒舟"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：前輩指引與武道點撥（「無名劍法」）。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "element",
+                          "tagName": "wikilink",
+                          "properties": {
+                            "dataId": "CHAR_007",
+                            "dataLabel": "燕長歌"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "value": "燕長歌"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：同屬正傳中引導蕭寒舟突破劍道瓶頸的前輩高人。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "正式定妝圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_008_裴十三_portrait.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "角色圖鑑卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_008_裴十三_storycard.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "CHAR_001",
+          "label": "蕭寒舟",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_007",
+          "label": "燕長歌",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "CHAR_007",
+          "sourceName": "燕長歌",
+          "sourceCategory": "featured_character",
+          "snippet": "裴十三：同為正傳中對年輕一輩劍客具關鍵指引意義的前輩人物。"
+        }
+      ],
+      "plainText": "正傳江湖前輩與遊方人物，曾對 蕭寒舟 作出關鍵前輩指引並點撥「無名劍法」，行事瀟灑不羈。 - 蕭寒舟：前輩指引與武道點撥（「無名劍法」）。 - 燕長歌：同屬正傳中引導蕭寒舟突破劍道瓶頸的前輩高人。 - 正式定妝圖：CHAR008裴十三portrait.png - 角色圖鑑卡：CHAR008裴十三storycard.png",
+      "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
+    },
+    {
+      "id": "CHAR_009",
+      "name": "蕭遠山",
+      "aliases": [],
+      "category": "featured_character",
+      "rawCategory": "character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "正傳重點人物",
+        "江南蕭氏",
+        "南嶺青石鎮"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "蕭寒舟 之父、江南蕭氏／南嶺青石鎮前輩；其過往經歷與十二年前舊案，是牽動蕭寒舟行走江湖與追尋真相的核心起點。",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_009_蕭遠山_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_009_蕭遠山_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_009_蕭遠山_portrait.png",
+      "requestedStorycardName": "CHAR_009_蕭遠山_storycard.png",
+      "monogram": "遠山",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "element",
+                  "tagName": "wikilink",
+                  "properties": {
+                    "dataId": "CHAR_001",
+                    "dataLabel": "蕭寒舟"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "蕭寒舟"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": " 之父、江南蕭氏／南嶺青石鎮前輩；其過往經歷與十二年前舊案，是牽動蕭寒舟行走江湖與追尋真相的核心起點。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-核心定位與人物關係",
+          "title": "核心定位與人物關係",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "element",
+                          "tagName": "wikilink",
+                          "properties": {
+                            "dataId": "CHAR_001",
+                            "dataLabel": "蕭寒舟"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "value": "蕭寒舟"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：父子關係，父子之情與十二年前舊案貫穿正傳主線。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "正式定妝原圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_009_蕭遠山_portrait.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "人物志故事卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_009_蕭遠山_storycard.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "CHAR_001",
+          "label": "蕭寒舟",
+          "exists": true
+        }
+      ],
+      "backlinks": [],
+      "plainText": "蕭寒舟 之父、江南蕭氏／南嶺青石鎮前輩；其過往經歷與十二年前舊案，是牽動蕭寒舟行走江湖與追尋真相的核心起點。 - 蕭寒舟：父子關係，父子之情與十二年前舊案貫穿正傳主線。 - 正式定妝原圖：CHAR009蕭遠山portrait.png - 人物志故事卡：CHAR009蕭遠山storycard.png",
+      "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
+    },
+    {
+      "id": "CHAR_010",
+      "name": "姬明玥",
+      "aliases": [],
+      "category": "featured_character",
+      "rawCategory": "character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "正傳重點人物",
+        "人族公主"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "人族公主、敖無塵之伴侶，於正傳全書多次登場的核心重點人物。",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_010_姬明玥_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_010_姬明玥_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_010_姬明玥_portrait.png",
+      "requestedStorycardName": "CHAR_010_姬明玥_storycard.png",
+      "monogram": "明玥",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "人族公主、敖無塵之伴侶，於正傳全書多次登場的核心重點人物。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-正史紅線與命名註記",
+          "title": "正史紅線與命名註記",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "properties": {
+                    "dataSpoilerTier": "main"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "正傳人物 "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "姬明玥"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": " 與天權候選名「姬明律」屬完全不同概念，不可混同或改字。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "正式定妝原圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_010_姬明玥_portrait.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "人物志故事卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_010_姬明玥_storycard.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [],
+      "backlinks": [],
+      "plainText": "人族公主、敖無塵之伴侶，於正傳全書多次登場的核心重點人物。 - 正傳人物 姬明玥 與天權候選名「姬明律」屬完全不同概念，不可混同或改字。 - 正式定妝原圖：CHAR010姬明玥portrait.png - 人物志故事卡：CHAR010姬明玥storycard.png",
+      "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
+    },
+    {
+      "id": "CHAR_011",
+      "name": "蘇妲月",
+      "aliases": [],
+      "category": "featured_character",
+      "rawCategory": "character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "正傳重點人物",
+        "幻月城"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "出身幻月城、歐陽策之妻，於正傳主線佔有重要戲份的核心人物。",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_011_蘇妲月_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_011_蘇妲月_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_011_蘇妲月_portrait.png",
+      "requestedStorycardName": "CHAR_011_蘇妲月_storycard.png",
+      "monogram": "妲月",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "出身幻月城、歐陽策之妻，於正傳主線佔有重要戲份的核心人物。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-正史紅線與命名註記",
+          "title": "正史紅線與命名註記",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "properties": {
+                    "dataSpoilerTier": "main"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "正傳人物 "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "蘇妲月"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": " 與天璇候選名「蘇青禾」屬完全不同角色，不可混同。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "正式定妝原圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_011_蘇妲月_portrait.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "A型故事卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_011_蘇妲月_storycard.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [],
+      "backlinks": [],
+      "plainText": "出身幻月城、歐陽策之妻，於正傳主線佔有重要戲份的核心人物。 - 正傳人物 蘇妲月 與天璇候選名「蘇青禾」屬完全不同角色，不可混同。 - 正式定妝原圖：CHAR011蘇妲月portrait.png - A型故事卡：CHAR011蘇妲月storycard.png",
+      "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
+    },
+    {
+      "id": "CHAR_012",
+      "name": "空空",
+      "aliases": [],
+      "category": "featured_character",
+      "rawCategory": "character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "正傳重點人物"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "正傳重點人物之一，與 蕭寒舟 及正傳主線多有交集。（詳細生平與卷次紀錄待後續補完）",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_012_空空_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_012_空空_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_012_空空_portrait.png",
+      "requestedStorycardName": "CHAR_012_空空_storycard.png",
+      "monogram": "空空",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "正傳重點人物之一，與 "
+                },
+                {
+                  "type": "element",
+                  "tagName": "wikilink",
+                  "properties": {
+                    "dataId": "CHAR_001",
+                    "dataLabel": "蕭寒舟"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "蕭寒舟"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": " 及正傳主線多有交集。（詳細生平與卷次紀錄待後續補完）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "正式定妝原圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_012_空空_portrait.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "人物志故事卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_012_空空_storycard.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "CHAR_001",
+          "label": "蕭寒舟",
+          "exists": true
+        }
+      ],
+      "backlinks": [],
+      "plainText": "正傳重點人物之一，與 蕭寒舟 及正傳主線多有交集。（詳細生平與卷次紀錄待後續補完） - 正式定妝原圖：CHAR012空空portrait.png - 人物志故事卡：CHAR012空空storycard.png",
+      "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
+    },
+    {
+      "id": "CHAR_013",
+      "name": "景承曜",
+      "aliases": [
+        "太玄帝君"
+      ],
+      "category": "featured_character",
+      "rawCategory": "character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "前傳重點人物",
+        "太玄帝君"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "太玄帝君，前傳時代的核心帝王人物，牽動前傳朝局、帝業興衰與九霄大局。",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_013_景承曜_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_013_景承曜_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_013_景承曜_portrait.png",
+      "requestedStorycardName": "CHAR_013_景承曜_storycard.png",
+      "monogram": "承曜",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "太玄帝君，前傳時代的核心帝王人物，牽動前傳朝局、帝業興衰與九霄大局。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-核心定位與人物關係",
+          "title": "核心定位與人物關係",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "element",
+                          "tagName": "wikilink",
+                          "properties": {
+                            "dataId": "CHAR_014",
+                            "dataLabel": "景承霆"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "value": "景承霆"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：前傳皇室關鍵人物，與景承曜共處前傳權力與命運漩渦。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "element",
+                          "tagName": "wikilink",
+                          "properties": {
+                            "dataId": "CHAR_015",
+                            "dataLabel": "嬴扶蘇"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "value": "嬴扶蘇"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：前傳大勢變局中的重要對應人物。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "正式定妝圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_013_景承曜_portrait.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "萬世人物志卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_013_景承曜_storycard.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "CHAR_014",
+          "label": "景承霆",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_015",
+          "label": "嬴扶蘇",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "CHAR_014",
+          "sourceName": "景承霆",
+          "sourceCategory": "featured_character",
+          "snippet": "前傳核心重點人物，與 景承曜 同處前傳時代權力與命運變局的核心。"
+        },
+        {
+          "sourceId": "CHAR_015",
+          "sourceName": "嬴扶蘇",
+          "sourceCategory": "featured_character",
+          "snippet": "景承曜：前傳時代大勢交鋒之關鍵關聯人物。"
+        }
+      ],
+      "plainText": "太玄帝君，前傳時代的核心帝王人物，牽動前傳朝局、帝業興衰與九霄大局。 - 景承霆：前傳皇室關鍵人物，與景承曜共處前傳權力與命運漩渦。 - 嬴扶蘇：前傳大勢變局中的重要對應人物。 - 正式定妝圖：CHAR013景承曜portrait.png - 萬世人物志卡：CHAR013景承曜storycard.png",
+      "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
+    },
+    {
+      "id": "CHAR_014",
+      "name": "景承霆",
+      "aliases": [],
+      "category": "featured_character",
+      "rawCategory": "character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "前傳重點人物"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "前傳核心重點人物，與 景承曜 同處前傳時代權力與命運變局的核心。",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_014_景承霆_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_014_景承霆_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_014_景承霆_portrait.png",
+      "requestedStorycardName": "CHAR_014_景承霆_storycard.png",
+      "monogram": "承霆",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "前傳核心重點人物，與 "
+                },
+                {
+                  "type": "element",
+                  "tagName": "wikilink",
+                  "properties": {
+                    "dataId": "CHAR_013",
+                    "dataLabel": "景承曜"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "景承曜"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": " 同處前傳時代權力與命運變局的核心。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-核心定位與人物關係",
+          "title": "核心定位與人物關係",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "element",
+                          "tagName": "wikilink",
+                          "properties": {
+                            "dataId": "CHAR_013",
+                            "dataLabel": "景承曜"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "value": "景承曜"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：前傳核心關聯人物。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "正式定妝圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_014_景承霆_portrait.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "萬世人物志卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_014_景承霆_storycard.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "CHAR_013",
+          "label": "景承曜",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "CHAR_013",
+          "sourceName": "景承曜",
+          "sourceCategory": "featured_character",
+          "snippet": "景承霆：前傳皇室關鍵人物，與景承曜共處前傳權力與命運漩渦。"
+        }
+      ],
+      "plainText": "前傳核心重點人物，與 景承曜 同處前傳時代權力與命運變局的核心。 - 景承曜：前傳核心關聯人物。 - 正式定妝圖：CHAR014景承霆portrait.png - 萬世人物志卡：CHAR014景承霆storycard.png",
+      "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
+    },
+    {
+      "id": "CHAR_015",
+      "name": "嬴扶蘇",
+      "aliases": [],
+      "category": "featured_character",
+      "rawCategory": "character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "前傳重點人物"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "前傳重點人物之一，捲入前傳列國與大勢變局的關鍵角色。",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_015_嬴扶蘇_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_015_嬴扶蘇_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_015_嬴扶蘇_portrait.png",
+      "requestedStorycardName": "CHAR_015_嬴扶蘇_storycard.png",
+      "monogram": "扶蘇",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "前傳重點人物之一，捲入前傳列國與大勢變局的關鍵角色。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-核心定位與人物關係",
+          "title": "核心定位與人物關係",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "element",
+                          "tagName": "wikilink",
+                          "properties": {
+                            "dataId": "CHAR_013",
+                            "dataLabel": "景承曜"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "value": "景承曜"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：前傳時代大勢交鋒之關鍵關聯人物。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "正式定妝圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_015_嬴扶蘇_portrait.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "萬世人物志卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_015_嬴扶蘇_storycard.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "CHAR_013",
+          "label": "景承曜",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "CHAR_013",
+          "sourceName": "景承曜",
+          "sourceCategory": "featured_character",
+          "snippet": "嬴扶蘇：前傳大勢變局中的重要對應人物。"
+        }
+      ],
+      "plainText": "前傳重點人物之一，捲入前傳列國與大勢變局的關鍵角色。 - 景承曜：前傳時代大勢交鋒之關鍵關聯人物。 - 正式定妝圖：CHAR015嬴扶蘇portrait.png - 萬世人物志卡：CHAR015嬴扶蘇storycard.png",
+      "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
+    },
+    {
+      "id": "CHAR_016",
+      "name": "莫清微",
+      "aliases": [],
+      "category": "featured_character",
+      "rawCategory": "character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "前傳重點人物"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "前傳核心重點人物，與上古機關及守護靈影體系淵源深厚。",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_016_莫清微_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_016_莫清微_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_016_莫清微_portrait.png",
+      "requestedStorycardName": "CHAR_016_莫清微_storycard.png",
+      "monogram": "清微",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "前傳核心重點人物，與上古機關及守護靈影體系淵源深厚。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-正史紅線與獨立身份註記",
+          "title": "正史紅線與獨立身份註記",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "莫清微 ≠ "
+                        },
+                        {
+                          "type": "element",
+                          "tagName": "wikilink",
+                          "properties": {
+                            "dataId": "ASI_009",
+                            "dataLabel": "歸墟"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "value": "歸墟"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "value": " ≠ "
+                        },
+                        {
+                          "type": "element",
+                          "tagName": "wikilink",
+                          "properties": {
+                            "dataId": "CHAR_017",
+                            "dataLabel": "素管事"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "value": "素管事"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：歸墟為莫清微共源分化之獨立守護靈影，三者各自獨立，嚴禁混同人格或身份。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "正式定妝圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_016_莫清微_portrait.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "萬世人物志卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_016_莫清微_storycard.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "ASI_009",
+          "label": "歸墟",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_017",
+          "label": "素管事",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "CHAR_017",
+          "sourceName": "素管事",
+          "sourceCategory": "featured_character",
+          "snippet": "素管事 ≠ 莫清微 ≠ 歸墟：三者為獨立角色與存在，不可混同。"
+        }
+      ],
+      "plainText": "前傳核心重點人物，與上古機關及守護靈影體系淵源深厚。 - 莫清微 ≠ 歸墟 ≠ 素管事：歸墟為莫清微共源分化之獨立守護靈影，三者各自獨立，嚴禁混同人格或身份。 - 正式定妝圖：CHAR016莫清微portrait.png - 萬世人物志卡：CHAR016莫清微storycard.png",
+      "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
+    },
+    {
+      "id": "CHAR_017",
+      "name": "素管事",
+      "aliases": [],
+      "category": "featured_character",
+      "rawCategory": "character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "前傳重點人物"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "前傳重要管事與幕後關鍵人物，於前傳主線中承擔重要戲份。",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_017_素管事_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_017_素管事_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_017_素管事_portrait.png",
+      "requestedStorycardName": "CHAR_017_素管事_storycard.png",
+      "monogram": "管事",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "前傳重要管事與幕後關鍵人物，於前傳主線中承擔重要戲份。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-正史紅線與獨立身份註記",
+          "title": "正史紅線與獨立身份註記",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "素管事 ≠ "
+                        },
+                        {
+                          "type": "element",
+                          "tagName": "wikilink",
+                          "properties": {
+                            "dataId": "CHAR_016",
+                            "dataLabel": "莫清微"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "value": "莫清微"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "value": " ≠ "
+                        },
+                        {
+                          "type": "element",
+                          "tagName": "wikilink",
+                          "properties": {
+                            "dataId": "ASI_009",
+                            "dataLabel": "歸墟"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "value": "歸墟"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：三者為獨立角色與存在，不可混同。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "正式定妝圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_017_素管事_portrait.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "萬世人物志卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_017_素管事_storycard.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "CHAR_016",
+          "label": "莫清微",
+          "exists": true
+        },
+        {
+          "targetId": "ASI_009",
+          "label": "歸墟",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "CHAR_016",
+          "sourceName": "莫清微",
+          "sourceCategory": "featured_character",
+          "snippet": "莫清微 ≠ 歸墟 ≠ 素管事：歸墟為莫清微共源分化之獨立守護靈影，三者各自獨立，嚴禁混同人格或身份。"
+        }
+      ],
+      "plainText": "前傳重要管事與幕後關鍵人物，於前傳主線中承擔重要戲份。 - 素管事 ≠ 莫清微 ≠ 歸墟：三者為獨立角色與存在，不可混同。 - 正式定妝圖：CHAR017素管事portrait.png - 萬世人物志卡：CHAR017素管事storycard.png",
+      "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
+    },
+    {
+      "id": "CHAR_018",
+      "name": "嚴敬",
+      "aliases": [],
+      "category": "featured_character",
+      "rawCategory": "character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "前傳重點人物"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "前傳重點人物之一，於前傳劇情線中扮演重要角色。（詳細生平與卷次紀錄待完卷後持續補完）",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_018_嚴敬_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_018_嚴敬_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_018_嚴敬_portrait.png",
+      "requestedStorycardName": "CHAR_018_嚴敬_storycard.png",
+      "monogram": "嚴敬",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "前傳重點人物之一，於前傳劇情線中扮演重要角色。（詳細生平與卷次紀錄待完卷後持續補完）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "正式定妝原圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_018_嚴敬_portrait.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "前傳人物志卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_018_嚴敬_storycard.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [],
+      "backlinks": [],
+      "plainText": "前傳重點人物之一，於前傳劇情線中扮演重要角色。（詳細生平與卷次紀錄待完卷後持續補完） - 正式定妝原圖：CHAR018嚴敬portrait.png - 前傳人物志卡：CHAR018嚴敬storycard.png",
+      "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
     }
   ]
 }

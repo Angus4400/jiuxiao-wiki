@@ -52,6 +52,16 @@ export const CATEGORY_DESCRIPTORS: Record<string, CategoryDescriptor> = {
     order: 4,
     isCorePillar: true,
   },
+  featured_character: {
+    key: 'featured_character',
+    label: '重點人物',
+    shortLabel: '重點人物',
+    description: '正傳與前傳師承、皇室與核心關鍵人物群像',
+    accentHex: '#C48F56',
+    accentToken: 'var(--pillar-featured)',
+    order: 5,
+    isCorePillar: false,
+  },
   location: {
     key: 'location',
     label: '地點圖志',
@@ -59,7 +69,7 @@ export const CATEGORY_DESCRIPTORS: Record<string, CategoryDescriptor> = {
     description: '九州山河城池、遺跡與戰場志異',
     accentHex: '#B6895B',
     accentToken: 'var(--pillar-extra)',
-    order: 5,
+    order: 6,
     isCorePillar: false,
   },
   polity: {
@@ -69,7 +79,7 @@ export const CATEGORY_DESCRIPTORS: Record<string, CategoryDescriptor> = {
     description: '門派宗室、王朝與世家脈絡',
     accentHex: '#8E99A8',
     accentToken: 'var(--pillar-extra)',
-    order: 6,
+    order: 7,
     isCorePillar: false,
   },
   martial_art: {
@@ -79,7 +89,7 @@ export const CATEGORY_DESCRIPTORS: Record<string, CategoryDescriptor> = {
     description: '劍法、刀道、禪門心法與傳承譜系',
     accentHex: '#A67F62',
     accentToken: 'var(--pillar-extra)',
-    order: 7,
+    order: 8,
     isCorePillar: false,
   },
   item: {
@@ -89,14 +99,23 @@ export const CATEGORY_DESCRIPTORS: Record<string, CategoryDescriptor> = {
     description: '神兵古劍、玉璧與關鍵遺物',
     accentHex: '#B89E68',
     accentToken: 'var(--pillar-extra)',
-    order: 8,
+    order: 9,
     isCorePillar: false,
   },
 };
 
-export function normalizeCategoryKey(rawCategory: string | undefined): WikiCategoryKey {
+export function normalizeCategoryKey(
+  rawCategory: string | undefined,
+  rawGroup?: string,
+  sourceFolder?: string,
+): WikiCategoryKey {
   const value = (rawCategory ?? '').trim().toLowerCase();
-  if (value === 'character' || value === 'char' || value === '人物') return 'character';
+  if (value === 'character' || value === 'char' || value === '人物') {
+    const isFeatured =
+      (rawGroup ?? '').includes('重點人物') || (sourceFolder ?? '').includes('重點人物');
+    return isFeatured ? 'featured_character' : 'character';
+  }
+  if (value === 'featured_character') return 'featured_character';
   if (value === 'divine_beast' || value === 'creature' || value === 'beast' || value === '神獸') return 'creature';
   if (value === 'asi') return 'asi';
   if (value === 'mechanical_life' || value === 'mech' || value === '機關生命') return 'mech';

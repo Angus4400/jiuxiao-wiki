@@ -1,5 +1,6 @@
 export type WikiCategoryKey =
   | 'character'
+  | 'featured_character'
   | 'creature'
   | 'asi'
   | 'mech'
@@ -107,8 +108,10 @@ export interface WikiEntry {
   epigraph?: string;
   summary: string;
   imagePath: string | null;
+  storycardPath: string | null;
   imageMissing: boolean;
   requestedImageName?: string;
+  requestedStorycardName?: string;
   monogram: string;
   sections: WikiSection[];
   privateSections?: WikiSection[];
@@ -178,6 +181,8 @@ export interface BuildManifest {
   skippedPrivateFilesCount: number;
   skippedFolders: string[];
   strippedPrivateSectionsCount: number;
+  matchedPortraitCount: number;
+  matchedStorycardCount: number;
   missingImageCount: number;
   missingImages: Array<{ id: string; name: string; requested?: string }>;
   missingLinkTargets: MissingLinkRecord[];

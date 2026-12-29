@@ -1,3 +1,4 @@
+import { Maximize2 } from 'lucide-react';
 import type { PaletteEntry, WikiCategoryKey } from '@/lib/wiki-types';
 import { getPillarCssColor } from './PillarIcon';
 
@@ -10,6 +11,9 @@ interface MonogramCardProps {
   imagePath: string | null;
   palette?: PaletteEntry[];
   variant?: 'card' | 'infobox' | 'drawer';
+  fit?: 'cover' | 'contain';
+  imageAlt?: string;
+  showZoomLink?: boolean;
 }
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
@@ -23,23 +27,74 @@ export function MonogramCard({
   imagePath,
   palette = [],
   variant = 'card',
+  fit = 'cover',
+  imageAlt,
+  showZoomLink = false,
 }: MonogramCardProps) {
   const accent = getPillarCssColor(category);
 
   if (imagePath) {
-    const resolvedSrc = imagePath.startsWith('/') ? `${BASE_PATH}${imagePath}` : imagePath;
+    const rawSrc = imagePath.startsWith('/') ? `${BASE_PATH}${imagePath}` : imagePath;
+    const resolvedSrc = encodeURI(rawSrc);
+    const altText = imageAlt ?? `${name}（${group}）官方定妝圖`;
+
+    if (fit === 'contain') {
+      return (
+        <div className="relative overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)]">
+          <img
+            src={resolvedSrc}
+            alt={altText}
+            className="h-auto max-h-[520px] w-full object-contain"
+            loading={variant === 'infobox' ? 'eager' : 'lazy'}
+            decoding="async"
+          />
+          {showZoomLink && (
+            <a
+              href={resolvedSrc}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`在新分頁開啟 ${altText} 原圖`}
+              title="檢視高畫質原圖"
+              className="transition-surface absolute top-2 right-2 inline-flex min-h-9 items-center gap-1 rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)]/90 px-2.5 py-1 text-xs font-medium text-[var(--fg-primary)] backdrop-blur-xs hover:bg-[var(--bg-elevated)] hover:text-[var(--accent-gold)]"
+            >
+              <Maximize2 className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
+              <span>檢視原圖</span>
+            </a>
+          )}
+        </div>
+      );
+    }
+
     return (
       <div
         className={`relative overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] ${
-          variant === 'infobox' ? 'aspect-[4/5] w-full' : variant === 'drawer' ? 'aspect-[4/3] w-full' : 'aspect-square w-16 shrink-0'
+          variant === 'infobox'
+            ? 'aspect-[4/5] w-full'
+            : variant === 'drawer'
+              ? 'aspect-[4/3] w-full'
+              : 'aspect-square w-16 shrink-0'
         }`}
       >
         <img
           src={resolvedSrc}
-          alt={`${name}（${group}）官方定妝圖`}
+          alt={altText}
           className="h-full w-full object-cover object-top"
           loading={variant === 'infobox' ? 'eager' : 'lazy'}
+          decoding="async"
         />
+        {showZoomLink && variant !== 'card' && (
+          <a
+            href={resolvedSrc}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`在新分頁開啟 ${altText} 原圖`}
+            title="檢視高畫質原圖"
+            className="transition-surface absolute top-2 right-2 inline-flex min-h-9 items-center gap-1 rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)]/90 px-2.5 py-1 text-xs font-medium text-[var(--fg-primary)] backdrop-blur-xs hover:bg-[var(--bg-elevated)] hover:text-[var(--accent-gold)]"
+          >
+            <Maximize2 className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
+            <span>檢視原圖</span>
+          </a>
+        )}
       </div>
     );
   }
@@ -75,7 +130,6 @@ export function MonogramCard({
       }`}
       aria-label={`${name}（官方定妝圖待補）`}
     >
-      {/* Subtle geometric ink frame */}
       <svg
         className="pointer-events-none absolute inset-0 h-full w-full opacity-20"
         viewBox="0 0 240 240"

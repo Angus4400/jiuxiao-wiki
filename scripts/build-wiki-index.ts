@@ -70,6 +70,7 @@ const KNOWN_FRONTMATTER_KEYS = [
   'visibility',
   'portrait',
   'portrait_raw',
+  'storycard',
   'image',
   'palette',
   'emblem',
@@ -160,12 +161,23 @@ async function walkCanonImages(dir: string, publicRoot: string): Promise<Array<{
  */
 function preprocessRawMarkdownInMemory(raw: string): string {
   const normalized = raw.replace(/\r\n/g, '\n');
+  let rawYamlSection: string;
+  let bodySection: string;
+
   const fmMatch = normalized.match(/^---\s*\n([\s\S]*?)\n---\s*\n?([\s\S]*)$/);
-  if (!fmMatch) {
-    return normalized;
+  if (fmMatch) {
+    rawYamlSection = fmMatch[1];
+    bodySection = fmMatch[2];
+  } else {
+    const setextMatch = normalized.match(/^---\s*\n+(?:##\s+)?(id:\s*[^\n]+)\n+([\s\S]*)$/);
+    if (!setextMatch) {
+      return normalized;
+    }
+    rawYamlSection = setextMatch[1];
+    bodySection = setextMatch[2];
   }
 
-  const rawYaml = fmMatch[1]
+  const rawYaml = rawYamlSection
     .replace(/\\\[/g, '[')
     .replace(/\\\]/g, ']')
     .replace(/\\#/g, '#')
@@ -237,7 +249,7 @@ function preprocessRawMarkdownInMemory(raw: string): string {
     fixedYaml = out.join('\n');
   }
 
-  return `---\n${fixedYaml}\n---\n${fmMatch[2]}`;
+  return `---\n${fixedYaml}\n---\n${bodySection}`;
 }
 
 function asString(value: unknown): string | undefined {
@@ -535,30 +547,57 @@ function stripMarkdownToPlainText(markdown: string): string {
     .trim();
 }
 
-function resolveImageForEntry(
+function resolveImagesForEntry(
   id: string,
-  requested: string | undefined,
+  requestedPortrait: string | undefined,
+  requestedStorycard: string | undefined,
   canonImages: Array<{ filename: string; webPath: string }>,
-): { imagePath: string | null; imageMissing: boolean } {
-  if (requested) {
-    const exact = canonImages.find((img) => img.filename === requested || img.filename.toLowerCase() === requested.toLowerCase());
-    if (exact) {
-      return { imagePath: exact.webPath, imageMissing: false };
-    }
-  }
-  const prefixPriority = ['portrait', 'storycard', 'fullbody', 'concept', 'emblem'];
-  const prefixMatches = canonImages.filter((img) => img.filename.toUpperCase().startsWith(`${id.toUpperCase()}_`));
-  if (prefixMatches.length > 0) {
-    prefixMatches.sort((a, b) => {
-      const score = (fn: string) => {
-        const idx = prefixPriority.findIndex((p) => fn.toLowerCase().includes(p));
-        return idx === -1 ? 99 : idx;
-      };
-      return score(a.filename) - score(b.filename);
-    });
-    return { imagePath: prefixMatches[0].webPath, imageMissing: false };
-  }
-  return { imagePath: null, imageMissing: true };
+): { imagePath: string | null; storycardPath: string | null; imageMissing: boolean } {
+  const upperId = id.toUpperCase();
+  const idPrefixMatches = canonImages.filter((img) =>
+    img.filename.toUpperCase().startsWith(`${upperId}_`),
+  );
+
+  // Primary portrait: strictly prefer *_portrait.<ext> matching entry ID
+  const portraitBySuffix = idPrefixMatches.find((img) =>
+    /_portrait\.(png|jpe?g|webp|avif)$/i.test(img.filename),
+  );
+  const portraitByRequest = requestedPortrait
+    ? canonImages.find(
+        (img) =>
+          img.filename === requestedPortrait ||
+          img.filename.toLowerCase() === requestedPortrait.toLowerCase(),
+      )
+    : undefined;
+  const nonStorycardFallback = idPrefixMatches.find(
+    (img) => !/_storycard\.(png|jpe?g|webp|avif)$/i.test(img.filename),
+  );
+
+  // Storycard: strictly prefer *_storycard.<ext> matching entry ID
+  const storycardBySuffix = idPrefixMatches.find((img) =>
+    /_storycard\.(png|jpe?g|webp|avif)$/i.test(img.filename),
+  );
+  const storycardByRequest = requestedStorycard
+    ? canonImages.find(
+        (img) =>
+          img.filename === requestedStorycard ||
+          img.filename.toLowerCase() === requestedStorycard.toLowerCase(),
+      )
+    : undefined;
+
+  const storycardPath = storycardBySuffix?.webPath ?? storycardByRequest?.webPath ?? null;
+  const imagePath =
+    portraitBySuffix?.webPath ??
+    portraitByRequest?.webPath ??
+    nonStorycardFallback?.webPath ??
+    storycardPath ??
+    null;
+
+  return {
+    imagePath,
+    storycardPath,
+    imageMissing: !imagePath && !storycardPath,
+  };
 }
 
 function extractFrontmatterIdRefs(data: Record<string, unknown>): string[] {
@@ -688,12 +727,20 @@ async function main(): Promise<void> {
       }
     }
 
+    const sourceFolder = path.basename(path.dirname(filePath));
+    const rawGroup = asString(data.group);
     const rawCategory = asString(data.category) ?? 'character';
-    const category = normalizeCategoryKey(rawCategory);
+    const category = normalizeCategoryKey(rawCategory, rawGroup, sourceFolder);
     countsByPillar[category] = (countsByPillar[category] ?? 0) + 1;
 
     const requestedImageName = asString(data.portrait) ?? asString(data.image);
-    const { imagePath, imageMissing } = resolveImageForEntry(id, requestedImageName, canonImages);
+    const requestedStorycardName = asString(data.storycard);
+    const { imagePath, storycardPath, imageMissing } = resolveImagesForEntry(
+      id,
+      requestedImageName,
+      requestedStorycardName,
+      canonImages,
+    );
 
     const extractedFromPublic: Array<{ targetId: string; label: string; contextText: string }> = [];
     for (const sec of publicSections) {
@@ -718,7 +765,9 @@ async function main(): Promise<void> {
       }
     }
 
-    const sourceFolder = path.basename(path.dirname(filePath));
+    const displayGroup =
+      category === 'featured_character' && rawGroup ? rawGroup : getPillarLabel(category);
+
     const entry: WikiEntry = {
       id,
       legacyId: asString(data.legacy_id),
@@ -732,7 +781,7 @@ async function main(): Promise<void> {
       candidateHumanName: asString(data.candidate_human_name),
       category,
       rawCategory,
-      group: getPillarLabel(category),
+      group: displayGroup,
       domain: asString(data.domain),
       mechType: asString(data.mech_type),
       core: asString(data.core),
@@ -760,8 +809,10 @@ async function main(): Promise<void> {
       epigraph,
       summary,
       imagePath,
+      storycardPath,
       imageMissing,
       requestedImageName,
+      requestedStorycardName,
       monogram: computeMonogram(name),
       sections: publicSections,
       ...(authorMode && privateSections && privateSections.length > 0 ? { privateSections } : {}),
@@ -780,10 +831,11 @@ async function main(): Promise<void> {
     creature: 2,
     asi: 3,
     mech: 4,
-    location: 5,
-    polity: 6,
-    martial_art: 7,
-    item: 8,
+    featured_character: 5,
+    location: 6,
+    polity: 7,
+    martial_art: 8,
+    item: 9,
   };
   tempRecords.sort((a, b) => {
     const pa = pillarOrder[a.entry.category] ?? 99;
@@ -929,6 +981,9 @@ async function main(): Promise<void> {
     .filter((e) => e.imageMissing)
     .map((e) => ({ id: e.id, name: e.name, requested: e.requestedImageName }));
 
+  const matchedPortraitCount = entries.filter((e) => Boolean(e.imagePath)).length;
+  const matchedStorycardCount = entries.filter((e) => Boolean(e.storycardPath)).length;
+
   const manifest: BuildManifest = {
     generatedAt,
     authorMode,
@@ -937,6 +992,8 @@ async function main(): Promise<void> {
     skippedPrivateFilesCount,
     skippedFolders: [...skippedFolders],
     strippedPrivateSectionsCount,
+    matchedPortraitCount,
+    matchedStorycardCount,
     missingImageCount: missingImages.length,
     missingImages,
     missingLinkTargets: missingTargets,
@@ -957,7 +1014,9 @@ async function main(): Promise<void> {
   console.log(`已略過私密檔案數：${skippedPrivateFilesCount}`);
   console.log(`已剝離私密備註區塊數：${strippedPrivateSectionsCount}`);
   console.log(`圖譜節點／連線：${graphNodes.length} / ${graphLinks.length}`);
-  console.log(`官方圖庫檔案數：${canonImages.length}｜缺圖佔位數：${missingImages.length}`);
+  console.log(
+    `官方圖庫檔案數：${canonImages.length}｜定妝主圖：${matchedPortraitCount}｜故事圖鑑卡：${matchedStorycardCount}｜缺圖佔位數：${missingImages.length}`,
+  );
   if (missingTargets.length > 0) {
     console.log(`待補連結目標：${missingTargets.map((m) => `${m.sourceId}->${m.targetId}`).join(', ')}`);
   }

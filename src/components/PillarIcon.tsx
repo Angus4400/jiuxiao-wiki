@@ -1,4 +1,4 @@
-import { Shield, Sparkles, Cpu, Flame, Compass, MapPin, Landmark, Swords, Gem } from 'lucide-react';
+import { Shield, Sparkles, Cpu, Flame, Compass, MapPin, Landmark, Swords, Gem, Users } from 'lucide-react';
 import type { WikiCategoryKey } from '@/lib/wiki-types';
 
 export function PillarIcon({
@@ -11,6 +11,8 @@ export function PillarIcon({
   switch (category) {
     case 'character':
       return <Swords className={className} strokeWidth={1.75} aria-hidden="true" />;
+    case 'featured_character':
+      return <Users className={className} strokeWidth={1.75} aria-hidden="true" />;
     case 'creature':
       return <Flame className={className} strokeWidth={1.75} aria-hidden="true" />;
     case 'asi':
@@ -34,6 +36,8 @@ export function getPillarCssColor(category: WikiCategoryKey): string {
   switch (category) {
     case 'character':
       return 'var(--pillar-character)';
+    case 'featured_character':
+      return 'var(--pillar-featured)';
     case 'creature':
       return 'var(--pillar-creature)';
     case 'asi':

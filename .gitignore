@@ -14,6 +14,9 @@ next-env.d.ts
 content/
 scripts/sync-drive-content.ts
 
+# Keep novel covers locally until a dedicated cover gallery page is added
+public/assets/canon/07_COVER_書衣封面/
+
 # System home directory dot-folders & caches
 .android/
 .bash_logout

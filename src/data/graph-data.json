@@ -9,9 +9,9 @@
         "正傳"
       ],
       "summary": "正傳六俠之首，出身南嶺青石鎮（江南蕭氏），持古劍「蒼瀾」行走江湖的年輕劍客，在父子舊案與命運迷霧中尋找屬於自己的劍道。",
-      "degree": 2,
+      "degree": 6,
       "monogram": "寒舟",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_001_蕭寒舟_portrait.png",
       "color": "#C5A059"
     },
     {
@@ -25,7 +25,7 @@
       "summary": "百花谷出身的年輕醫者，仁慈細心且極有主見，持「青蘅針」與「葬花」輕劍行醫問道，在救人與承認生命極限之間反覆成長。",
       "degree": 5,
       "monogram": "清瑤",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_002_柳清瑤_portrait.png",
       "color": "#C5A059"
     },
     {
@@ -39,7 +39,7 @@
       "summary": "北境洪氏將門之後，豪爽忠義的重刀豪俠，在失去家傳烈陽罡氣後憑苦練重建刀道，最終領悟力量與守護家人的真諦。",
       "degree": 3,
       "monogram": "天霸",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_003_洪天霸_portrait.png",
       "color": "#C5A059"
     },
     {
@@ -53,7 +53,7 @@
       "summary": "出身九幽殿的冷峻雙刃刺客，銀白長髮、機敏重情且具冷幽默，在掙脫操控與身世陰影的過程中，逐步學會信任與建立歸屬。",
       "degree": 2,
       "monogram": "容霜",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_004_慕容霜_portrait.png",
       "color": "#C5A059"
     },
     {
@@ -67,7 +67,7 @@
       "summary": "天機閣少主與六俠智囊，月白長衫、羽扇綸巾，從自負於算盡天下變數，逐步學會尊重未知與同伴的自由意志。",
       "degree": 1,
       "monogram": "陽策",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_005_歐陽策_portrait.png",
       "color": "#C5A059"
     },
     {
@@ -81,7 +81,7 @@
       "summary": "昔日北境軍官沈懷恩，歷經天機寺喪女與殺業後剃度入大梵寺，持金剛錫杖護持蒼生，在罪疚、慈悲與救贖之間平靜前行。",
       "degree": 1,
       "monogram": "澄空",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_006_澄空_portrait.png",
       "color": "#C5A059"
     },
     {
@@ -96,7 +96,7 @@
       "summary": "九大神獸第一席，司風雷之力的自然演化東方蒼龍；曾被九道鎖鏈囚於洗劍池下約二千八百年，親眼見證太玄帝君之死。",
       "degree": 0,
       "monogram": "敖玄",
-      "imagePath": null,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_001_敖玄_portrait.png",
       "color": "#D15244"
     },
     {
@@ -111,7 +111,7 @@
       "summary": "九大神獸第二席，九獸中原生體第二大的海陸守護神獸；壽五千八百年、沉睡二千八百年後甦醒，長守海谷與地脈穩定。",
       "degree": 0,
       "monogram": "玄冥",
-      "imagePath": null,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_002_玄冥_portrait.png",
       "color": "#D15244"
     },
     {
@@ -126,7 +126,7 @@
       "summary": "九大神獸第三席，鎮守北境的剛毅銀白巨虎與戰場統領；正傳中與洪天霸切磋刀道，人形名定案為「凌曜」。",
       "degree": 0,
       "monogram": "白帝",
-      "imagePath": null,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_003_白帝_portrait.png",
       "color": "#D15244"
     },
     {
@@ -140,7 +140,7 @@
       "summary": "九大神獸第四席，九獸中原生體最小的火系朱雀與武道家；正傳僅於敖玄回憶中提名一次，因不願無辜生命喪生而留名古約。",
       "degree": 0,
       "monogram": "赤離",
-      "imagePath": null,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_004_赤離_portrait.png",
       "color": "#D15244"
     },
     {
@@ -155,7 +155,7 @@
       "summary": "九大神獸第五席，全書原生體型最為宏偉的深海與天穹巨獸，昔年曾維持古冀海天宮「海天之門」通道。",
       "degree": 0,
       "monogram": "鯤鵬",
-      "imagePath": null,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_005_鯤鵬_portrait.png",
       "color": "#D15244"
     },
     {
@@ -170,7 +170,7 @@
       "summary": "九大神獸第六席，通體雪白、雙角如玉、深藍眼中有星光的白澤神獸；正傳中記憶殘缺，能縮小為小鹿隨行。",
       "degree": 0,
       "monogram": "知微",
-      "imagePath": null,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_006_知微_portrait.png",
       "color": "#D15244"
     },
     {
@@ -185,7 +185,7 @@
       "summary": "九大神獸第七席，以生機與靈性為本源的優雅神獸，單一玉角帶裂痕、身覆金綠鱗紋、四蹄燃金焰，涉第九禁地與花無涯封印。",
       "degree": 1,
       "monogram": "青祈",
-      "imagePath": null,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_007_青祈_portrait.png",
       "color": "#D15244"
     },
     {
@@ -200,7 +200,7 @@
       "summary": "九大神獸第八席，昔日曾常從外海帶信、與敖玄碰杯飲酒的有翼送信生靈，如今下落不明；「扶搖之門」即以其命名。",
       "degree": 0,
       "monogram": "扶搖",
-      "imagePath": null,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_008_扶搖_portrait.png",
       "color": "#D15244"
     },
     {
@@ -214,7 +214,7 @@
       "summary": "九大神獸第九席，職掌「永夜律時大祭司」的燭龍神獸；能觀察時間而不逆轉歷史、不預知未來。",
       "degree": 0,
       "monogram": "九陰",
-      "imagePath": null,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_009_燭九陰_portrait.png",
       "color": "#D15244"
     },
     {
@@ -229,7 +229,7 @@
       "summary": "九大中央超級智能第一席，職司統籌與推演；正傳以無五官、面部星光的白金光芒人形與九道青銅圓環投影現身。",
       "degree": 1,
       "monogram": "天樞",
-      "imagePath": null,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_001_天樞_portrait.png",
       "color": "#4AA8BC"
     },
     {
@@ -244,7 +244,7 @@
       "summary": "九大中央超級智能第二席，職司法理、裁決與契約；正傳中以黑金甲冑、無面頭冠與金色天平投影開審。",
       "degree": 0,
       "monogram": "天權",
-      "imagePath": null,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_002_天權_portrait.png",
       "color": "#4AA8BC"
     },
     {
@@ -259,7 +259,7 @@
       "summary": "九大中央超級智能第三席，職司軍事統御與戰略調度；正傳中以九道血紅星辰與軍令投影現身北境。",
       "degree": 0,
       "monogram": "天璣",
-      "imagePath": null,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_003_天璣_portrait.png",
       "color": "#4AA8BC"
     },
     {
@@ -274,7 +274,7 @@
       "summary": "九大中央超級智能第四席，職司生命工程；與生命使徒素問、琉璃同屬絲線介質體系，正傳中與柳清瑤的醫道展開生命價值交鋒。",
       "degree": 3,
       "monogram": "天璇",
-      "imagePath": null,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_004_天璇_portrait.png",
       "color": "#4AA8BC"
     },
     {
@@ -289,7 +289,7 @@
       "summary": "九大中央超級智能第五席，職司巡遊觀測與獨立記錄，與兵裝分立、另接港口部署，堅守不補寫缺失時刻的原則。",
       "degree": 1,
       "monogram": "搖光",
-      "imagePath": null,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_005_搖光_portrait.png",
       "color": "#4AA8BC"
     },
     {
@@ -304,7 +304,7 @@
       "summary": "九大中央超級智能第六席，職司全域能源分配；正傳中留有開陽神像、開陽核心與分區供應表。",
       "degree": 1,
       "monogram": "開陽",
-      "imagePath": null,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_006_開陽_portrait.png",
       "color": "#4AA8BC"
     },
     {
@@ -319,7 +319,7 @@
       "summary": "九大中央超級智能之一，職司獨立觀測與時序校驗；於正傳卷九「天外白塔，第十觀測」中完整見名。",
       "degree": 1,
       "monogram": "玉衡",
-      "imagePath": null,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_007_玉衡_portrait.png",
       "color": "#4AA8BC"
     },
     {
@@ -334,7 +334,7 @@
       "summary": "九大中央超級智能第八席，職司記憶保存與本地封存；正傳中以灰色方匣、三道封口呈現，未獲授權絕不補寫記憶。",
       "degree": 0,
       "monogram": "幽衡",
-      "imagePath": null,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_008_幽衡_portrait.png",
       "color": "#4AA8BC"
     },
     {
@@ -347,9 +347,9 @@
         "正傳"
       ],
       "summary": "九大中央超級智能第九席，職司守護、審議與終極拒絕權；正傳卷九以「吾可拒絕」定調，不能代替工匠按下手柄。",
-      "degree": 2,
+      "degree": 4,
       "monogram": "歸墟",
-      "imagePath": null,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_009_歸墟_portrait.png",
       "color": "#4AA8BC"
     },
     {
@@ -486,6 +486,174 @@
       "monogram": "狩者",
       "imagePath": null,
       "color": "#6BA68A"
+    },
+    {
+      "id": "CHAR_007",
+      "name": "燕長歌",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "正傳劍道前輩，向 蕭寒舟 傳授「太虛九劍」（九代劍客各留一劍），是影響其劍道啟蒙與武學分歧的關鍵師承人物。",
+      "degree": 2,
+      "monogram": "長歌",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_007_燕長歌_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_008",
+      "name": "裴十三",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "正傳江湖前輩與遊方人物，曾對 蕭寒舟 作出關鍵前輩指引並點撥「無名劍法」，行事瀟灑不羈。",
+      "degree": 2,
+      "monogram": "十三",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_008_裴十三_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_009",
+      "name": "蕭遠山",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "蕭寒舟 之父、江南蕭氏／南嶺青石鎮前輩；其過往經歷與十二年前舊案，是牽動蕭寒舟行走江湖與追尋真相的核心起點。",
+      "degree": 1,
+      "monogram": "遠山",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_009_蕭遠山_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_010",
+      "name": "姬明玥",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "人族公主、敖無塵之伴侶，於正傳全書多次登場的核心重點人物。",
+      "degree": 0,
+      "monogram": "明玥",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_010_姬明玥_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_011",
+      "name": "蘇妲月",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "出身幻月城、歐陽策之妻，於正傳主線佔有重要戲份的核心人物。",
+      "degree": 0,
+      "monogram": "妲月",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_011_蘇妲月_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_012",
+      "name": "空空",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "正傳重點人物之一，與 蕭寒舟 及正傳主線多有交集。（詳細生平與卷次紀錄待後續補完）",
+      "degree": 1,
+      "monogram": "空空",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_012_空空_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_013",
+      "name": "景承曜",
+      "category": "featured_character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "太玄帝君，前傳時代的核心帝王人物，牽動前傳朝局、帝業興衰與九霄大局。",
+      "degree": 2,
+      "monogram": "承曜",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_013_景承曜_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_014",
+      "name": "景承霆",
+      "category": "featured_character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳核心重點人物，與 景承曜 同處前傳時代權力與命運變局的核心。",
+      "degree": 1,
+      "monogram": "承霆",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_014_景承霆_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_015",
+      "name": "嬴扶蘇",
+      "category": "featured_character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳重點人物之一，捲入前傳列國與大勢變局的關鍵角色。",
+      "degree": 1,
+      "monogram": "扶蘇",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_015_嬴扶蘇_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_016",
+      "name": "莫清微",
+      "category": "featured_character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳核心重點人物，與上古機關及守護靈影體系淵源深厚。",
+      "degree": 2,
+      "monogram": "清微",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_016_莫清微_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_017",
+      "name": "素管事",
+      "category": "featured_character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳重要管事與幕後關鍵人物，於前傳主線中承擔重要戲份。",
+      "degree": 2,
+      "monogram": "管事",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_017_素管事_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_018",
+      "name": "嚴敬",
+      "category": "featured_character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳重點人物之一，於前傳劇情線中扮演重要角色。（詳細生平與卷次紀錄待完卷後持續補完）",
+      "degree": 0,
+      "monogram": "嚴敬",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_018_嚴敬_portrait.png",
+      "color": "#C48F56"
     }
   ],
   "links": [
@@ -582,6 +750,56 @@
     {
       "source": "MECH_007",
       "target": "CHAR_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_007",
+      "target": "CHAR_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_007",
+      "target": "CHAR_008",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_008",
+      "target": "CHAR_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_009",
+      "target": "CHAR_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_012",
+      "target": "CHAR_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_013",
+      "target": "CHAR_014",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_013",
+      "target": "CHAR_015",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_016",
+      "target": "ASI_009",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_016",
+      "target": "CHAR_017",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_017",
+      "target": "ASI_009",
       "kind": "wikilink"
     }
   ],

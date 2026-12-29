@@ -19,19 +19,72 @@ function InfoRow({ label, value }: { label: string; value: React.ReactNode }) {
 function InfoboxBody({ entry }: { entry: WikiEntry }) {
   const { shouldMaskStatus } = useSpoilerShield();
   const [statusRevealed, setStatusRevealed] = useState(false);
+  const [artView, setArtView] = useState<'portrait' | 'storycard'>(
+    entry.imagePath ? 'portrait' : 'storycard',
+  );
   const accent = getPillarCssColor(entry.category);
+
+  const hasBothImages = Boolean(entry.imagePath && entry.storycardPath);
+  const activeImagePath =
+    artView === 'storycard' && entry.storycardPath
+      ? entry.storycardPath
+      : entry.imagePath ?? entry.storycardPath;
+  const activeIsStorycard =
+    Boolean(activeImagePath) && activeImagePath === entry.storycardPath && (artView === 'storycard' || !entry.imagePath);
 
   return (
     <div className="space-y-4">
+      {hasBothImages && (
+        <div
+          role="tablist"
+          aria-label="切換定妝原圖與故事圖鑑卡"
+          className="grid grid-cols-2 gap-1 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-1"
+        >
+          <button
+            type="button"
+            role="tab"
+            aria-selected={artView === 'portrait'}
+            onClick={() => setArtView('portrait')}
+            className={`transition-surface min-h-10 rounded-md px-2.5 text-xs font-medium ${
+              artView === 'portrait'
+                ? 'border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]'
+                : 'border border-transparent text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--fg-primary)]'
+            }`}
+          >
+            定妝原圖
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={artView === 'storycard'}
+            onClick={() => setArtView('storycard')}
+            className={`transition-surface min-h-10 rounded-md px-2.5 text-xs font-medium ${
+              artView === 'storycard'
+                ? 'border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]'
+                : 'border border-transparent text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--fg-primary)]'
+            }`}
+          >
+            故事圖鑑卡
+          </button>
+        </div>
+      )}
+
       <MonogramCard
         id={entry.id}
         name={entry.name}
         monogram={entry.monogram}
         category={entry.category}
         group={entry.group}
-        imagePath={entry.imagePath}
+        imagePath={activeImagePath}
         palette={entry.palette}
         variant="infobox"
+        fit={activeIsStorycard ? 'contain' : 'cover'}
+        imageAlt={
+          activeIsStorycard
+            ? `${entry.name}（${entry.group}）官方故事圖鑑卡`
+            : `${entry.name}（${entry.group}）官方定妝原圖`
+        }
+        showZoomLink={Boolean(activeImagePath)}
       />
 
       <div className="flex flex-wrap items-center justify-between gap-2">

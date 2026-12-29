@@ -148,7 +148,7 @@ export function HomeDashboard({ totalEntries, pillars, eras, tags, entries }: Ho
               onClick={() => setSelectedCategory('all')}
               className="text-sm font-medium text-[var(--accent-gold)] underline-offset-4 hover:underline"
             >
-              顯示全部四大支柱
+              顯示全部典籍
             </button>
           )}
         </div>
@@ -197,24 +197,41 @@ export function HomeDashboard({ totalEntries, pillars, eras, tags, entries }: Ho
         </div>
 
         {extraPillars.length > 0 && (
-          <div className="mt-3 flex flex-wrap gap-2">
+          <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {extraPillars.map((pillar) => {
               const active = selectedCategory === pillar.key;
+              const accent = getPillarCssColor(pillar.key);
               return (
                 <button
                   key={pillar.key}
                   type="button"
                   onClick={() => setSelectedCategory(active ? 'all' : pillar.key)}
                   aria-pressed={active}
-                  className={`transition-surface inline-flex min-h-11 items-center gap-2 rounded-lg border px-3.5 text-sm font-medium ${
+                  className={`transition-surface flex min-h-18 items-center justify-between gap-4 rounded-xl border px-4 py-3.5 text-left ${
                     active
-                      ? 'border-[var(--border-strong)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]'
-                      : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--fg-primary)] hover:bg-[var(--bg-elevated)]'
+                      ? 'border-[var(--border-strong)] bg-[var(--bg-elevated)] shadow-sm'
+                      : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)]'
                   }`}
                 >
-                  <PillarIcon category={pillar.key} className="h-4 w-4" />
-                  <span>{pillar.label}</span>
-                  <span className="tabular-nums text-xs text-[var(--fg-muted)]">{pillar.count}</span>
+                  <div className="flex min-w-0 items-center gap-3">
+                    <span
+                      className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)]"
+                      style={{ color: accent }}
+                    >
+                      <PillarIcon category={pillar.key} className="h-5 w-5" />
+                    </span>
+                    <div className="min-w-0">
+                      <div className="font-display text-base font-bold text-[var(--fg-primary)]">
+                        {pillar.label}
+                      </div>
+                      <p className="mt-0.5 truncate text-xs text-[var(--fg-secondary)]">
+                        {pillar.description}
+                      </p>
+                    </div>
+                  </div>
+                  <span className="font-display text-2xl font-bold tabular-nums" style={{ color: accent }}>
+                    {pillar.count}
+                  </span>
                 </button>
               );
             })}
