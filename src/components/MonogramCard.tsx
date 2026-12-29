@@ -65,11 +65,14 @@ export function MonogramCard({
       );
     }
 
+    const isLocation = category === 'location';
     return (
       <div
         className={`relative overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] ${
           variant === 'infobox'
-            ? 'aspect-[4/5] w-full'
+            ? isLocation
+              ? 'aspect-[4/3] w-full'
+              : 'aspect-[4/5] w-full'
             : variant === 'drawer'
               ? 'aspect-[4/3] w-full'
               : 'aspect-square w-16 shrink-0'
@@ -78,7 +81,7 @@ export function MonogramCard({
         <img
           src={resolvedSrc}
           alt={altText}
-          className="h-full w-full object-cover object-top"
+          className={`h-full w-full object-cover ${isLocation ? 'object-center' : 'object-top'}`}
           loading={variant === 'infobox' ? 'eager' : 'lazy'}
           decoding="async"
         />

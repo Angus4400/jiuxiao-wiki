@@ -39,6 +39,7 @@
     "node_modules",
     "out",
     ".next",
+    "Angus4400",
     ".cache",
     ".gemini",
     ".npm",

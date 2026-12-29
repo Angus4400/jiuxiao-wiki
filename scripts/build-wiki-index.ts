@@ -15,6 +15,7 @@ import {
   normalizeCategoryKey,
 } from '../src/lib/wiki-constants';
 import type {
+  BookCover,
   BuildManifest,
   GraphData,
   GraphLink,
@@ -618,6 +619,41 @@ function extractFrontmatterIdRefs(data: Record<string, unknown>): string[] {
   return [...refs];
 }
 
+const CHINESE_NUMS = ['零', '一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
+
+function scanBookCovers(canonImages: Array<{ filename: string; webPath: string }>): BookCover[] {
+  const covers: BookCover[] = [];
+  for (const img of canonImages) {
+    if (!img.webPath.includes('07_COVER_書衣封面')) continue;
+    const m = img.filename.match(/^COVER_(MAIN|PRE)_(\d+)_(.+)\.[^.]+$/i);
+    if (!m) continue;
+    const series: 'main' | 'prequel' = m[1].toUpperCase() === 'MAIN' ? 'main' : 'prequel';
+    const volumeNumber = Number.parseInt(m[2], 10);
+    const title = m[3].trim();
+    const numLabel = CHINESE_NUMS[volumeNumber] ?? String(volumeNumber);
+    const volumeLabel =
+      series === 'main'
+        ? `正傳卷${numLabel}`
+        : volumeNumber === 0
+          ? '外傳・卷零'
+          : `前傳卷${numLabel}`;
+    covers.push({
+      id: `${series.toUpperCase()}_${m[2]}`,
+      filename: img.filename,
+      series,
+      seriesLabel: series === 'main' ? '正傳 9 卷' : '前傳 10 卷',
+      volumeNumber,
+      volumeLabel,
+      title,
+      imagePath: img.webPath,
+    });
+  }
+  return covers.sort((a, b) => {
+    if (a.series !== b.series) return a.series === 'main' ? -1 : 1;
+    return a.volumeNumber - b.volumeNumber;
+  });
+}
+
 async function main(): Promise<void> {
   const rootDir = process.cwd();
   const contentRoot = path.join(rootDir, 'content');
@@ -948,6 +984,8 @@ async function main(): Promise<void> {
   const pillars = buildPillarsSummary(countsByPillar);
   const generatedAt = new Date().toISOString();
 
+  const covers = scanBookCovers(canonImages);
+
   const wikiIndex: WikiIndex = {
     generatedAt,
     authorMode,
@@ -955,6 +993,7 @@ async function main(): Promise<void> {
     pillars,
     eras,
     tags,
+    covers,
     entries,
   };
 
@@ -994,6 +1033,7 @@ async function main(): Promise<void> {
     strippedPrivateSectionsCount,
     matchedPortraitCount,
     matchedStorycardCount,
+    coverCount: covers.length,
     missingImageCount: missingImages.length,
     missingImages,
     missingLinkTargets: missingTargets,
@@ -1015,7 +1055,7 @@ async function main(): Promise<void> {
   console.log(`已剝離私密備註區塊數：${strippedPrivateSectionsCount}`);
   console.log(`圖譜節點／連線：${graphNodes.length} / ${graphLinks.length}`);
   console.log(
-    `官方圖庫檔案數：${canonImages.length}｜定妝主圖：${matchedPortraitCount}｜故事圖鑑卡：${matchedStorycardCount}｜缺圖佔位數：${missingImages.length}`,
+    `官方圖庫檔案數：${canonImages.length}｜主圖：${matchedPortraitCount}｜故事圖鑑卡：${matchedStorycardCount}｜書衣封面：${covers.length}｜缺圖佔位數：${missingImages.length}`,
   );
   if (missingTargets.length > 0) {
     console.log(`待補連結目標：${missingTargets.map((m) => `${m.sourceId}->${m.targetId}`).join(', ')}`);

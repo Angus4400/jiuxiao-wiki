@@ -1,19 +1,21 @@
 {
-  "generatedAt": "2026-12-29T10:22:46.657Z",
+  "generatedAt": "2026-12-29T11:37:42.337Z",
   "authorMode": false,
-  "totalParsedEntries": 45,
+  "totalParsedEntries": 69,
   "countsByPillar": {
     "character": 6,
     "creature": 9,
-    "featured_character": 12,
+    "featured_character": 30,
     "asi": 9,
-    "mech": 9
+    "mech": 9,
+    "location": 6
   },
   "skippedPrivateFilesCount": 0,
   "skippedFolders": [],
   "strippedPrivateSectionsCount": 6,
-  "matchedPortraitCount": 36,
-  "matchedStorycardCount": 36,
+  "matchedPortraitCount": 60,
+  "matchedStorycardCount": 60,
+  "coverCount": 19,
   "missingImageCount": 9,
   "missingImages": [
     {
@@ -54,5 +56,5 @@
     }
   ],
   "missingLinkTargets": [],
-  "canonArtFileCount": 91
+  "canonArtFileCount": 153
 }

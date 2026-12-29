@@ -24,6 +24,8 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
   );
   const accent = getPillarCssColor(entry.category);
 
+  const isLocation = entry.category === 'location';
+  const primaryLabel = isLocation ? '場景原圖' : '定妝原圖';
   const hasBothImages = Boolean(entry.imagePath && entry.storycardPath);
   const activeImagePath =
     artView === 'storycard' && entry.storycardPath
@@ -37,7 +39,7 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
       {hasBothImages && (
         <div
           role="tablist"
-          aria-label="切換定妝原圖與故事圖鑑卡"
+          aria-label={`切換${primaryLabel}與故事圖鑑卡`}
           className="grid grid-cols-2 gap-1 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-1"
         >
           <button
@@ -51,7 +53,7 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
                 : 'border border-transparent text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--fg-primary)]'
             }`}
           >
-            定妝原圖
+            {primaryLabel}
           </button>
           <button
             type="button"
@@ -82,7 +84,7 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
         imageAlt={
           activeIsStorycard
             ? `${entry.name}（${entry.group}）官方故事圖鑑卡`
-            : `${entry.name}（${entry.group}）官方定妝原圖`
+            : `${entry.name}（${entry.group}）官方${primaryLabel}`
         }
         showZoomLink={Boolean(activeImagePath)}
       />

@@ -41,6 +41,8 @@
   --pillar-mech-dark: #74b296;
   --pillar-featured-light: #8c5a2b;
   --pillar-featured-dark: #d19b63;
+  --pillar-location-light: #2b4f7a;
+  --pillar-location-dark: #6c98c9;
   --pillar-extra-light: #6b5539;
   --pillar-extra-dark: #c4a47a;
 
@@ -73,6 +75,7 @@
   --pillar-asi: var(--pillar-asi-light);
   --pillar-mech: var(--pillar-mech-light);
   --pillar-featured: var(--pillar-featured-light);
+  --pillar-location: var(--pillar-location-light);
   --pillar-extra: var(--pillar-extra-light);
   --private-crimson: var(--private-crimson-light);
   --private-bg: var(--private-bg-light);
@@ -102,6 +105,7 @@
     --pillar-asi: var(--pillar-asi-dark);
     --pillar-mech: var(--pillar-mech-dark);
     --pillar-featured: var(--pillar-featured-dark);
+    --pillar-location: var(--pillar-location-dark);
     --pillar-extra: var(--pillar-extra-dark);
     --private-crimson: var(--private-crimson-dark);
     --private-bg: var(--private-bg-dark);
@@ -128,6 +132,7 @@
     --pillar-asi: light-dark(var(--pillar-asi-light), var(--pillar-asi-dark));
     --pillar-mech: light-dark(var(--pillar-mech-light), var(--pillar-mech-dark));
     --pillar-featured: light-dark(var(--pillar-featured-light), var(--pillar-featured-dark));
+    --pillar-location: light-dark(var(--pillar-location-light), var(--pillar-location-dark));
     --pillar-extra: light-dark(var(--pillar-extra-light), var(--pillar-extra-dark));
     --private-crimson: light-dark(var(--private-crimson-light), var(--private-crimson-dark));
     --private-bg: light-dark(var(--private-bg-light), var(--private-bg-dark));
@@ -163,6 +168,7 @@
     --pillar-asi: var(--pillar-asi-dark);
     --pillar-mech: var(--pillar-mech-dark);
     --pillar-featured: var(--pillar-featured-dark);
+    --pillar-location: var(--pillar-location-dark);
     --pillar-extra: var(--pillar-extra-dark);
     --private-crimson: var(--private-crimson-dark);
     --private-bg: var(--private-bg-dark);
@@ -186,6 +192,7 @@
     --pillar-asi: var(--pillar-asi-light);
     --pillar-mech: var(--pillar-mech-light);
     --pillar-featured: var(--pillar-featured-light);
+    --pillar-location: var(--pillar-location-light);
     --pillar-extra: var(--pillar-extra-light);
     --private-crimson: var(--private-crimson-light);
     --private-bg: var(--private-bg-light);
@@ -438,4 +445,28 @@ dialog.graph-drawer {
 }
 dialog.graph-drawer::backdrop {
   background: rgba(8, 10, 14, 0.52);
+}
+
+/* Native book cover lightbox modal (modern-web-guidance dialog) */
+dialog.cover-lightbox {
+  inset: 0;
+  width: min(94dvw, 760px);
+  max-width: none;
+  max-height: 92dvh;
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: 1rem;
+  background-color: var(--bg-surface);
+  color: var(--fg-primary);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.48);
+}
+dialog.cover-lightbox:modal {
+  overscroll-behavior: contain;
+}
+dialog.cover-lightbox::backdrop {
+  background: rgba(8, 10, 14, 0.82);
+  backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
 }

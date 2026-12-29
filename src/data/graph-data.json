@@ -9,7 +9,7 @@
         "正傳"
       ],
       "summary": "正傳六俠之首，出身南嶺青石鎮（江南蕭氏），持古劍「蒼瀾」行走江湖的年輕劍客，在父子舊案與命運迷霧中尋找屬於自己的劍道。",
-      "degree": 6,
+      "degree": 7,
       "monogram": "寒舟",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_001_蕭寒舟_portrait.png",
       "color": "#C5A059"
@@ -580,7 +580,7 @@
         "前傳"
       ],
       "summary": "太玄帝君，前傳時代的核心帝王人物，牽動前傳朝局、帝業興衰與九霄大局。",
-      "degree": 2,
+      "degree": 3,
       "monogram": "承曜",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_013_景承曜_portrait.png",
       "color": "#C48F56"
@@ -654,6 +654,346 @@
       "monogram": "嚴敬",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_018_嚴敬_portrait.png",
       "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_019",
+      "name": "小蒼",
+      "category": "featured_character",
+      "group": "六小生靈",
+      "era": [
+        "正傳"
+      ],
+      "summary": "《九霄劍錄》正傳「六小生靈」成員之一，與正傳六俠線相伴同行。（詳細生平與互動紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "小蒼",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_019_小蒼_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_020",
+      "name": "花糰",
+      "category": "featured_character",
+      "group": "六小生靈",
+      "era": [
+        "正傳"
+      ],
+      "summary": "《九霄劍錄》正傳「六小生靈」成員之一，與正傳六俠線相伴同行。（詳細生平與互動紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "花糰",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_020_花糰_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_021",
+      "name": "火寶",
+      "category": "featured_character",
+      "group": "六小生靈",
+      "era": [
+        "正傳"
+      ],
+      "summary": "《九霄劍錄》正傳「六小生靈」成員之一，與正傳六俠線相伴同行。（詳細生平與互動紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "火寶",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_021_火寶_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_022",
+      "name": "雪丸",
+      "category": "featured_character",
+      "group": "六小生靈",
+      "era": [
+        "正傳"
+      ],
+      "summary": "《九霄劍錄》正傳「六小生靈」成員之一，與正傳六俠線相伴同行。（詳細生平與互動紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "雪丸",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_022_雪丸_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_023",
+      "name": "墨墨",
+      "category": "featured_character",
+      "group": "六小生靈",
+      "era": [
+        "正傳"
+      ],
+      "summary": "《九霄劍錄》正傳「六小生靈」成員之一，與正傳六俠線相伴同行。（詳細生平與互動紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "墨墨",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_023_墨墨_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_024",
+      "name": "圓覺",
+      "category": "featured_character",
+      "group": "六小生靈",
+      "era": [
+        "正傳"
+      ],
+      "summary": "《九霄劍錄》正傳「六小生靈」成員之一，與正傳六俠線相伴同行。（詳細生平與互動紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "圓覺",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_024_圓覺_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_025",
+      "name": "謝雲庭",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "藏劍山莊四公子，正傳重要配角之一，與 蕭寒舟 及藏劍山莊線有所淵源。（詳細生平與卷次紀錄待後續補完）",
+      "degree": 1,
+      "monogram": "雲庭",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_025_謝雲庭_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_026",
+      "name": "花無憂",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "正傳重要授劍前輩人物，於正傳劇情中具關鍵傳承與見證意義。（詳細生平與萬生之都不同時期分立紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "無憂",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_026_花無憂_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_027",
+      "name": "甲／乙帝君",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "正傳具雙人格特質的關鍵帝君角色，牽動正傳後期高層局勢與權力張力。（詳細生平與卷次紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "帝君",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_027_甲乙帝君_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_028",
+      "name": "敖承淵",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "正傳重點人物之一，於正傳龍族與四海勢力線中佔有重要位置。（詳細生平與卷次紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "承淵",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_028_敖承淵_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_029",
+      "name": "敖璃音",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "正傳重點人物之一，於正傳龍族與四海勢力線中扮演關鍵角色。（詳細生平與卷次紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "璃音",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_029_敖璃音_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_030",
+      "name": "冷千夜",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "正傳重點配角之一，於正傳江湖與勢力交鋒中扮演重要角色。（詳細生平與卷次紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "千夜",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_030_冷千夜_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_031",
+      "name": "許正謙",
+      "category": "featured_character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳重點人物之一，於前傳劇情線與時代變局中承擔關鍵戲份。（詳細生平與卷次紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "正謙",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_031_許正謙_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_032",
+      "name": "程越",
+      "category": "featured_character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳重點人物之一，參與前傳核心主線與歷史進程。（詳細生平與卷次紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "程越",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_032_程越_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_033",
+      "name": "鄭明遠",
+      "category": "featured_character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳重點人物之一，於前傳朝野與時代線索中扮演重要角色。（詳細生平與卷次紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "明遠",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_033_鄭明遠_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_034",
+      "name": "齊明",
+      "category": "featured_character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳重點人物之一，於前傳時代格局中佔有一席之地。（詳細生平與卷次紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "齊明",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_034_齊明_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_035",
+      "name": "鄭啟元",
+      "category": "featured_character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳重點人物之一，於前傳時代脈絡中扮演關鍵角色。（詳細生平與卷次紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "啟元",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_035_鄭啟元_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_036",
+      "name": "周秉文",
+      "category": "featured_character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳重點人物之一，於前傳劇情線中佔有重要戲份。（詳細生平與卷次紀錄待後續補完）",
+      "degree": 0,
+      "monogram": "秉文",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_036_周秉文_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "LOC_001",
+      "name": "雨城・空中航廊",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "前傳",
+        "雨城"
+      ],
+      "summary": "貫穿前傳卷零《雨城》與卷十《無名之雨》的核心人間城市地標，連綿細雨與空中航廊交織出獨特的時代氣息與市井生活圖景。",
+      "degree": 0,
+      "monogram": "航廊",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_001_雨城空中航廊_portrait.png",
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_002",
+      "name": "山腹銀壁・天地之外",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "深藏山腹之內的巨大銀壁結構，象徵《九霄劍錄》世界觀中跨越人間疆界與上古文明的關鍵遺跡節點。",
+      "degree": 0,
+      "monogram": "之外",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_002_山腹銀壁_portrait.png",
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_003",
+      "name": "太玄初立・開國授印",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳卷六《太玄初立》核心歷史場景，見證 景承曜 開國授印、確立太玄皇朝大統的關鍵時刻。",
+      "degree": 1,
+      "monogram": "授印",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_003_太玄初立開國授印_portrait.png",
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_004",
+      "name": "自由城・機關自治文明",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "以機關自治為核心的獨立文明城邦，展現《九霄劍錄》武俠與科幻交匯的獨特秩序與工藝美學。",
+      "degree": 0,
+      "monogram": "文明",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_004_自由城_portrait.png",
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_005",
+      "name": "無相鏡城・外廊",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "正傳"
+      ],
+      "summary": "正傳後期核心奇觀地標，以層疊鏡面與深邃外廊構築出虛實交錯的空間意象，呼應《九天無相》篇的核心命題。",
+      "degree": 0,
+      "monogram": "外廊",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_005_無相鏡城外廊_portrait.png",
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_006",
+      "name": "九環白塔・海上遺跡",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "矗立於蒼茫海面之上的九環白色巨塔遺跡，承載跨越紀元的古老秘密與九霄文明記憶。",
+      "degree": 0,
+      "monogram": "遺跡",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_006_九環白塔_portrait.png",
+      "color": "#5C7FA8"
     }
   ],
   "links": [
@@ -800,6 +1140,16 @@
     {
       "source": "CHAR_017",
       "target": "ASI_009",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_025",
+      "target": "CHAR_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_003",
+      "target": "CHAR_013",
       "kind": "wikilink"
     }
   ],

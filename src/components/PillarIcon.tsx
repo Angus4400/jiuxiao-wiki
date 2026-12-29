@@ -44,6 +44,8 @@ export function getPillarCssColor(category: WikiCategoryKey): string {
       return 'var(--pillar-asi)';
     case 'mech':
       return 'var(--pillar-mech)';
+    case 'location':
+      return 'var(--pillar-location)';
     default:
       return 'var(--pillar-extra)';
   }

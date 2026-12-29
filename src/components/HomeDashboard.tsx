@@ -2,22 +2,24 @@
 
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
-import { RotateCcw, Network, EyeOff } from 'lucide-react';
-import type { EraCount, PillarMeta, TagCount, WikiCategoryKey, WikiEntry } from '@/lib/wiki-types';
+import { RotateCcw, Network, EyeOff, BookMarked } from 'lucide-react';
+import type { BookCover, EraCount, PillarMeta, TagCount, WikiCategoryKey, WikiEntry } from '@/lib/wiki-types';
 import { WikiSearch } from './WikiSearch';
 import { MonogramCard } from './MonogramCard';
 import { PillarIcon, getPillarCssColor } from './PillarIcon';
 import { useSpoilerShield } from './SpoilerProvider';
+import { CoverGallery } from './CoverGallery';
 
 interface HomeDashboardProps {
   totalEntries: number;
   pillars: PillarMeta[];
   eras: EraCount[];
   tags: TagCount[];
+  covers: BookCover[];
   entries: WikiEntry[];
 }
 
-export function HomeDashboard({ totalEntries, pillars, eras, tags, entries }: HomeDashboardProps) {
+export function HomeDashboard({ totalEntries, pillars, eras, tags, covers, entries }: HomeDashboardProps) {
   const { shouldMaskStatus } = useSpoilerShield();
   const [selectedCategory, setSelectedCategory] = useState<WikiCategoryKey | 'all'>('all');
   const [selectedEra, setSelectedEra] = useState<string>('all');
@@ -129,6 +131,13 @@ export function HomeDashboard({ totalEntries, pillars, eras, tags, entries }: Ho
               <Network className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
               <span>探索互動關聯圖譜</span>
             </Link>
+            <a
+              href="#cover-gallery"
+              className="transition-surface inline-flex min-h-11 items-center gap-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-4 py-2 font-medium text-[var(--fg-primary)] hover:border-[var(--border-strong)] hover:text-[var(--accent-gold)]"
+            >
+              <BookMarked className="h-4 w-4 text-[var(--accent-gold)]" strokeWidth={1.75} aria-hidden="true" />
+              <span>書衣封面牆（{covers.length}）</span>
+            </a>
             <span className="tabular-nums text-xs text-[var(--fg-muted)]">
               已核驗公開條目共 {totalEntries} 筆
             </span>
@@ -197,7 +206,7 @@ export function HomeDashboard({ totalEntries, pillars, eras, tags, entries }: Ho
         </div>
 
         {extraPillars.length > 0 && (
-          <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
             {extraPillars.map((pillar) => {
               const active = selectedCategory === pillar.key;
               const accent = getPillarCssColor(pillar.key);
@@ -415,6 +424,8 @@ export function HomeDashboard({ totalEntries, pillars, eras, tags, entries }: Ho
           </div>
         )}
       </section>
+
+      <CoverGallery covers={covers} />
     </div>
   );
 }

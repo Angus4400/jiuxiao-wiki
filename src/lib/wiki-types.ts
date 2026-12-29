@@ -163,6 +163,17 @@ export interface TagCount {
   count: number;
 }
 
+export interface BookCover {
+  id: string;
+  filename: string;
+  series: 'main' | 'prequel';
+  seriesLabel: string;
+  volumeNumber: number;
+  volumeLabel: string;
+  title: string;
+  imagePath: string;
+}
+
 export interface WikiIndex {
   generatedAt: string;
   authorMode: boolean;
@@ -170,6 +181,7 @@ export interface WikiIndex {
   pillars: PillarMeta[];
   eras: EraCount[];
   tags: TagCount[];
+  covers: BookCover[];
   entries: WikiEntry[];
 }
 
@@ -183,6 +195,7 @@ export interface BuildManifest {
   strippedPrivateSectionsCount: number;
   matchedPortraitCount: number;
   matchedStorycardCount: number;
+  coverCount: number;
   missingImageCount: number;
   missingImages: Array<{ id: string; name: string; requested?: string }>;
   missingLinkTargets: MissingLinkRecord[];

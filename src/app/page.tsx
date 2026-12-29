@@ -8,6 +8,7 @@ export default function HomePage() {
       pillars={wikiIndex.pillars}
       eras={wikiIndex.eras}
       tags={wikiIndex.tags}
+      covers={wikiIndex.covers}
       entries={wikiIndex.entries}
     />
   );
