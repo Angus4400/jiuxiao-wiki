@@ -1,0 +1,46 @@
+import { Shield, Sparkles, Cpu, Flame, Compass, MapPin, Landmark, Swords, Gem } from 'lucide-react';
+import type { WikiCategoryKey } from '@/lib/wiki-types';
+
+export function PillarIcon({
+  category,
+  className = 'h-4 w-4',
+}: {
+  category: WikiCategoryKey;
+  className?: string;
+}) {
+  switch (category) {
+    case 'character':
+      return <Swords className={className} strokeWidth={1.75} aria-hidden="true" />;
+    case 'creature':
+      return <Flame className={className} strokeWidth={1.75} aria-hidden="true" />;
+    case 'asi':
+      return <Sparkles className={className} strokeWidth={1.75} aria-hidden="true" />;
+    case 'mech':
+      return <Cpu className={className} strokeWidth={1.75} aria-hidden="true" />;
+    case 'location':
+      return <MapPin className={className} strokeWidth={1.75} aria-hidden="true" />;
+    case 'polity':
+      return <Landmark className={className} strokeWidth={1.75} aria-hidden="true" />;
+    case 'martial_art':
+      return <Compass className={className} strokeWidth={1.75} aria-hidden="true" />;
+    case 'item':
+      return <Gem className={className} strokeWidth={1.75} aria-hidden="true" />;
+    default:
+      return <Shield className={className} strokeWidth={1.75} aria-hidden="true" />;
+  }
+}
+
+export function getPillarCssColor(category: WikiCategoryKey): string {
+  switch (category) {
+    case 'character':
+      return 'var(--pillar-character)';
+    case 'creature':
+      return 'var(--pillar-creature)';
+    case 'asi':
+      return 'var(--pillar-asi)';
+    case 'mech':
+      return 'var(--pillar-mech)';
+    default:
+      return 'var(--pillar-extra)';
+  }
+}

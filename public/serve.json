@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/entry/:id", "destination": "/entry/:id/index.html" }
+  ],
+  "trailingSlash": true
+}

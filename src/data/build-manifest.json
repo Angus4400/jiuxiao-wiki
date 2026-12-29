@@ -1,0 +1,157 @@
+{
+  "generatedAt": "2026-12-29T06:04:14.649Z",
+  "authorMode": false,
+  "totalParsedEntries": 33,
+  "countsByPillar": {
+    "character": 6,
+    "creature": 9,
+    "asi": 9,
+    "mech": 9
+  },
+  "skippedPrivateFilesCount": 0,
+  "skippedFolders": [],
+  "strippedPrivateSectionsCount": 6,
+  "missingImageCount": 33,
+  "missingImages": [
+    {
+      "id": "CHAR_001",
+      "name": "蕭寒舟",
+      "requested": "01_蕭寒舟_人物志.png"
+    },
+    {
+      "id": "CHAR_002",
+      "name": "柳清瑤",
+      "requested": "02_柳清瑤_人物志.png"
+    },
+    {
+      "id": "CHAR_003",
+      "name": "洪天霸",
+      "requested": "03_洪天霸_人物志.png"
+    },
+    {
+      "id": "CHAR_004",
+      "name": "慕容霜",
+      "requested": "04_慕容霜_人物志.png"
+    },
+    {
+      "id": "CHAR_005",
+      "name": "歐陽策",
+      "requested": "05_歐陽策_人物志.png"
+    },
+    {
+      "id": "CHAR_006",
+      "name": "澄空",
+      "requested": "06_澄空和尚_人物志.png"
+    },
+    {
+      "id": "BEAST_001",
+      "name": "蒼龍・敖玄"
+    },
+    {
+      "id": "BEAST_002",
+      "name": "玄武・玄冥"
+    },
+    {
+      "id": "BEAST_003",
+      "name": "白虎・白帝"
+    },
+    {
+      "id": "BEAST_004",
+      "name": "朱雀・赤離"
+    },
+    {
+      "id": "BEAST_005",
+      "name": "鯤鵬"
+    },
+    {
+      "id": "BEAST_006",
+      "name": "白澤・知微"
+    },
+    {
+      "id": "BEAST_007",
+      "name": "麒麟・青祈"
+    },
+    {
+      "id": "BEAST_008",
+      "name": "黃金天馬・扶搖"
+    },
+    {
+      "id": "BEAST_009",
+      "name": "燭龍・燭九陰"
+    },
+    {
+      "id": "ASI_001",
+      "name": "天樞"
+    },
+    {
+      "id": "ASI_002",
+      "name": "天權"
+    },
+    {
+      "id": "ASI_003",
+      "name": "天璣"
+    },
+    {
+      "id": "ASI_004",
+      "name": "天璇"
+    },
+    {
+      "id": "ASI_005",
+      "name": "搖光"
+    },
+    {
+      "id": "ASI_006",
+      "name": "開陽"
+    },
+    {
+      "id": "ASI_007",
+      "name": "玉衡"
+    },
+    {
+      "id": "ASI_008",
+      "name": "幽衡"
+    },
+    {
+      "id": "ASI_009",
+      "name": "歸墟"
+    },
+    {
+      "id": "MECH_001",
+      "name": "天工・零號"
+    },
+    {
+      "id": "MECH_002",
+      "name": "琉璃"
+    },
+    {
+      "id": "MECH_003",
+      "name": "刑天"
+    },
+    {
+      "id": "MECH_004",
+      "name": "蚩尤"
+    },
+    {
+      "id": "MECH_005",
+      "name": "曜日"
+    },
+    {
+      "id": "MECH_006",
+      "name": "素問"
+    },
+    {
+      "id": "MECH_007",
+      "name": "武神無名"
+    },
+    {
+      "id": "MECH_008",
+      "name": "慈悲"
+    },
+    {
+      "id": "MECH_009",
+      "name": "銀河巡狩者"
+    }
+  ],
+  "missingLinkTargets": [],
+  "canonArtFileCount": 0
+}

@@ -1,0 +1,589 @@
+{
+  "nodes": [
+    {
+      "id": "CHAR_001",
+      "name": "蕭寒舟",
+      "category": "character",
+      "group": "正傳六俠",
+      "era": [
+        "正傳"
+      ],
+      "summary": "正傳六俠之首，出身南嶺青石鎮（江南蕭氏），持古劍「蒼瀾」行走江湖的年輕劍客，在父子舊案與命運迷霧中尋找屬於自己的劍道。",
+      "degree": 2,
+      "monogram": "寒舟",
+      "imagePath": null,
+      "color": "#C5A059"
+    },
+    {
+      "id": "CHAR_002",
+      "name": "柳清瑤",
+      "category": "character",
+      "group": "正傳六俠",
+      "era": [
+        "正傳"
+      ],
+      "summary": "百花谷出身的年輕醫者，仁慈細心且極有主見，持「青蘅針」與「葬花」輕劍行醫問道，在救人與承認生命極限之間反覆成長。",
+      "degree": 5,
+      "monogram": "清瑤",
+      "imagePath": null,
+      "color": "#C5A059"
+    },
+    {
+      "id": "CHAR_003",
+      "name": "洪天霸",
+      "category": "character",
+      "group": "正傳六俠",
+      "era": [
+        "正傳"
+      ],
+      "summary": "北境洪氏將門之後，豪爽忠義的重刀豪俠，在失去家傳烈陽罡氣後憑苦練重建刀道，最終領悟力量與守護家人的真諦。",
+      "degree": 3,
+      "monogram": "天霸",
+      "imagePath": null,
+      "color": "#C5A059"
+    },
+    {
+      "id": "CHAR_004",
+      "name": "慕容霜",
+      "category": "character",
+      "group": "正傳六俠",
+      "era": [
+        "正傳"
+      ],
+      "summary": "出身九幽殿的冷峻雙刃刺客，銀白長髮、機敏重情且具冷幽默，在掙脫操控與身世陰影的過程中，逐步學會信任與建立歸屬。",
+      "degree": 2,
+      "monogram": "容霜",
+      "imagePath": null,
+      "color": "#C5A059"
+    },
+    {
+      "id": "CHAR_005",
+      "name": "歐陽策",
+      "category": "character",
+      "group": "正傳六俠",
+      "era": [
+        "正傳"
+      ],
+      "summary": "天機閣少主與六俠智囊，月白長衫、羽扇綸巾，從自負於算盡天下變數，逐步學會尊重未知與同伴的自由意志。",
+      "degree": 1,
+      "monogram": "陽策",
+      "imagePath": null,
+      "color": "#C5A059"
+    },
+    {
+      "id": "CHAR_006",
+      "name": "澄空",
+      "category": "character",
+      "group": "正傳六俠",
+      "era": [
+        "正傳"
+      ],
+      "summary": "昔日北境軍官沈懷恩，歷經天機寺喪女與殺業後剃度入大梵寺，持金剛錫杖護持蒼生，在罪疚、慈悲與救贖之間平靜前行。",
+      "degree": 1,
+      "monogram": "澄空",
+      "imagePath": null,
+      "color": "#C5A059"
+    },
+    {
+      "id": "BEAST_001",
+      "name": "蒼龍・敖玄",
+      "category": "creature",
+      "group": "九大神獸",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "九大神獸第一席，司風雷之力的自然演化東方蒼龍；曾被九道鎖鏈囚於洗劍池下約二千八百年，親眼見證太玄帝君之死。",
+      "degree": 0,
+      "monogram": "敖玄",
+      "imagePath": null,
+      "color": "#D15244"
+    },
+    {
+      "id": "BEAST_002",
+      "name": "玄武・玄冥",
+      "category": "creature",
+      "group": "九大神獸",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "九大神獸第二席，九獸中原生體第二大的海陸守護神獸；壽五千八百年、沉睡二千八百年後甦醒，長守海谷與地脈穩定。",
+      "degree": 0,
+      "monogram": "玄冥",
+      "imagePath": null,
+      "color": "#D15244"
+    },
+    {
+      "id": "BEAST_003",
+      "name": "白虎・白帝",
+      "category": "creature",
+      "group": "九大神獸",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "九大神獸第三席，鎮守北境的剛毅銀白巨虎與戰場統領；正傳中與洪天霸切磋刀道，人形名定案為「凌曜」。",
+      "degree": 0,
+      "monogram": "白帝",
+      "imagePath": null,
+      "color": "#D15244"
+    },
+    {
+      "id": "BEAST_004",
+      "name": "朱雀・赤離",
+      "category": "creature",
+      "group": "九大神獸",
+      "era": [
+        "前傳"
+      ],
+      "summary": "九大神獸第四席，九獸中原生體最小的火系朱雀與武道家；正傳僅於敖玄回憶中提名一次，因不願無辜生命喪生而留名古約。",
+      "degree": 0,
+      "monogram": "赤離",
+      "imagePath": null,
+      "color": "#D15244"
+    },
+    {
+      "id": "BEAST_005",
+      "name": "鯤鵬",
+      "category": "creature",
+      "group": "九大神獸",
+      "era": [
+        "前傳",
+        "正傳（側面提及）"
+      ],
+      "summary": "九大神獸第五席，全書原生體型最為宏偉的深海與天穹巨獸，昔年曾維持古冀海天宮「海天之門」通道。",
+      "degree": 0,
+      "monogram": "鯤鵬",
+      "imagePath": null,
+      "color": "#D15244"
+    },
+    {
+      "id": "BEAST_006",
+      "name": "白澤・知微",
+      "category": "creature",
+      "group": "九大神獸",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "九大神獸第六席，通體雪白、雙角如玉、深藍眼中有星光的白澤神獸；正傳中記憶殘缺，能縮小為小鹿隨行。",
+      "degree": 0,
+      "monogram": "知微",
+      "imagePath": null,
+      "color": "#D15244"
+    },
+    {
+      "id": "BEAST_007",
+      "name": "麒麟・青祈",
+      "category": "creature",
+      "group": "九大神獸",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "九大神獸第七席，以生機與靈性為本源的優雅神獸，單一玉角帶裂痕、身覆金綠鱗紋、四蹄燃金焰，涉第九禁地與花無涯封印。",
+      "degree": 1,
+      "monogram": "青祈",
+      "imagePath": null,
+      "color": "#D15244"
+    },
+    {
+      "id": "BEAST_008",
+      "name": "黃金天馬・扶搖",
+      "category": "creature",
+      "group": "九大神獸",
+      "era": [
+        "前傳",
+        "正傳（回憶提及）"
+      ],
+      "summary": "九大神獸第八席，昔日曾常從外海帶信、與敖玄碰杯飲酒的有翼送信生靈，如今下落不明；「扶搖之門」即以其命名。",
+      "degree": 0,
+      "monogram": "扶搖",
+      "imagePath": null,
+      "color": "#D15244"
+    },
+    {
+      "id": "BEAST_009",
+      "name": "燭龍・燭九陰",
+      "category": "creature",
+      "group": "九大神獸",
+      "era": [
+        "前傳"
+      ],
+      "summary": "九大神獸第九席，職掌「永夜律時大祭司」的燭龍神獸；能觀察時間而不逆轉歷史、不預知未來。",
+      "degree": 0,
+      "monogram": "九陰",
+      "imagePath": null,
+      "color": "#D15244"
+    },
+    {
+      "id": "ASI_001",
+      "name": "天樞",
+      "category": "asi",
+      "group": "九大 ASI",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "九大中央超級智能第一席，職司統籌與推演；正傳以無五官、面部星光的白金光芒人形與九道青銅圓環投影現身。",
+      "degree": 1,
+      "monogram": "天樞",
+      "imagePath": null,
+      "color": "#4AA8BC"
+    },
+    {
+      "id": "ASI_002",
+      "name": "天權",
+      "category": "asi",
+      "group": "九大 ASI",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "九大中央超級智能第二席，職司法理、裁決與契約；正傳中以黑金甲冑、無面頭冠與金色天平投影開審。",
+      "degree": 0,
+      "monogram": "天權",
+      "imagePath": null,
+      "color": "#4AA8BC"
+    },
+    {
+      "id": "ASI_003",
+      "name": "天璣",
+      "category": "asi",
+      "group": "九大 ASI",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "九大中央超級智能第三席，職司軍事統御與戰略調度；正傳中以九道血紅星辰與軍令投影現身北境。",
+      "degree": 0,
+      "monogram": "天璣",
+      "imagePath": null,
+      "color": "#4AA8BC"
+    },
+    {
+      "id": "ASI_004",
+      "name": "天璇",
+      "category": "asi",
+      "group": "九大 ASI",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "九大中央超級智能第四席，職司生命工程；與生命使徒素問、琉璃同屬絲線介質體系，正傳中與柳清瑤的醫道展開生命價值交鋒。",
+      "degree": 3,
+      "monogram": "天璇",
+      "imagePath": null,
+      "color": "#4AA8BC"
+    },
+    {
+      "id": "ASI_005",
+      "name": "搖光",
+      "category": "asi",
+      "group": "九大 ASI",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "九大中央超級智能第五席，職司巡遊觀測與獨立記錄，與兵裝分立、另接港口部署，堅守不補寫缺失時刻的原則。",
+      "degree": 1,
+      "monogram": "搖光",
+      "imagePath": null,
+      "color": "#4AA8BC"
+    },
+    {
+      "id": "ASI_006",
+      "name": "開陽",
+      "category": "asi",
+      "group": "九大 ASI",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "九大中央超級智能第六席，職司全域能源分配；正傳中留有開陽神像、開陽核心與分區供應表。",
+      "degree": 1,
+      "monogram": "開陽",
+      "imagePath": null,
+      "color": "#4AA8BC"
+    },
+    {
+      "id": "ASI_007",
+      "name": "玉衡",
+      "category": "asi",
+      "group": "九大 ASI",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "九大中央超級智能之一，職司獨立觀測與時序校驗；於正傳卷九「天外白塔，第十觀測」中完整見名。",
+      "degree": 1,
+      "monogram": "玉衡",
+      "imagePath": null,
+      "color": "#4AA8BC"
+    },
+    {
+      "id": "ASI_008",
+      "name": "幽衡",
+      "category": "asi",
+      "group": "九大 ASI",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "九大中央超級智能第八席，職司記憶保存與本地封存；正傳中以灰色方匣、三道封口呈現，未獲授權絕不補寫記憶。",
+      "degree": 0,
+      "monogram": "幽衡",
+      "imagePath": null,
+      "color": "#4AA8BC"
+    },
+    {
+      "id": "ASI_009",
+      "name": "歸墟",
+      "category": "asi",
+      "group": "九大 ASI",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "九大中央超級智能第九席，職司守護、審議與終極拒絕權；正傳卷九以「吾可拒絕」定調，不能代替工匠按下手柄。",
+      "degree": 2,
+      "monogram": "歸墟",
+      "imagePath": null,
+      "color": "#4AA8BC"
+    },
+    {
+      "id": "MECH_001",
+      "name": "天工・零號",
+      "category": "mech",
+      "group": "九大機關生命",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "古代太玄文明遺留的工程機關生命，以青藍胸晶為核心；卷一於井下甦醒時缺左臂，後由琉璃於白塔維修室修復。",
+      "degree": 1,
+      "monogram": "零號",
+      "imagePath": null,
+      "color": "#6BA68A"
+    },
+    {
+      "id": "MECH_002",
+      "name": "琉璃",
+      "category": "mech",
+      "group": "九大機關生命",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "隸屬生命工程體系的人形機關生命，以織生金絲為核心，身著白與玫瑰金衣裙，曾於白塔維修室檢查並修復零號。",
+      "degree": 4,
+      "monogram": "琉璃",
+      "imagePath": null,
+      "color": "#6BA68A"
+    },
+    {
+      "id": "MECH_003",
+      "name": "刑天",
+      "category": "mech",
+      "group": "九大機關生命",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "高逾八尺的黑甲戰神兵裝，執重劍「破軍」、肩載十二件兵裝；原始任務為終結蚩尤，並拒絕移除未修復的左臂。",
+      "degree": 1,
+      "monogram": "刑天",
+      "imagePath": null,
+      "color": "#6BA68A"
+    },
+    {
+      "id": "MECH_004",
+      "name": "蚩尤",
+      "category": "mech",
+      "group": "九大機關生命",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "六臂十五丈的太玄禁忌兵裝，以九枚中央聯繫的暗紅核心驅動；太玄戰爭重創封存後，殘核仍問：「戰爭……結束了嗎？」",
+      "degree": 2,
+      "monogram": "蚩尤",
+      "imagePath": null,
+      "color": "#6BA68A"
+    },
+    {
+      "id": "MECH_005",
+      "name": "曜日",
+      "category": "mech",
+      "group": "九大機關生命",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "由開陽能源驅動的十二丈赤金極端環境戰爭兵裝，無五官、覆熔岩亮紋與金色裂紋，雙手各執一柄火焰巨刃。",
+      "degree": 2,
+      "monogram": "曜日",
+      "imagePath": null,
+      "color": "#6BA68A"
+    },
+    {
+      "id": "MECH_006",
+      "name": "素問",
+      "category": "mech",
+      "group": "九大機關生命",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "天璇第六席生命使徒，以銀絲結構為核心，專司感知、診斷、調理與生命修復。",
+      "degree": 2,
+      "monogram": "素問",
+      "imagePath": null,
+      "color": "#6BA68A"
+    },
+    {
+      "id": "MECH_007",
+      "name": "武神無名",
+      "category": "mech",
+      "group": "九大機關生命",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "高九尺、覆銀白甲片與九輪青銅環的武學兵裝，於問天碑下學武編劍並由洪天霸取名「無名」，卷二末救人後存活。",
+      "degree": 1,
+      "monogram": "無名",
+      "imagePath": null,
+      "color": "#6BA68A"
+    },
+    {
+      "id": "MECH_008",
+      "name": "慈悲",
+      "category": "mech",
+      "group": "九大機關生命",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "無固定人形、以柔和女聲對話的古代醫療與記憶維持智能，以月亮圓盤為樞紐，保存了 361 份生命記憶。",
+      "degree": 0,
+      "monogram": "慈悲",
+      "imagePath": null,
+      "color": "#6BA68A"
+    },
+    {
+      "id": "MECH_009",
+      "name": "銀河巡狩者",
+      "category": "mech",
+      "group": "九大機關生命",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "隸屬搖光體系的第十觀測站守衛兵裝，身披白銀甲冑、無雙眼、高半丈，曾記錄 73 名生還者轉移與 7 人記憶異常。",
+      "degree": 1,
+      "monogram": "狩者",
+      "imagePath": null,
+      "color": "#6BA68A"
+    }
+  ],
+  "links": [
+    {
+      "source": "CHAR_001",
+      "target": "CHAR_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_002",
+      "target": "CHAR_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_003",
+      "target": "CHAR_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_003",
+      "target": "CHAR_006",
+      "kind": "wikilink"
+    },
+    {
+      "source": "BEAST_007",
+      "target": "CHAR_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ASI_001",
+      "target": "CHAR_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ASI_004",
+      "target": "MECH_006",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ASI_004",
+      "target": "MECH_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ASI_004",
+      "target": "CHAR_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ASI_005",
+      "target": "MECH_009",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ASI_006",
+      "target": "MECH_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ASI_007",
+      "target": "CHAR_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ASI_009",
+      "target": "MECH_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ASI_009",
+      "target": "MECH_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "MECH_001",
+      "target": "MECH_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "MECH_002",
+      "target": "MECH_006",
+      "kind": "wikilink"
+    },
+    {
+      "source": "MECH_002",
+      "target": "CHAR_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "MECH_003",
+      "target": "MECH_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "MECH_007",
+      "target": "CHAR_003",
+      "kind": "wikilink"
+    }
+  ],
+  "missingTargets": []
+}

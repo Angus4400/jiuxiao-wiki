@@ -1,0 +1,434 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+
+  /* Raw palette tokens — Dark Ink Slate (玄墨星圖) & Rice Paper Ivory (宣紙古籍) */
+  --bg-canvas-light: #f5f1e8;
+  --bg-canvas-dark: #0d1117;
+  --bg-surface-light: #fbf9f4;
+  --bg-surface-dark: #141a23;
+  --bg-elevated-light: #ede6d6;
+  --bg-elevated-dark: #1c2430;
+  --bg-header-light: rgba(245, 241, 232, 0.92);
+  --bg-header-dark: rgba(13, 17, 23, 0.9);
+
+  --fg-primary-light: #1c1917;
+  --fg-primary-dark: #ece6d8;
+  --fg-secondary-light: #574f44;
+  --fg-secondary-dark: #b3aa99;
+  --fg-muted-light: #6b6154;
+  --fg-muted-dark: #8e8677;
+
+  --border-subtle-light: rgba(28, 25, 23, 0.14);
+  --border-subtle-dark: rgba(197, 160, 89, 0.22);
+  --border-strong-light: rgba(143, 106, 35, 0.42);
+  --border-strong-dark: rgba(197, 160, 89, 0.48);
+
+  --accent-gold-light: #8f6a23;
+  --accent-gold-dark: #c5a059;
+  --accent-gold-soft-light: rgba(143, 106, 35, 0.12);
+  --accent-gold-soft-dark: rgba(197, 160, 89, 0.14);
+
+  /* Four Pillar accents (calibrated for WCAG AA text readability on both surfaces) */
+  --pillar-character-light: #8f6a23;
+  --pillar-character-dark: #c5a059;
+  --pillar-creature-light: #a63429;
+  --pillar-creature-dark: #de6355;
+  --pillar-asi-light: #1d6f82;
+  --pillar-asi-dark: #56b6ca;
+  --pillar-mech-light: #2f6b51;
+  --pillar-mech-dark: #74b296;
+  --pillar-extra-light: #6b5539;
+  --pillar-extra-dark: #c4a47a;
+
+  /* Private author mode crimson badge */
+  --private-crimson-light: #9e1f2d;
+  --private-crimson-dark: #e65c6b;
+  --private-bg-light: rgba(158, 31, 45, 0.08);
+  --private-bg-dark: rgba(230, 92, 107, 0.14);
+
+  /* Scrollbars & selection */
+  --scroll-track-light: #eae3d3;
+  --scroll-track-dark: #11161e;
+  --scroll-thumb-light: #8a7c66;
+  --scroll-thumb-dark: #5c5345;
+
+  /* Semantic resolved tokens with prefers-color-scheme fallback */
+  --bg-canvas: var(--bg-canvas-light);
+  --bg-surface: var(--bg-surface-light);
+  --bg-elevated: var(--bg-elevated-light);
+  --bg-header: var(--bg-header-light);
+  --fg-primary: var(--fg-primary-light);
+  --fg-secondary: var(--fg-secondary-light);
+  --fg-muted: var(--fg-muted-light);
+  --border-subtle: var(--border-subtle-light);
+  --border-strong: var(--border-strong-light);
+  --accent-gold: var(--accent-gold-light);
+  --accent-gold-soft: var(--accent-gold-soft-light);
+  --pillar-character: var(--pillar-character-light);
+  --pillar-creature: var(--pillar-creature-light);
+  --pillar-asi: var(--pillar-asi-light);
+  --pillar-mech: var(--pillar-mech-light);
+  --pillar-extra: var(--pillar-extra-light);
+  --private-crimson: var(--private-crimson-light);
+  --private-bg: var(--private-bg-light);
+  --scroll-track: var(--scroll-track-light);
+  --scroll-thumb: var(--scroll-thumb-light);
+
+  --font-serif-tc: "Noto Serif TC", "Songti TC", "PMingLiU", "MingLiU", Georgia, serif;
+  --font-sans-tc: "Noto Sans TC", "PingFang HK", "Heiti TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font-mono-id: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-canvas: var(--bg-canvas-dark);
+    --bg-surface: var(--bg-surface-dark);
+    --bg-elevated: var(--bg-elevated-dark);
+    --bg-header: var(--bg-header-dark);
+    --fg-primary: var(--fg-primary-dark);
+    --fg-secondary: var(--fg-secondary-dark);
+    --fg-muted: var(--fg-muted-dark);
+    --border-subtle: var(--border-subtle-dark);
+    --border-strong: var(--border-strong-dark);
+    --accent-gold: var(--accent-gold-dark);
+    --accent-gold-soft: var(--accent-gold-soft-dark);
+    --pillar-character: var(--pillar-character-dark);
+    --pillar-creature: var(--pillar-creature-dark);
+    --pillar-asi: var(--pillar-asi-dark);
+    --pillar-mech: var(--pillar-mech-dark);
+    --pillar-extra: var(--pillar-extra-dark);
+    --private-crimson: var(--private-crimson-dark);
+    --private-bg: var(--private-bg-dark);
+    --scroll-track: var(--scroll-track-dark);
+    --scroll-thumb: var(--scroll-thumb-dark);
+  }
+}
+
+@supports (color: light-dark(white, black)) {
+  :root {
+    --bg-canvas: light-dark(var(--bg-canvas-light), var(--bg-canvas-dark));
+    --bg-surface: light-dark(var(--bg-surface-light), var(--bg-surface-dark));
+    --bg-elevated: light-dark(var(--bg-elevated-light), var(--bg-elevated-dark));
+    --bg-header: light-dark(var(--bg-header-light), var(--bg-header-dark));
+    --fg-primary: light-dark(var(--fg-primary-light), var(--fg-primary-dark));
+    --fg-secondary: light-dark(var(--fg-secondary-light), var(--fg-secondary-dark));
+    --fg-muted: light-dark(var(--fg-muted-light), var(--fg-muted-dark));
+    --border-subtle: light-dark(var(--border-subtle-light), var(--border-subtle-dark));
+    --border-strong: light-dark(var(--border-strong-light), var(--border-strong-dark));
+    --accent-gold: light-dark(var(--accent-gold-light), var(--accent-gold-dark));
+    --accent-gold-soft: light-dark(var(--accent-gold-soft-light), var(--accent-gold-soft-dark));
+    --pillar-character: light-dark(var(--pillar-character-light), var(--pillar-character-dark));
+    --pillar-creature: light-dark(var(--pillar-creature-light), var(--pillar-creature-dark));
+    --pillar-asi: light-dark(var(--pillar-asi-light), var(--pillar-asi-dark));
+    --pillar-mech: light-dark(var(--pillar-mech-light), var(--pillar-mech-dark));
+    --pillar-extra: light-dark(var(--pillar-extra-light), var(--pillar-extra-dark));
+    --private-crimson: light-dark(var(--private-crimson-light), var(--private-crimson-dark));
+    --private-bg: light-dark(var(--private-bg-light), var(--private-bg-dark));
+    --scroll-track: light-dark(var(--scroll-track-light), var(--scroll-track-dark));
+    --scroll-thumb: light-dark(var(--scroll-thumb-light), var(--scroll-thumb-dark));
+  }
+}
+
+/* Reflect meta[name="color-scheme"] override onto :root for CSS cascade */
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+/* Also ensure fallback vars switch if light-dark() is absent */
+@supports not (color: light-dark(white, black)) {
+  :root:has(> head > meta[name="color-scheme"][content="dark"]) {
+    --bg-canvas: var(--bg-canvas-dark);
+    --bg-surface: var(--bg-surface-dark);
+    --bg-elevated: var(--bg-elevated-dark);
+    --bg-header: var(--bg-header-dark);
+    --fg-primary: var(--fg-primary-dark);
+    --fg-secondary: var(--fg-secondary-dark);
+    --fg-muted: var(--fg-muted-dark);
+    --border-subtle: var(--border-subtle-dark);
+    --border-strong: var(--border-strong-dark);
+    --accent-gold: var(--accent-gold-dark);
+    --accent-gold-soft: var(--accent-gold-soft-dark);
+    --pillar-character: var(--pillar-character-dark);
+    --pillar-creature: var(--pillar-creature-dark);
+    --pillar-asi: var(--pillar-asi-dark);
+    --pillar-mech: var(--pillar-mech-dark);
+    --pillar-extra: var(--pillar-extra-dark);
+    --private-crimson: var(--private-crimson-dark);
+    --private-bg: var(--private-bg-dark);
+    --scroll-track: var(--scroll-track-dark);
+    --scroll-thumb: var(--scroll-thumb-dark);
+  }
+  :root:has(> head > meta[name="color-scheme"][content="light"]) {
+    --bg-canvas: var(--bg-canvas-light);
+    --bg-surface: var(--bg-surface-light);
+    --bg-elevated: var(--bg-elevated-light);
+    --bg-header: var(--bg-header-light);
+    --fg-primary: var(--fg-primary-light);
+    --fg-secondary: var(--fg-secondary-light);
+    --fg-muted: var(--fg-muted-light);
+    --border-subtle: var(--border-subtle-light);
+    --border-strong: var(--border-strong-light);
+    --accent-gold: var(--accent-gold-light);
+    --accent-gold-soft: var(--accent-gold-soft-light);
+    --pillar-character: var(--pillar-character-light);
+    --pillar-creature: var(--pillar-creature-light);
+    --pillar-asi: var(--pillar-asi-light);
+    --pillar-mech: var(--pillar-mech-light);
+    --pillar-extra: var(--pillar-extra-light);
+    --private-crimson: var(--private-crimson-light);
+    --private-bg: var(--private-bg-light);
+    --scroll-track: var(--scroll-track-light);
+    --scroll-thumb: var(--scroll-thumb-light);
+  }
+}
+
+/* Theme toggle icon branching without JS-only classes */
+.theme-toggle .icon-sun,
+.theme-toggle .icon-moon {
+  display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-toggle .icon-sun {
+    display: inline-flex;
+  }
+}
+@media (prefers-color-scheme: light) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="dark"])) .theme-toggle .icon-moon {
+    display: inline-flex;
+  }
+}
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-toggle .icon-sun {
+  display: inline-flex;
+}
+:root:has(> head > meta[name="color-scheme"][content="light"]) .theme-toggle .icon-moon {
+  display: inline-flex;
+}
+
+/* Base typography & browser chrome */
+html,
+body {
+  overflow-x: clip;
+  background-color: var(--bg-canvas);
+  color: var(--fg-primary);
+  font-family: var(--font-sans-tc);
+  accent-color: var(--accent-gold);
+  caret-color: var(--accent-gold);
+  scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+}
+
+@supports not (scrollbar-color: auto) {
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  html::-webkit-scrollbar-thumb,
+  body::-webkit-scrollbar-thumb {
+    background: var(--scroll-thumb);
+  }
+  html::-webkit-scrollbar-track,
+  body::-webkit-scrollbar-track {
+    background: var(--scroll-track);
+  }
+}
+
+body {
+  min-height: 100dvh;
+  line-height: 1.65;
+  text-align: start;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--accent-gold);
+  color: var(--bg-canvas);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 2px;
+}
+
+.font-display {
+  font-family: var(--font-serif-tc);
+  min-width: 0;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
+.font-mono-id {
+  font-family: var(--font-mono-id);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle ink paper radial wash on canvas (no purple-blue gradient cliché) */
+.ink-canvas-bg {
+  background-color: var(--bg-canvas);
+  background-image:
+    radial-gradient(ellipse 900px 420px at 50% -120px, var(--accent-gold-soft), transparent 72%);
+}
+
+/* Collapsible details / Infobox accordion (modern web guidance) */
+details.wiki-accordion > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+details.wiki-accordion > summary::-webkit-details-marker {
+  display: none;
+}
+details.wiki-accordion > summary .accordion-chevron {
+  transition: transform 0.2s ease;
+  transform: rotate(-90deg);
+}
+details.wiki-accordion[open] > summary .accordion-chevron {
+  transform: rotate(0deg);
+}
+details.wiki-accordion::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+details.wiki-accordion:not([open])::details-content {
+  block-size: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  details.wiki-accordion::details-content {
+    transition: block-size 0.28s ease, content-visibility 0.28s allow-discrete, display 0.28s allow-discrete;
+  }
+}
+
+/* Hovercard styling with graceful cross-browser support */
+.wiki-hovercard {
+  opacity: 0;
+  transform: translateY(4px);
+  background-color: var(--bg-surface);
+  color: var(--fg-primary);
+  border: 1px solid var(--border-strong);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.26);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .wiki-hovercard {
+    transition: opacity 0.16s ease, transform 0.16s ease;
+  }
+}
+.wiki-hovercard[data-open="true"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Article reading typography */
+.wiki-prose {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  max-width: 72ch;
+  color: var(--fg-primary);
+}
+.wiki-prose p {
+  margin-block: 0.85rem;
+  text-wrap: pretty;
+}
+.wiki-prose ul {
+  list-style: none;
+  padding-inline-start: 0;
+  margin-block: 0.75rem;
+  display: grid;
+  gap: 0.65rem;
+}
+.wiki-prose li {
+  position: relative;
+  padding-inline-start: 1.25rem;
+  text-wrap: pretty;
+}
+.wiki-prose li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0.15rem;
+  top: 0.72em;
+  width: 0.4rem;
+  height: 0.4rem;
+  border: 1px solid var(--accent-gold);
+  transform: rotate(45deg);
+}
+.wiki-prose ul ul {
+  margin-block: 0.5rem 0.25rem;
+}
+.wiki-prose strong {
+  font-weight: 700;
+  color: var(--fg-primary);
+}
+.wiki-prose code {
+  font-family: var(--font-mono-id);
+  font-size: 0.88em;
+  padding: 0.1em 0.35em;
+  border-radius: 0.25rem;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+.wiki-prose h3 {
+  font-family: var(--font-serif-tc);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-block: 1.4rem 0.5rem;
+}
+.wiki-prose blockquote {
+  border-inline-start: 2px solid var(--accent-gold);
+  padding-inline-start: 1rem;
+  color: var(--fg-secondary);
+  margin-block: 1rem;
+}
+
+/* Reduced motion global safety */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Interactive utility class avoiding transition: all */
+.transition-surface {
+  transition-property: background-color, border-color, color, transform, opacity, box-shadow;
+  transition-duration: 0.18s;
+  transition-timing-function: ease;
+}
+
+/* Spoiler blur filter */
+.spoiler-blur-text {
+  filter: blur(7px);
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Graph slide-over dialog */
+dialog.graph-drawer {
+  inset: 0;
+  width: auto;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  overflow: visible;
+}
+dialog.graph-drawer::backdrop {
+  background: rgba(8, 10, 14, 0.52);
+}

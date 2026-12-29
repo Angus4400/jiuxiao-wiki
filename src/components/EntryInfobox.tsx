@@ -1,0 +1,183 @@
+'use client';
+
+import { useState } from 'react';
+import { ChevronDown, Eye, EyeOff } from 'lucide-react';
+import type { WikiEntry } from '@/lib/wiki-types';
+import { MonogramCard } from './MonogramCard';
+import { PillarIcon, getPillarCssColor } from './PillarIcon';
+import { useSpoilerShield } from './SpoilerProvider';
+
+function InfoRow({ label, value }: { label: string; value: React.ReactNode }) {
+  return (
+    <div className="grid grid-cols-[5.5rem_minmax(0,1fr)] gap-2 border-t border-[var(--border-subtle)] py-2.5 text-sm">
+      <dt className="text-[var(--fg-muted)]">{label}</dt>
+      <dd className="min-w-0 break-words font-medium text-[var(--fg-primary)]">{value}</dd>
+    </div>
+  );
+}
+
+function InfoboxBody({ entry }: { entry: WikiEntry }) {
+  const { shouldMaskStatus } = useSpoilerShield();
+  const [statusRevealed, setStatusRevealed] = useState(false);
+  const accent = getPillarCssColor(entry.category);
+
+  return (
+    <div className="space-y-4">
+      <MonogramCard
+        id={entry.id}
+        name={entry.name}
+        monogram={entry.monogram}
+        category={entry.category}
+        group={entry.group}
+        imagePath={entry.imagePath}
+        palette={entry.palette}
+        variant="infobox"
+      />
+
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <span className="inline-flex items-center gap-1.5 text-sm font-medium" style={{ color: accent }}>
+          <PillarIcon category={entry.category} className="h-4 w-4" />
+          <span>{entry.group}</span>
+        </span>
+        <span className="font-mono-id text-xs text-[var(--fg-muted)]">{entry.id}</span>
+      </div>
+
+      <dl className="divide-y-0">
+        {entry.seat !== undefined && <InfoRow label="席位" value={`第 ${entry.seat} 席`} />}
+        {entry.codename && <InfoRow label="系統代號" value={<span className="font-mono-id">{entry.codename}</span>} />}
+        {entry.modelCode && <InfoRow label="型號編號" value={<span className="font-mono-id">{entry.modelCode}</span>} />}
+        {entry.englishName && <InfoRow label="英文譯名" value={entry.englishName} />}
+        {entry.aliases.length > 0 && <InfoRow label="別稱" value={entry.aliases.join('、')} />}
+        {entry.personaChineseName && <InfoRow label="人格定名" value={entry.personaChineseName} />}
+        {entry.candidateHumanName && <InfoRow label="候選人名" value={entry.candidateHumanName} />}
+        {entry.era.length > 0 && (
+          <InfoRow
+            label="所屬時期"
+            value={
+              <div className="flex flex-wrap gap-1.5">
+                {entry.era.map((e) => (
+                  <span key={e} className="rounded bg-[var(--bg-elevated)] px-2 py-0.5 text-xs text-[var(--fg-primary)]">
+                    {e}
+                  </span>
+                ))}
+              </div>
+            }
+          />
+        )}
+        {entry.faction && <InfoRow label="勢力出身" value={entry.faction} />}
+        {entry.region && <InfoRow label="所屬區域" value={entry.region} />}
+        {entry.domain && <InfoRow label="職司領域" value={entry.domain} />}
+        {entry.mechType && <InfoRow label="機關類別" value={entry.mechType} />}
+        {entry.core && <InfoRow label="核心構造" value={entry.core} />}
+        {entry.theme && <InfoRow label="核心主題" value={entry.theme} />}
+        {entry.attributes.length > 0 && <InfoRow label="屬性" value={entry.attributes.join('、')} />}
+        {entry.firstAppearance && <InfoRow label="初登場" value={entry.firstAppearance} />}
+        {entry.status && (
+          <InfoRow
+            label="當前狀態"
+            value={
+              shouldMaskStatus && !statusRevealed ? (
+                <button
+                  type="button"
+                  onClick={() => setStatusRevealed(true)}
+                  className="inline-flex items-center gap-1.5 rounded border border-[var(--border-strong)] bg-[var(--bg-elevated)] px-2 py-0.5 text-xs text-[var(--accent-gold)] hover:bg-[var(--accent-gold-soft)]"
+                >
+                  <EyeOff className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
+                  <span>劇透隱藏（點擊揭開）</span>
+                </button>
+              ) : (
+                <span className="inline-flex items-center gap-1.5">
+                  <span>{entry.status}</span>
+                  {shouldMaskStatus && (
+                    <button
+                      type="button"
+                      onClick={() => setStatusRevealed(false)}
+                      className="text-xs text-[var(--fg-muted)] hover:text-[var(--fg-primary)]"
+                      aria-label="重新隱藏狀態"
+                    >
+                      <Eye className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
+                    </button>
+                  )}
+                </span>
+              )
+            }
+          />
+        )}
+        {entry.canonStatus && <InfoRow label="核定狀態" value={entry.canonStatus} />}
+        {entry.humanForm && <InfoRow label="人形基準" value={entry.humanForm} />}
+        {entry.nativeScale && <InfoRow label="原生尺度" value={entry.nativeScale} />}
+        {entry.canonWeapon && <InfoRow label="代表兵器" value={entry.canonWeapon} />}
+        {entry.candidateProfile && <InfoRow label="候選形象" value={entry.candidateProfile} />}
+        {entry.ageVol1 && <InfoRow label="卷一年齡" value={`${entry.ageVol1} 歲`} />}
+        {entry.heightCm && <InfoRow label="身高基準" value={`${entry.heightCm} cm`} />}
+        {entry.weightKg && <InfoRow label="體重基準" value={`${entry.weightKg} kg`} />}
+        {entry.emblem && <InfoRow label="紋章圖騰" value={entry.emblem} />}
+        {entry.updated && <InfoRow label="更新日期" value={<span className="tabular-nums">{entry.updated}</span>} />}
+      </dl>
+
+      {entry.palette.length > 0 && (
+        <div className="border-t border-[var(--border-subtle)] pt-3">
+          <p className="mb-2 text-xs font-medium text-[var(--fg-muted)]">美術配色基準</p>
+          <div className="space-y-2">
+            {entry.palette.map((item) => (
+              <div key={item.hex} className="flex items-center gap-2.5 text-xs">
+                <span
+                  className="h-5 w-5 shrink-0 rounded border border-[var(--border-subtle)]"
+                  style={{ backgroundColor: item.hex }}
+                  aria-hidden="true"
+                />
+                <span className="min-w-0 truncate text-[var(--fg-secondary)]">
+                  {item.role}：{item.label}
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {entry.tags.length > 0 && (
+        <div className="border-t border-[var(--border-subtle)] pt-3">
+          <p className="mb-2 text-xs font-medium text-[var(--fg-muted)]">條目標籤</p>
+          <div className="flex flex-wrap gap-1.5">
+            {entry.tags.map((tag) => (
+              <span
+                key={tag}
+                className="rounded-md border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2 py-0.5 text-xs text-[var(--fg-secondary)]"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+export function EntryInfobox({ entry, mobileOnly = false }: { entry: WikiEntry; mobileOnly?: boolean }) {
+  if (mobileOnly) {
+    return (
+      <details className="wiki-accordion mb-6 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] xl:hidden">
+        <summary className="min-h-12 justify-between px-4 py-3 text-sm font-medium text-[var(--fg-primary)]">
+          <span className="inline-flex items-center gap-2">
+            <ChevronDown className="accordion-chevron h-4 w-4 text-[var(--accent-gold)]" strokeWidth={2} aria-hidden="true" />
+            <span>展開條目基本檔案（{entry.name}）</span>
+          </span>
+          <span className="font-mono-id text-xs text-[var(--fg-muted)]">{entry.id}</span>
+        </summary>
+        <div className="border-t border-[var(--border-subtle)] px-4 py-4">
+          <InfoboxBody entry={entry} />
+        </div>
+      </details>
+    );
+  }
+
+  return (
+    <aside
+      aria-label="條目資料卡"
+      className="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4"
+    >
+      <InfoboxBody entry={entry} />
+    </aside>
+  );
+}

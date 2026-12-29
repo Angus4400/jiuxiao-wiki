@@ -1,0 +1,185 @@
+export type WikiCategoryKey =
+  | 'character'
+  | 'creature'
+  | 'asi'
+  | 'mech'
+  | 'location'
+  | 'polity'
+  | 'martial_art'
+  | 'item'
+  | (string & {});
+
+export type SpoilerTier = 'safe' | 'prequel' | 'main' | 'endgame';
+
+export type SpoilerLevel = 'spoiler-free' | 'prequel-read' | 'full-canon';
+
+export interface PillarMeta {
+  key: WikiCategoryKey;
+  label: string;
+  shortLabel: string;
+  description: string;
+  accentHex: string;
+  accentToken: string;
+  order: number;
+  count: number;
+  isCorePillar: boolean;
+}
+
+export interface WikiHastElement {
+  type: 'element';
+  tagName: string;
+  properties?: Record<string, string | string[] | number | boolean | undefined>;
+  children: WikiHastNode[];
+}
+
+export interface WikiHastText {
+  type: 'text';
+  value: string;
+}
+
+export type WikiHastNode = WikiHastElement | WikiHastText;
+
+export interface WikiSection {
+  id: string;
+  title: string;
+  spoilerTier: SpoilerTier;
+  isPrivate: boolean;
+  children: WikiHastNode[];
+}
+
+export interface WikiBacklink {
+  sourceId: string;
+  sourceName: string;
+  sourceCategory: WikiCategoryKey;
+  snippet: string;
+}
+
+export interface WikiOutgoingLink {
+  targetId: string;
+  label: string;
+  exists: boolean;
+}
+
+export interface PaletteEntry {
+  role: '主色' | '輔色' | '點綴';
+  hex: string;
+  label: string;
+}
+
+export interface WikiEntry {
+  id: string;
+  legacyId?: string;
+  seat?: number;
+  modelCode?: string;
+  name: string;
+  englishName?: string;
+  codename?: string;
+  aliases: string[];
+  personaChineseName?: string;
+  candidateHumanName?: string;
+  category: WikiCategoryKey;
+  rawCategory: string;
+  group: string;
+  domain?: string;
+  mechType?: string;
+  core?: string;
+  era: string[];
+  attributes: string[];
+  theme?: string;
+  faction?: string;
+  region?: string;
+  firstAppearance?: string;
+  ageVol1?: string;
+  heightCm?: string;
+  weightKg?: string;
+  humanForm?: string;
+  nativeScale?: string;
+  candidateProfile?: string;
+  canonWeapon?: string;
+  canonStatus?: string;
+  status?: string;
+  palette: PaletteEntry[];
+  emblem?: string;
+  cardVersion?: string;
+  tags: string[];
+  sources: string[];
+  updated?: string;
+  epigraph?: string;
+  summary: string;
+  imagePath: string | null;
+  imageMissing: boolean;
+  requestedImageName?: string;
+  monogram: string;
+  sections: WikiSection[];
+  privateSections?: WikiSection[];
+  outgoingLinks: WikiOutgoingLink[];
+  backlinks: WikiBacklink[];
+  plainText: string;
+  sourceFolder: string;
+}
+
+export interface GraphNode {
+  id: string;
+  name: string;
+  category: WikiCategoryKey;
+  group: string;
+  era: string[];
+  summary: string;
+  degree: number;
+  monogram: string;
+  imagePath: string | null;
+  color: string;
+}
+
+export interface GraphLink {
+  source: string;
+  target: string;
+  kind: 'wikilink' | 'frontmatter';
+}
+
+export interface MissingLinkRecord {
+  sourceId: string;
+  sourceName: string;
+  targetId: string;
+  label: string;
+}
+
+export interface GraphData {
+  nodes: GraphNode[];
+  links: GraphLink[];
+  missingTargets: MissingLinkRecord[];
+}
+
+export interface EraCount {
+  era: string;
+  count: number;
+}
+
+export interface TagCount {
+  tag: string;
+  count: number;
+}
+
+export interface WikiIndex {
+  generatedAt: string;
+  authorMode: boolean;
+  totalEntries: number;
+  pillars: PillarMeta[];
+  eras: EraCount[];
+  tags: TagCount[];
+  entries: WikiEntry[];
+}
+
+export interface BuildManifest {
+  generatedAt: string;
+  authorMode: boolean;
+  totalParsedEntries: number;
+  countsByPillar: Record<string, number>;
+  skippedPrivateFilesCount: number;
+  skippedFolders: string[];
+  strippedPrivateSectionsCount: number;
+  missingImageCount: number;
+  missingImages: Array<{ id: string; name: string; requested?: string }>;
+  missingLinkTargets: MissingLinkRecord[];
+  canonArtFileCount: number;
+}

@@ -1,0 +1,120 @@
+import type { PaletteEntry, WikiCategoryKey } from '@/lib/wiki-types';
+import { getPillarCssColor } from './PillarIcon';
+
+interface MonogramCardProps {
+  id: string;
+  name: string;
+  monogram: string;
+  category: WikiCategoryKey;
+  group: string;
+  imagePath: string | null;
+  palette?: PaletteEntry[];
+  variant?: 'card' | 'infobox' | 'drawer';
+}
+
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+
+export function MonogramCard({
+  id,
+  name,
+  monogram,
+  category,
+  group,
+  imagePath,
+  palette = [],
+  variant = 'card',
+}: MonogramCardProps) {
+  const accent = getPillarCssColor(category);
+
+  if (imagePath) {
+    const resolvedSrc = imagePath.startsWith('/') ? `${BASE_PATH}${imagePath}` : imagePath;
+    return (
+      <div
+        className={`relative overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] ${
+          variant === 'infobox' ? 'aspect-[4/5] w-full' : variant === 'drawer' ? 'aspect-[4/3] w-full' : 'aspect-square w-16 shrink-0'
+        }`}
+      >
+        <img
+          src={resolvedSrc}
+          alt={`${name}（${group}）官方定妝圖`}
+          className="h-full w-full object-cover object-top"
+          loading={variant === 'infobox' ? 'eager' : 'lazy'}
+        />
+      </div>
+    );
+  }
+
+  if (variant === 'card') {
+    return (
+      <div
+        className="relative flex h-16 w-16 shrink-0 flex-col items-center justify-center overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)]"
+        aria-label={`${name}（官方定妝圖待補）`}
+      >
+        <span
+          className="pointer-events-none absolute inset-1 rounded border opacity-55"
+          style={{ borderColor: accent }}
+          aria-hidden="true"
+        />
+        <span
+          className="font-display text-xl font-bold leading-none tracking-wide"
+          style={{ color: accent }}
+        >
+          {monogram.slice(0, 2)}
+        </span>
+        <span className="mt-1 font-mono-id text-[0.6rem] leading-none text-[var(--fg-muted)]">
+          {id.split('_')[1] ?? id}
+        </span>
+      </div>
+    );
+  }
+
+  return (
+    <div
+      className={`relative flex w-full flex-col items-center justify-center overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-5 py-6 text-center ${
+        variant === 'infobox' ? 'aspect-[4/5]' : 'aspect-[16/9]'
+      }`}
+      aria-label={`${name}（官方定妝圖待補）`}
+    >
+      {/* Subtle geometric ink frame */}
+      <svg
+        className="pointer-events-none absolute inset-0 h-full w-full opacity-20"
+        viewBox="0 0 240 240"
+        preserveAspectRatio="xMidYMid slice"
+        aria-hidden="true"
+      >
+        <circle cx="120" cy="112" r="76" fill="none" stroke="currentColor" strokeWidth="0.7" style={{ color: accent }} />
+        <circle cx="120" cy="112" r="58" fill="none" stroke="currentColor" strokeWidth="0.5" strokeDasharray="3 5" style={{ color: accent }} />
+        <line x1="20" y1="112" x2="220" y2="112" stroke="currentColor" strokeWidth="0.35" opacity="0.5" style={{ color: accent }} />
+        <line x1="120" y1="16" x2="120" y2="208" stroke="currentColor" strokeWidth="0.35" opacity="0.5" style={{ color: accent }} />
+      </svg>
+
+      <div
+        className="relative flex h-24 w-24 items-center justify-center rounded-md border-2 bg-[var(--bg-surface)]"
+        style={{ borderColor: accent }}
+      >
+        <span
+          className="font-display text-4xl font-bold tracking-widest"
+          style={{ color: accent }}
+        >
+          {monogram}
+        </span>
+      </div>
+
+      <p className="relative mt-4 font-mono-id text-xs text-[var(--fg-secondary)]">{id}</p>
+      <p className="relative mt-1 text-xs text-[var(--fg-muted)]">官方定妝圖待補</p>
+
+      {palette.length > 0 && (
+        <div className="relative mt-4 flex items-center gap-1.5" aria-label="美術配色基準">
+          {palette.map((item) => (
+            <span
+              key={item.hex}
+              className="h-2.5 w-8 rounded-sm border border-[var(--border-subtle)]"
+              style={{ backgroundColor: item.hex }}
+              title={`${item.role}：${item.label}`}
+            />
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}

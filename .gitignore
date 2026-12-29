@@ -1,0 +1,31 @@
+# Dependencies & build output
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local env
+.env
+.env.local
+.env.*.local
+
+# Private raw canon source & internal Drive sync script (never commit to public repo)
+content/
+scripts/sync-drive-content.ts
+
+# System home directory dot-folders & caches
+.android/
+.bash_logout
+.bashrc
+.cache/
+.config/
+.dart-tool/
+.gemini/
+.gitconfig
+.gradle/
+.local/
+.npm/
+.profile
+.pub-cache/
+.DS_Store
