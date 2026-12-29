@@ -14,8 +14,11 @@ next-env.d.ts
 content/
 scripts/sync-drive-content.ts
 
-# Keep novel covers locally until a dedicated cover gallery page is added
-public/assets/canon/07_COVER_書衣封面/
+# Synced locally from Drive, held out of public repo until SECT_* entries are added
+public/assets/canon/05_SECT_勢力徽記/
+
+# Nested workspace clone directory created by project attachment
+Angus4400/
 
 # System home directory dot-folders & caches
 .android/
