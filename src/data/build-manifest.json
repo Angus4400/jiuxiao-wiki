@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:08:42.393Z",
+  "generatedAt": "2026-12-29T17:26:10.508Z",
   "authorMode": false,
   "totalParsedEntries": 121,
   "countsByPillar": {
@@ -232,6 +232,9 @@
       "name": "九天無相至人間長明"
     }
   ],
+  "layer2MatchedImages": [],
+  "orphanImageCount": 0,
+  "orphanImages": [],
   "missingLinkTargets": [],
   "canonArtFileCount": 156
 }

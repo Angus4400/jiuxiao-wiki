@@ -202,6 +202,9 @@ export interface BuildManifest {
   coverCount: number;
   missingImageCount: number;
   missingImages: Array<{ id: string; name: string; requested?: string }>;
+  layer2MatchedImages?: Array<{ id: string; name: string; imagePath: string }>;
+  orphanImageCount: number;
+  orphanImages: string[];
   missingLinkTargets: MissingLinkRecord[];
   canonArtFileCount: number;
 }

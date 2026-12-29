@@ -14,6 +14,7 @@ import {
   LOCKED_ERAS,
   normalizeCategoryKey,
 } from '../src/lib/wiki-constants';
+import { isBookCoverImage, matchCanonImagesBatch } from '../src/lib/canon-image-matcher';
 import type {
   BookCover,
   BuildManifest,
@@ -550,71 +551,6 @@ function stripMarkdownToPlainText(markdown: string): string {
     .trim();
 }
 
-function resolveImagesForEntry(
-  id: string,
-  requestedPortrait: string | undefined,
-  requestedStorycard: string | undefined,
-  canonImages: Array<{ filename: string; webPath: string }>,
-): { imagePath: string | null; storycardPath: string | null; imageMissing: boolean } {
-  const upperId = id.toUpperCase();
-  const idPrefixMatches = canonImages
-    .filter((img) => {
-      const upperName = img.filename.toUpperCase();
-      return upperName.startsWith(`${upperId}_`) || upperName.startsWith(`${upperId}.`);
-    })
-    .sort((a, b) => {
-      const aPng = a.filename.toLowerCase().endsWith('.png') ? 0 : 1;
-      const bPng = b.filename.toLowerCase().endsWith('.png') ? 0 : 1;
-      if (aPng !== bPng) return aPng - bPng;
-      return a.filename.localeCompare(b.filename, 'en');
-    });
-
-  const portraitBySuffix = idPrefixMatches.find((img) =>
-    /_portrait\.(png|jpe?g|webp|avif)$/i.test(img.filename),
-  );
-  const portraitByRequest = requestedPortrait
-    ? canonImages.find(
-        (img) =>
-          (img.filename === requestedPortrait ||
-            img.filename.toLowerCase() === requestedPortrait.toLowerCase()) &&
-          !/_storycard\.(png|jpe?g|webp|avif)$/i.test(img.filename),
-      )
-    : undefined;
-  const conceptBySuffix = idPrefixMatches.find((img) =>
-    /_concept\.(png|jpe?g|webp|avif)$/i.test(img.filename),
-  );
-  const emblemBySuffix = idPrefixMatches.find((img) =>
-    /_emblem\.(png|jpe?g|webp|avif)$/i.test(img.filename),
-  );
-  const storycardBySuffix = idPrefixMatches.find((img) =>
-    /_storycard\.(png|jpe?g|webp|avif)$/i.test(img.filename),
-  );
-  const storycardByRequest = requestedStorycard
-    ? canonImages.find(
-        (img) =>
-          img.filename === requestedStorycard ||
-          img.filename.toLowerCase() === requestedStorycard.toLowerCase(),
-      )
-    : undefined;
-  const anyPrefixFallback = idPrefixMatches[0];
-
-  const storycardPath = storycardBySuffix?.webPath ?? storycardByRequest?.webPath ?? null;
-  const imagePath =
-    portraitBySuffix?.webPath ??
-    portraitByRequest?.webPath ??
-    conceptBySuffix?.webPath ??
-    emblemBySuffix?.webPath ??
-    storycardPath ??
-    anyPrefixFallback?.webPath ??
-    null;
-
-  return {
-    imagePath,
-    storycardPath,
-    imageMissing: !imagePath,
-  };
-}
-
 function extractFrontmatterIdRefs(data: Record<string, unknown>): string[] {
   const refs = new Set<string>();
   const fields = ['related_mechs', 'affiliated_asi'];
@@ -638,7 +574,7 @@ const CHINESE_NUMS = ['零', '一', '二', '三', '四', '五', '六', '七', '�
 function scanBookCovers(canonImages: Array<{ filename: string; webPath: string }>): BookCover[] {
   const covers: BookCover[] = [];
   for (const img of canonImages) {
-    if (!img.webPath.includes('07_COVER_書衣封面')) continue;
+    if (!isBookCoverImage(img)) continue;
     const m = img.filename.match(/^COVER_(MAIN|PRE)_(\d+)_(.+)\.[^.]+$/i);
     if (!m) continue;
     const series: 'main' | 'prequel' = m[1].toUpperCase() === 'MAIN' ? 'main' : 'prequel';
@@ -785,12 +721,6 @@ async function main(): Promise<void> {
 
     const requestedImageName = asString(data.portrait) ?? asString(data.image);
     const requestedStorycardName = asString(data.storycard);
-    const { imagePath, storycardPath, imageMissing } = resolveImagesForEntry(
-      id,
-      requestedImageName,
-      requestedStorycardName,
-      canonImages,
-    );
 
     const extractedFromPublic: Array<{ targetId: string; label: string; contextText: string }> = [];
     for (const sec of publicSections) {
@@ -860,9 +790,9 @@ async function main(): Promise<void> {
       updated: asString(data.updated),
       epigraph,
       summary,
-      imagePath,
-      storycardPath,
-      imageMissing,
+      imagePath: null,
+      storycardPath: null,
+      imageMissing: true,
       requestedImageName,
       requestedStorycardName,
       monogram: computeMonogram(name),
@@ -875,6 +805,26 @@ async function main(): Promise<void> {
     };
 
     tempRecords.push({ entry, extractedLinks: combinedLinks });
+  }
+
+  // Global two-layer automatic image matching (ID prefix -> Chinese canonical name fallback)
+  const imageMatchSummary = matchCanonImagesBatch(
+    tempRecords.map((r) => ({
+      id: r.entry.id,
+      name: r.entry.name,
+      category: r.entry.category,
+      requestedPortrait: r.entry.requestedImageName,
+      requestedStorycard: r.entry.requestedStorycardName,
+    })),
+    canonImages,
+  );
+  for (const rec of tempRecords) {
+    const matched = imageMatchSummary.byId.get(rec.entry.id);
+    if (matched) {
+      rec.entry.imagePath = matched.imagePath;
+      rec.entry.storycardPath = matched.storycardPath;
+      rec.entry.imageMissing = matched.imageMissing;
+    }
   }
 
   // Sort entries deterministically by pillar order, then seat or ID
@@ -1041,6 +991,8 @@ async function main(): Promise<void> {
   const matchedPortraitCount = entries.filter((e) => Boolean(e.imagePath)).length;
   const matchedStorycardCount = entries.filter((e) => Boolean(e.storycardPath)).length;
 
+  const orphanImagePaths = imageMatchSummary.orphanImages.map((img) => img.webPath);
+
   const manifest: BuildManifest = {
     generatedAt,
     authorMode,
@@ -1054,6 +1006,9 @@ async function main(): Promise<void> {
     coverCount: covers.length,
     missingImageCount: missingImages.length,
     missingImages,
+    layer2MatchedImages: imageMatchSummary.layer2Matches,
+    orphanImageCount: orphanImagePaths.length,
+    orphanImages: orphanImagePaths,
     missingLinkTargets: missingTargets,
     canonArtFileCount: canonImages.length,
   };
@@ -1073,8 +1028,22 @@ async function main(): Promise<void> {
   console.log(`已剝離私密備註區塊數：${strippedPrivateSectionsCount}`);
   console.log(`圖譜節點／連線：${graphNodes.length} / ${graphLinks.length}`);
   console.log(
-    `官方圖庫檔案數：${canonImages.length}｜主圖：${matchedPortraitCount}｜故事圖鑑卡：${matchedStorycardCount}｜書衣封面：${covers.length}｜缺圖佔位數：${missingImages.length}`,
+    `官方圖庫檔案數：${canonImages.length}｜主圖：${matchedPortraitCount}（ID 前綴：${imageMatchSummary.layer1EntryCount}／中文正名防呆：${imageMatchSummary.layer2EntryCount}）｜故事圖鑑卡：${matchedStorycardCount}｜書衣封面：${covers.length}｜缺圖佔位數：${missingImages.length}`,
   );
+  if (imageMatchSummary.layer2Matches.length > 0) {
+    console.log('第二層中文正名防呆匹配清單：');
+    for (const m of imageMatchSummary.layer2Matches) {
+      console.log(`  - ${m.id}（${m.name}）← ${m.imagePath}`);
+    }
+  }
+  if (orphanImagePaths.length === 0) {
+    console.log('未匹配到任何條目的孤兒圖檔清單：無孤兒圖檔（全部已匹配至條目或書衣封面牆）。');
+  } else {
+    console.log(`未匹配到任何條目的孤兒圖檔清單（共 ${orphanImagePaths.length} 張）：`);
+    for (const p of orphanImagePaths) {
+      console.log(`  - ${p.replace(/^\/assets\/canon\//, '')}`);
+    }
+  }
   if (missingTargets.length > 0) {
     console.log(`待補連結目標：${missingTargets.map((m) => `${m.sourceId}->${m.targetId}`).join(', ')}`);
   }
