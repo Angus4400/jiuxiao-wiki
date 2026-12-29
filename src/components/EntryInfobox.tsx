@@ -29,7 +29,13 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
       ? '場景原圖'
       : entry.category === 'polity'
         ? '勢力徽記'
-        : '定妝原圖';
+        : entry.category === 'item'
+          ? '神兵原圖'
+          : entry.category === 'martial_art'
+            ? '武學圖譜'
+            : entry.category === 'chronicle'
+              ? '時代概念圖'
+              : '定妝原圖';
   const hasBothImages = Boolean(entry.imagePath && entry.storycardPath);
   const activeImagePath =
     artView === 'storycard' && entry.storycardPath

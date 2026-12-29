@@ -9,7 +9,7 @@
         "正傳"
       ],
       "summary": "正傳六俠之首，出身南嶺青石鎮（江南蕭氏），持古劍「蒼瀾」行走江湖的年輕劍客，在父子舊案與命運迷霧中尋找屬於自己的劍道。",
-      "degree": 8,
+      "degree": 11,
       "monogram": "寒舟",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_001_蕭寒舟_portrait.png",
       "color": "#C5A059"
@@ -94,7 +94,7 @@
         "正傳"
       ],
       "summary": "九大神獸第一席，司風雷之力的自然演化東方蒼龍；曾被九道鎖鏈囚於洗劍池下約二千八百年，親眼見證太玄帝君之死。",
-      "degree": 0,
+      "degree": 1,
       "monogram": "敖玄",
       "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_001_敖玄_portrait.png",
       "color": "#D15244"
@@ -109,7 +109,7 @@
         "正傳"
       ],
       "summary": "九大神獸第二席，九獸中原生體第二大的海陸守護神獸；壽五千八百年、沉睡二千八百年後甦醒，長守海谷與地脈穩定。",
-      "degree": 0,
+      "degree": 1,
       "monogram": "玄冥",
       "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_002_玄冥_portrait.png",
       "color": "#D15244"
@@ -124,7 +124,7 @@
         "正傳"
       ],
       "summary": "九大神獸第三席，鎮守北境的剛毅銀白巨虎與戰場統領；正傳中與洪天霸切磋刀道，人形名定案為「凌曜」。",
-      "degree": 0,
+      "degree": 1,
       "monogram": "白帝",
       "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_003_白帝_portrait.png",
       "color": "#D15244"
@@ -790,7 +790,7 @@
         "正傳"
       ],
       "summary": "正傳重點人物之一，於正傳龍族與四海勢力線中佔有重要位置。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 1,
+      "degree": 2,
       "monogram": "承淵",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_028_敖承淵_portrait.png",
       "color": "#C48F56"
@@ -804,7 +804,7 @@
         "正傳"
       ],
       "summary": "正傳重點人物之一，於正傳龍族與四海勢力線中扮演關鍵角色。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 1,
+      "degree": 2,
       "monogram": "璃音",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_029_敖璃音_portrait.png",
       "color": "#C48F56"
@@ -946,7 +946,7 @@
         "前傳"
       ],
       "summary": "前傳卷六《太玄初立》核心歷史場景，見證 景承曜 開國授印、確立太玄皇朝大統的關鍵時刻。",
-      "degree": 2,
+      "degree": 3,
       "monogram": "授印",
       "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_003_太玄初立開國授印_portrait.png",
       "color": "#5C7FA8"
@@ -975,7 +975,7 @@
         "正傳"
       ],
       "summary": "正傳後期核心奇觀地標，以層疊鏡面與深邃外廊構築出虛實交錯的空間意象，呼應《九天無相》篇的核心命題。",
-      "degree": 0,
+      "degree": 1,
       "monogram": "外廊",
       "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_005_無相鏡城外廊_portrait.png",
       "color": "#5C7FA8"
@@ -990,7 +990,7 @@
         "正傳"
       ],
       "summary": "矗立於蒼茫海面之上的九環白色巨塔遺跡，承載跨越紀元的古老秘密與九霄文明記憶。",
-      "degree": 1,
+      "degree": 2,
       "monogram": "遺跡",
       "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_006_九環白塔_portrait.png",
       "color": "#5C7FA8"
@@ -1004,7 +1004,7 @@
         "正傳"
       ],
       "summary": "正傳當世中州核心政權，由姬氏皇室領銜，下設兵部、戶部、巡天司與補天軍務院等官署體系。",
-      "degree": 4,
+      "degree": 6,
       "monogram": "皇朝",
       "imagePath": null,
       "color": "#A470B8"
@@ -1018,7 +1018,7 @@
         "正傳"
       ],
       "summary": "鎮守北境邊防的核心軍事與軍民治理體系，涵蓋三十二處軍堡、鎮北堡、守夜軍及赤龍軍舊部。",
-      "degree": 2,
+      "degree": 6,
       "monogram": "軍府",
       "imagePath": null,
       "color": "#A470B8"
@@ -1033,7 +1033,7 @@
         "正傳"
       ],
       "summary": "東海七十二城的王權與議事中樞，涵蓋九龍殿、王衛、東北海軍、長老會及鮫人學宮等多元機構。",
-      "degree": 3,
+      "degree": 6,
       "monogram": "龍庭",
       "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_003_東海龍庭_portrait.png",
       "color": "#A470B8"
@@ -1048,7 +1048,7 @@
         "正傳"
       ],
       "summary": "位於西荒的機關生命與人類共治自治城邦，以拒令權、人格獨立與獨立供能體系聞名天下。",
-      "degree": 1,
+      "degree": 4,
       "monogram": "由城",
       "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_004_西荒自由城_portrait.png",
       "color": "#A470B8"
@@ -1063,7 +1063,7 @@
         "太玄紀元"
       ],
       "summary": "古史 P 軸的人類、萬靈與高階智能協作文明，開創四城聯席、太玄天工院與萬靈古約的歷史源頭。",
-      "degree": 8,
+      "degree": 14,
       "monogram": "文明",
       "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_005_太玄古文明_portrait.png",
       "color": "#A470B8"
@@ -1091,7 +1091,7 @@
         "正傳"
       ],
       "summary": "南嶺享負盛名的醫道宗門，以師承醫術、藥田培育與共同藥棚公共照護聞名江湖。",
-      "degree": 2,
+      "degree": 3,
       "monogram": "花谷",
       "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_007_百花谷_portrait.png",
       "color": "#A470B8"
@@ -1105,7 +1105,7 @@
         "正傳"
       ],
       "summary": "坐落於大梵山的佛門正統古剎，以嚴明戒律、佛門教學照護與江湖問事見證著稱。",
-      "degree": 1,
+      "degree": 2,
       "monogram": "梵寺",
       "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_008_大梵寺_portrait.png",
       "color": "#A470B8"
@@ -1133,7 +1133,7 @@
         "正傳"
       ],
       "summary": "中州專司情報紀錄、古卷保管與公閱查證的宗門機構，以嚴密的鑰匙分權制度維繫中立。",
-      "degree": 2,
+      "degree": 5,
       "monogram": "機閣",
       "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_010_天機閣_portrait.png",
       "color": "#A470B8"
@@ -1148,7 +1148,7 @@
         "正傳"
       ],
       "summary": "跨越五域與宗門界線的古老守望同盟，由七位公開席位與匿名第八席組成，故盟無主。",
-      "degree": 4,
+      "degree": 5,
       "monogram": "望者",
       "imagePath": null,
       "color": "#A470B8"
@@ -1162,10 +1162,280 @@
         "正傳"
       ],
       "summary": "串聯五域貨運、藥材、票據與市井消息的跨地商貿與民間企業集合，各號獨立自主經營。",
-      "degree": 3,
+      "degree": 4,
       "monogram": "商號",
       "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_012_商盟與民間商號_portrait.png",
       "color": "#A470B8"
+    },
+    {
+      "id": "ITEM_001",
+      "name": "蒼瀾劍",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "正傳主角 CHAR001（蕭寒舟）所佩名劍，亦見證當世與異史白髮寒舟「兩柄蒼瀾」的交會。",
+      "degree": 3,
+      "monogram": "瀾劍",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_002",
+      "name": "開山刀",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "正傳六俠之一洪天霸隨身重刀，伴隨其從烈陽舊道走向紅塵刀道與北境鎮岳守路。",
+      "degree": 3,
+      "monogram": "山刀",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_003",
+      "name": "白虎鎮天刀",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "神獸白虎 BEAST001（白帝）人形戰體所持長刀，以剛猛沉雄之力點轉換與白虎七戰聞名。",
+      "degree": 3,
+      "monogram": "天刀",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_004",
+      "name": "滄溟戟",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "東海龍庭三皇子敖無塵所持長戟，配合滄海龍皇訣與滄海戟道第一式「龍行萬川」征戰海域。",
+      "degree": 4,
+      "monogram": "溟戟",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_005",
+      "name": "重劍破軍",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "戰神序列機關生命刑天（XT-001）所持主戰重劍，與其肩部十二件兵裝共同構成太玄高階武裝。",
+      "degree": 3,
+      "monogram": "破軍",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_006",
+      "name": "夢璃珠",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "月狐蘇妲月關聯的幻術器物，與「鏡花水月」能力相輔，但外部鏡象亦可反過來干擾施術者本人。",
+      "degree": 1,
+      "monogram": "璃珠",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_007",
+      "name": "萬靈古約與古印",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "前傳",
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "貫穿太玄紀元與正傳當世的跨族契約文書與權限信物，見證從古約原則到當世五項治理程序的演變。",
+      "degree": 5,
+      "monogram": "古印",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_008",
+      "name": "九座封界與地脈晶石",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "太玄時期遺留的跨地工程網絡與地脈校驗晶石，維繫五域能源觀測與隔離防護，戰後明確不再全域重連。",
+      "degree": 5,
+      "monogram": "晶石",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_009",
+      "name": "太玄神兵與九智兵裝譜",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "前傳",
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "涵蓋蚩尤、刑天、曜日、銀河巡狩者與武神無名等太玄高階兵裝體系，強調兵裝載體與獨立人格分離。",
+      "degree": 4,
+      "monogram": "裝譜",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_009_太玄神兵譜_portrait.png",
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_010",
+      "name": "九霄武道六境與核心絕學",
+      "category": "martial_art",
+      "group": "武學與絕學",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "《九霄劍錄》人族武道的核心境界體系與代表絕學總覽，強調技藝、承載與代價並存。",
+      "degree": 5,
+      "monogram": "絕學",
+      "imagePath": null,
+      "color": "#CF6484"
+    },
+    {
+      "id": "ERA_001",
+      "name": "自然深時與萬靈各居",
+      "category": "chronicle",
+      "group": "三千年編年史",
+      "era": [
+        "古史 P 軸",
+        "太玄之前"
+      ],
+      "summary": "《九霄劍錄》古史 P 軸的最初時代，人類、龍族、鮫人、幽淵族與九大神獸各自生息，逐步走向跨族初識。",
+      "degree": 2,
+      "monogram": "各居",
+      "imagePath": null,
+      "color": "#8AA85E"
+    },
+    {
+      "id": "ERA_002",
+      "name": "太玄盛世與萬靈古約",
+      "category": "chronicle",
+      "group": "三千年編年史",
+      "era": [
+        "前傳",
+        "太玄紀元",
+        "古史 P 軸"
+      ],
+      "summary": "古史 P 軸文明鼎盛期，人類、萬靈與九大高階智能協作共建太玄四城、天工院與萬靈古約。",
+      "degree": 5,
+      "monogram": "古約",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_002_太玄盛世_concept.png",
+      "color": "#8AA85E"
+    },
+    {
+      "id": "ERA_003",
+      "name": "冬季分歧與文明長夜",
+      "category": "chronicle",
+      "group": "三千年編年史",
+      "era": [
+        "前傳",
+        "古史 P 軸"
+      ],
+      "summary": "太玄盛世走向崩解的歷史轉折，始於冬季供能與工場方案之爭，終致浩劫降臨與漫長文明長夜。",
+      "degree": 4,
+      "monogram": "長夜",
+      "imagePath": null,
+      "color": "#8AA85E"
+    },
+    {
+      "id": "ERA_004",
+      "name": "百宗爭鳴與七國歸一",
+      "category": "chronicle",
+      "group": "三千年編年史",
+      "era": [
+        "中古",
+        "古史 P 軸"
+      ],
+      "summary": "人間走出文明長夜後的武道與政權復興期，歷經百宗林立、七國爭雄，最終歸一並奠定大胤當世格局。",
+      "degree": 4,
+      "monogram": "歸一",
+      "imagePath": null,
+      "color": "#8AA85E"
+    },
+    {
+      "id": "ERA_005",
+      "name": "承元十七年舊案與守望者盟約",
+      "category": "chronicle",
+      "group": "三千年編年史",
+      "era": [
+        "正傳前夕",
+        "當世 M 軸"
+      ],
+      "summary": "正傳展開前十二年的關鍵歷史分水嶺，牽動北境赤龍軍第三營、補天軍務院第五席空缺與人間守望者留書。",
+      "degree": 4,
+      "monogram": "盟約",
+      "imagePath": null,
+      "color": "#8AA85E"
+    },
+    {
+      "id": "ERA_006",
+      "name": "承元二十九年：江湖初逢至東海問天",
+      "category": "chronicle",
+      "group": "三千年編年史",
+      "era": [
+        "正傳",
+        "當世 M 軸"
+      ],
+      "summary": "正傳卷一至卷三大事件總覽：六俠於青石鎮雨夜結緣，歷經皇城五榜、西荒自由城與東海蒼龍解縛。",
+      "degree": 5,
+      "monogram": "問天",
+      "imagePath": null,
+      "color": "#8AA85E"
+    },
+    {
+      "id": "ERA_007",
+      "name": "承元三十年：北境悲歌至佛魔一念",
+      "category": "chronicle",
+      "group": "三千年編年史",
+      "era": [
+        "正傳",
+        "當世 M 軸"
+      ],
+      "summary": "正傳卷四至卷七大事件總覽：北境蚩尤危機、萬生古城與百花谷變故、皇城天機公閱與大梵寺十九盞燈。",
+      "degree": 6,
+      "monogram": "一念",
+      "imagePath": null,
+      "color": "#8AA85E"
+    },
+    {
+      "id": "ERA_008",
+      "name": "九天無相至人間長明",
+      "category": "chronicle",
+      "group": "三千年編年史",
+      "era": [
+        "正傳",
+        "戰後紀元",
+        "當世 M 軸"
+      ],
+      "summary": "正傳最終兩卷與戰後三十年新秩序：無相鏡城見證雙舟對劍、九地撤民、歸墟拒行總終止與人間長明。",
+      "degree": 4,
+      "monogram": "長明",
+      "imagePath": null,
+      "color": "#8AA85E"
     }
   ],
   "links": [
@@ -1442,6 +1712,271 @@
     {
       "source": "SECT_012",
       "target": "SECT_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_001",
+      "target": "CHAR_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_001",
+      "target": "BEAST_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_001",
+      "target": "ITEM_010",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_002",
+      "target": "SECT_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_002",
+      "target": "SECT_012",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_002",
+      "target": "ITEM_010",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_003",
+      "target": "BEAST_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_003",
+      "target": "SECT_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_004",
+      "target": "SECT_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_004",
+      "target": "CHAR_028",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_004",
+      "target": "CHAR_029",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_005",
+      "target": "ITEM_009",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_005",
+      "target": "SECT_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_005",
+      "target": "SECT_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_006",
+      "target": "SECT_010",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_007",
+      "target": "SECT_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_007",
+      "target": "SECT_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_007",
+      "target": "SECT_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_007",
+      "target": "ERA_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_007",
+      "target": "ERA_008",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_008",
+      "target": "BEAST_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_008",
+      "target": "LOC_006",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_008",
+      "target": "SECT_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_009",
+      "target": "SECT_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_009",
+      "target": "SECT_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_010",
+      "target": "ITEM_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_010",
+      "target": "ITEM_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_010",
+      "target": "CHAR_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_001",
+      "target": "ERA_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_001",
+      "target": "SECT_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_002",
+      "target": "ERA_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_002",
+      "target": "LOC_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_002",
+      "target": "SECT_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_003",
+      "target": "ERA_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_003",
+      "target": "ITEM_008",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_003",
+      "target": "ITEM_009",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_004",
+      "target": "SECT_010",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_004",
+      "target": "SECT_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_004",
+      "target": "ERA_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_005",
+      "target": "ERA_006",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_005",
+      "target": "SECT_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_005",
+      "target": "SECT_011",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_006",
+      "target": "CHAR_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_006",
+      "target": "SECT_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_006",
+      "target": "SECT_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_006",
+      "target": "ERA_007",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_007",
+      "target": "SECT_008",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_007",
+      "target": "ERA_008",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_007",
+      "target": "SECT_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_007",
+      "target": "SECT_007",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_007",
+      "target": "SECT_010",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_008",
+      "target": "LOC_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ERA_008",
+      "target": "ITEM_008",
       "kind": "wikilink"
     }
   ],

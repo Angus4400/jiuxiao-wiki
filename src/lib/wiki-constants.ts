@@ -82,24 +82,34 @@ export const CATEGORY_DESCRIPTORS: Record<string, CategoryDescriptor> = {
     order: 7,
     isCorePillar: false,
   },
-  martial_art: {
-    key: 'martial_art',
-    label: '武學功法',
-    shortLabel: '武學',
-    description: '劍法、刀道、禪門心法與傳承譜系',
-    accentHex: '#A67F62',
-    accentToken: 'var(--pillar-extra)',
+  item: {
+    key: 'item',
+    label: '神兵與核心器物',
+    shortLabel: '神兵',
+    description: '六俠佩兵、太玄兵裝譜、古印與關鍵器物',
+    accentHex: '#CC7D62',
+    accentToken: 'var(--pillar-item)',
     order: 8,
     isCorePillar: false,
   },
-  item: {
-    key: 'item',
-    label: '兵器器物',
-    shortLabel: '器物',
-    description: '神兵古劍、玉璧與關鍵遺物',
-    accentHex: '#B89E68',
-    accentToken: 'var(--pillar-extra)',
+  martial_art: {
+    key: 'martial_art',
+    label: '武學與絕學',
+    shortLabel: '武學',
+    description: '武道六境、劍刀醫道與六俠合擊傳承譜系',
+    accentHex: '#CF6484',
+    accentToken: 'var(--pillar-martial)',
     order: 9,
+    isCorePillar: false,
+  },
+  chronicle: {
+    key: 'chronicle',
+    label: '三千年編年史',
+    shortLabel: '編年史',
+    description: '自自然深時、太玄盛世至承元末卷之三千年歷史紀元',
+    accentHex: '#8AA85E',
+    accentToken: 'var(--pillar-chronicle)',
+    order: 10,
     isCorePillar: false,
   },
 };
@@ -123,6 +133,7 @@ export function normalizeCategoryKey(
   if (value === 'polity' || value === 'faction' || value === '勢力') return 'polity';
   if (value === 'martial_art' || value === '武學') return 'martial_art';
   if (value === 'item' || value === '器物') return 'item';
+  if (value === 'chronicle' || value === 'era' || value === '編年史') return 'chronicle';
   return (value || 'character') as WikiCategoryKey;
 }
 

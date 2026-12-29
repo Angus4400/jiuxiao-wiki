@@ -89,7 +89,7 @@ const IMAGE_EXTENSIONS = new Set(['.png', '.jpg', '.jpeg', '.webp', '.avif']);
 const PRIVATE_MARKER_COMMENT_RE = /<!--\s*visibility\s*:\s*private\s*-->/i;
 const PRIVATE_HEADING_RE = /^#{1,6}\s+.*(?:作者私密|防劇透)/m;
 const WIKILINK_RE = /\[\[([A-Za-z0-9_-]+)(?:\|([^\]]+))?\]\]/g;
-const ENTRY_ID_RE = /\b((?:CHAR|BEAST|ASI|MECH|LOC|SECT|ART|ITEM)_\d{3})\b/g;
+const ENTRY_ID_RE = /\b((?:CHAR|BEAST|ASI|MECH|LOC|SECT|ART|ITEM|ERA)_\d{3})\b/g;
 const ENDGAME_TEXT_RE = /(?:卷八|卷九|終卷|終局|三十年後|離世|身亡|第\s*147\s*章|第\s*156\s*章|第\s*157\s*章|結局註記|永久代價)/;
 const MAIN_TEXT_RE = /^(?:正傳出場|正傳紀錄|正傳依據|正傳投影|正傳時期|正傳)/;
 
@@ -570,6 +570,9 @@ function resolveImagesForEntry(
           img.filename.toLowerCase() === requestedPortrait.toLowerCase(),
       )
     : undefined;
+  const conceptBySuffix = idPrefixMatches.find((img) =>
+    /_concept\.(png|jpe?g|webp|avif)$/i.test(img.filename),
+  );
   const nonStorycardFallback = idPrefixMatches.find(
     (img) => !/_storycard\.(png|jpe?g|webp|avif)$/i.test(img.filename),
   );
@@ -590,6 +593,7 @@ function resolveImagesForEntry(
   const imagePath =
     portraitBySuffix?.webPath ??
     portraitByRequest?.webPath ??
+    conceptBySuffix?.webPath ??
     nonStorycardFallback?.webPath ??
     storycardPath ??
     null;
@@ -702,7 +706,7 @@ async function main(): Promise<void> {
     }
 
     const filenameBase = path.basename(filePath, '.md');
-    const idFromFile = filenameBase.match(/^((?:CHAR|BEAST|ASI|MECH|LOC|SECT|ART|ITEM)_\d{3})/i)?.[1]?.toUpperCase();
+    const idFromFile = filenameBase.match(/^((?:CHAR|BEAST|ASI|MECH|LOC|SECT|ART|ITEM|ERA)_\d{3})/i)?.[1]?.toUpperCase();
     const id = (asString(data.id) ?? idFromFile ?? filenameBase).toUpperCase();
     const name = asString(data.name) ?? filenameBase;
 
@@ -870,8 +874,9 @@ async function main(): Promise<void> {
     featured_character: 5,
     location: 6,
     polity: 7,
-    martial_art: 8,
-    item: 9,
+    item: 8,
+    martial_art: 9,
+    chronicle: 10,
   };
   tempRecords.sort((a, b) => {
     const pa = pillarOrder[a.entry.category] ?? 99;

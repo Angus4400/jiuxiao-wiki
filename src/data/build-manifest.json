@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T12:58:02.482Z",
+  "generatedAt": "2026-12-29T15:30:30.306Z",
   "authorMode": false,
-  "totalParsedEntries": 81,
+  "totalParsedEntries": 99,
   "countsByPillar": {
     "character": 6,
     "creature": 9,
@@ -9,15 +9,18 @@
     "asi": 9,
     "mech": 9,
     "location": 6,
-    "polity": 12
+    "polity": 12,
+    "item": 9,
+    "martial_art": 1,
+    "chronicle": 8
   },
   "skippedPrivateFilesCount": 0,
   "skippedFolders": [],
   "strippedPrivateSectionsCount": 6,
-  "matchedPortraitCount": 67,
-  "matchedStorycardCount": 67,
+  "matchedPortraitCount": 69,
+  "matchedStorycardCount": 68,
   "coverCount": 19,
-  "missingImageCount": 14,
+  "missingImageCount": 30,
   "missingImages": [
     {
       "id": "MECH_001",
@@ -74,6 +77,70 @@
     {
       "id": "SECT_011",
       "name": "人間守望者"
+    },
+    {
+      "id": "ITEM_001",
+      "name": "蒼瀾劍"
+    },
+    {
+      "id": "ITEM_002",
+      "name": "開山刀"
+    },
+    {
+      "id": "ITEM_003",
+      "name": "白虎鎮天刀"
+    },
+    {
+      "id": "ITEM_004",
+      "name": "滄溟戟"
+    },
+    {
+      "id": "ITEM_005",
+      "name": "重劍破軍"
+    },
+    {
+      "id": "ITEM_006",
+      "name": "夢璃珠"
+    },
+    {
+      "id": "ITEM_007",
+      "name": "萬靈古約與古印"
+    },
+    {
+      "id": "ITEM_008",
+      "name": "九座封界與地脈晶石"
+    },
+    {
+      "id": "ITEM_010",
+      "name": "九霄武道六境與核心絕學"
+    },
+    {
+      "id": "ERA_001",
+      "name": "自然深時與萬靈各居"
+    },
+    {
+      "id": "ERA_003",
+      "name": "冬季分歧與文明長夜"
+    },
+    {
+      "id": "ERA_004",
+      "name": "百宗爭鳴與七國歸一"
+    },
+    {
+      "id": "ERA_005",
+      "name": "承元十七年舊案與守望者盟約"
+    },
+    {
+      "id": "ERA_006",
+      "name": "承元二十九年：江湖初逢至東海問天"
+    },
+    {
+      "id": "ERA_007",
+      "name": "承元三十年：北境悲歌至佛魔一念"
+    },
+    {
+      "id": "ERA_008",
+      "name": "九天無相至人間長明"
     }
   ],
   "missingLinkTargets": [],

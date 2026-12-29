@@ -66,13 +66,17 @@ export function MonogramCard({
     }
 
     const isLandscapeVisual = category === 'location' || category === 'polity';
+    const isSquareVisual =
+      category === 'item' || category === 'martial_art' || category === 'chronicle';
     return (
       <div
         className={`relative overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] ${
           variant === 'infobox'
             ? isLandscapeVisual
               ? 'aspect-[4/3] w-full'
-              : 'aspect-[4/5] w-full'
+              : isSquareVisual
+                ? 'aspect-square w-full'
+                : 'aspect-[4/5] w-full'
             : variant === 'drawer'
               ? 'aspect-[4/3] w-full'
               : 'aspect-square w-16 shrink-0'
@@ -81,7 +85,7 @@ export function MonogramCard({
         <img
           src={resolvedSrc}
           alt={altText}
-          className={`h-full w-full object-cover ${isLandscapeVisual ? 'object-center' : 'object-top'}`}
+          className={`h-full w-full object-cover ${isLandscapeVisual || isSquareVisual ? 'object-center' : 'object-top'}`}
           loading={variant === 'infobox' ? 'eager' : 'lazy'}
           decoding="async"
         />
@@ -107,7 +111,13 @@ export function MonogramCard({
       ? '官方場景圖待補'
       : category === 'polity'
         ? '官方徽記圖待補'
-        : '官方定妝圖待補';
+        : category === 'item'
+          ? '官方器物圖待補'
+          : category === 'martial_art'
+            ? '官方武學圖待補'
+            : category === 'chronicle'
+              ? '官方時代概念圖待補'
+              : '官方定妝圖待補';
 
   if (variant === 'card') {
     return (

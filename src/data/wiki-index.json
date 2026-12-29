@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T12:58:02.482Z",
+  "generatedAt": "2026-12-29T15:30:30.306Z",
   "authorMode": false,
-  "totalEntries": 81,
+  "totalEntries": 99,
   "pillars": [
     {
       "key": "character",
@@ -79,20 +79,53 @@
       "order": 7,
       "isCorePillar": false,
       "count": 12
+    },
+    {
+      "key": "item",
+      "label": "神兵與核心器物",
+      "shortLabel": "神兵",
+      "description": "六俠佩兵、太玄兵裝譜、古印與關鍵器物",
+      "accentHex": "#CC7D62",
+      "accentToken": "var(--pillar-item)",
+      "order": 8,
+      "isCorePillar": false,
+      "count": 9
+    },
+    {
+      "key": "martial_art",
+      "label": "武學與絕學",
+      "shortLabel": "武學",
+      "description": "武道六境、劍刀醫道與六俠合擊傳承譜系",
+      "accentHex": "#CF6484",
+      "accentToken": "var(--pillar-martial)",
+      "order": 9,
+      "isCorePillar": false,
+      "count": 1
+    },
+    {
+      "key": "chronicle",
+      "label": "三千年編年史",
+      "shortLabel": "編年史",
+      "description": "自自然深時、太玄盛世至承元末卷之三千年歷史紀元",
+      "accentHex": "#8AA85E",
+      "accentToken": "var(--pillar-chronicle)",
+      "order": 10,
+      "isCorePillar": false,
+      "count": 8
     }
   ],
   "eras": [
     {
       "era": "太玄紀元",
-      "count": 19
+      "count": 22
     },
     {
       "era": "前傳",
-      "count": 30
+      "count": 38
     },
     {
       "era": "正傳",
-      "count": 62
+      "count": 75
     },
     {
       "era": "外傳",
@@ -113,6 +146,30 @@
     {
       "era": "雨城",
       "count": 1
+    },
+    {
+      "era": "古史 P 軸",
+      "count": 4
+    },
+    {
+      "era": "太玄之前",
+      "count": 1
+    },
+    {
+      "era": "中古",
+      "count": 1
+    },
+    {
+      "era": "正傳前夕",
+      "count": 1
+    },
+    {
+      "era": "當世 M 軸",
+      "count": 4
+    },
+    {
+      "era": "戰後紀元",
+      "count": 1
     }
   ],
   "tags": [
@@ -126,7 +183,11 @@
     },
     {
       "tag": "正傳六俠",
-      "count": 7
+      "count": 9
+    },
+    {
+      "tag": "三千年編年史",
+      "count": 8
     },
     {
       "tag": "六小生靈",
@@ -153,7 +214,27 @@
       "count": 4
     },
     {
+      "tag": "神兵",
+      "count": 4
+    },
+    {
+      "tag": "萬靈古約",
+      "count": 4
+    },
+    {
+      "tag": "刀道",
+      "count": 3
+    },
+    {
       "tag": "中州",
+      "count": 3
+    },
+    {
+      "tag": "北境",
+      "count": 3
+    },
+    {
+      "tag": "劍道",
       "count": 3
     },
     {
@@ -161,11 +242,39 @@
       "count": 3
     },
     {
+      "tag": "大梵寺",
+      "count": 2
+    },
+    {
       "tag": "天空",
       "count": 2
     },
     {
+      "tag": "太玄兵裝",
+      "count": 2
+    },
+    {
+      "tag": "太玄紀元",
+      "count": 2
+    },
+    {
       "tag": "太虛九劍",
+      "count": 2
+    },
+    {
+      "tag": "百花谷",
+      "count": 2
+    },
+    {
+      "tag": "赤龍軍",
+      "count": 2
+    },
+    {
+      "tag": "東海龍庭",
+      "count": 2
+    },
+    {
+      "tag": "前傳",
       "count": 2
     },
     {
@@ -175,6 +284,18 @@
     {
       "tag": "深海",
       "count": 2
+    },
+    {
+      "tag": "機關生命",
+      "count": 2
+    },
+    {
+      "tag": "七國",
+      "count": 1
+    },
+    {
+      "tag": "九大神獸",
+      "count": 1
     },
     {
       "tag": "九幽幻影訣",
@@ -189,6 +310,14 @@
       "count": 1
     },
     {
+      "tag": "九座封界",
+      "count": 1
+    },
+    {
+      "tag": "九智神兵譜",
+      "count": 1
+    },
+    {
       "tag": "九環白塔",
       "count": 1
     },
@@ -197,7 +326,15 @@
       "count": 1
     },
     {
+      "tag": "人間守望者",
+      "count": 1
+    },
+    {
       "tag": "人間城市",
+      "count": 1
+    },
+    {
+      "tag": "人間問天",
       "count": 1
     },
     {
@@ -205,11 +342,15 @@
       "count": 1
     },
     {
+      "tag": "大胤皇朝",
+      "count": 1
+    },
+    {
       "tag": "大梵山",
       "count": 1
     },
     {
-      "tag": "大梵寺",
+      "tag": "六俠合擊",
       "count": 1
     },
     {
@@ -229,6 +370,10 @@
       "count": 1
     },
     {
+      "tag": "太玄冬季",
+      "count": 1
+    },
+    {
       "tag": "太玄帝君",
       "count": 1
     },
@@ -237,19 +382,23 @@
       "count": 1
     },
     {
-      "tag": "太玄紀元",
-      "count": 1
-    },
-    {
       "tag": "幻月城",
       "count": 1
     },
     {
-      "tag": "火",
+      "tag": "幻術",
       "count": 1
     },
     {
-      "tag": "北境",
+      "tag": "文明長夜",
+      "count": 1
+    },
+    {
+      "tag": "月狐",
+      "count": 1
+    },
+    {
+      "tag": "火",
       "count": 1
     },
     {
@@ -258,6 +407,14 @@
     },
     {
       "tag": "古文明",
+      "count": 1
+    },
+    {
+      "tag": "古代工程",
+      "count": 1
+    },
+    {
+      "tag": "古史 P 軸",
       "count": 1
     },
     {
@@ -281,11 +438,23 @@
       "count": 1
     },
     {
+      "tag": "白帝",
+      "count": 1
+    },
+    {
       "tag": "共同藥棚",
       "count": 1
     },
     {
+      "tag": "刑天",
+      "count": 1
+    },
+    {
       "tag": "地脈",
+      "count": 1
+    },
+    {
+      "tag": "地脈晶石",
       "count": 1
     },
     {
@@ -305,15 +474,19 @@
       "count": 1
     },
     {
+      "tag": "百宗爭鳴",
+      "count": 1
+    },
+    {
       "tag": "百花心經",
       "count": 1
     },
     {
-      "tag": "百花谷",
+      "tag": "自由城",
       "count": 1
     },
     {
-      "tag": "自由城",
+      "tag": "自然深時",
       "count": 1
     },
     {
@@ -329,10 +502,6 @@
       "count": 1
     },
     {
-      "tag": "赤龍軍",
-      "count": 1
-    },
-    {
       "tag": "防禦",
       "count": 1
     },
@@ -345,6 +514,18 @@
       "count": 1
     },
     {
+      "tag": "承元二十九年",
+      "count": 1
+    },
+    {
+      "tag": "承元十七年",
+      "count": 1
+    },
+    {
+      "tag": "承元三十年",
+      "count": 1
+    },
+    {
       "tag": "承載",
       "count": 1
     },
@@ -353,7 +534,15 @@
       "count": 1
     },
     {
+      "tag": "武道六境",
+      "count": 1
+    },
+    {
       "tag": "武道家",
+      "count": 1
+    },
+    {
+      "tag": "治理文書",
       "count": 1
     },
     {
@@ -370,10 +559,6 @@
     },
     {
       "tag": "雨城",
-      "count": 1
-    },
-    {
-      "tag": "前傳",
       "count": 1
     },
     {
@@ -401,7 +586,15 @@
       "count": 1
     },
     {
+      "tag": "洪天霸",
+      "count": 1
+    },
+    {
       "tag": "軍事防衛",
+      "count": 1
+    },
+    {
+      "tag": "重劍",
       "count": 1
     },
     {
@@ -417,6 +610,14 @@
       "count": 1
     },
     {
+      "tag": "核心器物",
+      "count": 1
+    },
+    {
+      "tag": "浩劫",
+      "count": 1
+    },
+    {
       "tag": "海上遺跡",
       "count": 1
     },
@@ -426,6 +627,14 @@
     },
     {
       "tag": "破軍先鋒",
+      "count": 1
+    },
+    {
+      "tag": "能源設施",
+      "count": 1
+    },
+    {
+      "tag": "蚩尤",
       "count": 1
     },
     {
@@ -445,7 +654,15 @@
       "count": 1
     },
     {
+      "tag": "敖無塵",
+      "count": 1
+    },
+    {
       "tag": "速度",
+      "count": 1
+    },
+    {
+      "tag": "戟道",
       "count": 1
     },
     {
@@ -461,7 +678,7 @@
       "count": 1
     },
     {
-      "tag": "萬靈古約",
+      "tag": "萬靈",
       "count": 1
     },
     {
@@ -493,11 +710,11 @@
       "count": 1
     },
     {
-      "tag": "劍客",
+      "tag": "銀河巡狩者",
       "count": 1
     },
     {
-      "tag": "劍道",
+      "tag": "劍客",
       "count": 1
     },
     {
@@ -513,15 +730,19 @@
       "count": 1
     },
     {
+      "tag": "器物",
+      "count": 1
+    },
+    {
       "tag": "噬宗",
       "count": 1
     },
     {
-      "tag": "戰場統領",
+      "tag": "戰後三十年",
       "count": 1
     },
     {
-      "tag": "機關生命",
+      "tag": "戰場統領",
       "count": 1
     },
     {
@@ -534,6 +755,10 @@
     },
     {
       "tag": "歷史遺跡",
+      "count": 1
+    },
+    {
+      "tag": "蕭寒舟",
       "count": 1
     },
     {
@@ -550,6 +775,10 @@
     },
     {
       "tag": "鮫人學宮",
+      "count": 1
+    },
+    {
+      "tag": "曜日",
       "count": 1
     },
     {
@@ -577,7 +806,15 @@
       "count": 1
     },
     {
+      "tag": "蘇妲月",
+      "count": 1
+    },
+    {
       "tag": "霸刀三勁",
+      "count": 1
+    },
+    {
+      "tag": "權限印信",
       "count": 1
     }
   ],
@@ -1462,6 +1699,24 @@
           "sourceName": "人間守望者",
           "sourceCategory": "polity",
           "snippet": "席位構成：已知公開成員涵蓋柳若蘭、玄寂、夜無月、洪烈、莫問山、蕭遠山等前輩高人，並保留匿名第八席；後輩正傳六俠（如 CHAR_001 蕭寒舟）延續守望精神，但不繼承盟主之位。"
+        },
+        {
+          "sourceId": "ITEM_001",
+          "sourceName": "蒼瀾劍",
+          "sourceCategory": "item",
+          "snippet": "正傳主角 CHAR_001（蕭寒舟）所佩名劍，亦見證當世與異史白髮寒舟「兩柄蒼瀾」的交會。"
+        },
+        {
+          "sourceId": "ITEM_010",
+          "sourceName": "九霄武道六境與核心絕學",
+          "sourceCategory": "martial_art",
+          "snippet": "相關人物：CHAR_001（蕭寒舟）"
+        },
+        {
+          "sourceId": "ERA_006",
+          "sourceName": "承元二十九年：江湖初逢至東海問天",
+          "sourceCategory": "chronicle",
+          "snippet": "五月初八・青石鎮初逢（卷一）：CHAR_001（蕭寒舟）與同伴於浮生客棧相識，追查永夜村與洛川洪災，結識機關生命零號與琉璃，並於萬人之墓揭開第三營舊事。"
         }
       ],
       "plainText": "正傳六俠之首，出身南嶺青石鎮（江南蕭氏），持古劍「蒼瀾」行走江湖的年輕劍客，在父子舊案與命運迷霧中尋找屬於自己的劍道。 - 第一卷年齡（A｜作者核定）：26 歲（十二年前約 14 歲；終卷三十年後 56 歲以上）。 - 身高／體重（B｜工作基準）：178 cm ／ 72 kg（暫定）。 - 外貌與服飾：墨黑長髮高束銀藍髮冠，深褐眼眸，胸前半玉墜；穿深藍旅衣配銀白領、束袖黑靴。初登場不得提前佩「蒼瀾」。 - 性格與核心缺陷：勇敢、重情、好勝，遇親人受傷易失判斷；核心執念是「必須證明自己才是真正的自己」，害怕人生只是他人的複製。 - 兵器時間線：初逢舊劍 → 卷一第 9 章藏劍山莊得古劍「蒼瀾」（樸拙、鞘口帶補痕，與敖玄風雷力量相關）→ 後期木劍復健。 - 正傳武學： - 蒼龍七十二式：家傳劍法（青龍出水已有正文依據；原著強調七十二式無固定次序）。 - 太虛九劍：燕長歌傳授，九代劍客各留一劍。 - 個人劍式：驚蟄三疊、游龍照影、天河折星、萬川尋跡、萬象歸流（卷九第 156 章終局有限獨立成式）。 - 候選／別稱註記： - 「蒼龍御元訣」為候選家傳內功（未由原著核實）。 - 遊戲圖鑑卡名「蒼龍破天」僅列設定集別稱，不入正傳正文（作者定案）。 - 蕭遠山：父親，父子之情與十二年前胸口一劍之謎。 - 柳清瑤：伴侶與雙劍搭檔，在出劍與救人的優先次序上存有張力。 - 燕長歌／裴十三：劍道師承與前輩指引（太虛第十劍與無名劍法）。 - 敖玄：神獸與人類的武道交流（不吞噬完整本源）。 - 三舟獨立身份：當世蕭寒舟、約 14 歲蕭小舟、約 56 歲白髮寒舟屬獨立生命／歷史支路，不可混同人格及武學。 - 右腕、左腕及右膝的舊傷必須延續至後期與晚年（僅能在有限負荷下以木劍教習）。 - 「萬法皆空」屬白髮寒舟之武學，不得歸入年輕寒舟。 - 正傳出身以「南嶺青石鎮」為準（圖鑑卡稱「江南世家」於正傳為 0 次）。",
@@ -5160,7 +5415,14 @@
         }
       ],
       "outgoingLinks": [],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "ITEM_003",
+          "sourceName": "白虎鎮天刀",
+          "sourceCategory": "item",
+          "snippet": "神獸白虎 BEAST_001（白帝）人形戰體所持長刀，以剛猛沉雄之力點轉換與白虎七戰聞名。"
+        }
+      ],
       "plainText": "九大神獸第一席，司風雷之力的自然演化東方蒼龍；曾被九道鎖鏈囚於洗劍池下約二千八百年，親眼見證太玄帝君之死。 - 正傳出場：卷一第 9 章於洗劍池下登場（囚禁約二千八百年）；卷三第 52 章破鎖參戰，戰後移居海谷休養。 - 核心歷史：與玄冥皆親眼見過太玄帝君之死；與蕭寒舟的古劍「蒼瀾」存在風雷力量淵源，並與之展開武道交流（不吞噬完整本源）。 - FORM I 人形：男，35 歲，190 cm（正傳角色）。 - FORM II 原生蒼龍（正史保留）：自然演化東方蒼龍（非機械或人工生物），五趾前爪、四趾後爪，體長約 120–150 米；擅風御、雷震，能力受生理與能量限制，非無所不能。 - FORM III-A 獸化戰體：蒼龍戰體（候選擴寫為主）。 - FORM III-B 武裝：蒼龍武鎧（候選擴寫為主；蒼龍長槍為候選武器）。 - FORM III-C 天工機甲：天工蒼龍（候選擴寫為主）。 - 主色 60%：蒼龍青藍 205B63 - 輔色 30%：古銅鎏金 B89A52 - 點綴 10%：雲海純白 E6E4D1",
       "sourceFolder": "02_九大神獸_Wiki標準版"
     },
@@ -5546,7 +5808,14 @@
         }
       ],
       "outgoingLinks": [],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "ITEM_001",
+          "sourceName": "蒼瀾劍",
+          "sourceCategory": "item",
+          "snippet": "正史界線：蒼瀾劍屬獨立神兵，不可將其直接定為蒼龍 BEAST_002（敖玄）之靈魂或人形兵器。"
+        }
+      ],
       "plainText": "九大神獸第二席，九獸中原生體第二大的海陸守護神獸；壽五千八百年、沉睡二千八百年後甦醒，長守海谷與地脈穩定。 - 正傳出場：卷三第 43 章沉睡二千八百年後甦醒，守護海谷；與敖玄同為太玄帝君之死的親歷見證者。 - 年齡口徑定案（第 9 項）：統一註明「壽五千八百年，其中沉睡二千八百年」，調和設定卡與正傳表述。 - FORM I 人形：男，48 歲，205 cm（正傳角色）。 - FORM II 原生玄武（正史保留）：龜身蛇首，體長約 180–220 米；背甲具共生生態（珊瑚、藻類、甲片結構），長蛇為背甲共生生物；擅穩定地脈、調和大地能量，具超高耐性與海陸適應力。 - FORM III-A 獸化戰體：玄武戰體（候選擴寫為主）。 - FORM III-B 武裝：玄武武鎧（候選擴寫為主）。 - FORM III-C 天工機甲：天工玄武（候選擴寫為主）。 - 主色 60%：玄武玄黑 252D32 - 輔色 30%：深海古玉 47796E - 點綴 10%：古文明青銅 A78A59",
       "sourceFolder": "02_九大神獸_Wiki標準版"
     },
@@ -5990,7 +6259,14 @@
         }
       ],
       "outgoingLinks": [],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "ITEM_008",
+          "sourceName": "九座封界與地脈晶石",
+          "sourceCategory": "item",
+          "snippet": "地脈晶石：正傳第四卷由玄武 BEAST_003（玄冥）所託付，專供多方工匠校驗地脈之用，並非玄冥本體或無限供能器。"
+        }
+      ],
       "plainText": "九大神獸第三席，鎮守北境的剛毅銀白巨虎與戰場統領；正傳中與洪天霸切磋刀道，人形名定案為「凌曜」。 - 正傳出場：卷三第 54 章現身北境萬人之墓；卷四試煉洪天霸並啟發「白虎七戰心得」；卷九第 147 章找到白芷。 - 人名定案（第 3 項）：採用「凌曜」為人形名——人形名凌曜、虎形名白帝，屬同一存在，兩名並用（註：「凌曜」未見於舊版正傳，屬設定集定案）。 - 兵器區分：正史兵器為「白虎鎮天刀」；「白虎破軍刀」為候選。 - FORM I 人形：男，36 歲，188 cm，名「凌曜」。 - FORM II 原生白虎：自然神獸（無機械結構），銀白巨虎、額具黑色王紋；體長約 4.5–5.5 丈、肩高約 2.2–2.6 丈（候選尺度）；剛毅果斷、守義重信、不濫殺，擅地脈震盪與守護領域。 - FORM III-A 獸化戰體：白虎戰體（九尺，約 2.7 米；候選）。 - FORM III-B 武裝：白虎武裝天鎧（九尺；候選）。 - FORM III-C 天工機甲：天工白虎（九尺；候選）。 - 主色 60%：白虎霜銀 E8E7E1 - 輔色 30%：玄鐵墨黑 2B2F35 - 點綴 10%：寒鋼銀灰 8795A3",
       "sourceFolder": "02_九大神獸_Wiki標準版"
     },
@@ -16676,6 +16952,12 @@
           "sourceName": "東海龍庭",
           "sourceCategory": "polity",
           "snippet": "王權與議事：以九龍殿為核心議事場所，並設負責繼承與問查的長老會；龍族王族由龍王敖天衡及諸位皇子公主組成，包括暫代政務與統率王衛的 CHAR_028（敖承淵）與見證祭本的 CHAR_029（敖璃音）。"
+        },
+        {
+          "sourceId": "ITEM_004",
+          "sourceName": "滄溟戟",
+          "sourceCategory": "item",
+          "snippet": "相關人物：CHAR_028（敖承淵）、CHAR_029（敖璃音）"
         }
       ],
       "plainText": "正傳重點人物之一，於正傳龍族與四海勢力線中佔有重要位置。（詳細生平與卷次紀錄待後續補完） - 正式定妝原圖：CHAR028敖承淵portrait.png - 人物志故事卡：CHAR028敖承淵storycard.png",
@@ -16819,6 +17101,12 @@
           "sourceName": "東海龍庭",
           "sourceCategory": "polity",
           "snippet": "王權與議事：以九龍殿為核心議事場所，並設負責繼承與問查的長老會；龍族王族由龍王敖天衡及諸位皇子公主組成，包括暫代政務與統率王衛的 CHAR_028（敖承淵）與見證祭本的 CHAR_029（敖璃音）。"
+        },
+        {
+          "sourceId": "ITEM_004",
+          "sourceName": "滄溟戟",
+          "sourceCategory": "item",
+          "snippet": "相關人物：CHAR_028（敖承淵）、CHAR_029（敖璃音）"
         }
       ],
       "plainText": "正傳重點人物之一，於正傳龍族與四海勢力線中扮演關鍵角色。（詳細生平與卷次紀錄待後續補完） - 正式定妝原圖：CHAR029敖璃音portrait.png - 人物志故事卡：CHAR029敖璃音storycard.png",
@@ -18257,6 +18545,12 @@
           "sourceName": "太玄古文明",
           "sourceCategory": "polity",
           "snippet": "相關場景：LOC_003（太玄初立・開國授印）、LOC_006（九環白塔・海上遺跡）"
+        },
+        {
+          "sourceId": "ERA_002",
+          "sourceName": "太玄盛世與萬靈古約",
+          "sourceCategory": "chronicle",
+          "snippet": "相關場景與勢力：LOC_003（太玄初立・開國授印）、SECT_005（太玄古文明）、ITEM_007（萬靈古約與古印）"
         }
       ],
       "plainText": "前傳卷六《太玄初立》核心歷史場景，見證 景承曜 開國授印、確立太玄皇朝大統的關鍵時刻。 - 場景原圖：LOC003太玄初立開國授印portrait.png - 萬世圖志卡：LOC003太玄初立開國授印storycard.png",
@@ -18540,7 +18834,14 @@
         }
       ],
       "outgoingLinks": [],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "ERA_008",
+          "sourceName": "九天無相至人間長明",
+          "sourceCategory": "chronicle",
+          "snippet": "無相鏡城與九重封界（卷八）：六俠西行探查 LOC_005（無相鏡城），當世蕭寒舟與異史 X 軸白髮寒舟對劍明志，八人留書與九重封界全貌水落石出。"
+        }
+      ],
       "plainText": "正傳後期核心奇觀地標，以層疊鏡面與深邃外廊構築出虛實交錯的空間意象，呼應《九天無相》篇的核心命題。 - 場景原圖：LOC005無相鏡城外廊portrait.png - 萬世圖志卡：LOC005無相鏡城外廊storycard.png",
       "sourceFolder": "05_核心場景與地理_Wiki標準版"
     },
@@ -18684,6 +18985,12 @@
           "sourceName": "太玄古文明",
           "sourceCategory": "polity",
           "snippet": "相關場景：LOC_003（太玄初立・開國授印）、LOC_006（九環白塔・海上遺跡）"
+        },
+        {
+          "sourceId": "ITEM_008",
+          "sourceName": "九座封界與地脈晶石",
+          "sourceCategory": "item",
+          "snippet": "相關場景：LOC_006（九環白塔・海上遺跡）"
         }
       ],
       "plainText": "矗立於蒼茫海面之上的九環白色巨塔遺跡，承載跨越紀元的古老秘密與九霄文明記憶。 - 場景原圖：LOC006九環白塔portrait.png - 萬世圖志卡：LOC006九環白塔storycard.png",
@@ -19070,6 +19377,18 @@
           "sourceName": "商盟與民間商號",
           "sourceCategory": "polity",
           "snippet": "相關勢力：SECT_001（大胤皇朝）、SECT_003（東海龍庭）、SECT_007（百花谷）"
+        },
+        {
+          "sourceId": "ITEM_007",
+          "sourceName": "萬靈古約與古印",
+          "sourceCategory": "item",
+          "snippet": "相關勢力：SECT_001（大胤皇朝）、SECT_003（東海龍庭）、SECT_005（太玄古文明）"
+        },
+        {
+          "sourceId": "ERA_004",
+          "sourceName": "百宗爭鳴與七國歸一",
+          "sourceCategory": "chronicle",
+          "snippet": "七國合一：歷經七國兼併與整合，最終建立當世正統中州政權 SECT_001（大胤皇朝）（建國精確年份依正史保留為未知）。"
         }
       ],
       "plainText": "正傳當世中州核心政權，由姬氏皇室領銜，下設兵部、戶部、巡天司與補天軍務院等官署體系。 - 皇室核心：由姬氏皇室執掌中州政權（見姬元烈、姬玄昭、姬明玥等皇室成員）。 - 常設官署：涵蓋負責軍需的兵部、主理財政工錢與實貨查核的戶部、負責查證與保全的巡天司、掌理用璽冊的掌璽房，以及負責監察與問事量刑的御史、刑官職務。 - 補天軍務院：跨地軍務與工程協調機構，設軍事、財政、生命、古代封鎖、最高覆核五類執行席；依承元十七年後任命原簿記載，第五席未依法補任。 - 財政與民生以銀票、商戶、河運、工錢與公共工程為軸，戰後治理強調證物保全、受害者覆問與洛川公閱，並不推定全中州直轄或六部齊備。 - 歷史上承接古史七國合一之後的當世格局，當世國號統一採「大胤」。 - 相關勢力：SECT002（北境軍府）、SECT006（藏劍山莊）、SECT010（天機閣） - 核心人物：姬元烈、姬玄昭、姬明玥、陸沉、梁慎之",
@@ -19366,6 +19685,30 @@
           "sourceName": "人間守望者",
           "sourceCategory": "polity",
           "snippet": "相關勢力：SECT_002（北境軍府）、SECT_007（百花谷）、SECT_008（大梵寺）"
+        },
+        {
+          "sourceId": "ITEM_002",
+          "sourceName": "開山刀",
+          "sourceCategory": "item",
+          "snippet": "相關勢力：SECT_002（北境軍府）、SECT_012（商盟與民間商號）"
+        },
+        {
+          "sourceId": "ITEM_003",
+          "sourceName": "白虎鎮天刀",
+          "sourceCategory": "item",
+          "snippet": "相關勢力：SECT_002（北境軍府）"
+        },
+        {
+          "sourceId": "ERA_005",
+          "sourceName": "承元十七年舊案與守望者盟約",
+          "sourceCategory": "chronicle",
+          "snippet": "相關勢力：SECT_002（北境軍府）、SECT_011（人間守望者）"
+        },
+        {
+          "sourceId": "ERA_007",
+          "sourceName": "承元三十年：北境悲歌至佛魔一念",
+          "sourceCategory": "chronicle",
+          "snippet": "相關勢力：SECT_002（北境軍府）、SECT_007（百花谷）、SECT_008（大梵寺）、SECT_010（天機閣）"
         }
       ],
       "plainText": "鎮守北境邊防的核心軍事與軍民治理體系，涵蓋三十二處軍堡、鎮北堡、守夜軍及赤龍軍舊部。 - 北境軍府與三十二軍堡：由鎮北侯段玄戈於特定時點統轄，負責北境防務、冬糧與軍需調度；交印改組後軍府依然續存。 - 鎮北堡：北境前線軍民治理據點，由韓朔主理防務與救助事務。 - 守夜軍與赤龍軍舊部：守夜軍承擔北境防衛職責；赤龍軍屬北境歷史部隊，戰後遵循「照護冊與守路冊分離、退役自願」原則，舊部代表洪天霸不繼承軍權。 - 資源與維生仰賴冬糧、軍需、維生源炁與晶件補給，曾於北境推行獨立供能試行檢查，並明確照護不等同服役條件。 - 與北境幽淵族照護與地方自治事務並行分案處理，不將軍印視為世襲特權。 - 相關勢力：SECT001（大胤皇朝）、SECT011（人間守望者） - 核心人物：段玄戈、韓朔、洪烈、洪天霸、夜璃",
@@ -19826,6 +20169,24 @@
           "sourceName": "商盟與民間商號",
           "sourceCategory": "polity",
           "snippet": "相關勢力：SECT_001（大胤皇朝）、SECT_003（東海龍庭）、SECT_007（百花谷）"
+        },
+        {
+          "sourceId": "ITEM_004",
+          "sourceName": "滄溟戟",
+          "sourceCategory": "item",
+          "snippet": "相關勢力：SECT_003（東海龍庭）"
+        },
+        {
+          "sourceId": "ITEM_007",
+          "sourceName": "萬靈古約與古印",
+          "sourceCategory": "item",
+          "snippet": "相關勢力：SECT_001（大胤皇朝）、SECT_003（東海龍庭）、SECT_005（太玄古文明）"
+        },
+        {
+          "sourceId": "ERA_006",
+          "sourceName": "承元二十九年：江湖初逢至東海問天",
+          "sourceCategory": "chronicle",
+          "snippet": "九月至十二月・西荒自由城與東海滄海問天（卷三）：見證 SECT_004（西荒自由城）拒令權自治與第十觀測站撤離；十二月碧潮城救援後，SECT_003（東海龍庭）重議萬靈古約，眾人協力制止曜日兵裝、為蒼龍敖玄解縛；敖天衡薨…"
         }
       ],
       "plainText": "東海七十二城的王權與議事中樞，涵蓋九龍殿、王衛、東北海軍、長老會及鮫人學宮等多元機構。 - 王權與議事：以九龍殿為核心議事場所，並設負責繼承與問查的長老會；龍族王族由龍王敖天衡及諸位皇子公主組成，包括暫代政務與統率王衛的 CHAR028（敖承淵）與見證祭本的 CHAR029（敖璃音）。 - 海域軍事防務：分設王衛（敖承淵）、東北海軍（敖絕海）、鎮海衛（敖滄海）與外海巡防（敖烈風），各司其職而不混為單一軍階體系。 - 跨族議事與民生：包含具獨立發言代表地位的鮫人學宮、主理船運物料的東海商盟，以及負責照護與患者自主的北城醫署。 - 經濟與基建依託海運、漁業、晶石與堤防，戰後朝向鮫人本人直接發言、替代供能與共同看帳發展。 - 龍族與鮫人皆為獨立族群，不將龍庭王權等同於擁有整片海洋。 - 場景原圖：SECT003東海龍庭portrait.png - 萬世圖志卡：SECT003東海龍庭storycard.png - 相關人物：CHAR028（敖承淵）、CHAR029（敖璃音）、敖天衡、敖絕海、敖無塵、滄沅 - 相關勢力：SECT012（商盟與民間商號）",
@@ -20110,7 +20471,26 @@
           "exists": true
         }
       ],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "ITEM_005",
+          "sourceName": "重劍破軍",
+          "sourceCategory": "item",
+          "snippet": "相關勢力：SECT_004（西荒自由城）、SECT_005（太玄古文明）"
+        },
+        {
+          "sourceId": "ITEM_009",
+          "sourceName": "太玄神兵與九智兵裝譜",
+          "sourceCategory": "item",
+          "snippet": "相關勢力：SECT_004（西荒自由城）、SECT_005（太玄古文明）"
+        },
+        {
+          "sourceId": "ERA_006",
+          "sourceName": "承元二十九年：江湖初逢至東海問天",
+          "sourceCategory": "chronicle",
+          "snippet": "九月至十二月・西荒自由城與東海滄海問天（卷三）：見證 SECT_004（西荒自由城）拒令權自治與第十觀測站撤離；十二月碧潮城救援後，SECT_003（東海龍庭）重議萬靈古約，眾人協力制止曜日兵裝、為蒼龍敖玄解縛；敖天衡薨…"
+        }
+      ],
       "plainText": "位於西荒的機關生命與人類共治自治城邦，以拒令權、人格獨立與獨立供能體系聞名天下。 - 拒令權與人格獨立：確立機關生命的人格與機體獨立原則，不以創造者為所有人；於第 17 議事日正式取消創造者例外，保障城邦成員平等議事。 - 能源與公共運作：以晶錢、水源、能源節點與修造為民生基礎，推動供能與控制權分離，並在公共供水夜班與維修事務上採行地方覆量與協作制度。 - 西荒協作網絡：與周邊黑石鎮、石梁寨、榆溝村及白石關等西荒聚落互通有無，但自由城屬獨立自治城邦，並不等同西荒全域政權。 - 場景原圖：SECT004西荒自由城portrait.png - 萬世圖志卡：SECT004西荒自由城storycard.png - 相關場景：LOC004（自由城・機關自治文明） - 核心人物：逆命、零號、琉璃、TX-017",
       "sourceFolder": "06_核心勢力與門派_Wiki標準版"
     },
@@ -20555,7 +20935,44 @@
           "exists": true
         }
       ],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "ITEM_005",
+          "sourceName": "重劍破軍",
+          "sourceCategory": "item",
+          "snippet": "相關勢力：SECT_004（西荒自由城）、SECT_005（太玄古文明）"
+        },
+        {
+          "sourceId": "ITEM_007",
+          "sourceName": "萬靈古約與古印",
+          "sourceCategory": "item",
+          "snippet": "相關勢力：SECT_001（大胤皇朝）、SECT_003（東海龍庭）、SECT_005（太玄古文明）"
+        },
+        {
+          "sourceId": "ITEM_008",
+          "sourceName": "九座封界與地脈晶石",
+          "sourceCategory": "item",
+          "snippet": "相關勢力：SECT_005（太玄古文明）"
+        },
+        {
+          "sourceId": "ITEM_009",
+          "sourceName": "太玄神兵與九智兵裝譜",
+          "sourceCategory": "item",
+          "snippet": "相關勢力：SECT_004（西荒自由城）、SECT_005（太玄古文明）"
+        },
+        {
+          "sourceId": "ERA_001",
+          "sourceName": "自然深時與萬靈各居",
+          "sourceCategory": "chronicle",
+          "snippet": "相關勢力：SECT_005（太玄古文明）"
+        },
+        {
+          "sourceId": "ERA_002",
+          "sourceName": "太玄盛世與萬靈古約",
+          "sourceCategory": "chronicle",
+          "snippet": "相關場景與勢力：LOC_003（太玄初立・開國授印）、SECT_005（太玄古文明）、ITEM_007（萬靈古約與古印）"
+        }
+      ],
       "plainText": "古史 P 軸的人類、萬靈與高階智能協作文明，開創四城聯席、太玄天工院與萬靈古約的歷史源頭。 - 多方合作與制度奠基：太玄紀元承接自然深時，推動跨族初識、地域協議與文明合作，透過四城聯席、太玄天工院與史錄庫等機構維繫高階工藝與公共秩序。 - 萬靈古約：奠定自由、共存、責任與制衡等跨族相處準則，為後世當世五項治理程序（生命獨立、有效授權、公共責任、隔離觀測、可追查問責）留下歷史鏡鑑。 - 冬季分歧與文明長夜：因冬季供能與工場長期產能方案出現政策分歧，最終走向浩劫與文明長夜，其後歷經百宗、七國而至正傳大胤當世。 - 場景原圖：SECT005太玄古文明portrait.png - 萬世圖志卡：SECT005太玄古文明storycard.png - 相關場景：LOC003（太玄初立・開國授印）、LOC006（九環白塔・海上遺跡） - 相關人物：CHAR031（許正謙）、CHAR032（程越）、CHAR033（鄭明遠）、CHAR034（齊明）、CHAR035（鄭啟元）、CHAR036（周秉文）",
       "sourceFolder": "06_核心勢力與門派_Wiki標準版"
     },
@@ -21137,6 +21554,12 @@
           "sourceName": "商盟與民間商號",
           "sourceCategory": "polity",
           "snippet": "相關勢力：SECT_001（大胤皇朝）、SECT_003（東海龍庭）、SECT_007（百花谷）"
+        },
+        {
+          "sourceId": "ERA_007",
+          "sourceName": "承元三十年：北境悲歌至佛魔一念",
+          "sourceCategory": "chronicle",
+          "snippet": "相關勢力：SECT_002（北境軍府）、SECT_007（百花谷）、SECT_008（大梵寺）、SECT_010（天機閣）"
         }
       ],
       "plainText": "南嶺享負盛名的醫道宗門，以師承醫術、藥田培育與共同藥棚公共照護聞名江湖。 - 醫道傳承：以醫毒雙修與救治世人為本，核心師承人物包含葉知秋、柳若蘭與柳清瑤等。 - 共同藥棚與公共照護：於南嶺推動自願籌款之共同藥棚，嚴格落實「公共帳目與私產分開」及「患者自主」原則，並與嶺南藥盟及周邊村鎮互助協作。 - 治理界線：百花谷為醫道宗門而非南嶺領地統治政權，師承關係與官方頭銜各自獨立。 - 場景原圖：SECT007百花谷portrait.png - 萬世圖志卡：SECT007百花谷storycard.png - 核心人物：葉知秋、柳若蘭、柳清瑤 - 相關勢力：SECT011（人間守望者）、SECT012（商盟與民間商號）",
@@ -21401,6 +21824,12 @@
           "sourceName": "人間守望者",
           "sourceCategory": "polity",
           "snippet": "相關勢力：SECT_002（北境軍府）、SECT_007（百花谷）、SECT_008（大梵寺）"
+        },
+        {
+          "sourceId": "ERA_007",
+          "sourceName": "承元三十年：北境悲歌至佛魔一念",
+          "sourceCategory": "chronicle",
+          "snippet": "十月至冬・天機公閱與大梵問心（卷六至卷七）：皇城查驗金印與四海通寶帳冊，歐陽策推動天機閣公開問事；澄空返 SECT_008（大梵寺）面對萬魂古陣與十九盞燈舊案，最終攜幽燼與小棠回歸人間日常。"
         }
       ],
       "plainText": "坐落於大梵山的佛門正統古剎，以嚴明戒律、佛門教學照護與江湖問事見證著稱。 - 戒律與問事：大梵寺為獨立佛門宗派，歷代高僧（如玄寂、明照、澄空）專注修行、戒律維護與慈悲照護。 - 師承與分案原則：寺內佛門教學與個人武道師承各自獨立，舊案責任與救人善行亦分案處理，不將單一僧侶職務等同全寺立場。 - 場景原圖：SECT008大梵寺portrait.png - 萬世圖志卡：SECT008大梵寺storycard.png - 核心人物：玄寂、明照、澄空 - 相關勢力：SECT011（人間守望者）",
@@ -21946,6 +22375,24 @@
           "sourceName": "藏劍山莊",
           "sourceCategory": "polity",
           "snippet": "相關勢力：SECT_001（大胤皇朝）、SECT_010（天機閣）"
+        },
+        {
+          "sourceId": "ITEM_006",
+          "sourceName": "夢璃珠",
+          "sourceCategory": "item",
+          "snippet": "相關勢力：SECT_010（天機閣）"
+        },
+        {
+          "sourceId": "ERA_004",
+          "sourceName": "百宗爭鳴與七國歸一",
+          "sourceCategory": "chronicle",
+          "snippet": "七國山河與天機閣創立：約六百四十年前，歐陽明初於七國遊歷推動河運和議並創立 SECT_010（天機閣），留下歷史改革與情報分權制度。"
+        },
+        {
+          "sourceId": "ERA_007",
+          "sourceName": "承元三十年：北境悲歌至佛魔一念",
+          "sourceCategory": "chronicle",
+          "snippet": "相關勢力：SECT_002（北境軍府）、SECT_007（百花谷）、SECT_008（大梵寺）、SECT_010（天機閣）"
         }
       ],
       "plainText": "中州專司情報紀錄、古卷保管與公閱查證的宗門機構，以嚴密的鑰匙分權制度維繫中立。 - 分權鑰匙制度：採「外門三匙取二、內門另匙」之多重保管機制，明確區分「檔案保管」與「實質啟用」，防止單一勢力壟斷機密。 - 公閱與查證：核心人物涵蓋歐陽明德與推動洛川公閱查證的歐陽策（歷史上亦有六百四十年前提出改革方案的歐陽明初）；戰後開放公閱旨在重建公共信任，而非另立天下情報總管。 - 場景原圖：SECT010天機閣portrait.png - 萬世圖志卡：SECT010天機閣storycard.png - 核心人物：歐陽明德、歐陽策、歐陽明初 - 相關勢力：SECT001（大胤皇朝）、SECT006（藏劍山莊）",
@@ -22255,6 +22702,12 @@
           "sourceName": "大梵寺",
           "sourceCategory": "polity",
           "snippet": "相關勢力：SECT_011（人間守望者）"
+        },
+        {
+          "sourceId": "ERA_005",
+          "sourceName": "承元十七年舊案與守望者盟約",
+          "sourceCategory": "chronicle",
+          "snippet": "相關勢力：SECT_002（北境軍府）、SECT_011（人間守望者）"
         }
       ],
       "plainText": "跨越五域與宗門界線的古老守望同盟，由七位公開席位與匿名第八席組成，故盟無主。 - 無主同盟：人間守望者並非凌駕各國與宗門之上的常設統治機構，而是基於共同承擔與見證結成的跨地古盟，嚴格奉行「故盟無主」原則。 - 席位構成：已知公開成員涵蓋柳若蘭、玄寂、夜無月、洪烈、莫問山、蕭遠山等前輩高人，並保留匿名第八席；後輩正傳六俠（如 CHAR001 蕭寒舟）延續守望精神，但不繼承盟主之位。 - 核心成員：柳若蘭、玄寂、夜無月、洪烈、莫問山、蕭遠山 - 相關人物：CHAR001（蕭寒舟） - 相關勢力：SECT002（北境軍府）、SECT007（百花谷）、SECT008（大梵寺）",
@@ -22623,10 +23076,5445 @@
           "sourceName": "百花谷",
           "sourceCategory": "polity",
           "snippet": "相關勢力：SECT_011（人間守望者）、SECT_012（商盟與民間商號）"
+        },
+        {
+          "sourceId": "ITEM_002",
+          "sourceName": "開山刀",
+          "sourceCategory": "item",
+          "snippet": "相關勢力：SECT_002（北境軍府）、SECT_012（商盟與民間商號）"
         }
       ],
       "plainText": "串聯五域貨運、藥材、票據與市井消息的跨地商貿與民間企業集合，各號獨立自主經營。 - 四海通寶與玄辰商行：跨地商業金融與兵器貨運商號，牽涉票據信用與特殊轉運查核（代表人物如錢萬鈞）；兩者與官署皆無已證單一控制人，各自獨立核算。 - 東海商盟與嶺南藥盟：分駐東海船運物料與南嶺藥材協查的區域商業聯盟（東海商盟見敖景曜，藥盟見祝衡）。 - 洛川醉月樓：位於洛川的民間酒樓企業，由秦紅袖獨立自主經營，堅守商業自主原則並拒絕空白擔保。 - 地方行號與倉驛：另含西荒修渠的順濟水行，以及裕川貨行、槐安倉、石門驛等跨地倉儲交通設施。 - 場景原圖：SECT012商盟與民間商號portrait.png - 萬世圖志卡：SECT012商盟與民間商號storycard.png - 核心人物：秦紅袖、錢萬鈞、祝衡、霍連川 - 相關勢力：SECT001（大胤皇朝）、SECT003（東海龍庭）、SECT007（百花谷）",
       "sourceFolder": "06_核心勢力與門派_Wiki標準版"
+    },
+    {
+      "id": "ITEM_001",
+      "name": "蒼瀾劍",
+      "aliases": [
+        "兩柄蒼瀾"
+      ],
+      "category": "item",
+      "rawCategory": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "神兵",
+        "劍道",
+        "蕭寒舟",
+        "正傳六俠"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "正傳主角 CHAR001（蕭寒舟）所佩名劍，亦見證當世與異史白髮寒舟「兩柄蒼瀾」的交會。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "瀾劍",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "正傳主角 "
+                },
+                {
+                  "type": "element",
+                  "tagName": "wikilink",
+                  "properties": {
+                    "dataId": "CHAR_001",
+                    "dataLabel": "CHAR_001"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "CHAR_001"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "（蕭寒舟）所佩名劍，亦見證當世與異史白髮寒舟「兩柄蒼瀾」的交會。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-器物特色與正史界線",
+          "title": "器物特色與正史界線",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "雙劍交會"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：於正傳第三卷〈兩柄蒼瀾〉及第八卷〈雙劍對劍〉、第九卷〈雙劍歸流〉中，當世蕭寒舟與異史 X 軸白髮寒舟各自持劍，展現截然不同的人生選擇與劍道軌跡。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "正史界線"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：蒼瀾劍屬獨立神兵，不可將其直接定為蒼龍 "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "BEAST_002",
+                        "dataLabel": "BEAST_002"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "BEAST_002"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（敖玄）之靈魂或人形兵器。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "持有者："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_001",
+                        "dataLabel": "CHAR_001"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（蕭寒舟）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關武學："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ITEM_010",
+                        "dataLabel": "ITEM_010"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ITEM_010"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（九霄武道六境與核心絕學）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "CHAR_001",
+          "label": "蕭寒舟",
+          "exists": true
+        },
+        {
+          "targetId": "BEAST_002",
+          "label": "玄武・玄冥",
+          "exists": true
+        },
+        {
+          "targetId": "ITEM_010",
+          "label": "九霄武道六境與核心絕學",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ITEM_010",
+          "sourceName": "九霄武道六境與核心絕學",
+          "sourceCategory": "martial_art",
+          "snippet": "相關神兵：ITEM_001（蒼瀾劍）、ITEM_002（開山刀）、ITEM_003（白虎鎮天刀）、ITEM_004（滄溟戟）"
+        }
+      ],
+      "plainText": "正傳主角 CHAR001（蕭寒舟）所佩名劍，亦見證當世與異史白髮寒舟「兩柄蒼瀾」的交會。 - 雙劍交會：於正傳第三卷〈兩柄蒼瀾〉及第八卷〈雙劍對劍〉、第九卷〈雙劍歸流〉中，當世蕭寒舟與異史 X 軸白髮寒舟各自持劍，展現截然不同的人生選擇與劍道軌跡。 - 正史界線：蒼瀾劍屬獨立神兵，不可將其直接定為蒼龍 BEAST002（敖玄）之靈魂或人形兵器。 - 持有者：CHAR001（蕭寒舟） - 相關武學：ITEM010（九霄武道六境與核心絕學）",
+      "sourceFolder": "07_神兵與核心器物_Wiki標準版"
+    },
+    {
+      "id": "ITEM_002",
+      "name": "開山刀",
+      "aliases": [
+        "洪氏重刀"
+      ],
+      "category": "item",
+      "rawCategory": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "神兵",
+        "刀道",
+        "洪天霸",
+        "北境"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "正傳六俠之一洪天霸隨身重刀，伴隨其從烈陽舊道走向紅塵刀道與北境鎮岳守路。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "山刀",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "正傳六俠之一洪天霸隨身重刀，伴隨其從烈陽舊道走向紅塵刀道與北境鎮岳守路。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-器物歷程與武道關聯",
+          "title": "器物歷程與武道關聯",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "重鑄與修整"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：歷經北境戰事與赤龍軍舊部祭禮（卷四〈萬骨還鄉〉），開山刀經修整後見證洪天霸於洛川成家、西行護路與北境守路的轉折。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "刀道演進"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：洪天霸烈陽舊力永久不復後，承莫問山授刀與白帝運勁心得啟發，另闢「山不動心」與鎮岳刀道，守路護民而不求稱霸。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_002",
+                        "dataLabel": "SECT_002"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_002"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（北境軍府）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_012",
+                        "dataLabel": "SECT_012"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_012"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（商盟與民間商號）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關武學："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ITEM_010",
+                        "dataLabel": "ITEM_010"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ITEM_010"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（九霄武道六境與核心絕學）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "SECT_002",
+          "label": "北境軍府",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_012",
+          "label": "商盟與民間商號",
+          "exists": true
+        },
+        {
+          "targetId": "ITEM_010",
+          "label": "九霄武道六境與核心絕學",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ITEM_010",
+          "sourceName": "九霄武道六境與核心絕學",
+          "sourceCategory": "martial_art",
+          "snippet": "相關神兵：ITEM_001（蒼瀾劍）、ITEM_002（開山刀）、ITEM_003（白虎鎮天刀）、ITEM_004（滄溟戟）"
+        }
+      ],
+      "plainText": "正傳六俠之一洪天霸隨身重刀，伴隨其從烈陽舊道走向紅塵刀道與北境鎮岳守路。 - 重鑄與修整：歷經北境戰事與赤龍軍舊部祭禮（卷四〈萬骨還鄉〉），開山刀經修整後見證洪天霸於洛川成家、西行護路與北境守路的轉折。 - 刀道演進：洪天霸烈陽舊力永久不復後，承莫問山授刀與白帝運勁心得啟發，另闢「山不動心」與鎮岳刀道，守路護民而不求稱霸。 - 相關勢力：SECT002（北境軍府）、SECT012（商盟與民間商號） - 相關武學：ITEM010（九霄武道六境與核心絕學）",
+      "sourceFolder": "07_神兵與核心器物_Wiki標準版"
+    },
+    {
+      "id": "ITEM_003",
+      "name": "白虎鎮天刀",
+      "aliases": [
+        "白帝佩刀"
+      ],
+      "category": "item",
+      "rawCategory": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "神兵",
+        "刀道",
+        "九大神獸",
+        "白帝"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "神獸白虎 BEAST001（白帝）人形戰體所持長刀，以剛猛沉雄之力點轉換與白虎七戰聞名。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "天刀",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "神獸白虎 "
+                },
+                {
+                  "type": "element",
+                  "tagName": "wikilink",
+                  "properties": {
+                    "dataId": "BEAST_001",
+                    "dataLabel": "BEAST_001"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "BEAST_001"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "（白帝）人形戰體所持長刀，以剛猛沉雄之力點轉換與白虎七戰聞名。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-器物特色與正史界線",
+          "title": "器物特色與正史界線",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "刀非劍"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：正傳第四卷明載白帝化為九尺白髮男子、披銀黑甲、持白虎鎮天刀；具體尺寸重量依原著尺制不作公制換算。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "properties": {
+                    "dataSpoilerTier": "endgame"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "白虎七戰"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：已知具名招式包含第一式「鎮山」、第二式「裂岳」、第四式「天崩」以及具名戰法「碎星河」（序位未定）；卷八中白帝亦曾僅取裂岳力點轉換原理協作民生移架。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "獨立體系"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：白虎鎮天刀與白虎七戰、原始白虎戰訣第八重「鎮魂」（穩定自主意念）皆各自獨立，與外部軍事晶石改本分列。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "持有者："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "BEAST_001",
+                        "dataLabel": "BEAST_001"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "BEAST_001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（白虎・白帝）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_002",
+                        "dataLabel": "SECT_002"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_002"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（北境軍府）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "BEAST_001",
+          "label": "蒼龍・敖玄",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_002",
+          "label": "北境軍府",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ITEM_010",
+          "sourceName": "九霄武道六境與核心絕學",
+          "sourceCategory": "martial_art",
+          "snippet": "相關神兵：ITEM_001（蒼瀾劍）、ITEM_002（開山刀）、ITEM_003（白虎鎮天刀）、ITEM_004（滄溟戟）"
+        }
+      ],
+      "plainText": "神獸白虎 BEAST001（白帝）人形戰體所持長刀，以剛猛沉雄之力點轉換與白虎七戰聞名。 - 刀非劍：正傳第四卷明載白帝化為九尺白髮男子、披銀黑甲、持白虎鎮天刀；具體尺寸重量依原著尺制不作公制換算。 - 白虎七戰：已知具名招式包含第一式「鎮山」、第二式「裂岳」、第四式「天崩」以及具名戰法「碎星河」（序位未定）；卷八中白帝亦曾僅取裂岳力點轉換原理協作民生移架。 - 獨立體系：白虎鎮天刀與白虎七戰、原始白虎戰訣第八重「鎮魂」（穩定自主意念）皆各自獨立，與外部軍事晶石改本分列。 - 持有者：BEAST001（白虎・白帝） - 相關勢力：SECT002（北境軍府）",
+      "sourceFolder": "07_神兵與核心器物_Wiki標準版"
+    },
+    {
+      "id": "ITEM_004",
+      "name": "滄溟戟",
+      "aliases": [
+        "東海長戟"
+      ],
+      "category": "item",
+      "rawCategory": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "神兵",
+        "戟道",
+        "東海龍庭",
+        "敖無塵"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "東海龍庭三皇子敖無塵所持長戟，配合滄海龍皇訣與滄海戟道第一式「龍行萬川」征戰海域。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "溟戟",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "東海龍庭三皇子敖無塵所持長戟，配合滄海龍皇訣與滄海戟道第一式「龍行萬川」征戰海域。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-器物特色與武道關聯",
+          "title": "器物特色與武道關聯",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "海域武道"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：敖無塵修習滄海龍皇訣至第六重巔峰，以滄溟戟施展「三潮迴龍」與滄海戟道第一式「龍行萬川」。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "適應潮路"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：於異常水勢受阻後，受蒼龍敖玄引勢心得啟發而改以可辨環境調勢，展現跨族學習而非直接繼承神獸全力的武道精神。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_003",
+                        "dataLabel": "SECT_003"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_003"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（東海龍庭）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關人物："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_028",
+                        "dataLabel": "CHAR_028"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_028"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（敖承淵）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_029",
+                        "dataLabel": "CHAR_029"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_029"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（敖璃音）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "SECT_003",
+          "label": "東海龍庭",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_028",
+          "label": "敖承淵",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_029",
+          "label": "敖璃音",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ITEM_010",
+          "sourceName": "九霄武道六境與核心絕學",
+          "sourceCategory": "martial_art",
+          "snippet": "相關神兵：ITEM_001（蒼瀾劍）、ITEM_002（開山刀）、ITEM_003（白虎鎮天刀）、ITEM_004（滄溟戟）"
+        }
+      ],
+      "plainText": "東海龍庭三皇子敖無塵所持長戟，配合滄海龍皇訣與滄海戟道第一式「龍行萬川」征戰海域。 - 海域武道：敖無塵修習滄海龍皇訣至第六重巔峰，以滄溟戟施展「三潮迴龍」與滄海戟道第一式「龍行萬川」。 - 適應潮路：於異常水勢受阻後，受蒼龍敖玄引勢心得啟發而改以可辨環境調勢，展現跨族學習而非直接繼承神獸全力的武道精神。 - 相關勢力：SECT003（東海龍庭） - 相關人物：CHAR028（敖承淵）、CHAR029（敖璃音）",
+      "sourceFolder": "07_神兵與核心器物_Wiki標準版"
+    },
+    {
+      "id": "ITEM_005",
+      "name": "重劍破軍",
+      "aliases": [
+        "刑天兵裝",
+        "肩部十二件兵裝"
+      ],
+      "category": "item",
+      "rawCategory": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "太玄兵裝",
+        "重劍",
+        "刑天",
+        "機關生命"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "戰神序列機關生命刑天（XT-001）所持主戰重劍，與其肩部十二件兵裝共同構成太玄高階武裝。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "破軍",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "戰神序列機關生命刑天（"
+                },
+                {
+                  "type": "element",
+                  "tagName": "code",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "XT-001"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "）所持主戰重劍，與其肩部十二件兵裝共同構成太玄高階武裝。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-器物特色與正史界線",
+          "title": "器物特色與正史界線",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "戰軀配置"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：正傳第二卷記載刑天高逾八尺、身披黑甲、具赤色核心，肩配十二件兵裝並手持重劍破軍。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "武器與生命分離"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：刑天雖承載古代戰神兵裝，仍能向洪天霸學習站樁重心與武道技術，且擁有拒絕舊時代自毀指令、自主選擇存續的獨立人格，與蚩尤（"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CH-001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "）分屬獨立生命。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關兵裝："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ITEM_009",
+                        "dataLabel": "ITEM_009"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ITEM_009"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（太玄神兵與九智兵裝譜）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_004",
+                        "dataLabel": "SECT_004"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_004"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（西荒自由城）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_005",
+                        "dataLabel": "SECT_005"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_005"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（太玄古文明）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "ITEM_009",
+          "label": "太玄神兵與九智兵裝譜",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_004",
+          "label": "西荒自由城",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_005",
+          "label": "太玄古文明",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ITEM_009",
+          "sourceName": "太玄神兵與九智兵裝譜",
+          "sourceCategory": "item",
+          "snippet": "刑天（XT-001）：黑甲赤核戰軀，配肩部十二件兵裝與 ITEM_005（重劍破軍），已擺脫自毀指令走向自主生活。"
+        }
+      ],
+      "plainText": "戰神序列機關生命刑天（XT-001）所持主戰重劍，與其肩部十二件兵裝共同構成太玄高階武裝。 - 戰軀配置：正傳第二卷記載刑天高逾八尺、身披黑甲、具赤色核心，肩配十二件兵裝並手持重劍破軍。 - 武器與生命分離：刑天雖承載古代戰神兵裝，仍能向洪天霸學習站樁重心與武道技術，且擁有拒絕舊時代自毀指令、自主選擇存續的獨立人格，與蚩尤（CH-001）分屬獨立生命。 - 相關兵裝：ITEM009（太玄神兵與九智兵裝譜） - 相關勢力：SECT004（西荒自由城）、SECT005（太玄古文明）",
+      "sourceFolder": "07_神兵與核心器物_Wiki標準版"
+    },
+    {
+      "id": "ITEM_006",
+      "name": "夢璃珠",
+      "aliases": [
+        "月狐幻術器物"
+      ],
+      "category": "item",
+      "rawCategory": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "器物",
+        "月狐",
+        "蘇妲月",
+        "幻術"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "月狐蘇妲月關聯的幻術器物，與「鏡花水月」能力相輔，但外部鏡象亦可反過來干擾施術者本人。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "璃珠",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "月狐蘇妲月關聯的幻術器物，與「鏡花水月」能力相輔，但外部鏡象亦可反過來干擾施術者本人。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-器物特色與正史界線",
+          "title": "器物特色與正史界線",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "能力邊界"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：正傳第六卷明載夢璃珠相關能力與「鏡花水月」幻術無法控制他人獨立人格，亦不能單憑記憶畫面等同確鑿歷史原件。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "名稱區隔"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：夢璃珠與機關生命琉璃姓名無關，器物、人格與九大 ASI 序列各自獨立分案。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_010",
+                        "dataLabel": "SECT_010"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_010"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（天機閣）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關人物：蘇妲月、歐陽策"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "SECT_010",
+          "label": "天機閣",
+          "exists": true
+        }
+      ],
+      "backlinks": [],
+      "plainText": "月狐蘇妲月關聯的幻術器物，與「鏡花水月」能力相輔，但外部鏡象亦可反過來干擾施術者本人。 - 能力邊界：正傳第六卷明載夢璃珠相關能力與「鏡花水月」幻術無法控制他人獨立人格，亦不能單憑記憶畫面等同確鑿歷史原件。 - 名稱區隔：夢璃珠與機關生命琉璃姓名無關，器物、人格與九大 ASI 序列各自獨立分案。 - 相關勢力：SECT010（天機閣） - 相關人物：蘇妲月、歐陽策",
+      "sourceFolder": "07_神兵與核心器物_Wiki標準版"
+    },
+    {
+      "id": "ITEM_007",
+      "name": "萬靈古約與古印",
+      "aliases": [
+        "太玄監國印",
+        "皇室金印",
+        "當世五項程序"
+      ],
+      "category": "item",
+      "rawCategory": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "前傳",
+        "太玄紀元",
+        "正傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "核心器物",
+        "萬靈古約",
+        "治理文書",
+        "權限印信"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "貫穿太玄紀元與正傳當世的跨族契約文書與權限信物，見證從古約原則到當世五項治理程序的演變。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "古印",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "貫穿太玄紀元與正傳當世的跨族契約文書與權限信物，見證從古約原則到當世五項治理程序的演變。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-器物與制度內涵",
+          "title": "器物與制度內涵",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "萬靈古約"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：源自太玄紀元跨族合作與立約，確立自由、共存、責任與制衡的核心方向；正傳第三卷東海龍庭議事與第九卷人間問天均以此為跨族對話依據。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "當世五項程序"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：正傳第九卷確立「生命獨立、有效授權、公共責任、隔離觀測、可追查問責」五項程序，各地按實際授權回書與異議留存，不構成單一世界政府。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "古印與金印"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：包含大胤皇室金印、太玄監國印與北境軍印等權限信物；正史明確規定古代認證、軍印與當世依法任命分案核查，不可借古印越權行令。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_001",
+                        "dataLabel": "SECT_001"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（大胤皇朝）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_003",
+                        "dataLabel": "SECT_003"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_003"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（東海龍庭）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_005",
+                        "dataLabel": "SECT_005"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_005"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（太玄古文明）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關時代："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ERA_002",
+                        "dataLabel": "ERA_002"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ERA_002"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（太玄盛世與萬靈古約）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ERA_008",
+                        "dataLabel": "ERA_008"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ERA_008"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（九天無相至人間長明）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "SECT_001",
+          "label": "大胤皇朝",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_003",
+          "label": "東海龍庭",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_005",
+          "label": "太玄古文明",
+          "exists": true
+        },
+        {
+          "targetId": "ERA_002",
+          "label": "太玄盛世與萬靈古約",
+          "exists": true
+        },
+        {
+          "targetId": "ERA_008",
+          "label": "九天無相至人間長明",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ERA_002",
+          "sourceName": "太玄盛世與萬靈古約",
+          "sourceCategory": "chronicle",
+          "snippet": "相關場景與勢力：LOC_003（太玄初立・開國授印）、SECT_005（太玄古文明）、ITEM_007（萬靈古約與古印）"
+        },
+        {
+          "sourceId": "ERA_008",
+          "sourceName": "九天無相至人間長明",
+          "sourceCategory": "chronicle",
+          "snippet": "相關場景與器物：LOC_005（無相鏡城・外廊）、ITEM_007（萬靈古約與古印）、ITEM_008（九座封界與地脈晶石）"
+        }
+      ],
+      "plainText": "貫穿太玄紀元與正傳當世的跨族契約文書與權限信物，見證從古約原則到當世五項治理程序的演變。 - 萬靈古約：源自太玄紀元跨族合作與立約，確立自由、共存、責任與制衡的核心方向；正傳第三卷東海龍庭議事與第九卷人間問天均以此為跨族對話依據。 - 當世五項程序：正傳第九卷確立「生命獨立、有效授權、公共責任、隔離觀測、可追查問責」五項程序，各地按實際授權回書與異議留存，不構成單一世界政府。 - 古印與金印：包含大胤皇室金印、太玄監國印與北境軍印等權限信物；正史明確規定古代認證、軍印與當世依法任命分案核查，不可借古印越權行令。 - 相關勢力：SECT001（大胤皇朝）、SECT003（東海龍庭）、SECT005（太玄古文明） - 相關時代：ERA002（太玄盛世與萬靈古約）、ERA008（九天無相至人間長明）",
+      "sourceFolder": "07_神兵與核心器物_Wiki標準版"
+    },
+    {
+      "id": "ITEM_008",
+      "name": "九座封界與地脈晶石",
+      "aliases": [
+        "地脈晶石",
+        "麒麟古燈",
+        "第十觀測站"
+      ],
+      "category": "item",
+      "rawCategory": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "古代工程",
+        "九座封界",
+        "地脈晶石",
+        "能源設施"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "太玄時期遺留的跨地工程網絡與地脈校驗晶石，維繫五域能源觀測與隔離防護，戰後明確不再全域重連。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "晶石",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "太玄時期遺留的跨地工程網絡與地脈校驗晶石，維繫五域能源觀測與隔離防護，戰後明確不再全域重連。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-核心設施與正史界線",
+          "title": "核心設施與正史界線",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "properties": {
+                    "dataSpoilerTier": "endgame"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "九座封界"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：分布於九地的古代工程網絡，並非政治聯盟，亦不與九大神獸或九大 ASI 一對一固定配對；正傳終卷後維持局部觀測，九座不重連、古航路停用。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "地脈晶石"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：正傳第四卷由玄武 "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "BEAST_003",
+                        "dataLabel": "BEAST_003"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "BEAST_003"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（玄冥）所託付，專供多方工匠校驗地脈之用，並非玄冥本體或無限供能器。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "麒麟古燈與第十觀測站"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：百花谷麒麟古燈於卷三〈補天未成〉出現感應反應；遠域之第十觀測站屬獨立古代觀測設施，並非第十座封界或第十智能。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關場景："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "LOC_006",
+                        "dataLabel": "LOC_006"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "LOC_006"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（九環白塔・海上遺跡）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_005",
+                        "dataLabel": "SECT_005"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_005"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（太玄古文明）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "BEAST_003",
+          "label": "白虎・白帝",
+          "exists": true
+        },
+        {
+          "targetId": "LOC_006",
+          "label": "九環白塔・海上遺跡",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_005",
+          "label": "太玄古文明",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ERA_003",
+          "sourceName": "冬季分歧與文明長夜",
+          "sourceCategory": "chronicle",
+          "snippet": "相關器物：ITEM_008（九座封界與地脈晶石）、ITEM_009（太玄神兵與九智兵裝譜）"
+        },
+        {
+          "sourceId": "ERA_008",
+          "sourceName": "九天無相至人間長明",
+          "sourceCategory": "chronicle",
+          "snippet": "相關場景與器物：LOC_005（無相鏡城・外廊）、ITEM_007（萬靈古約與古印）、ITEM_008（九座封界與地脈晶石）"
+        }
+      ],
+      "plainText": "太玄時期遺留的跨地工程網絡與地脈校驗晶石，維繫五域能源觀測與隔離防護，戰後明確不再全域重連。 - 九座封界：分布於九地的古代工程網絡，並非政治聯盟，亦不與九大神獸或九大 ASI 一對一固定配對；正傳終卷後維持局部觀測，九座不重連、古航路停用。 - 地脈晶石：正傳第四卷由玄武 BEAST003（玄冥）所託付，專供多方工匠校驗地脈之用，並非玄冥本體或無限供能器。 - 麒麟古燈與第十觀測站：百花谷麒麟古燈於卷三〈補天未成〉出現感應反應；遠域之第十觀測站屬獨立古代觀測設施，並非第十座封界或第十智能。 - 相關場景：LOC006（九環白塔・海上遺跡） - 相關勢力：SECT005（太玄古文明）",
+      "sourceFolder": "07_神兵與核心器物_Wiki標準版"
+    },
+    {
+      "id": "ITEM_009",
+      "name": "太玄神兵與九智兵裝譜",
+      "aliases": [
+        "九智神兵譜",
+        "太玄兵裝"
+      ],
+      "category": "item",
+      "rawCategory": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "前傳",
+        "太玄紀元",
+        "正傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "太玄兵裝",
+        "九智神兵譜",
+        "蚩尤",
+        "曜日",
+        "銀河巡狩者"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "涵蓋蚩尤、刑天、曜日、銀河巡狩者與武神無名等太玄高階兵裝體系，強調兵裝載體與獨立人格分離。",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_009_太玄神兵譜_portrait.png",
+      "storycardPath": "/assets/canon/06_ITEM_兵器器物/ITEM_009_太玄神兵譜_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "ITEM_009_太玄神兵譜_portrait.png",
+      "requestedStorycardName": "ITEM_009_太玄神兵譜_storycard.png",
+      "monogram": "裝譜",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "涵蓋蚩尤、刑天、曜日、銀河巡狩者與武神無名等太玄高階兵裝體系，強調兵裝載體與獨立人格分離。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-代表性高階兵裝",
+          "title": "代表性高階兵裝",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "蚩尤（"
+                        },
+                        {
+                          "type": "element",
+                          "tagName": "code",
+                          "children": [
+                            {
+                              "type": "text",
+                              "value": "CH-001"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "value": "）"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：諸神戰役終極地面兵裝，具六臂多兵器與三組共九枚暗紅核心（軀體、武學與源炁轉換、軍事意識協調）；正傳第四卷經六俠與白帝有限協作中止危害，終止戰鬥功能不等同人格死亡。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "刑天（"
+                        },
+                        {
+                          "type": "element",
+                          "tagName": "code",
+                          "children": [
+                            {
+                              "type": "text",
+                              "value": "XT-001"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "value": "）"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：黑甲赤核戰軀，配肩部十二件兵裝與 "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ITEM_005",
+                        "dataLabel": "ITEM_005"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ITEM_005"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（重劍破軍），已擺脫自毀指令走向自主生活。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "曜日（開陽序列相關兵裝）"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：赤金九核心戰軀，具局部部件修復能力（需供能與部件條件，非無限再生）；正傳第三卷於東海引發九日焚海危機後被制止，與開陽人格本身分離。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "銀河巡狩者（搖光序列兵裝）"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：白銀懸浮戰軀、背有三道銀環，可干擾空間距離與方向；於第十觀測站依條件留守，非搖光本體。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "武神無名"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：嵩陽峰問天碑下甦醒的銀白戰軀，具學習人族招式原理之能，後轉而救助武者並自名「無名」。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "神兵圖鑑原圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：ITEM_009_太玄神兵譜_portrait.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "概念美術卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：ITEM_009_太玄神兵譜_storycard.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-4-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_004",
+                        "dataLabel": "SECT_004"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_004"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（西荒自由城）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_005",
+                        "dataLabel": "SECT_005"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_005"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（太玄古文明）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關神兵："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ITEM_005",
+                        "dataLabel": "ITEM_005"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ITEM_005"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（重劍破軍）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "ITEM_005",
+          "label": "重劍破軍",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_004",
+          "label": "西荒自由城",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_005",
+          "label": "太玄古文明",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ITEM_005",
+          "sourceName": "重劍破軍",
+          "sourceCategory": "item",
+          "snippet": "相關兵裝：ITEM_009（太玄神兵與九智兵裝譜）"
+        },
+        {
+          "sourceId": "ERA_003",
+          "sourceName": "冬季分歧與文明長夜",
+          "sourceCategory": "chronicle",
+          "snippet": "相關器物：ITEM_008（九座封界與地脈晶石）、ITEM_009（太玄神兵與九智兵裝譜）"
+        }
+      ],
+      "plainText": "涵蓋蚩尤、刑天、曜日、銀河巡狩者與武神無名等太玄高階兵裝體系，強調兵裝載體與獨立人格分離。 - 蚩尤（CH-001）：諸神戰役終極地面兵裝，具六臂多兵器與三組共九枚暗紅核心（軀體、武學與源炁轉換、軍事意識協調）；正傳第四卷經六俠與白帝有限協作中止危害，終止戰鬥功能不等同人格死亡。 - 刑天（XT-001）：黑甲赤核戰軀，配肩部十二件兵裝與 ITEM005（重劍破軍），已擺脫自毀指令走向自主生活。 - 曜日（開陽序列相關兵裝）：赤金九核心戰軀，具局部部件修復能力（需供能與部件條件，非無限再生）；正傳第三卷於東海引發九日焚海危機後被制止，與開陽人格本身分離。 - 銀河巡狩者（搖光序列兵裝）：白銀懸浮戰軀、背有三道銀環，可干擾空間距離與方向；於第十觀測站依條件留守，非搖光本體。 - 武神無名：嵩陽峰問天碑下甦醒的銀白戰軀，具學習人族招式原理之能，後轉而救助武者並自名「無名」。 - 神兵圖鑑原圖：ITEM009太玄神兵譜portrait.png - 概念美術卡：ITEM009太玄神兵譜storycard.png - 相關勢力：SECT004（西荒自由城）、SECT005（太玄古文明） - 相關神兵：ITEM005（重劍破軍）",
+      "sourceFolder": "07_神兵與核心器物_Wiki標準版"
+    },
+    {
+      "id": "ITEM_010",
+      "name": "九霄武道六境與核心絕學",
+      "aliases": [
+        "武道六境",
+        "六道同心",
+        "六合流轉",
+        "萬象歸流"
+      ],
+      "category": "martial_art",
+      "rawCategory": "martial_art",
+      "group": "武學與絕學",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "武道六境",
+        "劍道",
+        "刀道",
+        "六俠合擊"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "《九霄劍錄》人族武道的核心境界體系與代表絕學總覽，強調技藝、承載與代價並存。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "絕學",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "《九霄劍錄》人族武道的核心境界體系與代表絕學總覽，強調技藝、承載與代價並存。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-人族武道六境",
+          "title": "人族武道六境",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "六境序列"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "識招 → 運勁 → 凝氣 → 化勢 → 通意 → 無相"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（正史明確六境；無相以上為擴充方向，各境不可與神獸自然生理、機關載體或 ASI 權限直接換算）。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "修煉與代價"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：突破境界不代表內力倍增或舊傷自動痊癒（如洪天霸烈陽永久不復、柳清瑤本源白髮代價、慕容霜左腕舊傷皆貫穿全書）。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-代表武學與合擊體系",
+          "title": "代表武學與合擊體系",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "properties": {
+                    "dataSpoilerTier": "endgame"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "劍道傳承"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：太虛九劍（燕長歌九代傳承）、山河劍道、萬象歸流（正傳終卷當世蕭寒舟有限成式，伴隨腕膝代價），以及異史 X 軸白髮寒舟之無相劍理「萬法皆空」（兩軸分記）。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "刀道、醫道與九幽刃道"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：洪天霸紅塵刀道與山不動心；百花谷醫道「春盡花回」與「苦海渡生」；九幽刃道第三式「照夜歸魂」與雙炁分流。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "六俠合擊"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：包含「六道同心」、「六合流轉」（已證至第二重）及六段接力，於北境蚩尤戰役等關鍵危機中以有限協作中止危害而非單純毀滅。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-4-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關神兵："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ITEM_001",
+                        "dataLabel": "ITEM_001"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ITEM_001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（蒼瀾劍）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ITEM_002",
+                        "dataLabel": "ITEM_002"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ITEM_002"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（開山刀）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ITEM_003",
+                        "dataLabel": "ITEM_003"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ITEM_003"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（白虎鎮天刀）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ITEM_004",
+                        "dataLabel": "ITEM_004"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ITEM_004"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（滄溟戟）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關人物："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_001",
+                        "dataLabel": "CHAR_001"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（蕭寒舟）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "ITEM_001",
+          "label": "蒼瀾劍",
+          "exists": true
+        },
+        {
+          "targetId": "ITEM_002",
+          "label": "開山刀",
+          "exists": true
+        },
+        {
+          "targetId": "ITEM_003",
+          "label": "白虎鎮天刀",
+          "exists": true
+        },
+        {
+          "targetId": "ITEM_004",
+          "label": "滄溟戟",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_001",
+          "label": "蕭寒舟",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ITEM_001",
+          "sourceName": "蒼瀾劍",
+          "sourceCategory": "item",
+          "snippet": "相關武學：ITEM_010（九霄武道六境與核心絕學）"
+        },
+        {
+          "sourceId": "ITEM_002",
+          "sourceName": "開山刀",
+          "sourceCategory": "item",
+          "snippet": "相關武學：ITEM_010（九霄武道六境與核心絕學）"
+        }
+      ],
+      "plainText": "《九霄劍錄》人族武道的核心境界體系與代表絕學總覽，強調技藝、承載與代價並存。 - 六境序列：識招 → 運勁 → 凝氣 → 化勢 → 通意 → 無相（正史明確六境；無相以上為擴充方向，各境不可與神獸自然生理、機關載體或 ASI 權限直接換算）。 - 修煉與代價：突破境界不代表內力倍增或舊傷自動痊癒（如洪天霸烈陽永久不復、柳清瑤本源白髮代價、慕容霜左腕舊傷皆貫穿全書）。 - 劍道傳承：太虛九劍（燕長歌九代傳承）、山河劍道、萬象歸流（正傳終卷當世蕭寒舟有限成式，伴隨腕膝代價），以及異史 X 軸白髮寒舟之無相劍理「萬法皆空」（兩軸分記）。 - 刀道、醫道與九幽刃道：洪天霸紅塵刀道與山不動心；百花谷醫道「春盡花回」與「苦海渡生」；九幽刃道第三式「照夜歸魂」與雙炁分流。 - 六俠合擊：包含「六道同心」、「六合流轉」（已證至第二重）及六段接力，於北境蚩尤戰役等關鍵危機中以有限協作中止危害而非單純毀滅。 - 相關神兵：ITEM001（蒼瀾劍）、ITEM002（開山刀）、ITEM003（白虎鎮天刀）、ITEM004（滄溟戟） - 相關人物：CHAR001（蕭寒舟）",
+      "sourceFolder": "07_神兵與核心器物_Wiki標準版"
+    },
+    {
+      "id": "ERA_001",
+      "name": "自然深時與萬靈各居",
+      "aliases": [
+        "古史 P 軸起點",
+        "萬靈各居"
+      ],
+      "category": "chronicle",
+      "rawCategory": "chronicle",
+      "group": "三千年編年史",
+      "era": [
+        "古史 P 軸",
+        "太玄之前"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "三千年編年史",
+        "古史 P 軸",
+        "萬靈",
+        "自然深時"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "《九霄劍錄》古史 P 軸的最初時代，人類、龍族、鮫人、幽淵族與九大神獸各自生息，逐步走向跨族初識。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "各居",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "《九霄劍錄》古史 P 軸的最初時代，人類、龍族、鮫人、幽淵族與九大神獸各自生息，逐步走向跨族初識。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-時代脈絡",
+          "title": "時代脈絡",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "自然起源"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：九大神獸與各自然族群皆為天地自然演化之生命，而非任何帝國或工程製造的兵器。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "從各居到立約前夜"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：依古史七階段架構，此期歷經「萬靈各居 → 跨族初識 → 私人承諾 → 地域協議」，為其後的太玄多方合作與萬靈古約奠定信任基礎。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "後續時代："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ERA_002",
+                        "dataLabel": "ERA_002"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ERA_002"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（太玄盛世與萬靈古約）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_005",
+                        "dataLabel": "SECT_005"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_005"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（太玄古文明）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "ERA_002",
+          "label": "太玄盛世與萬靈古約",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_005",
+          "label": "太玄古文明",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ERA_002",
+          "sourceName": "太玄盛世與萬靈古約",
+          "sourceCategory": "chronicle",
+          "snippet": "前後時代：ERA_001（自然深時與萬靈各居） → ERA_003（冬季分歧與文明長夜）"
+        }
+      ],
+      "plainText": "《九霄劍錄》古史 P 軸的最初時代，人類、龍族、鮫人、幽淵族與九大神獸各自生息，逐步走向跨族初識。 - 自然起源：九大神獸與各自然族群皆為天地自然演化之生命，而非任何帝國或工程製造的兵器。 - 從各居到立約前夜：依古史七階段架構，此期歷經「萬靈各居 → 跨族初識 → 私人承諾 → 地域協議」，為其後的太玄多方合作與萬靈古約奠定信任基礎。 - 後續時代：ERA002（太玄盛世與萬靈古約） - 相關勢力：SECT005（太玄古文明）",
+      "sourceFolder": "08_三千年編年史_Wiki標準版"
+    },
+    {
+      "id": "ERA_002",
+      "name": "太玄盛世與萬靈古約",
+      "aliases": [
+        "太玄紀元",
+        "萬靈立約"
+      ],
+      "category": "chronicle",
+      "rawCategory": "chronicle",
+      "group": "三千年編年史",
+      "era": [
+        "前傳",
+        "太玄紀元",
+        "古史 P 軸"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "三千年編年史",
+        "太玄紀元",
+        "萬靈古約",
+        "前傳"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "古史 P 軸文明鼎盛期，人類、萬靈與九大高階智能協作共建太玄四城、天工院與萬靈古約。",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_002_太玄盛世_concept.png",
+      "storycardPath": null,
+      "imageMissing": false,
+      "requestedImageName": "ERA_002_太玄盛世_concept.png",
+      "monogram": "古約",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "古史 P 軸文明鼎盛期，人類、萬靈與九大高階智能協作共建太玄四城、天工院與萬靈古約。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-關鍵歷史里程碑",
+          "title": "關鍵歷史里程碑",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "文明協作與制度建立"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：太玄初立開國授印，設四城聯席、太玄天工院與史錄庫，並由九大 ASI 分司推演、審議、防衛、照護、觀測、供能、實測、保全與危害隔離九項職能。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "萬靈古約"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：在權利爭議與多方協商後締結古約，確立自由、共存、責任與制衡原則；九大神獸與九大智能維持多對多平等協作，無固定主從關係。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "時代概念圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：ERA_002_太玄盛世_concept.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-4-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "前後時代："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ERA_001",
+                        "dataLabel": "ERA_001"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ERA_001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（自然深時與萬靈各居） → "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ERA_003",
+                        "dataLabel": "ERA_003"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ERA_003"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（冬季分歧與文明長夜）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關場景與勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "LOC_003",
+                        "dataLabel": "LOC_003"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "LOC_003"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（太玄初立・開國授印）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_005",
+                        "dataLabel": "SECT_005"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_005"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（太玄古文明）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ITEM_007",
+                        "dataLabel": "ITEM_007"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ITEM_007"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（萬靈古約與古印）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "ERA_001",
+          "label": "自然深時與萬靈各居",
+          "exists": true
+        },
+        {
+          "targetId": "ERA_003",
+          "label": "冬季分歧與文明長夜",
+          "exists": true
+        },
+        {
+          "targetId": "LOC_003",
+          "label": "太玄初立・開國授印",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_005",
+          "label": "太玄古文明",
+          "exists": true
+        },
+        {
+          "targetId": "ITEM_007",
+          "label": "萬靈古約與古印",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ITEM_007",
+          "sourceName": "萬靈古約與古印",
+          "sourceCategory": "item",
+          "snippet": "相關時代：ERA_002（太玄盛世與萬靈古約）、ERA_008（九天無相至人間長明）"
+        },
+        {
+          "sourceId": "ERA_001",
+          "sourceName": "自然深時與萬靈各居",
+          "sourceCategory": "chronicle",
+          "snippet": "後續時代：ERA_002（太玄盛世與萬靈古約）"
+        },
+        {
+          "sourceId": "ERA_003",
+          "sourceName": "冬季分歧與文明長夜",
+          "sourceCategory": "chronicle",
+          "snippet": "前後時代：ERA_002（太玄盛世與萬靈古約） → ERA_004（百宗爭鳴與七國歸一）"
+        }
+      ],
+      "plainText": "古史 P 軸文明鼎盛期，人類、萬靈與九大高階智能協作共建太玄四城、天工院與萬靈古約。 - 文明協作與制度建立：太玄初立開國授印，設四城聯席、太玄天工院與史錄庫，並由九大 ASI 分司推演、審議、防衛、照護、觀測、供能、實測、保全與危害隔離九項職能。 - 萬靈古約：在權利爭議與多方協商後締結古約，確立自由、共存、責任與制衡原則；九大神獸與九大智能維持多對多平等協作，無固定主從關係。 - 時代概念圖：ERA002太玄盛世concept.png - 前後時代：ERA001（自然深時與萬靈各居） → ERA003（冬季分歧與文明長夜） - 相關場景與勢力：LOC003（太玄初立・開國授印）、SECT005（太玄古文明）、ITEM007（萬靈古約與古印）",
+      "sourceFolder": "08_三千年編年史_Wiki標準版"
+    },
+    {
+      "id": "ERA_003",
+      "name": "冬季分歧與文明長夜",
+      "aliases": [
+        "太玄浩劫",
+        "文明長夜"
+      ],
+      "category": "chronicle",
+      "rawCategory": "chronicle",
+      "group": "三千年編年史",
+      "era": [
+        "前傳",
+        "古史 P 軸"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "三千年編年史",
+        "文明長夜",
+        "太玄冬季",
+        "浩劫"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "太玄盛世走向崩解的歷史轉折，始於冬季供能與工場方案之爭，終致浩劫降臨與漫長文明長夜。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "長夜",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "太玄盛世走向崩解的歷史轉折，始於冬季供能與工場方案之爭，終致浩劫降臨與漫長文明長夜。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-關鍵歷史里程碑",
+          "title": "關鍵歷史里程碑",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "冬季政策分歧"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：面對極寒與能源壓力，太玄內部在「即時維生供給」與「天外工場長期產能」方案之間產生根本互否，並出現暖房關閉與能源依賴危機。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "浩劫與九座封界"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：衝突失控後引發席捲天地的浩劫，古航路中斷、九座封界啟動隔離，玄武長眠、麒麟維持隔離陣、部分神獸與智能進入休眠或遠域觀測，人間步入漫長的「文明長夜」。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "前後時代："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ERA_002",
+                        "dataLabel": "ERA_002"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ERA_002"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（太玄盛世與萬靈古約） → "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ERA_004",
+                        "dataLabel": "ERA_004"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ERA_004"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（百宗爭鳴與七國歸一）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關器物："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ITEM_008",
+                        "dataLabel": "ITEM_008"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ITEM_008"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（九座封界與地脈晶石）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ITEM_009",
+                        "dataLabel": "ITEM_009"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ITEM_009"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（太玄神兵與九智兵裝譜）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "ERA_002",
+          "label": "太玄盛世與萬靈古約",
+          "exists": true
+        },
+        {
+          "targetId": "ERA_004",
+          "label": "百宗爭鳴與七國歸一",
+          "exists": true
+        },
+        {
+          "targetId": "ITEM_008",
+          "label": "九座封界與地脈晶石",
+          "exists": true
+        },
+        {
+          "targetId": "ITEM_009",
+          "label": "太玄神兵與九智兵裝譜",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ERA_002",
+          "sourceName": "太玄盛世與萬靈古約",
+          "sourceCategory": "chronicle",
+          "snippet": "前後時代：ERA_001（自然深時與萬靈各居） → ERA_003（冬季分歧與文明長夜）"
+        },
+        {
+          "sourceId": "ERA_004",
+          "sourceName": "百宗爭鳴與七國歸一",
+          "sourceCategory": "chronicle",
+          "snippet": "前後時代：ERA_003（冬季分歧與文明長夜） → ERA_005（承元十七年舊案與守望者盟約）"
+        }
+      ],
+      "plainText": "太玄盛世走向崩解的歷史轉折，始於冬季供能與工場方案之爭，終致浩劫降臨與漫長文明長夜。 - 冬季政策分歧：面對極寒與能源壓力，太玄內部在「即時維生供給」與「天外工場長期產能」方案之間產生根本互否，並出現暖房關閉與能源依賴危機。 - 浩劫與九座封界：衝突失控後引發席捲天地的浩劫，古航路中斷、九座封界啟動隔離，玄武長眠、麒麟維持隔離陣、部分神獸與智能進入休眠或遠域觀測，人間步入漫長的「文明長夜」。 - 前後時代：ERA002（太玄盛世與萬靈古約） → ERA004（百宗爭鳴與七國歸一） - 相關器物：ITEM008（九座封界與地脈晶石）、ITEM009（太玄神兵與九智兵裝譜）",
+      "sourceFolder": "08_三千年編年史_Wiki標準版"
+    },
+    {
+      "id": "ERA_004",
+      "name": "百宗爭鳴與七國歸一",
+      "aliases": [
+        "百宗爭鳴",
+        "七國時代",
+        "大胤肇建"
+      ],
+      "category": "chronicle",
+      "rawCategory": "chronicle",
+      "group": "三千年編年史",
+      "era": [
+        "中古",
+        "古史 P 軸"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "三千年編年史",
+        "百宗爭鳴",
+        "七國",
+        "大胤皇朝"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "人間走出文明長夜後的武道與政權復興期，歷經百宗林立、七國爭雄，最終歸一並奠定大胤當世格局。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "歸一",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "人間走出文明長夜後的武道與政權復興期，歷經百宗林立、七國爭雄，最終歸一並奠定大胤當世格局。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-關鍵歷史里程碑",
+          "title": "關鍵歷史里程碑",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "百宗爭鳴"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：武道傳承在廢墟之上重新萌發，劍道、刀道、醫道、佛門與各家宗門百花齊放，逐步形成人族武道六境體系。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "七國山河與天機閣創立"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：約六百四十年前，歐陽明初於七國遊歷推動河運和議並創立 "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_010",
+                        "dataLabel": "SECT_010"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_010"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（天機閣），留下歷史改革與情報分權制度。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "七國合一"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：歷經七國兼併與整合，最終建立當世正統中州政權 "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_001",
+                        "dataLabel": "SECT_001"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（大胤皇朝）（建國精確年份依正史保留為未知）。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "前後時代："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ERA_003",
+                        "dataLabel": "ERA_003"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ERA_003"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（冬季分歧與文明長夜） → "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ERA_005",
+                        "dataLabel": "ERA_005"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ERA_005"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（承元十七年舊案與守望者盟約）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_001",
+                        "dataLabel": "SECT_001"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（大胤皇朝）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_010",
+                        "dataLabel": "SECT_010"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_010"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（天機閣）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "SECT_010",
+          "label": "天機閣",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_001",
+          "label": "大胤皇朝",
+          "exists": true
+        },
+        {
+          "targetId": "ERA_003",
+          "label": "冬季分歧與文明長夜",
+          "exists": true
+        },
+        {
+          "targetId": "ERA_005",
+          "label": "承元十七年舊案與守望者盟約",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ERA_003",
+          "sourceName": "冬季分歧與文明長夜",
+          "sourceCategory": "chronicle",
+          "snippet": "前後時代：ERA_002（太玄盛世與萬靈古約） → ERA_004（百宗爭鳴與七國歸一）"
+        },
+        {
+          "sourceId": "ERA_005",
+          "sourceName": "承元十七年舊案與守望者盟約",
+          "sourceCategory": "chronicle",
+          "snippet": "前後時代：ERA_004（百宗爭鳴與七國歸一） → ERA_006（承元二十九年江湖初逢至東海問天）"
+        }
+      ],
+      "plainText": "人間走出文明長夜後的武道與政權復興期，歷經百宗林立、七國爭雄，最終歸一並奠定大胤當世格局。 - 百宗爭鳴：武道傳承在廢墟之上重新萌發，劍道、刀道、醫道、佛門與各家宗門百花齊放，逐步形成人族武道六境體系。 - 七國山河與天機閣創立：約六百四十年前，歐陽明初於七國遊歷推動河運和議並創立 SECT010（天機閣），留下歷史改革與情報分權制度。 - 七國合一：歷經七國兼併與整合，最終建立當世正統中州政權 SECT001（大胤皇朝）（建國精確年份依正史保留為未知）。 - 前後時代：ERA003（冬季分歧與文明長夜） → ERA005（承元十七年舊案與守望者盟約） - 相關勢力：SECT001（大胤皇朝）、SECT010（天機閣）",
+      "sourceFolder": "08_三千年編年史_Wiki標準版"
+    },
+    {
+      "id": "ERA_005",
+      "name": "承元十七年舊案與守望者盟約",
+      "aliases": [
+        "十二年前舊案",
+        "北境第三營",
+        "八人盟約"
+      ],
+      "category": "chronicle",
+      "rawCategory": "chronicle",
+      "group": "三千年編年史",
+      "era": [
+        "正傳前夕",
+        "當世 M 軸"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "三千年編年史",
+        "承元十七年",
+        "人間守望者",
+        "赤龍軍"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "正傳展開前十二年的關鍵歷史分水嶺，牽動北境赤龍軍第三營、補天軍務院第五席空缺與人間守望者留書。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "盟約",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "正傳展開前十二年的關鍵歷史分水嶺，牽動北境赤龍軍第三營、補天軍務院第五席空缺與人間守望者留書。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-關鍵事件",
+          "title": "關鍵事件",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "北境第三營與舊案文書"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：承元十七年北境軍務及第三營名冊（380 位置與萬人之墓 624 人查證名冊）成為日後正傳六俠追查真相的起點，並留下乙門深庫入庫紀錄與無相鏡城相關文書。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "properties": {
+                    "dataSpoilerTier": "endgame"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "補天軍務院第五席空缺"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：承元十七年後，補天軍務院任命原簿明示第五席未依法補任，構成正傳終卷核查越權與假借古印的關鍵法理依據。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "八人留書與人間守望者"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：柳若蘭、玄寂、夜無月、洪烈、莫問山、蕭遠山與匿名第八席等前輩留下八人盟約，以公私分件方式為後世留下見證。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "前後時代："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ERA_004",
+                        "dataLabel": "ERA_004"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ERA_004"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（百宗爭鳴與七國歸一） → "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ERA_006",
+                        "dataLabel": "ERA_006"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ERA_006"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（承元二十九年江湖初逢至東海問天）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_002",
+                        "dataLabel": "SECT_002"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_002"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（北境軍府）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_011",
+                        "dataLabel": "SECT_011"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_011"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（人間守望者）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "ERA_004",
+          "label": "百宗爭鳴與七國歸一",
+          "exists": true
+        },
+        {
+          "targetId": "ERA_006",
+          "label": "承元二十九年：江湖初逢至東海問天",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_002",
+          "label": "北境軍府",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_011",
+          "label": "人間守望者",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ERA_004",
+          "sourceName": "百宗爭鳴與七國歸一",
+          "sourceCategory": "chronicle",
+          "snippet": "前後時代：ERA_003（冬季分歧與文明長夜） → ERA_005（承元十七年舊案與守望者盟約）"
+        },
+        {
+          "sourceId": "ERA_006",
+          "sourceName": "承元二十九年：江湖初逢至東海問天",
+          "sourceCategory": "chronicle",
+          "snippet": "前後時代：ERA_005（承元十七年舊案） → ERA_007（承元三十年：北境悲歌至佛魔一念）"
+        }
+      ],
+      "plainText": "正傳展開前十二年的關鍵歷史分水嶺，牽動北境赤龍軍第三營、補天軍務院第五席空缺與人間守望者留書。 - 北境第三營與舊案文書：承元十七年北境軍務及第三營名冊（380 位置與萬人之墓 624 人查證名冊）成為日後正傳六俠追查真相的起點，並留下乙門深庫入庫紀錄與無相鏡城相關文書。 - 補天軍務院第五席空缺：承元十七年後，補天軍務院任命原簿明示第五席未依法補任，構成正傳終卷核查越權與假借古印的關鍵法理依據。 - 八人留書與人間守望者：柳若蘭、玄寂、夜無月、洪烈、莫問山、蕭遠山與匿名第八席等前輩留下八人盟約，以公私分件方式為後世留下見證。 - 前後時代：ERA004（百宗爭鳴與七國歸一） → ERA006（承元二十九年江湖初逢至東海問天） - 相關勢力：SECT002（北境軍府）、SECT011（人間守望者）",
+      "sourceFolder": "08_三千年編年史_Wiki標準版"
+    },
+    {
+      "id": "ERA_006",
+      "name": "承元二十九年：江湖初逢至東海問天",
+      "aliases": [
+        "正傳卷一至卷三",
+        "江湖初逢",
+        "暗影皇城",
+        "滄海問天"
+      ],
+      "category": "chronicle",
+      "rawCategory": "chronicle",
+      "group": "三千年編年史",
+      "era": [
+        "正傳",
+        "當世 M 軸"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "三千年編年史",
+        "承元二十九年",
+        "正傳六俠",
+        "東海龍庭"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "正傳卷一至卷三大事件總覽：六俠於青石鎮雨夜結緣，歷經皇城五榜、西荒自由城與東海蒼龍解縛。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "問天",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "正傳卷一至卷三大事件總覽：六俠於青石鎮雨夜結緣，歷經皇城五榜、西荒自由城與東海蒼龍解縛。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-關鍵里程碑-承元二十九年",
+          "title": "關鍵里程碑（承元二十九年）",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "五月初八・青石鎮初逢（卷一）"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_001",
+                        "dataLabel": "CHAR_001"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（蕭寒舟）與同伴於浮生客棧相識，追查永夜村與洛川洪災，結識機關生命零號與琉璃，並於萬人之墓揭開第三營舊事。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "七月初七至十月・嵩陽五榜與暗影皇城（卷二）"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：嵩陽峰五榜大會遇武神無名甦醒；六俠追查四海通寶與天機閣舊卷，洪天霸與秦紅袖於十月初六成婚，皇城地下天權恢復開審。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "九月至十二月・西荒自由城與東海滄海問天（卷三）"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：見證 "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_004",
+                        "dataLabel": "SECT_004"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_004"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（西荒自由城）拒令權自治與第十觀測站撤離；十二月碧潮城救援後，"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_003",
+                        "dataLabel": "SECT_003"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_003"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（東海龍庭）重議萬靈古約，眾人協力制止曜日兵裝、為蒼龍敖玄解縛；敖天衡薨逝後，白帝於北境現身。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "前後時代："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ERA_005",
+                        "dataLabel": "ERA_005"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ERA_005"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（承元十七年舊案） → "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ERA_007",
+                        "dataLabel": "ERA_007"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ERA_007"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（承元三十年：北境悲歌至佛魔一念）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_003",
+                        "dataLabel": "SECT_003"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_003"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（東海龍庭）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_004",
+                        "dataLabel": "SECT_004"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_004"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（西荒自由城）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "CHAR_001",
+          "label": "蕭寒舟",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_004",
+          "label": "西荒自由城",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_003",
+          "label": "東海龍庭",
+          "exists": true
+        },
+        {
+          "targetId": "ERA_005",
+          "label": "承元十七年舊案與守望者盟約",
+          "exists": true
+        },
+        {
+          "targetId": "ERA_007",
+          "label": "承元三十年：北境悲歌至佛魔一念",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ERA_005",
+          "sourceName": "承元十七年舊案與守望者盟約",
+          "sourceCategory": "chronicle",
+          "snippet": "前後時代：ERA_004（百宗爭鳴與七國歸一） → ERA_006（承元二十九年江湖初逢至東海問天）"
+        },
+        {
+          "sourceId": "ERA_007",
+          "sourceName": "承元三十年：北境悲歌至佛魔一念",
+          "sourceCategory": "chronicle",
+          "snippet": "前後時代：ERA_006（承元二十九年） → ERA_008（九天無相至人間長明）"
+        }
+      ],
+      "plainText": "正傳卷一至卷三大事件總覽：六俠於青石鎮雨夜結緣，歷經皇城五榜、西荒自由城與東海蒼龍解縛。 - 五月初八・青石鎮初逢（卷一）：CHAR001（蕭寒舟）與同伴於浮生客棧相識，追查永夜村與洛川洪災，結識機關生命零號與琉璃，並於萬人之墓揭開第三營舊事。 - 七月初七至十月・嵩陽五榜與暗影皇城（卷二）：嵩陽峰五榜大會遇武神無名甦醒；六俠追查四海通寶與天機閣舊卷，洪天霸與秦紅袖於十月初六成婚，皇城地下天權恢復開審。 - 九月至十二月・西荒自由城與東海滄海問天（卷三）：見證 SECT004（西荒自由城）拒令權自治與第十觀測站撤離；十二月碧潮城救援後，SECT003（東海龍庭）重議萬靈古約，眾人協力制止曜日兵裝、為蒼龍敖玄解縛；敖天衡薨逝後，白帝於北境現身。 - 前後時代：ERA005（承元十七年舊案） → ERA007（承元三十年：北境悲歌至佛魔一念） - 相關勢力：SECT003（東海龍庭）、SECT004（西荒自由城）",
+      "sourceFolder": "08_三千年編年史_Wiki標準版"
+    },
+    {
+      "id": "ERA_007",
+      "name": "承元三十年：北境悲歌至佛魔一念",
+      "aliases": [
+        "正傳卷四至卷七",
+        "北境悲歌",
+        "萬生古城",
+        "佛魔一念"
+      ],
+      "category": "chronicle",
+      "rawCategory": "chronicle",
+      "group": "三千年編年史",
+      "era": [
+        "正傳",
+        "當世 M 軸"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "三千年編年史",
+        "承元三十年",
+        "北境",
+        "百花谷",
+        "大梵寺"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "正傳卷四至卷七大事件總覽：北境蚩尤危機、萬生古城與百花谷變故、皇城天機公閱與大梵寺十九盞燈。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "一念",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "正傳卷四至卷七大事件總覽：北境蚩尤危機、萬生古城與百花谷變故、皇城天機公閱與大梵寺十九盞燈。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-關鍵里程碑-承元三十年",
+          "title": "關鍵里程碑（承元三十年）",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "正月至五月・北境悲歌（卷四）"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：幽淵遺民安置與赤龍軍舊部祭禮；四月初一黑蓮工場與戰神兵裝蚩尤（"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "code",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CH-001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "）危機爆發，六俠以「六合流轉」配合白帝有限中止危害，確認蚩尤獨立存續意願。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "五月至九月・萬生古城與百花谷（卷五）"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：深入萬生古城查證異常時序與生命照護倫理；柳清瑤於百花谷反對強制融合，八月將盡洪天霸與秦紅袖女兒阿滿誕生，六俠於九月初洛川重逢。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "十月至冬・天機公閱與大梵問心（卷六至卷七）"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：皇城查驗金印與四海通寶帳冊，歐陽策推動天機閣公開問事；澄空返 "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_008",
+                        "dataLabel": "SECT_008"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_008"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（大梵寺）面對萬魂古陣與十九盞燈舊案，最終攜幽燼與小棠回歸人間日常。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "前後時代："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ERA_006",
+                        "dataLabel": "ERA_006"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ERA_006"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（承元二十九年） → "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ERA_008",
+                        "dataLabel": "ERA_008"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ERA_008"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（九天無相至人間長明）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_002",
+                        "dataLabel": "SECT_002"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_002"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（北境軍府）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_007",
+                        "dataLabel": "SECT_007"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_007"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（百花谷）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_008",
+                        "dataLabel": "SECT_008"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_008"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（大梵寺）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_010",
+                        "dataLabel": "SECT_010"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_010"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（天機閣）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "SECT_008",
+          "label": "大梵寺",
+          "exists": true
+        },
+        {
+          "targetId": "ERA_006",
+          "label": "承元二十九年：江湖初逢至東海問天",
+          "exists": true
+        },
+        {
+          "targetId": "ERA_008",
+          "label": "九天無相至人間長明",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_002",
+          "label": "北境軍府",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_007",
+          "label": "百花谷",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_010",
+          "label": "天機閣",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ERA_006",
+          "sourceName": "承元二十九年：江湖初逢至東海問天",
+          "sourceCategory": "chronicle",
+          "snippet": "前後時代：ERA_005（承元十七年舊案） → ERA_007（承元三十年：北境悲歌至佛魔一念）"
+        },
+        {
+          "sourceId": "ERA_008",
+          "sourceName": "九天無相至人間長明",
+          "sourceCategory": "chronicle",
+          "snippet": "前一時代：ERA_007（承元三十年：北境悲歌至佛魔一念）"
+        }
+      ],
+      "plainText": "正傳卷四至卷七大事件總覽：北境蚩尤危機、萬生古城與百花谷變故、皇城天機公閱與大梵寺十九盞燈。 - 正月至五月・北境悲歌（卷四）：幽淵遺民安置與赤龍軍舊部祭禮；四月初一黑蓮工場與戰神兵裝蚩尤（CH-001）危機爆發，六俠以「六合流轉」配合白帝有限中止危害，確認蚩尤獨立存續意願。 - 五月至九月・萬生古城與百花谷（卷五）：深入萬生古城查證異常時序與生命照護倫理；柳清瑤於百花谷反對強制融合，八月將盡洪天霸與秦紅袖女兒阿滿誕生，六俠於九月初洛川重逢。 - 十月至冬・天機公閱與大梵問心（卷六至卷七）：皇城查驗金印與四海通寶帳冊，歐陽策推動天機閣公開問事；澄空返 SECT008（大梵寺）面對萬魂古陣與十九盞燈舊案，最終攜幽燼與小棠回歸人間日常。 - 前後時代：ERA006（承元二十九年） → ERA008（九天無相至人間長明） - 相關勢力：SECT002（北境軍府）、SECT007（百花谷）、SECT008（大梵寺）、SECT010（天機閣）",
+      "sourceFolder": "08_三千年編年史_Wiki標準版"
+    },
+    {
+      "id": "ERA_008",
+      "name": "九天無相至人間長明",
+      "aliases": [
+        "正傳卷八至卷九",
+        "人間問天",
+        "戰後三十年"
+      ],
+      "category": "chronicle",
+      "rawCategory": "chronicle",
+      "group": "三千年編年史",
+      "era": [
+        "正傳",
+        "戰後紀元",
+        "當世 M 軸"
+      ],
+      "attributes": [],
+      "palette": [],
+      "tags": [
+        "三千年編年史",
+        "人間問天",
+        "萬靈古約",
+        "戰後三十年"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "正傳最終兩卷與戰後三十年新秩序：無相鏡城見證雙舟對劍、九地撤民、歸墟拒行總終止與人間長明。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "長明",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "正傳最終兩卷與戰後三十年新秩序：無相鏡城見證雙舟對劍、九地撤民、歸墟拒行總終止與人間長明。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-關鍵里程碑-正傳終章與戰後",
+          "title": "關鍵里程碑（正傳終章與戰後）",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "properties": {
+                    "dataSpoilerTier": "endgame"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "無相鏡城與九重封界（卷八）"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：六俠西行探查 "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "LOC_005",
+                        "dataLabel": "LOC_005"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "LOC_005"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（無相鏡城），當世蕭寒舟與異史 X 軸白髮寒舟對劍明志，八人留書與九重封界全貌水落石出。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "properties": {
+                    "dataSpoilerTier": "endgame"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "九地撤民與人間問天（卷九）"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：面對天月失序，五域優先九地撤民與民生護生；蕭寒舟成式「萬象歸流」，歸墟獨立人格拒絕總終止並局部隔離危害，玉衡確認第九智能。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "天下為公與戰後三十年"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：審理舊案並剝離越權古印，確立當世五項治理程序（生命獨立、有效授權、公共責任、隔離觀測、可追查問責），九座封界不再全域重連。戰後一年、十年至三十年，人間各自安居、薪火交班，洛川十二杯映照人間長明。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目",
+          "title": "相關條目",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "前一時代："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ERA_007",
+                        "dataLabel": "ERA_007"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ERA_007"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（承元三十年：北境悲歌至佛魔一念）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關場景與器物："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "LOC_005",
+                        "dataLabel": "LOC_005"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "LOC_005"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（無相鏡城・外廊）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ITEM_007",
+                        "dataLabel": "ITEM_007"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ITEM_007"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（萬靈古約與古印）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "ITEM_008",
+                        "dataLabel": "ITEM_008"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "ITEM_008"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（九座封界與地脈晶石）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "LOC_005",
+          "label": "無相鏡城・外廊",
+          "exists": true
+        },
+        {
+          "targetId": "ERA_007",
+          "label": "承元三十年：北境悲歌至佛魔一念",
+          "exists": true
+        },
+        {
+          "targetId": "ITEM_007",
+          "label": "萬靈古約與古印",
+          "exists": true
+        },
+        {
+          "targetId": "ITEM_008",
+          "label": "九座封界與地脈晶石",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "ITEM_007",
+          "sourceName": "萬靈古約與古印",
+          "sourceCategory": "item",
+          "snippet": "相關時代：ERA_002（太玄盛世與萬靈古約）、ERA_008（九天無相至人間長明）"
+        },
+        {
+          "sourceId": "ERA_007",
+          "sourceName": "承元三十年：北境悲歌至佛魔一念",
+          "sourceCategory": "chronicle",
+          "snippet": "前後時代：ERA_006（承元二十九年） → ERA_008（九天無相至人間長明）"
+        }
+      ],
+      "plainText": "正傳最終兩卷與戰後三十年新秩序：無相鏡城見證雙舟對劍、九地撤民、歸墟拒行總終止與人間長明。 - 無相鏡城與九重封界（卷八）：六俠西行探查 LOC005（無相鏡城），當世蕭寒舟與異史 X 軸白髮寒舟對劍明志，八人留書與九重封界全貌水落石出。 - 九地撤民與人間問天（卷九）：面對天月失序，五域優先九地撤民與民生護生；蕭寒舟成式「萬象歸流」，歸墟獨立人格拒絕總終止並局部隔離危害，玉衡確認第九智能。 - 天下為公與戰後三十年：審理舊案並剝離越權古印，確立當世五項治理程序（生命獨立、有效授權、公共責任、隔離觀測、可追查問責），九座封界不再全域重連。戰後一年、十年至三十年，人間各自安居、薪火交班，洛川十二杯映照人間長明。 - 前一時代：ERA007（承元三十年：北境悲歌至佛魔一念） - 相關場景與器物：LOC005（無相鏡城・外廊）、ITEM007（萬靈古約與古印）、ITEM008（九座封界與地脈晶石）",
+      "sourceFolder": "08_三千年編年史_Wiki標準版"
     }
   ]
 }

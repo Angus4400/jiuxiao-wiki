@@ -8,6 +8,7 @@ export type WikiCategoryKey =
   | 'polity'
   | 'martial_art'
   | 'item'
+  | 'chronicle'
   | (string & {});
 
 export type SpoilerTier = 'safe' | 'prequel' | 'main' | 'endgame';
