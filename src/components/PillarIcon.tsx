@@ -46,6 +46,8 @@ export function getPillarCssColor(category: WikiCategoryKey): string {
       return 'var(--pillar-mech)';
     case 'location':
       return 'var(--pillar-location)';
+    case 'polity':
+      return 'var(--pillar-polity)';
     default:
       return 'var(--pillar-extra)';
   }

@@ -4,7 +4,7 @@ import { RelationshipGraphClient } from '@/components/RelationshipGraphClient';
 
 export const metadata: Metadata = {
   title: '互動關聯圖譜',
-  description: '《九霄劍錄》正傳六俠、九大神獸、九大 ASI 與九大機關生命互動關聯圖譜。',
+  description: '《九霄劍錄》正傳六俠、九大神獸、九大 ASI、九大機關生命、重點人物、核心場景與地理及核心勢力與門派互動關聯圖譜。',
 };
 
 export default function GraphPage() {

@@ -206,7 +206,7 @@ export function HomeDashboard({ totalEntries, pillars, eras, tags, covers, entri
         </div>
 
         {extraPillars.length > 0 && (
-          <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {extraPillars.map((pillar) => {
               const active = selectedCategory === pillar.key;
               const accent = getPillarCssColor(pillar.key);

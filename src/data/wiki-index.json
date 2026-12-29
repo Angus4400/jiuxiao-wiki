@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T11:37:42.337Z",
+  "generatedAt": "2026-12-29T12:58:02.482Z",
   "authorMode": false,
-  "totalEntries": 69,
+  "totalEntries": 81,
   "pillars": [
     {
       "key": "character",
@@ -68,20 +68,31 @@
       "order": 6,
       "isCorePillar": false,
       "count": 6
+    },
+    {
+      "key": "polity",
+      "label": "核心勢力與門派",
+      "shortLabel": "勢力",
+      "description": "五域政權、江湖宗門、太玄古文明與商盟勢力譜系",
+      "accentHex": "#A470B8",
+      "accentToken": "var(--pillar-polity)",
+      "order": 7,
+      "isCorePillar": false,
+      "count": 12
     }
   ],
   "eras": [
     {
       "era": "太玄紀元",
-      "count": 18
+      "count": 19
     },
     {
       "era": "前傳",
-      "count": 26
+      "count": 30
     },
     {
       "era": "正傳",
-      "count": 51
+      "count": 62
     },
     {
       "era": "外傳",
@@ -114,6 +125,10 @@
       "count": 12
     },
     {
+      "tag": "正傳六俠",
+      "count": 7
+    },
+    {
       "tag": "六小生靈",
       "count": 6
     },
@@ -126,12 +141,24 @@
       "count": 6
     },
     {
-      "tag": "正傳六俠",
+      "tag": "靈寵",
       "count": 6
     },
     {
-      "tag": "靈寵",
-      "count": 6
+      "tag": "江湖宗門",
+      "count": 5
+    },
+    {
+      "tag": "五域政權",
+      "count": 4
+    },
+    {
+      "tag": "中州",
+      "count": 3
+    },
+    {
+      "tag": "龍族",
+      "count": 3
     },
     {
       "tag": "天空",
@@ -147,10 +174,6 @@
     },
     {
       "tag": "深海",
-      "count": 2
-    },
-    {
-      "tag": "龍族",
       "count": 2
     },
     {
@@ -182,6 +205,10 @@
       "count": 1
     },
     {
+      "tag": "大梵山",
+      "count": 1
+    },
+    {
       "tag": "大梵寺",
       "count": 1
     },
@@ -210,6 +237,10 @@
       "count": 1
     },
     {
+      "tag": "太玄紀元",
+      "count": 1
+    },
+    {
       "tag": "幻月城",
       "count": 1
     },
@@ -218,7 +249,15 @@
       "count": 1
     },
     {
+      "tag": "北境",
+      "count": 1
+    },
+    {
       "tag": "北境將門",
+      "count": 1
+    },
+    {
+      "tag": "古文明",
       "count": 1
     },
     {
@@ -230,6 +269,10 @@
       "count": 1
     },
     {
+      "tag": "民間網絡",
+      "count": 1
+    },
+    {
       "tag": "永夜律時大祭司",
       "count": 1
     },
@@ -238,11 +281,19 @@
       "count": 1
     },
     {
+      "tag": "共同藥棚",
+      "count": 1
+    },
+    {
       "tag": "地脈",
       "count": 1
     },
     {
       "tag": "好奇學者",
+      "count": 1
+    },
+    {
+      "tag": "守望者",
       "count": 1
     },
     {
@@ -266,6 +317,22 @@
       "count": 1
     },
     {
+      "tag": "西荒",
+      "count": 1
+    },
+    {
+      "tag": "佛門",
+      "count": 1
+    },
+    {
+      "tag": "戒律",
+      "count": 1
+    },
+    {
+      "tag": "赤龍軍",
+      "count": 1
+    },
+    {
       "tag": "防禦",
       "count": 1
     },
@@ -274,7 +341,15 @@
       "count": 1
     },
     {
+      "tag": "官署",
+      "count": 1
+    },
+    {
       "tag": "承載",
+      "count": 1
+    },
+    {
+      "tag": "東海",
       "count": 1
     },
     {
@@ -298,6 +373,10 @@
       "count": 1
     },
     {
+      "tag": "前傳",
+      "count": 1
+    },
+    {
       "tag": "前傳名場面",
       "count": 1
     },
@@ -306,7 +385,31 @@
       "count": 1
     },
     {
+      "tag": "南嶺",
+      "count": 1
+    },
+    {
       "tag": "南嶺青石鎮",
+      "count": 1
+    },
+    {
+      "tag": "幽冥谷",
+      "count": 1
+    },
+    {
+      "tag": "洛川公閱",
+      "count": 1
+    },
+    {
+      "tag": "軍事防衛",
+      "count": 1
+    },
+    {
+      "tag": "冥宗",
+      "count": 1
+    },
+    {
+      "tag": "姬氏皇室",
       "count": 1
     },
     {
@@ -323,6 +426,18 @@
     },
     {
       "tag": "破軍先鋒",
+      "count": 1
+    },
+    {
+      "tag": "商業金融",
+      "count": 1
+    },
+    {
+      "tag": "商盟",
+      "count": 1
+    },
+    {
+      "tag": "情報檔案",
       "count": 1
     },
     {
@@ -346,7 +461,15 @@
       "count": 1
     },
     {
+      "tag": "萬靈古約",
+      "count": 1
+    },
+    {
       "tag": "葬花劍",
+      "count": 1
+    },
+    {
+      "tag": "跨地古盟",
       "count": 1
     },
     {
@@ -374,11 +497,35 @@
       "count": 1
     },
     {
+      "tag": "劍道",
+      "count": 1
+    },
+    {
       "tag": "劍道師承",
       "count": 1
     },
     {
+      "tag": "影宗",
+      "count": 1
+    },
+    {
+      "tag": "醉月樓",
+      "count": 1
+    },
+    {
+      "tag": "噬宗",
+      "count": 1
+    },
+    {
       "tag": "戰場統領",
+      "count": 1
+    },
+    {
+      "tag": "機關生命",
+      "count": 1
+    },
+    {
+      "tag": "機關自治",
       "count": 1
     },
     {
@@ -398,11 +545,23 @@
       "count": 1
     },
     {
+      "tag": "謝氏",
+      "count": 1
+    },
+    {
+      "tag": "鮫人學宮",
+      "count": 1
+    },
+    {
       "tag": "藏劍山莊",
       "count": 1
     },
     {
       "tag": "醫者",
+      "count": 1
+    },
+    {
+      "tag": "醫道",
       "count": 1
     },
     {
@@ -1297,6 +1456,12 @@
           "sourceName": "謝雲庭",
           "sourceCategory": "featured_character",
           "snippet": "藏劍山莊四公子，正傳重要配角之一，與 蕭寒舟 及藏劍山莊線有所淵源。（詳細生平與卷次紀錄待後續補完）"
+        },
+        {
+          "sourceId": "SECT_011",
+          "sourceName": "人間守望者",
+          "sourceCategory": "polity",
+          "snippet": "席位構成：已知公開成員涵蓋柳若蘭、玄寂、夜無月、洪烈、莫問山、蕭遠山等前輩高人，並保留匿名第八席；後輩正傳六俠（如 CHAR_001 蕭寒舟）延續守望精神，但不繼承盟主之位。"
         }
       ],
       "plainText": "正傳六俠之首，出身南嶺青石鎮（江南蕭氏），持古劍「蒼瀾」行走江湖的年輕劍客，在父子舊案與命運迷霧中尋找屬於自己的劍道。 - 第一卷年齡（A｜作者核定）：26 歲（十二年前約 14 歲；終卷三十年後 56 歲以上）。 - 身高／體重（B｜工作基準）：178 cm ／ 72 kg（暫定）。 - 外貌與服飾：墨黑長髮高束銀藍髮冠，深褐眼眸，胸前半玉墜；穿深藍旅衣配銀白領、束袖黑靴。初登場不得提前佩「蒼瀾」。 - 性格與核心缺陷：勇敢、重情、好勝，遇親人受傷易失判斷；核心執念是「必須證明自己才是真正的自己」，害怕人生只是他人的複製。 - 兵器時間線：初逢舊劍 → 卷一第 9 章藏劍山莊得古劍「蒼瀾」（樸拙、鞘口帶補痕，與敖玄風雷力量相關）→ 後期木劍復健。 - 正傳武學： - 蒼龍七十二式：家傳劍法（青龍出水已有正文依據；原著強調七十二式無固定次序）。 - 太虛九劍：燕長歌傳授，九代劍客各留一劍。 - 個人劍式：驚蟄三疊、游龍照影、天河折星、萬川尋跡、萬象歸流（卷九第 156 章終局有限獨立成式）。 - 候選／別稱註記： - 「蒼龍御元訣」為候選家傳內功（未由原著核實）。 - 遊戲圖鑑卡名「蒼龍破天」僅列設定集別稱，不入正傳正文（作者定案）。 - 蕭遠山：父親，父子之情與十二年前胸口一劍之謎。 - 柳清瑤：伴侶與雙劍搭檔，在出劍與救人的優先次序上存有張力。 - 燕長歌／裴十三：劍道師承與前輩指引（太虛第十劍與無名劍法）。 - 敖玄：神獸與人類的武道交流（不吞噬完整本源）。 - 三舟獨立身份：當世蕭寒舟、約 14 歲蕭小舟、約 56 歲白髮寒舟屬獨立生命／歷史支路，不可混同人格及武學。 - 右腕、左腕及右膝的舊傷必須延續至後期與晚年（僅能在有限負荷下以木劍教習）。 - 「萬法皆空」屬白髮寒舟之武學，不得歸入年輕寒舟。 - 正傳出身以「南嶺青石鎮」為準（圖鑑卡稱「江南世家」於正傳為 0 次）。",
@@ -16086,7 +16251,14 @@
           "exists": true
         }
       ],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "SECT_006",
+          "sourceName": "藏劍山莊",
+          "sourceCategory": "polity",
+          "snippet": "家族與師承：以劍道修煉與鑄劍藏劍聞名中州，由莊主謝孤城執掌門務，並孕育出四公子 CHAR_025（謝雲庭）等年輕一代劍客。"
+        }
+      ],
       "plainText": "藏劍山莊四公子，正傳重要配角之一，與 蕭寒舟 及藏劍山莊線有所淵源。（詳細生平與卷次紀錄待後續補完） - 正式定妝原圖：CHAR025謝雲庭portrait.png - 人物志故事卡：CHAR025謝雲庭storycard.png",
       "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
     },
@@ -16498,7 +16670,14 @@
         }
       ],
       "outgoingLinks": [],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "SECT_003",
+          "sourceName": "東海龍庭",
+          "sourceCategory": "polity",
+          "snippet": "王權與議事：以九龍殿為核心議事場所，並設負責繼承與問查的長老會；龍族王族由龍王敖天衡及諸位皇子公主組成，包括暫代政務與統率王衛的 CHAR_028（敖承淵）與見證祭本的 CHAR_029（敖璃音）。"
+        }
+      ],
       "plainText": "正傳重點人物之一，於正傳龍族與四海勢力線中佔有重要位置。（詳細生平與卷次紀錄待後續補完） - 正式定妝原圖：CHAR028敖承淵portrait.png - 人物志故事卡：CHAR028敖承淵storycard.png",
       "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
     },
@@ -16634,7 +16813,14 @@
         }
       ],
       "outgoingLinks": [],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "SECT_003",
+          "sourceName": "東海龍庭",
+          "sourceCategory": "polity",
+          "snippet": "王權與議事：以九龍殿為核心議事場所，並設負責繼承與問查的長老會；龍族王族由龍王敖天衡及諸位皇子公主組成，包括暫代政務與統率王衛的 CHAR_028（敖承淵）與見證祭本的 CHAR_029（敖璃音）。"
+        }
+      ],
       "plainText": "正傳重點人物之一，於正傳龍族與四海勢力線中扮演關鍵角色。（詳細生平與卷次紀錄待後續補完） - 正式定妝原圖：CHAR029敖璃音portrait.png - 人物志故事卡：CHAR029敖璃音storycard.png",
       "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
     },
@@ -16769,7 +16955,14 @@
         }
       ],
       "outgoingLinks": [],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "SECT_009",
+          "sourceName": "九幽殿",
+          "sourceCategory": "polity",
+          "snippet": "三宗分立：九幽殿內分為影宗（教習代表如 CHAR_030 冷千夜）、噬宗（研究代表如萬歸海）與冥宗三個獨立分支。"
+        }
+      ],
       "plainText": "正傳重點配角之一，於正傳江湖與勢力交鋒中扮演重要角色。（詳細生平與卷次紀錄待後續補完） - 正式定妝原圖：CHAR030冷千夜portrait.png - 人物志故事卡：CHAR030冷千夜storycard.png",
       "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
     },
@@ -16904,7 +17097,14 @@
         }
       ],
       "outgoingLinks": [],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "SECT_005",
+          "sourceName": "太玄古文明",
+          "sourceCategory": "polity",
+          "snippet": "相關人物：CHAR_031（許正謙）、CHAR_032（程越）、CHAR_033（鄭明遠）、CHAR_034（齊明）、CHAR_035（鄭啟元）、CHAR_036（周秉文）"
+        }
+      ],
       "plainText": "前傳重點人物之一，於前傳劇情線與時代變局中承擔關鍵戲份。（詳細生平與卷次紀錄待後續補完） - 正式定妝原圖：CHAR031許正謙portrait.png - 人物志故事卡：CHAR031許正謙storycard.png",
       "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
     },
@@ -17039,7 +17239,14 @@
         }
       ],
       "outgoingLinks": [],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "SECT_005",
+          "sourceName": "太玄古文明",
+          "sourceCategory": "polity",
+          "snippet": "相關人物：CHAR_031（許正謙）、CHAR_032（程越）、CHAR_033（鄭明遠）、CHAR_034（齊明）、CHAR_035（鄭啟元）、CHAR_036（周秉文）"
+        }
+      ],
       "plainText": "前傳重點人物之一，參與前傳核心主線與歷史進程。（詳細生平與卷次紀錄待後續補完） - 正式定妝原圖：CHAR032程越portrait.png - 人物志故事卡：CHAR032程越storycard.png",
       "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
     },
@@ -17174,7 +17381,14 @@
         }
       ],
       "outgoingLinks": [],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "SECT_005",
+          "sourceName": "太玄古文明",
+          "sourceCategory": "polity",
+          "snippet": "相關人物：CHAR_031（許正謙）、CHAR_032（程越）、CHAR_033（鄭明遠）、CHAR_034（齊明）、CHAR_035（鄭啟元）、CHAR_036（周秉文）"
+        }
+      ],
       "plainText": "前傳重點人物之一，於前傳朝野與時代線索中扮演重要角色。（詳細生平與卷次紀錄待後續補完） - 正式定妝原圖：CHAR033鄭明遠portrait.png - 人物志故事卡：CHAR033鄭明遠storycard.png",
       "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
     },
@@ -17309,7 +17523,14 @@
         }
       ],
       "outgoingLinks": [],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "SECT_005",
+          "sourceName": "太玄古文明",
+          "sourceCategory": "polity",
+          "snippet": "相關人物：CHAR_031（許正謙）、CHAR_032（程越）、CHAR_033（鄭明遠）、CHAR_034（齊明）、CHAR_035（鄭啟元）、CHAR_036（周秉文）"
+        }
+      ],
       "plainText": "前傳重點人物之一，於前傳時代格局中佔有一席之地。（詳細生平與卷次紀錄待後續補完） - 正式定妝原圖：CHAR034齊明portrait.png - 人物志故事卡：CHAR034齊明storycard.png",
       "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
     },
@@ -17444,7 +17665,14 @@
         }
       ],
       "outgoingLinks": [],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "SECT_005",
+          "sourceName": "太玄古文明",
+          "sourceCategory": "polity",
+          "snippet": "相關人物：CHAR_031（許正謙）、CHAR_032（程越）、CHAR_033（鄭明遠）、CHAR_034（齊明）、CHAR_035（鄭啟元）、CHAR_036（周秉文）"
+        }
+      ],
       "plainText": "前傳重點人物之一，於前傳時代脈絡中扮演關鍵角色。（詳細生平與卷次紀錄待後續補完） - 正式定妝原圖：CHAR035鄭啟元portrait.png - 人物志故事卡：CHAR035鄭啟元storycard.png",
       "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
     },
@@ -17579,7 +17807,14 @@
         }
       ],
       "outgoingLinks": [],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "SECT_005",
+          "sourceName": "太玄古文明",
+          "sourceCategory": "polity",
+          "snippet": "相關人物：CHAR_031（許正謙）、CHAR_032（程越）、CHAR_033（鄭明遠）、CHAR_034（齊明）、CHAR_035（鄭啟元）、CHAR_036（周秉文）"
+        }
+      ],
       "plainText": "前傳重點人物之一，於前傳劇情線中佔有重要戲份。（詳細生平與卷次紀錄待後續補完） - 正式定妝原圖：CHAR036周秉文portrait.png - 人物志故事卡：CHAR036周秉文storycard.png",
       "sourceFolder": "02_正傳與前傳重點人物_Wiki標準版"
     },
@@ -18016,7 +18251,14 @@
           "exists": true
         }
       ],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "SECT_005",
+          "sourceName": "太玄古文明",
+          "sourceCategory": "polity",
+          "snippet": "相關場景：LOC_003（太玄初立・開國授印）、LOC_006（九環白塔・海上遺跡）"
+        }
+      ],
       "plainText": "前傳卷六《太玄初立》核心歷史場景，見證 景承曜 開國授印、確立太玄皇朝大統的關鍵時刻。 - 場景原圖：LOC003太玄初立開國授印portrait.png - 萬世圖志卡：LOC003太玄初立開國授印storycard.png",
       "sourceFolder": "05_核心場景與地理_Wiki標準版"
     },
@@ -18154,7 +18396,14 @@
         }
       ],
       "outgoingLinks": [],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "SECT_004",
+          "sourceName": "西荒自由城",
+          "sourceCategory": "polity",
+          "snippet": "相關場景：LOC_004（自由城・機關自治文明）"
+        }
+      ],
       "plainText": "以機關自治為核心的獨立文明城邦，展現《九霄劍錄》武俠與科幻交匯的獨特秩序與工藝美學。 - 場景原圖：LOC004自由城portrait.png - 萬世圖志卡：LOC004自由城storycard.png",
       "sourceFolder": "05_核心場景與地理_Wiki標準版"
     },
@@ -18429,9 +18678,3955 @@
         }
       ],
       "outgoingLinks": [],
-      "backlinks": [],
+      "backlinks": [
+        {
+          "sourceId": "SECT_005",
+          "sourceName": "太玄古文明",
+          "sourceCategory": "polity",
+          "snippet": "相關場景：LOC_003（太玄初立・開國授印）、LOC_006（九環白塔・海上遺跡）"
+        }
+      ],
       "plainText": "矗立於蒼茫海面之上的九環白色巨塔遺跡，承載跨越紀元的古老秘密與九霄文明記憶。 - 場景原圖：LOC006九環白塔portrait.png - 萬世圖志卡：LOC006九環白塔storycard.png",
       "sourceFolder": "05_核心場景與地理_Wiki標準版"
+    },
+    {
+      "id": "SECT_001",
+      "name": "大胤皇朝",
+      "aliases": [
+        "中州皇朝（舊稱）"
+      ],
+      "category": "polity",
+      "rawCategory": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "region": "中州",
+      "palette": [],
+      "tags": [
+        "五域政權",
+        "中州",
+        "姬氏皇室",
+        "官署"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "正傳當世中州核心政權，由姬氏皇室領銜，下設兵部、戶部、巡天司與補天軍務院等官署體系。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "皇朝",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "正傳當世中州核心政權，由姬氏皇室領銜，下設兵部、戶部、巡天司與補天軍務院等官署體系。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-組織架構與職能",
+          "title": "組織架構與職能",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "皇室核心"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：由姬氏皇室執掌中州政權（見姬元烈、姬玄昭、姬明玥等皇室成員）。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "常設官署"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：涵蓋負責軍需的"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "兵部"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "、主理財政工錢與實貨查核的"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "戶部"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "、負責查證與保全的"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "巡天司"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "、掌理用璽冊的"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "掌璽房"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "，以及負責監察與問事量刑的御史、刑官職務。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "補天軍務院"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：跨地軍務與工程協調機構，設軍事、財政、生命、古代封鎖、最高覆核五類執行席；依承元十七年後任命原簿記載，第五席未依法補任。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-治理與制衡邊界",
+          "title": "治理與制衡邊界",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "財政與民生以銀票、商戶、河運、工錢與公共工程為軸，戰後治理強調證物保全、受害者覆問與洛川公閱，並不推定全中州直轄或六部齊備。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "歷史上承接古史七國合一之後的當世格局，當世國號統一採「大胤」。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-4-相關條目與人物",
+          "title": "相關條目與人物",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_002",
+                        "dataLabel": "SECT_002"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_002"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（北境軍府）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_006",
+                        "dataLabel": "SECT_006"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_006"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（藏劍山莊）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_010",
+                        "dataLabel": "SECT_010"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_010"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（天機閣）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "核心人物：姬元烈、姬玄昭、姬明玥、陸沉、梁慎之"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "SECT_002",
+          "label": "北境軍府",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_006",
+          "label": "藏劍山莊",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_010",
+          "label": "天機閣",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "SECT_002",
+          "sourceName": "北境軍府",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_001（大胤皇朝）、SECT_011（人間守望者）"
+        },
+        {
+          "sourceId": "SECT_006",
+          "sourceName": "藏劍山莊",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_001（大胤皇朝）、SECT_010（天機閣）"
+        },
+        {
+          "sourceId": "SECT_010",
+          "sourceName": "天機閣",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_001（大胤皇朝）、SECT_006（藏劍山莊）"
+        },
+        {
+          "sourceId": "SECT_012",
+          "sourceName": "商盟與民間商號",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_001（大胤皇朝）、SECT_003（東海龍庭）、SECT_007（百花谷）"
+        }
+      ],
+      "plainText": "正傳當世中州核心政權，由姬氏皇室領銜，下設兵部、戶部、巡天司與補天軍務院等官署體系。 - 皇室核心：由姬氏皇室執掌中州政權（見姬元烈、姬玄昭、姬明玥等皇室成員）。 - 常設官署：涵蓋負責軍需的兵部、主理財政工錢與實貨查核的戶部、負責查證與保全的巡天司、掌理用璽冊的掌璽房，以及負責監察與問事量刑的御史、刑官職務。 - 補天軍務院：跨地軍務與工程協調機構，設軍事、財政、生命、古代封鎖、最高覆核五類執行席；依承元十七年後任命原簿記載，第五席未依法補任。 - 財政與民生以銀票、商戶、河運、工錢與公共工程為軸，戰後治理強調證物保全、受害者覆問與洛川公閱，並不推定全中州直轄或六部齊備。 - 歷史上承接古史七國合一之後的當世格局，當世國號統一採「大胤」。 - 相關勢力：SECT002（北境軍府）、SECT006（藏劍山莊）、SECT010（天機閣） - 核心人物：姬元烈、姬玄昭、姬明玥、陸沉、梁慎之",
+      "sourceFolder": "06_核心勢力與門派_Wiki標準版"
+    },
+    {
+      "id": "SECT_002",
+      "name": "北境軍府",
+      "aliases": [
+        "鎮北軍府",
+        "北境三十二軍堡"
+      ],
+      "category": "polity",
+      "rawCategory": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "region": "北境",
+      "palette": [],
+      "tags": [
+        "五域政權",
+        "北境",
+        "軍事防衛",
+        "赤龍軍"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "鎮守北境邊防的核心軍事與軍民治理體系，涵蓋三十二處軍堡、鎮北堡、守夜軍及赤龍軍舊部。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "軍府",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "鎮守北境邊防的核心軍事與軍民治理體系，涵蓋三十二處軍堡、鎮北堡、守夜軍及赤龍軍舊部。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-組織架構與職能",
+          "title": "組織架構與職能",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "北境軍府與三十二軍堡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：由鎮北侯段玄戈於特定時點統轄，負責北境防務、冬糧與軍需調度；交印改組後軍府依然續存。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "鎮北堡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：北境前線軍民治理據點，由韓朔主理防務與救助事務。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "守夜軍與赤龍軍舊部"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：守夜軍承擔北境防衛職責；赤龍軍屬北境歷史部隊，戰後遵循「照護冊與守路冊分離、退役自願」原則，舊部代表洪天霸不繼承軍權。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-治理與制衡邊界",
+          "title": "治理與制衡邊界",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "資源與維生仰賴冬糧、軍需、維生源炁與晶件補給，曾於北境推行獨立供能試行檢查，並明確照護不等同服役條件。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "與北境幽淵族照護與地方自治事務並行分案處理，不將軍印視為世襲特權。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-4-相關條目與人物",
+          "title": "相關條目與人物",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_001",
+                        "dataLabel": "SECT_001"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（大胤皇朝）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_011",
+                        "dataLabel": "SECT_011"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_011"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（人間守望者）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "核心人物：段玄戈、韓朔、洪烈、洪天霸、夜璃"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "SECT_001",
+          "label": "大胤皇朝",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_011",
+          "label": "人間守望者",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "SECT_001",
+          "sourceName": "大胤皇朝",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_002（北境軍府）、SECT_006（藏劍山莊）、SECT_010（天機閣）"
+        },
+        {
+          "sourceId": "SECT_011",
+          "sourceName": "人間守望者",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_002（北境軍府）、SECT_007（百花谷）、SECT_008（大梵寺）"
+        }
+      ],
+      "plainText": "鎮守北境邊防的核心軍事與軍民治理體系，涵蓋三十二處軍堡、鎮北堡、守夜軍及赤龍軍舊部。 - 北境軍府與三十二軍堡：由鎮北侯段玄戈於特定時點統轄，負責北境防務、冬糧與軍需調度；交印改組後軍府依然續存。 - 鎮北堡：北境前線軍民治理據點，由韓朔主理防務與救助事務。 - 守夜軍與赤龍軍舊部：守夜軍承擔北境防衛職責；赤龍軍屬北境歷史部隊，戰後遵循「照護冊與守路冊分離、退役自願」原則，舊部代表洪天霸不繼承軍權。 - 資源與維生仰賴冬糧、軍需、維生源炁與晶件補給，曾於北境推行獨立供能試行檢查，並明確照護不等同服役條件。 - 與北境幽淵族照護與地方自治事務並行分案處理，不將軍印視為世襲特權。 - 相關勢力：SECT001（大胤皇朝）、SECT011（人間守望者） - 核心人物：段玄戈、韓朔、洪烈、洪天霸、夜璃",
+      "sourceFolder": "06_核心勢力與門派_Wiki標準版"
+    },
+    {
+      "id": "SECT_003",
+      "name": "東海龍庭",
+      "aliases": [
+        "九龍殿",
+        "東海七十二城"
+      ],
+      "category": "polity",
+      "rawCategory": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "attributes": [],
+      "region": "東海",
+      "palette": [],
+      "tags": [
+        "五域政權",
+        "東海",
+        "龍族",
+        "鮫人學宮"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "東海七十二城的王權與議事中樞，涵蓋九龍殿、王衛、東北海軍、長老會及鮫人學宮等多元機構。",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_003_東海龍庭_portrait.png",
+      "storycardPath": "/assets/canon/05_SECT_勢力徽記/SECT_003_東海龍庭_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "SECT_003_東海龍庭_portrait.png",
+      "requestedStorycardName": "SECT_003_東海龍庭_storycard.png",
+      "monogram": "龍庭",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "東海七十二城的王權與議事中樞，涵蓋九龍殿、王衛、東北海軍、長老會及鮫人學宮等多元機構。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-組織架構與職能",
+          "title": "組織架構與職能",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "王權與議事"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：以九龍殿為核心議事場所，並設負責繼承與問查的長老會；龍族王族由龍王敖天衡及諸位皇子公主組成，包括暫代政務與統率王衛的 "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_028",
+                        "dataLabel": "CHAR_028"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_028"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（敖承淵）與見證祭本的 "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_029",
+                        "dataLabel": "CHAR_029"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_029"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（敖璃音）。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "海域軍事防務"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：分設王衛（敖承淵）、東北海軍（敖絕海）、鎮海衛（敖滄海）與外海巡防（敖烈風），各司其職而不混為單一軍階體系。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "跨族議事與民生"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：包含具獨立發言代表地位的"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "鮫人學宮"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "、主理船運物料的"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "東海商盟"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "，以及負責照護與患者自主的"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "北城醫署"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-治理與制衡邊界",
+          "title": "治理與制衡邊界",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "經濟與基建依託海運、漁業、晶石與堤防，戰後朝向鮫人本人直接發言、替代供能與共同看帳發展。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "龍族與鮫人皆為獨立族群，不將龍庭王權等同於擁有整片海洋。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-4-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "場景原圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：SECT_003_東海龍庭_portrait.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "萬世圖志卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：SECT_003_東海龍庭_storycard.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-5-相關條目與人物",
+          "title": "相關條目與人物",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關人物："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_028",
+                        "dataLabel": "CHAR_028"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_028"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（敖承淵）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_029",
+                        "dataLabel": "CHAR_029"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_029"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（敖璃音）、敖天衡、敖絕海、敖無塵、滄沅"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_012",
+                        "dataLabel": "SECT_012"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_012"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（商盟與民間商號）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "CHAR_028",
+          "label": "敖承淵",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_029",
+          "label": "敖璃音",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_012",
+          "label": "商盟與民間商號",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "SECT_012",
+          "sourceName": "商盟與民間商號",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_001（大胤皇朝）、SECT_003（東海龍庭）、SECT_007（百花谷）"
+        }
+      ],
+      "plainText": "東海七十二城的王權與議事中樞，涵蓋九龍殿、王衛、東北海軍、長老會及鮫人學宮等多元機構。 - 王權與議事：以九龍殿為核心議事場所，並設負責繼承與問查的長老會；龍族王族由龍王敖天衡及諸位皇子公主組成，包括暫代政務與統率王衛的 CHAR028（敖承淵）與見證祭本的 CHAR029（敖璃音）。 - 海域軍事防務：分設王衛（敖承淵）、東北海軍（敖絕海）、鎮海衛（敖滄海）與外海巡防（敖烈風），各司其職而不混為單一軍階體系。 - 跨族議事與民生：包含具獨立發言代表地位的鮫人學宮、主理船運物料的東海商盟，以及負責照護與患者自主的北城醫署。 - 經濟與基建依託海運、漁業、晶石與堤防，戰後朝向鮫人本人直接發言、替代供能與共同看帳發展。 - 龍族與鮫人皆為獨立族群，不將龍庭王權等同於擁有整片海洋。 - 場景原圖：SECT003東海龍庭portrait.png - 萬世圖志卡：SECT003東海龍庭storycard.png - 相關人物：CHAR028（敖承淵）、CHAR029（敖璃音）、敖天衡、敖絕海、敖無塵、滄沅 - 相關勢力：SECT012（商盟與民間商號）",
+      "sourceFolder": "06_核心勢力與門派_Wiki標準版"
+    },
+    {
+      "id": "SECT_004",
+      "name": "西荒自由城",
+      "aliases": [
+        "自由城",
+        "自由城議事"
+      ],
+      "category": "polity",
+      "rawCategory": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "attributes": [],
+      "region": "西荒",
+      "palette": [],
+      "tags": [
+        "五域政權",
+        "西荒",
+        "機關自治",
+        "機關生命"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "位於西荒的機關生命與人類共治自治城邦，以拒令權、人格獨立與獨立供能體系聞名天下。",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_004_西荒自由城_portrait.png",
+      "storycardPath": "/assets/canon/05_SECT_勢力徽記/SECT_004_西荒自由城_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "SECT_004_西荒自由城_portrait.png",
+      "requestedStorycardName": "SECT_004_西荒自由城_storycard.png",
+      "monogram": "由城",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "位於西荒的機關生命與人類共治自治城邦，以拒令權、人格獨立與獨立供能體系聞名天下。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-自治原則與治理特色",
+          "title": "自治原則與治理特色",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "拒令權與人格獨立"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：確立機關生命的人格與機體獨立原則，不以創造者為所有人；於第 17 議事日正式取消創造者例外，保障城邦成員平等議事。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "能源與公共運作"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：以晶錢、水源、能源節點與修造為民生基礎，推動供能與控制權分離，並在公共供水夜班與維修事務上採行地方覆量與協作制度。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "西荒協作網絡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：與周邊黑石鎮、石梁寨、榆溝村及白石關等西荒聚落互通有無，但自由城屬獨立自治城邦，並不等同西荒全域政權。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "場景原圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：SECT_004_西荒自由城_portrait.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "萬世圖志卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：SECT_004_西荒自由城_storycard.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-4-相關條目與人物",
+          "title": "相關條目與人物",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關場景："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "LOC_004",
+                        "dataLabel": "LOC_004"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "LOC_004"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（自由城・機關自治文明）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "核心人物：逆命、零號、琉璃、TX-017"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "LOC_004",
+          "label": "自由城・機關自治文明",
+          "exists": true
+        }
+      ],
+      "backlinks": [],
+      "plainText": "位於西荒的機關生命與人類共治自治城邦，以拒令權、人格獨立與獨立供能體系聞名天下。 - 拒令權與人格獨立：確立機關生命的人格與機體獨立原則，不以創造者為所有人；於第 17 議事日正式取消創造者例外，保障城邦成員平等議事。 - 能源與公共運作：以晶錢、水源、能源節點與修造為民生基礎，推動供能與控制權分離，並在公共供水夜班與維修事務上採行地方覆量與協作制度。 - 西荒協作網絡：與周邊黑石鎮、石梁寨、榆溝村及白石關等西荒聚落互通有無，但自由城屬獨立自治城邦，並不等同西荒全域政權。 - 場景原圖：SECT004西荒自由城portrait.png - 萬世圖志卡：SECT004西荒自由城storycard.png - 相關場景：LOC004（自由城・機關自治文明） - 核心人物：逆命、零號、琉璃、TX-017",
+      "sourceFolder": "06_核心勢力與門派_Wiki標準版"
+    },
+    {
+      "id": "SECT_005",
+      "name": "太玄古文明",
+      "aliases": [
+        "太玄紀元",
+        "太玄四城聯席",
+        "太玄天工院"
+      ],
+      "category": "polity",
+      "rawCategory": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "前傳",
+        "太玄紀元"
+      ],
+      "attributes": [],
+      "region": "跨地（古史 P 軸）",
+      "palette": [],
+      "tags": [
+        "太玄紀元",
+        "古文明",
+        "萬靈古約",
+        "前傳"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "古史 P 軸的人類、萬靈與高階智能協作文明，開創四城聯席、太玄天工院與萬靈古約的歷史源頭。",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_005_太玄古文明_portrait.png",
+      "storycardPath": "/assets/canon/05_SECT_勢力徽記/SECT_005_太玄古文明_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "SECT_005_太玄古文明_portrait.png",
+      "requestedStorycardName": "SECT_005_太玄古文明_storycard.png",
+      "monogram": "文明",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "古史 P 軸的人類、萬靈與高階智能協作文明，開創四城聯席、太玄天工院與萬靈古約的歷史源頭。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-歷史脈絡與核心機構",
+          "title": "歷史脈絡與核心機構",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "多方合作與制度奠基"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：太玄紀元承接自然深時，推動跨族初識、地域協議與文明合作，透過四城聯席、太玄天工院與史錄庫等機構維繫高階工藝與公共秩序。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "萬靈古約"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：奠定自由、共存、責任與制衡等跨族相處準則，為後世當世五項治理程序（生命獨立、有效授權、公共責任、隔離觀測、可追查問責）留下歷史鏡鑑。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "冬季分歧與文明長夜"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：因冬季供能與工場長期產能方案出現政策分歧，最終走向浩劫與文明長夜，其後歷經百宗、七國而至正傳大胤當世。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "場景原圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：SECT_005_太玄古文明_portrait.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "萬世圖志卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：SECT_005_太玄古文明_storycard.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-4-相關條目與人物",
+          "title": "相關條目與人物",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關場景："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "LOC_003",
+                        "dataLabel": "LOC_003"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "LOC_003"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（太玄初立・開國授印）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "LOC_006",
+                        "dataLabel": "LOC_006"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "LOC_006"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（九環白塔・海上遺跡）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關人物："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_031",
+                        "dataLabel": "CHAR_031"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_031"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（許正謙）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_032",
+                        "dataLabel": "CHAR_032"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_032"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（程越）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_033",
+                        "dataLabel": "CHAR_033"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_033"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（鄭明遠）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_034",
+                        "dataLabel": "CHAR_034"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_034"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（齊明）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_035",
+                        "dataLabel": "CHAR_035"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_035"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（鄭啟元）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_036",
+                        "dataLabel": "CHAR_036"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_036"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（周秉文）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "LOC_003",
+          "label": "太玄初立・開國授印",
+          "exists": true
+        },
+        {
+          "targetId": "LOC_006",
+          "label": "九環白塔・海上遺跡",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_031",
+          "label": "許正謙",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_032",
+          "label": "程越",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_033",
+          "label": "鄭明遠",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_034",
+          "label": "齊明",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_035",
+          "label": "鄭啟元",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_036",
+          "label": "周秉文",
+          "exists": true
+        }
+      ],
+      "backlinks": [],
+      "plainText": "古史 P 軸的人類、萬靈與高階智能協作文明，開創四城聯席、太玄天工院與萬靈古約的歷史源頭。 - 多方合作與制度奠基：太玄紀元承接自然深時，推動跨族初識、地域協議與文明合作，透過四城聯席、太玄天工院與史錄庫等機構維繫高階工藝與公共秩序。 - 萬靈古約：奠定自由、共存、責任與制衡等跨族相處準則，為後世當世五項治理程序（生命獨立、有效授權、公共責任、隔離觀測、可追查問責）留下歷史鏡鑑。 - 冬季分歧與文明長夜：因冬季供能與工場長期產能方案出現政策分歧，最終走向浩劫與文明長夜，其後歷經百宗、七國而至正傳大胤當世。 - 場景原圖：SECT005太玄古文明portrait.png - 萬世圖志卡：SECT005太玄古文明storycard.png - 相關場景：LOC003（太玄初立・開國授印）、LOC006（九環白塔・海上遺跡） - 相關人物：CHAR031（許正謙）、CHAR032（程越）、CHAR033（鄭明遠）、CHAR034（齊明）、CHAR035（鄭啟元）、CHAR036（周秉文）",
+      "sourceFolder": "06_核心勢力與門派_Wiki標準版"
+    },
+    {
+      "id": "SECT_006",
+      "name": "藏劍山莊",
+      "aliases": [
+        "中州謝氏劍莊"
+      ],
+      "category": "polity",
+      "rawCategory": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "region": "中州",
+      "palette": [],
+      "tags": [
+        "江湖宗門",
+        "中州",
+        "劍道",
+        "謝氏"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "中州最具聲望的劍道名門之一，以謝氏家族與師承傳承為核心，在正傳江湖與朝野之間舉足輕重。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "山莊",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "中州最具聲望的劍道名門之一，以謝氏家族與師承傳承為核心，在正傳江湖與朝野之間舉足輕重。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-宗門特色與定位",
+          "title": "宗門特色與定位",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "家族與師承"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：以劍道修煉與鑄劍藏劍聞名中州，由莊主謝孤城執掌門務，並孕育出四公子 "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_025",
+                        "dataLabel": "CHAR_025"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_025"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（謝雲庭）等年輕一代劍客。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "責任與界線"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：山莊屬獨立江湖宗門，武道切磋與師承不直接等同政治統治權；涉入古代器物或工程試驗之責任採個人分案核查，不推定全門同謀。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目與人物",
+          "title": "相關條目與人物",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "核心人物：謝孤城、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_025",
+                        "dataLabel": "CHAR_025"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_025"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（謝雲庭）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_001",
+                        "dataLabel": "SECT_001"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（大胤皇朝）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_010",
+                        "dataLabel": "SECT_010"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_010"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（天機閣）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "CHAR_025",
+          "label": "謝雲庭",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_001",
+          "label": "大胤皇朝",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_010",
+          "label": "天機閣",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "SECT_001",
+          "sourceName": "大胤皇朝",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_002（北境軍府）、SECT_006（藏劍山莊）、SECT_010（天機閣）"
+        },
+        {
+          "sourceId": "SECT_010",
+          "sourceName": "天機閣",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_001（大胤皇朝）、SECT_006（藏劍山莊）"
+        }
+      ],
+      "plainText": "中州最具聲望的劍道名門之一，以謝氏家族與師承傳承為核心，在正傳江湖與朝野之間舉足輕重。 - 家族與師承：以劍道修煉與鑄劍藏劍聞名中州，由莊主謝孤城執掌門務，並孕育出四公子 CHAR025（謝雲庭）等年輕一代劍客。 - 責任與界線：山莊屬獨立江湖宗門，武道切磋與師承不直接等同政治統治權；涉入古代器物或工程試驗之責任採個人分案核查，不推定全門同謀。 - 核心人物：謝孤城、CHAR025（謝雲庭） - 相關勢力：SECT001（大胤皇朝）、SECT010（天機閣）",
+      "sourceFolder": "06_核心勢力與門派_Wiki標準版"
+    },
+    {
+      "id": "SECT_007",
+      "name": "百花谷",
+      "aliases": [
+        "南嶺百花谷"
+      ],
+      "category": "polity",
+      "rawCategory": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "region": "南嶺",
+      "palette": [],
+      "tags": [
+        "江湖宗門",
+        "南嶺",
+        "醫道",
+        "共同藥棚"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "南嶺享負盛名的醫道宗門，以師承醫術、藥田培育與共同藥棚公共照護聞名江湖。",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_007_百花谷_portrait.png",
+      "storycardPath": "/assets/canon/05_SECT_勢力徽記/SECT_007_百花谷_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "SECT_007_百花谷_portrait.png",
+      "requestedStorycardName": "SECT_007_百花谷_storycard.png",
+      "monogram": "花谷",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "南嶺享負盛名的醫道宗門，以師承醫術、藥田培育與共同藥棚公共照護聞名江湖。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-宗門特色與定位",
+          "title": "宗門特色與定位",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "醫道傳承"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：以醫毒雙修與救治世人為本，核心師承人物包含葉知秋、柳若蘭與柳清瑤等。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "共同藥棚與公共照護"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：於南嶺推動自願籌款之共同藥棚，嚴格落實「公共帳目與私產分開」及「患者自主」原則，並與嶺南藥盟及周邊村鎮互助協作。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "治理界線"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：百花谷為醫道宗門而非南嶺領地統治政權，師承關係與官方頭銜各自獨立。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "場景原圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：SECT_007_百花谷_portrait.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "萬世圖志卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：SECT_007_百花谷_storycard.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-4-相關條目與人物",
+          "title": "相關條目與人物",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "核心人物：葉知秋、柳若蘭、柳清瑤"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_011",
+                        "dataLabel": "SECT_011"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_011"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（人間守望者）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_012",
+                        "dataLabel": "SECT_012"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_012"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（商盟與民間商號）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "SECT_011",
+          "label": "人間守望者",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_012",
+          "label": "商盟與民間商號",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "SECT_011",
+          "sourceName": "人間守望者",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_002（北境軍府）、SECT_007（百花谷）、SECT_008（大梵寺）"
+        },
+        {
+          "sourceId": "SECT_012",
+          "sourceName": "商盟與民間商號",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_001（大胤皇朝）、SECT_003（東海龍庭）、SECT_007（百花谷）"
+        }
+      ],
+      "plainText": "南嶺享負盛名的醫道宗門，以師承醫術、藥田培育與共同藥棚公共照護聞名江湖。 - 醫道傳承：以醫毒雙修與救治世人為本，核心師承人物包含葉知秋、柳若蘭與柳清瑤等。 - 共同藥棚與公共照護：於南嶺推動自願籌款之共同藥棚，嚴格落實「公共帳目與私產分開」及「患者自主」原則，並與嶺南藥盟及周邊村鎮互助協作。 - 治理界線：百花谷為醫道宗門而非南嶺領地統治政權，師承關係與官方頭銜各自獨立。 - 場景原圖：SECT007百花谷portrait.png - 萬世圖志卡：SECT007百花谷storycard.png - 核心人物：葉知秋、柳若蘭、柳清瑤 - 相關勢力：SECT011（人間守望者）、SECT012（商盟與民間商號）",
+      "sourceFolder": "06_核心勢力與門派_Wiki標準版"
+    },
+    {
+      "id": "SECT_008",
+      "name": "大梵寺",
+      "aliases": [
+        "大梵山古寺"
+      ],
+      "category": "polity",
+      "rawCategory": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "region": "大梵山",
+      "palette": [],
+      "tags": [
+        "江湖宗門",
+        "佛門",
+        "大梵山",
+        "戒律"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "坐落於大梵山的佛門正統古剎，以嚴明戒律、佛門教學照護與江湖問事見證著稱。",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_008_大梵寺_portrait.png",
+      "storycardPath": "/assets/canon/05_SECT_勢力徽記/SECT_008_大梵寺_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "SECT_008_大梵寺_portrait.png",
+      "requestedStorycardName": "SECT_008_大梵寺_storycard.png",
+      "monogram": "梵寺",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "坐落於大梵山的佛門正統古剎，以嚴明戒律、佛門教學照護與江湖問事見證著稱。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-宗門特色與定位",
+          "title": "宗門特色與定位",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "戒律與問事"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：大梵寺為獨立佛門宗派，歷代高僧（如玄寂、明照、澄空）專注修行、戒律維護與慈悲照護。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "師承與分案原則"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：寺內佛門教學與個人武道師承各自獨立，舊案責任與救人善行亦分案處理，不將單一僧侶職務等同全寺立場。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "場景原圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：SECT_008_大梵寺_portrait.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "萬世圖志卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：SECT_008_大梵寺_storycard.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-4-相關條目與人物",
+          "title": "相關條目與人物",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "核心人物：玄寂、明照、澄空"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_011",
+                        "dataLabel": "SECT_011"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_011"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（人間守望者）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "SECT_011",
+          "label": "人間守望者",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "SECT_011",
+          "sourceName": "人間守望者",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_002（北境軍府）、SECT_007（百花谷）、SECT_008（大梵寺）"
+        }
+      ],
+      "plainText": "坐落於大梵山的佛門正統古剎，以嚴明戒律、佛門教學照護與江湖問事見證著稱。 - 戒律與問事：大梵寺為獨立佛門宗派，歷代高僧（如玄寂、明照、澄空）專注修行、戒律維護與慈悲照護。 - 師承與分案原則：寺內佛門教學與個人武道師承各自獨立，舊案責任與救人善行亦分案處理，不將單一僧侶職務等同全寺立場。 - 場景原圖：SECT008大梵寺portrait.png - 萬世圖志卡：SECT008大梵寺storycard.png - 核心人物：玄寂、明照、澄空 - 相關勢力：SECT011（人間守望者）",
+      "sourceFolder": "06_核心勢力與門派_Wiki標準版"
+    },
+    {
+      "id": "SECT_009",
+      "name": "九幽殿",
+      "aliases": [
+        "幽冥谷九幽殿",
+        "影噬冥三宗"
+      ],
+      "category": "polity",
+      "rawCategory": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "region": "幽冥谷",
+      "palette": [],
+      "tags": [
+        "江湖宗門",
+        "幽冥谷",
+        "影宗",
+        "噬宗",
+        "冥宗"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "盤踞幽冥谷的隱秘宗門，由殿主慕容玄機執掌，下轄影宗、噬宗與冥宗三大分支。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "幽殿",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "盤踞幽冥谷的隱秘宗門，由殿主慕容玄機執掌，下轄影宗、噬宗與冥宗三大分支。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-組織架構與分支",
+          "title": "組織架構與分支",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "三宗分立"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：九幽殿內分為"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "影宗"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（教習代表如 "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_030",
+                        "dataLabel": "CHAR_030"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_030"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": " 冷千夜）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "噬宗"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（研究代表如萬歸海）與"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "冥宗"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "三個獨立分支。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "責任與界線"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：九幽殿屬江湖宗門，與北境幽淵族完全分屬不同概念；殿內離門、借名、授藝及各宗研究行為各自區分，不將慕容氏親屬（如獨立武者慕容霜）等同全殿成員。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目與人物",
+          "title": "相關條目與人物",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "核心人物：慕容玄機、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_030",
+                        "dataLabel": "CHAR_030"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_030"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（冷千夜）、萬歸海"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關關聯：慕容霜（獨立武者）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "CHAR_030",
+          "label": "冷千夜",
+          "exists": true
+        }
+      ],
+      "backlinks": [],
+      "plainText": "盤踞幽冥谷的隱秘宗門，由殿主慕容玄機執掌，下轄影宗、噬宗與冥宗三大分支。 - 三宗分立：九幽殿內分為影宗（教習代表如 CHAR030 冷千夜）、噬宗（研究代表如萬歸海）與冥宗三個獨立分支。 - 責任與界線：九幽殿屬江湖宗門，與北境幽淵族完全分屬不同概念；殿內離門、借名、授藝及各宗研究行為各自區分，不將慕容氏親屬（如獨立武者慕容霜）等同全殿成員。 - 核心人物：慕容玄機、CHAR030（冷千夜）、萬歸海 - 相關關聯：慕容霜（獨立武者）",
+      "sourceFolder": "06_核心勢力與門派_Wiki標準版"
+    },
+    {
+      "id": "SECT_010",
+      "name": "天機閣",
+      "aliases": [
+        "八角議事堂",
+        "中州天機閣"
+      ],
+      "category": "polity",
+      "rawCategory": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "region": "中州",
+      "palette": [],
+      "tags": [
+        "江湖宗門",
+        "中州",
+        "情報檔案",
+        "洛川公閱"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "中州專司情報紀錄、古卷保管與公閱查證的宗門機構，以嚴密的鑰匙分權制度維繫中立。",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_010_天機閣_portrait.png",
+      "storycardPath": "/assets/canon/05_SECT_勢力徽記/SECT_010_天機閣_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "SECT_010_天機閣_portrait.png",
+      "requestedStorycardName": "SECT_010_天機閣_storycard.png",
+      "monogram": "機閣",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "中州專司情報紀錄、古卷保管與公閱查證的宗門機構，以嚴密的鑰匙分權制度維繫中立。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-制度特色與職能",
+          "title": "制度特色與職能",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "分權鑰匙制度"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：採「外門三匙取二、內門另匙」之多重保管機制，明確區分「檔案保管」與「實質啟用」，防止單一勢力壟斷機密。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "公閱與查證"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：核心人物涵蓋歐陽明德與推動洛川公閱查證的歐陽策（歷史上亦有六百四十年前提出改革方案的歐陽明初）；戰後開放公閱旨在重建公共信任，而非另立天下情報總管。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "場景原圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：SECT_010_天機閣_portrait.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "萬世圖志卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：SECT_010_天機閣_storycard.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-4-相關條目與人物",
+          "title": "相關條目與人物",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "核心人物：歐陽明德、歐陽策、歐陽明初"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_001",
+                        "dataLabel": "SECT_001"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（大胤皇朝）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_006",
+                        "dataLabel": "SECT_006"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_006"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（藏劍山莊）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "SECT_001",
+          "label": "大胤皇朝",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_006",
+          "label": "藏劍山莊",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "SECT_001",
+          "sourceName": "大胤皇朝",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_002（北境軍府）、SECT_006（藏劍山莊）、SECT_010（天機閣）"
+        },
+        {
+          "sourceId": "SECT_006",
+          "sourceName": "藏劍山莊",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_001（大胤皇朝）、SECT_010（天機閣）"
+        }
+      ],
+      "plainText": "中州專司情報紀錄、古卷保管與公閱查證的宗門機構，以嚴密的鑰匙分權制度維繫中立。 - 分權鑰匙制度：採「外門三匙取二、內門另匙」之多重保管機制，明確區分「檔案保管」與「實質啟用」，防止單一勢力壟斷機密。 - 公閱與查證：核心人物涵蓋歐陽明德與推動洛川公閱查證的歐陽策（歷史上亦有六百四十年前提出改革方案的歐陽明初）；戰後開放公閱旨在重建公共信任，而非另立天下情報總管。 - 場景原圖：SECT010天機閣portrait.png - 萬世圖志卡：SECT010天機閣storycard.png - 核心人物：歐陽明德、歐陽策、歐陽明初 - 相關勢力：SECT001（大胤皇朝）、SECT006（藏劍山莊）",
+      "sourceFolder": "06_核心勢力與門派_Wiki標準版"
+    },
+    {
+      "id": "SECT_011",
+      "name": "人間守望者",
+      "aliases": [
+        "跨地古盟"
+      ],
+      "category": "polity",
+      "rawCategory": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "attributes": [],
+      "region": "跨地",
+      "palette": [],
+      "tags": [
+        "跨地古盟",
+        "守望者",
+        "正傳六俠"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "跨越五域與宗門界線的古老守望同盟，由七位公開席位與匿名第八席組成，故盟無主。",
+      "imagePath": null,
+      "storycardPath": null,
+      "imageMissing": true,
+      "monogram": "望者",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "跨越五域與宗門界線的古老守望同盟，由七位公開席位與匿名第八席組成，故盟無主。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-同盟性質與成員",
+          "title": "同盟性質與成員",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "無主同盟"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：人間守望者並非凌駕各國與宗門之上的常設統治機構，而是基於共同承擔與見證結成的跨地古盟，嚴格奉行「故盟無主」原則。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "席位構成"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：已知公開成員涵蓋柳若蘭、玄寂、夜無月、洪烈、莫問山、蕭遠山等前輩高人，並保留匿名第八席；後輩正傳六俠（如 "
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_001",
+                        "dataLabel": "CHAR_001"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": " 蕭寒舟）延續守望精神，但不繼承盟主之位。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-相關條目與人物",
+          "title": "相關條目與人物",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "核心成員：柳若蘭、玄寂、夜無月、洪烈、莫問山、蕭遠山"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關人物："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "CHAR_001",
+                        "dataLabel": "CHAR_001"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "CHAR_001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（蕭寒舟）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_002",
+                        "dataLabel": "SECT_002"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_002"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（北境軍府）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_007",
+                        "dataLabel": "SECT_007"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_007"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（百花谷）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_008",
+                        "dataLabel": "SECT_008"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_008"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（大梵寺）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "CHAR_001",
+          "label": "蕭寒舟",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_002",
+          "label": "北境軍府",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_007",
+          "label": "百花谷",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_008",
+          "label": "大梵寺",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "SECT_002",
+          "sourceName": "北境軍府",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_001（大胤皇朝）、SECT_011（人間守望者）"
+        },
+        {
+          "sourceId": "SECT_007",
+          "sourceName": "百花谷",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_011（人間守望者）、SECT_012（商盟與民間商號）"
+        },
+        {
+          "sourceId": "SECT_008",
+          "sourceName": "大梵寺",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_011（人間守望者）"
+        }
+      ],
+      "plainText": "跨越五域與宗門界線的古老守望同盟，由七位公開席位與匿名第八席組成，故盟無主。 - 無主同盟：人間守望者並非凌駕各國與宗門之上的常設統治機構，而是基於共同承擔與見證結成的跨地古盟，嚴格奉行「故盟無主」原則。 - 席位構成：已知公開成員涵蓋柳若蘭、玄寂、夜無月、洪烈、莫問山、蕭遠山等前輩高人，並保留匿名第八席；後輩正傳六俠（如 CHAR001 蕭寒舟）延續守望精神，但不繼承盟主之位。 - 核心成員：柳若蘭、玄寂、夜無月、洪烈、莫問山、蕭遠山 - 相關人物：CHAR001（蕭寒舟） - 相關勢力：SECT002（北境軍府）、SECT007（百花谷）、SECT008（大梵寺）",
+      "sourceFolder": "06_核心勢力與門派_Wiki標準版"
+    },
+    {
+      "id": "SECT_012",
+      "name": "商盟與民間商號",
+      "aliases": [
+        "四海通寶",
+        "玄辰商行",
+        "嶺南藥盟",
+        "東海商盟",
+        "醉月樓"
+      ],
+      "category": "polity",
+      "rawCategory": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "attributes": [],
+      "region": "跨地（洛川、南嶺、東海、西荒）",
+      "palette": [],
+      "tags": [
+        "商業金融",
+        "商盟",
+        "醉月樓",
+        "民間網絡"
+      ],
+      "sources": [],
+      "updated": "2026-12-29",
+      "summary": "串聯五域貨運、藥材、票據與市井消息的跨地商貿與民間企業集合，各號獨立自主經營。",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_012_商盟與民間商號_portrait.png",
+      "storycardPath": "/assets/canon/05_SECT_勢力徽記/SECT_012_商盟與民間商號_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "SECT_012_商盟與民間商號_portrait.png",
+      "requestedStorycardName": "SECT_012_商盟與民間商號_storycard.png",
+      "monogram": "商號",
+      "sections": [
+        {
+          "id": "sec-1-一句話簡介",
+          "title": "一句話簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "串聯五域貨運、藥材、票據與市井消息的跨地商貿與民間企業集合，各號獨立自主經營。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-主要商號與職能",
+          "title": "主要商號與職能",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "四海通寶與玄辰商行"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：跨地商業金融與兵器貨運商號，牽涉票據信用與特殊轉運查核（代表人物如錢萬鈞）；兩者與官署皆無已證單一控制人，各自獨立核算。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "東海商盟與嶺南藥盟"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：分駐東海船運物料與南嶺藥材協查的區域商業聯盟（東海商盟見敖景曜，藥盟見祝衡）。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "洛川醉月樓"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：位於洛川的民間酒樓企業，由秦紅袖獨立自主經營，堅守商業自主原則並拒絕空白擔保。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "地方行號與倉驛"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：另含西荒修渠的順濟水行，以及裕川貨行、槐安倉、石門驛等跨地倉儲交通設施。"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-視覺檔案對照",
+          "title": "視覺檔案對照",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "場景原圖"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：SECT_012_商盟與民間商號_portrait.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "element",
+                      "tagName": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "萬世圖志卡"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "：SECT_012_商盟與民間商號_storycard.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-4-相關條目與人物",
+          "title": "相關條目與人物",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "ul",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "核心人物：秦紅袖、錢萬鈞、祝衡、霍連川"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                },
+                {
+                  "type": "element",
+                  "tagName": "li",
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "相關勢力："
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_001",
+                        "dataLabel": "SECT_001"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_001"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（大胤皇朝）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_003",
+                        "dataLabel": "SECT_003"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_003"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（東海龍庭）、"
+                    },
+                    {
+                      "type": "element",
+                      "tagName": "wikilink",
+                      "properties": {
+                        "dataId": "SECT_007",
+                        "dataLabel": "SECT_007"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "value": "SECT_007"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "value": "（百花谷）"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "value": "\n"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "SECT_001",
+          "label": "大胤皇朝",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_003",
+          "label": "東海龍庭",
+          "exists": true
+        },
+        {
+          "targetId": "SECT_007",
+          "label": "百花谷",
+          "exists": true
+        }
+      ],
+      "backlinks": [
+        {
+          "sourceId": "SECT_003",
+          "sourceName": "東海龍庭",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_012（商盟與民間商號）"
+        },
+        {
+          "sourceId": "SECT_007",
+          "sourceName": "百花谷",
+          "sourceCategory": "polity",
+          "snippet": "相關勢力：SECT_011（人間守望者）、SECT_012（商盟與民間商號）"
+        }
+      ],
+      "plainText": "串聯五域貨運、藥材、票據與市井消息的跨地商貿與民間企業集合，各號獨立自主經營。 - 四海通寶與玄辰商行：跨地商業金融與兵器貨運商號，牽涉票據信用與特殊轉運查核（代表人物如錢萬鈞）；兩者與官署皆無已證單一控制人，各自獨立核算。 - 東海商盟與嶺南藥盟：分駐東海船運物料與南嶺藥材協查的區域商業聯盟（東海商盟見敖景曜，藥盟見祝衡）。 - 洛川醉月樓：位於洛川的民間酒樓企業，由秦紅袖獨立自主經營，堅守商業自主原則並拒絕空白擔保。 - 地方行號與倉驛：另含西荒修渠的順濟水行，以及裕川貨行、槐安倉、石門驛等跨地倉儲交通設施。 - 場景原圖：SECT012商盟與民間商號portrait.png - 萬世圖志卡：SECT012商盟與民間商號storycard.png - 核心人物：秦紅袖、錢萬鈞、祝衡、霍連川 - 相關勢力：SECT001（大胤皇朝）、SECT003（東海龍庭）、SECT007（百花谷）",
+      "sourceFolder": "06_核心勢力與門派_Wiki標準版"
     }
   ]
 }

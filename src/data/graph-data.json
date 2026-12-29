@@ -9,7 +9,7 @@
         "正傳"
       ],
       "summary": "正傳六俠之首，出身南嶺青石鎮（江南蕭氏），持古劍「蒼瀾」行走江湖的年輕劍客，在父子舊案與命運迷霧中尋找屬於自己的劍道。",
-      "degree": 7,
+      "degree": 8,
       "monogram": "寒舟",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_001_蕭寒舟_portrait.png",
       "color": "#C5A059"
@@ -748,7 +748,7 @@
         "正傳"
       ],
       "summary": "藏劍山莊四公子，正傳重要配角之一，與 蕭寒舟 及藏劍山莊線有所淵源。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 1,
+      "degree": 2,
       "monogram": "雲庭",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_025_謝雲庭_portrait.png",
       "color": "#C48F56"
@@ -790,7 +790,7 @@
         "正傳"
       ],
       "summary": "正傳重點人物之一，於正傳龍族與四海勢力線中佔有重要位置。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 0,
+      "degree": 1,
       "monogram": "承淵",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_028_敖承淵_portrait.png",
       "color": "#C48F56"
@@ -804,7 +804,7 @@
         "正傳"
       ],
       "summary": "正傳重點人物之一，於正傳龍族與四海勢力線中扮演關鍵角色。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 0,
+      "degree": 1,
       "monogram": "璃音",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_029_敖璃音_portrait.png",
       "color": "#C48F56"
@@ -818,7 +818,7 @@
         "正傳"
       ],
       "summary": "正傳重點配角之一，於正傳江湖與勢力交鋒中扮演重要角色。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 0,
+      "degree": 1,
       "monogram": "千夜",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_030_冷千夜_portrait.png",
       "color": "#C48F56"
@@ -832,7 +832,7 @@
         "前傳"
       ],
       "summary": "前傳重點人物之一，於前傳劇情線與時代變局中承擔關鍵戲份。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 0,
+      "degree": 1,
       "monogram": "正謙",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_031_許正謙_portrait.png",
       "color": "#C48F56"
@@ -846,7 +846,7 @@
         "前傳"
       ],
       "summary": "前傳重點人物之一，參與前傳核心主線與歷史進程。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 0,
+      "degree": 1,
       "monogram": "程越",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_032_程越_portrait.png",
       "color": "#C48F56"
@@ -860,7 +860,7 @@
         "前傳"
       ],
       "summary": "前傳重點人物之一，於前傳朝野與時代線索中扮演重要角色。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 0,
+      "degree": 1,
       "monogram": "明遠",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_033_鄭明遠_portrait.png",
       "color": "#C48F56"
@@ -874,7 +874,7 @@
         "前傳"
       ],
       "summary": "前傳重點人物之一，於前傳時代格局中佔有一席之地。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 0,
+      "degree": 1,
       "monogram": "齊明",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_034_齊明_portrait.png",
       "color": "#C48F56"
@@ -888,7 +888,7 @@
         "前傳"
       ],
       "summary": "前傳重點人物之一，於前傳時代脈絡中扮演關鍵角色。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 0,
+      "degree": 1,
       "monogram": "啟元",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_035_鄭啟元_portrait.png",
       "color": "#C48F56"
@@ -902,7 +902,7 @@
         "前傳"
       ],
       "summary": "前傳重點人物之一，於前傳劇情線中佔有重要戲份。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 0,
+      "degree": 1,
       "monogram": "秉文",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_036_周秉文_portrait.png",
       "color": "#C48F56"
@@ -946,7 +946,7 @@
         "前傳"
       ],
       "summary": "前傳卷六《太玄初立》核心歷史場景，見證 景承曜 開國授印、確立太玄皇朝大統的關鍵時刻。",
-      "degree": 1,
+      "degree": 2,
       "monogram": "授印",
       "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_003_太玄初立開國授印_portrait.png",
       "color": "#5C7FA8"
@@ -961,7 +961,7 @@
         "正傳"
       ],
       "summary": "以機關自治為核心的獨立文明城邦，展現《九霄劍錄》武俠與科幻交匯的獨特秩序與工藝美學。",
-      "degree": 0,
+      "degree": 1,
       "monogram": "文明",
       "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_004_自由城_portrait.png",
       "color": "#5C7FA8"
@@ -990,10 +990,182 @@
         "正傳"
       ],
       "summary": "矗立於蒼茫海面之上的九環白色巨塔遺跡，承載跨越紀元的古老秘密與九霄文明記憶。",
-      "degree": 0,
+      "degree": 1,
       "monogram": "遺跡",
       "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_006_九環白塔_portrait.png",
       "color": "#5C7FA8"
+    },
+    {
+      "id": "SECT_001",
+      "name": "大胤皇朝",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "summary": "正傳當世中州核心政權，由姬氏皇室領銜，下設兵部、戶部、巡天司與補天軍務院等官署體系。",
+      "degree": 4,
+      "monogram": "皇朝",
+      "imagePath": null,
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_002",
+      "name": "北境軍府",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "summary": "鎮守北境邊防的核心軍事與軍民治理體系，涵蓋三十二處軍堡、鎮北堡、守夜軍及赤龍軍舊部。",
+      "degree": 2,
+      "monogram": "軍府",
+      "imagePath": null,
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_003",
+      "name": "東海龍庭",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "東海七十二城的王權與議事中樞，涵蓋九龍殿、王衛、東北海軍、長老會及鮫人學宮等多元機構。",
+      "degree": 3,
+      "monogram": "龍庭",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_003_東海龍庭_portrait.png",
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_004",
+      "name": "西荒自由城",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "位於西荒的機關生命與人類共治自治城邦，以拒令權、人格獨立與獨立供能體系聞名天下。",
+      "degree": 1,
+      "monogram": "由城",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_004_西荒自由城_portrait.png",
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_005",
+      "name": "太玄古文明",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "前傳",
+        "太玄紀元"
+      ],
+      "summary": "古史 P 軸的人類、萬靈與高階智能協作文明，開創四城聯席、太玄天工院與萬靈古約的歷史源頭。",
+      "degree": 8,
+      "monogram": "文明",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_005_太玄古文明_portrait.png",
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_006",
+      "name": "藏劍山莊",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "summary": "中州最具聲望的劍道名門之一，以謝氏家族與師承傳承為核心，在正傳江湖與朝野之間舉足輕重。",
+      "degree": 3,
+      "monogram": "山莊",
+      "imagePath": null,
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_007",
+      "name": "百花谷",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "summary": "南嶺享負盛名的醫道宗門，以師承醫術、藥田培育與共同藥棚公共照護聞名江湖。",
+      "degree": 2,
+      "monogram": "花谷",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_007_百花谷_portrait.png",
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_008",
+      "name": "大梵寺",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "summary": "坐落於大梵山的佛門正統古剎，以嚴明戒律、佛門教學照護與江湖問事見證著稱。",
+      "degree": 1,
+      "monogram": "梵寺",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_008_大梵寺_portrait.png",
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_009",
+      "name": "九幽殿",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "summary": "盤踞幽冥谷的隱秘宗門，由殿主慕容玄機執掌，下轄影宗、噬宗與冥宗三大分支。",
+      "degree": 1,
+      "monogram": "幽殿",
+      "imagePath": null,
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_010",
+      "name": "天機閣",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "summary": "中州專司情報紀錄、古卷保管與公閱查證的宗門機構，以嚴密的鑰匙分權制度維繫中立。",
+      "degree": 2,
+      "monogram": "機閣",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_010_天機閣_portrait.png",
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_011",
+      "name": "人間守望者",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "跨越五域與宗門界線的古老守望同盟，由七位公開席位與匿名第八席組成，故盟無主。",
+      "degree": 4,
+      "monogram": "望者",
+      "imagePath": null,
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_012",
+      "name": "商盟與民間商號",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "summary": "串聯五域貨運、藥材、票據與市井消息的跨地商貿與民間企業集合，各號獨立自主經營。",
+      "degree": 3,
+      "monogram": "商號",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_012_商盟與民間商號_portrait.png",
+      "color": "#A470B8"
     }
   ],
   "links": [
@@ -1150,6 +1322,126 @@
     {
       "source": "LOC_003",
       "target": "CHAR_013",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_001",
+      "target": "SECT_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_001",
+      "target": "SECT_006",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_001",
+      "target": "SECT_010",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_002",
+      "target": "SECT_011",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_003",
+      "target": "CHAR_028",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_003",
+      "target": "CHAR_029",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_003",
+      "target": "SECT_012",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_004",
+      "target": "LOC_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_005",
+      "target": "LOC_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_005",
+      "target": "LOC_006",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_005",
+      "target": "CHAR_031",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_005",
+      "target": "CHAR_032",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_005",
+      "target": "CHAR_033",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_005",
+      "target": "CHAR_034",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_005",
+      "target": "CHAR_035",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_005",
+      "target": "CHAR_036",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_006",
+      "target": "CHAR_025",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_006",
+      "target": "SECT_010",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_007",
+      "target": "SECT_011",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_007",
+      "target": "SECT_012",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_008",
+      "target": "SECT_011",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_009",
+      "target": "CHAR_030",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_011",
+      "target": "CHAR_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_012",
+      "target": "SECT_001",
       "kind": "wikilink"
     }
   ],

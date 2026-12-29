@@ -65,12 +65,12 @@ export function MonogramCard({
       );
     }
 
-    const isLocation = category === 'location';
+    const isLandscapeVisual = category === 'location' || category === 'polity';
     return (
       <div
         className={`relative overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] ${
           variant === 'infobox'
-            ? isLocation
+            ? isLandscapeVisual
               ? 'aspect-[4/3] w-full'
               : 'aspect-[4/5] w-full'
             : variant === 'drawer'
@@ -81,7 +81,7 @@ export function MonogramCard({
         <img
           src={resolvedSrc}
           alt={altText}
-          className={`h-full w-full object-cover ${isLocation ? 'object-center' : 'object-top'}`}
+          className={`h-full w-full object-cover ${isLandscapeVisual ? 'object-center' : 'object-top'}`}
           loading={variant === 'infobox' ? 'eager' : 'lazy'}
           decoding="async"
         />
@@ -102,11 +102,18 @@ export function MonogramCard({
     );
   }
 
+  const missingLabel =
+    category === 'location'
+      ? '官方場景圖待補'
+      : category === 'polity'
+        ? '官方徽記圖待補'
+        : '官方定妝圖待補';
+
   if (variant === 'card') {
     return (
       <div
         className="relative flex h-16 w-16 shrink-0 flex-col items-center justify-center overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)]"
-        aria-label={`${name}（官方定妝圖待補）`}
+        aria-label={`${name}（${missingLabel}）`}
       >
         <span
           className="pointer-events-none absolute inset-1 rounded border opacity-55"
@@ -131,7 +138,7 @@ export function MonogramCard({
       className={`relative flex w-full flex-col items-center justify-center overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-5 py-6 text-center ${
         variant === 'infobox' ? 'aspect-[4/5]' : 'aspect-[16/9]'
       }`}
-      aria-label={`${name}（官方定妝圖待補）`}
+      aria-label={`${name}（${missingLabel}）`}
     >
       <svg
         className="pointer-events-none absolute inset-0 h-full w-full opacity-20"
@@ -158,7 +165,7 @@ export function MonogramCard({
       </div>
 
       <p className="relative mt-4 font-mono-id text-xs text-[var(--fg-secondary)]">{id}</p>
-      <p className="relative mt-1 text-xs text-[var(--fg-muted)]">官方定妝圖待補</p>
+      <p className="relative mt-1 text-xs text-[var(--fg-muted)]">{missingLabel}</p>
 
       {palette.length > 0 && (
         <div className="relative mt-4 flex items-center gap-1.5" aria-label="美術配色基準">

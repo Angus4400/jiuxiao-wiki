@@ -1,22 +1,23 @@
 {
-  "generatedAt": "2026-12-29T11:37:42.337Z",
+  "generatedAt": "2026-12-29T12:58:02.482Z",
   "authorMode": false,
-  "totalParsedEntries": 69,
+  "totalParsedEntries": 81,
   "countsByPillar": {
     "character": 6,
     "creature": 9,
     "featured_character": 30,
     "asi": 9,
     "mech": 9,
-    "location": 6
+    "location": 6,
+    "polity": 12
   },
   "skippedPrivateFilesCount": 0,
   "skippedFolders": [],
   "strippedPrivateSectionsCount": 6,
-  "matchedPortraitCount": 60,
-  "matchedStorycardCount": 60,
+  "matchedPortraitCount": 67,
+  "matchedStorycardCount": 67,
   "coverCount": 19,
-  "missingImageCount": 9,
+  "missingImageCount": 14,
   "missingImages": [
     {
       "id": "MECH_001",
@@ -53,8 +54,28 @@
     {
       "id": "MECH_009",
       "name": "銀河巡狩者"
+    },
+    {
+      "id": "SECT_001",
+      "name": "大胤皇朝"
+    },
+    {
+      "id": "SECT_002",
+      "name": "北境軍府"
+    },
+    {
+      "id": "SECT_006",
+      "name": "藏劍山莊"
+    },
+    {
+      "id": "SECT_009",
+      "name": "九幽殿"
+    },
+    {
+      "id": "SECT_011",
+      "name": "人間守望者"
     }
   ],
   "missingLinkTargets": [],
-  "canonArtFileCount": 153
+  "canonArtFileCount": 156
 }

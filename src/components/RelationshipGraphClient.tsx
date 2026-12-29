@@ -348,7 +348,7 @@ export function RelationshipGraphClient({ graph, pillars }: RelationshipGraphCli
                 onClick={resetAll}
                 className="inline-flex min-h-10 items-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-4 text-sm font-medium text-[var(--accent-gold)]"
               >
-                顯示全部四大支柱
+                顯示全部分類節點
               </button>
             </div>
           ) : (

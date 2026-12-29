@@ -24,8 +24,12 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
   );
   const accent = getPillarCssColor(entry.category);
 
-  const isLocation = entry.category === 'location';
-  const primaryLabel = isLocation ? '場景原圖' : '定妝原圖';
+  const primaryLabel =
+    entry.category === 'location'
+      ? '場景原圖'
+      : entry.category === 'polity'
+        ? '勢力徽記'
+        : '定妝原圖';
   const hasBothImages = Boolean(entry.imagePath && entry.storycardPath);
   const activeImagePath =
     artView === 'storycard' && entry.storycardPath
