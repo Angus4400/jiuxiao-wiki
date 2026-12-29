@@ -14,9 +14,6 @@ next-env.d.ts
 content/
 scripts/sync-drive-content.ts
 
-# Synced locally from Drive (ERA_002, ITEM_009), held out until ITEM_*/ERA_* entries are added
-public/assets/canon/06_ITEM_兵器器物/
-
 # Nested workspace clone directory created by project attachment
 Angus4400/
 
