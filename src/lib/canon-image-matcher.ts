@@ -37,7 +37,7 @@ export const BOOK_COVER_RE = /^COVER_(MAIN|PRE)_(\d+)_(.+)\.[^.]+$/i;
 export const ARTIFACT_GALLERY_EXTRA_RE =
   /^(?:六俠|前傳)_.+_(?:portrait|concept|storycard)\.[^.]+$/i;
 
-const ROLE_SUFFIX_RE = /_(portrait|concept|emblem|storycard)(?=\.[^.]+$)/i;
+const ROLE_SUFFIX_RE = /_(portrait|concept|emblem|item|storycard)(?=\.[^.]+$)/i;
 const PUNCT_AND_SPACE_RE = /[\s・·•：:（）()「」『』《》—–\-_、，,。.]/g;
 const ERA_DATE_PREFIX_RE = /^承元[一二三四五六七八九十百\d]+年$/;
 
@@ -64,7 +64,7 @@ export function stripPunctuation(raw: string): string {
 
 export function normalizeForNameMatch(filename: string): string {
   const withoutExt = filename.replace(/\.[^.]+$/, '');
-  const withoutRole = withoutExt.replace(/_(?:portrait|concept|emblem|storycard)$/i, '');
+  const withoutRole = withoutExt.replace(/_(?:portrait|concept|emblem|item|storycard)$/i, '');
   return stripPunctuation(withoutRole).toLowerCase();
 }
 
@@ -151,6 +151,9 @@ function pickByRolePriority(
   const emblemBySuffix = sorted.find((img) =>
     /_emblem\.(png|jpe?g|webp|avif)$/i.test(img.filename),
   );
+  const itemBySuffix = sorted.find((img) =>
+    /_item\.(png|jpe?g|webp|avif)$/i.test(img.filename),
+  );
   const storycardBySuffix = sorted.find((img) =>
     /_storycard\.(png|jpe?g|webp|avif)$/i.test(img.filename),
   );
@@ -170,6 +173,7 @@ function pickByRolePriority(
     portraitByRequest?.webPath ??
     conceptBySuffix?.webPath ??
     emblemBySuffix?.webPath ??
+    itemBySuffix?.webPath ??
     storycardPath ??
     anyFallback?.webPath ??
     null;

@@ -719,6 +719,15 @@ function scanBookCovers(canonImages: Array<{ filename: string; webPath: string }
       imagePath: img.webPath,
     });
   }
+  let mainCount = 0;
+  let prequelCount = 0;
+  for (const c of covers) {
+    if (c.series === 'main') mainCount++;
+    else prequelCount++;
+  }
+  for (const c of covers) {
+    c.seriesLabel = c.series === 'main' ? `正傳 ${mainCount} 卷` : `前傳 ${prequelCount} 卷`;
+  }
   return covers.sort((a, b) => {
     if (a.series !== b.series) return a.series === 'main' ? -1 : 1;
     return a.volumeNumber - b.volumeNumber;

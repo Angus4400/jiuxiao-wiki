@@ -1970,7 +1970,7 @@
       "summary": "大胤皇朝於中州的政治首都，二十四丈高牆與護城河內外並存着王朝官署、市井商旅與古代地下遺存。",
       "degree": 7,
       "monogram": "皇城",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_007_大胤皇城_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -1984,7 +1984,7 @@
       "summary": "中州核心河運商埠與江湖生活重心，匯聚醉月樓、河街公閱所及近郊藏劍山莊、嵩陽峰等關鍵地標。",
       "degree": 12,
       "monogram": "月樓",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_008_洛川與醉月樓_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -1998,7 +1998,7 @@
       "summary": "北境風雪寒原上最具代表性的軍民聚落，見證赤龍軍舊憶與人族、幽淵族共居互助的戰後重建。",
       "degree": 12,
       "monogram": "北堡",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_009_寒石鎮與鎮北堡_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2013,7 +2013,7 @@
       "summary": "北境三大失落與地下軍事遺跡群，串聯幽淵族地下古城記憶、赤龍軍衣冠塚與太玄時期四層軍事堡城。",
       "degree": 13,
       "monogram": "之墓",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_010_長夜城與萬人之墓_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2027,7 +2027,7 @@
       "summary": "西荒商道與礦業核心節點，由東緣關隘白石關深入荒漠，串聯黑石鎮礦場、岳家客店與自由城地下空間工場。",
       "degree": 8,
       "monogram": "石關",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_011_黑石鎮與白石關_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2041,7 +2041,7 @@
       "summary": "《九霄劍錄》正傳故事的起點山鎮青石鎮與浮生客棧，以及深藏地下生命保存設施與十二年時序謎團的永夜村。",
       "degree": 8,
       "monogram": "夜村",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_012_青石鎮與永夜村_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2055,7 +2055,7 @@
       "summary": "南嶺青山間的醫道聖地與劍道交流古谷，涵蓋百花谷藥圃、九瓣海棠石門、葬神閣及斷劍山葬劍谷。",
       "degree": 12,
       "monogram": "劍山",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_013_百花谷與斷劍山_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2070,7 +2070,7 @@
       "summary": "可由南嶺山道與山壁通路抵達的三大失落都市之一，保存着活態古代醫療生活系統與獨立隔離時序。",
       "degree": 10,
       "monogram": "之都",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_014_萬生之都_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2084,7 +2084,7 @@
       "summary": "東海七十二城的陸海門戶沉珠港與深海二百七十丈的水下都市碧潮城，展現東方海洋文明的水幕維生奇觀。",
       "degree": 15,
       "monogram": "潮城",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_015_沉珠港與碧潮城_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2099,7 +2099,7 @@
       "summary": "東海王權與跨族學術中樞聚海天宮、鮫人學宮，以及外海觀測地標分潮臺、落鴻礁與神秘異常空間海天之界。",
       "degree": 14,
       "monogram": "之界",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_016_聚海天宮與海天之界_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2113,7 +2113,7 @@
       "summary": "坐落於中州腹地的劍道名門駐地，以謝氏家族師承、鑄劍鍛爐與藏劍樓閣聞名天下，是正傳江湖與朝野之間舉足輕重的武道地標。",
       "degree": 5,
       "monogram": "山莊",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_017_中州藏劍山莊_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2127,7 +2127,7 @@
       "summary": "巍立於大梵山深處的佛門正統古剎，以嚴明戒律、佛門教學照護與江湖問事見證著稱，在紛亂朝野之間守住一方清淨莊嚴之地。",
       "degree": 4,
       "monogram": "梵寺",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_018_大梵山古寺_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2141,7 +2141,7 @@
       "summary": "盤踞幽冥谷深處的隱秘宗門總壇，由殿主慕容玄機執掌，內部按影宗、噬宗、冥宗三脈分區而建，是正傳江湖中最令人忌憚的秘境要塞。",
       "degree": 7,
       "monogram": "幽殿",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_019_幽冥谷與九幽殿_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2155,7 +2155,7 @@
       "summary": "矗立於中州腹地的情報紀錄、古卷典藏與公閱查證中樞，以標誌性的「八角議事堂」與嚴密的分權鑰匙密庫維繫數百年中立制度。",
       "degree": 9,
       "monogram": "事堂",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_020_中州天機閣與八角議事堂_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2170,7 +2170,7 @@
       "summary": "月狐族世代傳承的故地與歷史記憶錨點，透過正傳人物蘇妲月的追憶見於正史，折射出長壽智慧族群的日常文化、記憶保存與時代抉擇。",
       "degree": 8,
       "monogram": "狐城",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_021_月狐城_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2185,7 +2185,7 @@
       "summary": "正傳卷三現蹤的太玄古代能源遺跡節點，石壁能浮現赤金色「開陽」神像與三輪日環投影，見證上古分區供應網跨越數千年的沉默運轉。",
       "degree": 7,
       "monogram": "遺跡",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_022_開陽石壁與日環遺跡_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2199,7 +2199,7 @@
       "summary": "北境軍府與三十二處軍堡構成《九霄劍錄》正傳北境邊防的核心軍事與軍民治理網絡，既承擔寒地戍守、冬糧調度與物資接應，也是戰後軍印改組與照護分流的重要現場。",
       "degree": 11,
       "monogram": "軍堡",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_023_北境軍府與三十二軍堡_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2213,7 +2213,7 @@
       "summary": "東海龍庭為東海七十二城的王權與議事中樞，以「九龍殿」為核心政務場域，串聯長老會、各路水師衛隊、鮫人學宮、東海商盟與北城醫署，是正傳東海篇權力運轉與戰後協作改革的核心舞臺。",
       "degree": 16,
       "monogram": "龍殿",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_024_東海龍庭與九龍殿_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2227,7 +2227,7 @@
       "summary": "西荒大漠與沙海商道為《九霄劍錄》正傳天淵五域中最為乾旱遼闊的荒漠通道，貫連自由城與黑石鎮、白石關，以綠洲、暗渠與地下水維繫商旅命脈，亦潛伏著令商隊聞風色變的西荒沙獸。",
       "degree": 8,
       "monogram": "商道",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_025_西荒大漠與沙海商道_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2241,7 +2241,7 @@
       "summary": "北境幽淵族安置地是原居地下長夜城的幽淵族於戰後逐步遷往北境地表的聚落空間，涵蓋普通家庭、工匠作坊、織布坊與學堂，亦承載著源炁環境適配與長夜記憶延續的雙重課題。",
       "degree": 12,
       "monogram": "置地",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_026_北境幽淵族安置地_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2255,7 +2255,7 @@
       "summary": "北境白虎古域與石殿是與白虎族古代記憶緊密相連的北境遺跡區，正傳卷四在此透過石殿與記憶構件揭開白芷受困古代工程的往事，亦是串聯白帝與白虎血脈線索的關鍵空間。",
       "degree": 8,
       "monogram": "石殿",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_027_北境白虎古域與石殿_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2269,7 +2269,7 @@
       "summary": "天淵五域（中州、東海、北境、南嶺、西荒）連同特殊地下空間「長夜城」與卷九跨域古代設施，構成《九霄劍錄》正傳完整而層次分明的世界地理與生態框架。",
       "degree": 25,
       "monogram": "總覽",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_028_天淵五域地理總覽_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2284,7 +2284,7 @@
       "summary": "太玄都城河城內城北側的官方檔案與史錄中樞，終年飄散陳年桑皮紙、乾柏木與防蟲艾草氣息，由老史官聞人念執掌，封存《太玄開國原冊》與烏木暗鎖重匣，是守住「實數不分大小」與無帝紀元交接的歷史地基。",
       "degree": 10,
       "monogram": "錄庫",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_029_太玄史錄庫_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2299,7 +2299,7 @@
       "summary": "太玄河城五院聯席議政的核心中樞，結合素樸平視的「大議堂」與掌管實數核帳的「財賦院」，見證了從《聯席審議叫停規》立規、青玉公璽歸匣，到無帝紀元初成的每一個歷史時刻。",
       "degree": 13,
       "monogram": "賦院",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_030_河城大議堂與財賦院_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2314,7 +2314,7 @@
       "summary": "河城城南的三進青磚公共醫舍，懸「共醫同脈」素木匾，由蘇青禾與秦二娘主持，長年飄散陳皮、炙甘草與老薑藥香，並承接二十年民生醫賑舊卷與陣亡將士家小終身照護實冊。",
       "degree": 9,
       "monogram": "醫舍",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_031_城南四城共醫舍_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2329,7 +2329,7 @@
       "summary": "河城西郊以青磚高牆圍築的太玄百工營造與實測中樞，以已故老匠師墨承工留下的「十等分短尺」規矩為魂，北側設有嚴密鎖死的熟鐵封存庫，見證凡人匠心堅拒重啟冷油戰軀的道德底線。",
       "degree": 11,
       "monogram": "工院",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_032_西郊天工院_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2344,7 +2344,7 @@
       "summary": "矗立於極北雪峰、三十里無相暗裂冰隙彼端的三十丈漆黑冷石高塔，內無炭火油燈，頂層敞開直通百里雪白長裂，為前傳卷八《諸神黃昏》素管事與景承曜、莫清微終局對坐的極寒中樞。",
       "degree": 4,
       "monogram": "古塔",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_033_極北雪峰古塔_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2359,7 +2359,7 @@
       "summary": "矗立於河城西郊的民間獨立學舍與「免誓粥棚」救助網絡源頭，由女先生伊蘭創立、廖仲承續火種，堅守「不入朝堂、不領公餉、永遠站在桌子外頭盯著權力」的民間良心。",
       "degree": 6,
       "monogram": "學舍",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_034_西郊青松學舍_concept.png",
       "color": "#5C7FA8"
     },
     {
@@ -2375,7 +2375,7 @@
       "summary": "活躍於東海龍庭、海城及九州商路的獨立智慧族群；擁有獨立的政治、軍事、武學與日常文化，與神獸蒼龍敖玄並非全族等同。",
       "degree": 10,
       "monogram": "龍裔",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_001_龍族與龍裔_concept.png",
       "color": "#40B59A"
     },
     {
@@ -2391,7 +2391,7 @@
       "summary": "長期生息於東海沉珠港、海城與沿岸水域的智慧居民；涵蓋學宮教師、水道工匠、海藻採集者與潮汐觀測者，參與東海跨族議席治理。",
       "degree": 9,
       "monogram": "鮫人",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_002_鮫人_concept.png",
       "color": "#40B59A"
     },
     {
@@ -2407,7 +2407,7 @@
       "summary": "與北境古代記憶緊密相連的獨立智慧族群；以白帝、白芷及其長子為正史核心錨點，重視家庭親情與武道承擔，生理修復力強但再生時仍承受真實痛楚。",
       "degree": 8,
       "monogram": "虎族",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_003_白虎族_concept.png",
       "color": "#40B59A"
     },
     {
@@ -2423,7 +2423,7 @@
       "summary": "以長壽記憶、文化傳承與幻術見稱的智慧族群；透過蘇妲月與月狐城回憶見於正史，並折射出長壽族群面對記憶研究與當代選擇的深層倫理矛盾。",
       "degree": 3,
       "monogram": "狐族",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_004_月狐族_concept.png",
       "color": "#40B59A"
     },
     {
@@ -2438,7 +2438,7 @@
       "summary": "生息於地下「長夜城」並在戰後逐步遷往安置地的智慧族群；以守夜軍、晶石照明、織布工匠與學校家庭構成完整社群，部分居民對源炁環境有特定適配需求。",
       "degree": 10,
       "monogram": "淵族",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_005_幽淵族_concept.png",
       "color": "#40B59A"
     },
     {
@@ -2452,7 +2452,7 @@
       "summary": "正傳中登場的兩位獨立智慧生命孩童（絕非可捕獲之普通靈獸）；分別連結晶石異炁照護與長夜城尋親線索，二者族屬與真實祖源均保留未知。",
       "degree": 6,
       "monogram": "阿墨",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_006_幽燼與阿墨_concept.png",
       "color": "#40B59A"
     },
     {
@@ -2466,7 +2466,7 @@
       "summary": "彙整正傳神秘小生命「空空」與隨正傳六俠同行的六隻小生靈之正史圖鑑基準與嚴格「禁止推斷」紅線，防止過度補造神獸血脈或超自然能力。",
       "degree": 11,
       "monogram": "總覽",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_007_空空與同行六小生靈總覽_concept.png",
       "color": "#40B59A"
     },
     {
@@ -2480,7 +2480,7 @@
       "summary": "涵蓋東海正史實見巨獸「裂海玄鰲」、受外泄能源吸引的海獸群，以及海鳥、銀魚、海蝦、樹形珊瑚等滄海生態群落。",
       "degree": 6,
       "monogram": "生靈",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_008_東海裂海玄鰲與滄海生靈_concept.png",
       "color": "#40B59A"
     },
     {
@@ -2494,7 +2494,7 @@
       "summary": "收錄西荒商道最具威脅性的正史區域異獸「西荒沙獸」，以及貫穿九州人間日常的 14 類正史實見凡獸與昆蟲名錄，並附 160 條候選生物資料庫七大分類索引。",
       "degree": 5,
       "monogram": "總覽",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_009_西荒沙獸與九州凡獸總覽_concept.png",
       "color": "#40B59A"
     },
     {
@@ -2509,7 +2509,7 @@
       "summary": "系統整理《九霄劍錄》正傳實見之本草、五穀農植、凡植與歷史記述花木，並附 42 條五域候選植物（P001–P042）研究框架；嚴守架空設定與證據邊界。",
       "degree": 5,
       "monogram": "圖志",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_010_天地草木與百花本草圖志_concept.png",
       "color": "#40B59A"
     },
     {
@@ -2524,7 +2524,7 @@
       "summary": "專門記錄百花谷石室與萬生之都中與古代生命工程相關之特殊結構（白根、白花瓣、白花苞、灰化植物），並明確劃定其與自然草木及無限復活之倫理與正史紅線。",
       "degree": 6,
       "monogram": "花木",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_011_百花谷生命工程與特殊花木_concept.png",
       "color": "#40B59A"
     },
     {
@@ -2540,7 +2540,7 @@
       "summary": "《九霄劍錄》萬靈生態的底層總論：以「統一生命五層模型」與「十二項研究限制」界定自然生命、源炁代謝與工程生命之邊界，並總覽天淵五域及特殊地下空間之正史生態錨點。",
       "degree": 24,
       "monogram": "模型",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_012_天淵五域生態系統與生命五層模型_concept.png",
       "color": "#40B59A"
     },
     {
@@ -2554,7 +2554,7 @@
       "summary": "正傳當世中州核心政權，由姬氏皇室領銜，下設兵部、戶部、巡天司與補天軍務院等官署體系。",
       "degree": 13,
       "monogram": "皇朝",
-      "imagePath": null,
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_001_大胤皇朝_emblem.png",
       "color": "#A470B8"
     },
     {
@@ -2568,7 +2568,7 @@
       "summary": "鎮守北境邊防的核心軍事與軍民治理體系，涵蓋三十二處軍堡、鎮北堡、守夜軍及赤龍軍舊部。",
       "degree": 12,
       "monogram": "軍府",
-      "imagePath": null,
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_002_北境軍府_emblem.png",
       "color": "#A470B8"
     },
     {
@@ -2627,7 +2627,7 @@
       "summary": "中州最具聲望的劍道名門之一，以謝氏家族與師承傳承為核心，在正傳江湖與朝野之間舉足輕重。",
       "degree": 6,
       "monogram": "山莊",
-      "imagePath": null,
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_006_藏劍山莊_emblem.png",
       "color": "#A470B8"
     },
     {
@@ -2669,7 +2669,7 @@
       "summary": "盤踞幽冥谷的隱秘宗門，由殿主慕容玄機執掌，下轄影宗、噬宗與冥宗三大分支。",
       "degree": 4,
       "monogram": "幽殿",
-      "imagePath": null,
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_009_九幽殿_emblem.png",
       "color": "#A470B8"
     },
     {
@@ -2698,7 +2698,7 @@
       "summary": "跨越五域與宗門界線的古老守望同盟，由七位公開席位與匿名第八席組成，故盟無主。",
       "degree": 7,
       "monogram": "望者",
-      "imagePath": null,
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_011_人間守望者_emblem.png",
       "color": "#A470B8"
     },
     {
@@ -2826,7 +2826,7 @@
       "summary": "太玄河城五院聯席中專司錢糧核算、實地查倉與戰時後勤調度之機構，由主事顧知玄領銜，憑一把暗紅漆木紫檀大算盤匣守住「每一兩銀、每一石糧皆須落回實數」的民生底線。",
       "degree": 5,
       "monogram": "賦院",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_030_河城大議堂與財賦院_concept.png",
       "color": "#A470B8"
     },
     {
@@ -2841,7 +2841,7 @@
       "summary": "太玄河城五院聯席中執掌檔案典藏、史筆紀錄與「太玄史錄」法印之機構，駐於內城北側太玄史錄庫，由七旬老史官聞人念主持，堅守「實數不分大小」的紀錄鐵律。",
       "degree": 7,
       "monogram": "錄院",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_029_太玄史錄庫_concept.png",
       "color": "#A470B8"
     },
     {
@@ -2856,7 +2856,7 @@
       "summary": "太玄河城五院聯席中統籌百工營造、水利農具、守城器械與禁檔共管的實務機構，以西郊天工院為核心基地，由主事祝明燧執掌，傳承墨承工「十等分短尺」規矩，堅拒重啟冷油戰軀秘爐。",
       "degree": 7,
       "monogram": "務院",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_032_西郊天工院_concept.png",
       "color": "#A470B8"
     },
     {
@@ -2886,7 +2886,7 @@
       "summary": "獨立於太玄五院編制之外、貫穿城南醫賑與西郊民間救災的雙軸互助網絡——由蘇青禾主理的城南「四城共醫舍」與伊蘭創立、廖仲承續的西郊「青松學舍／免誓粥棚」互為支撐，堅守「不入朝堂、不領公餉、永遠站在桌子外頭盯著權力」的民間良心。",
       "degree": 8,
       "monogram": "網絡",
-      "imagePath": null,
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_031_城南四城共醫舍_concept.png",
       "color": "#A470B8"
     },
     {
@@ -3033,7 +3033,7 @@
       "summary": "長夜白花（FC015）與疑似白花種子（FC016）是串聯幽淵族地下舊居「長夜城」與北境地表安置地記憶的關鍵微物，見證部分地下家庭以花送別親人的日常習俗，以及戰後遷徙過程中的微光寄託。",
       "degree": 4,
       "monogram": "種子",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_011_長夜白花與疑似白花種子_item.png",
       "color": "#CC7D62"
     },
     {
@@ -3047,7 +3047,7 @@
       "summary": "承元十七年後留存的跨地軍務與工程協調法定原簿，完整載明補天軍務院「五類執行席」的授權結構，亦是正傳查證第五席缺位爭議與程序合法性的核心公文書證。",
       "degree": 6,
       "monogram": "原簿",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_012_補天軍務院五席任命原簿_item.png",
       "color": "#CC7D62"
     },
     {
@@ -3061,7 +3061,7 @@
       "summary": "北境戰後治理將人員登記拆分為「照護冊」與「守路冊」兩套獨立帳冊，落實「退役自願、照護不等同服役條件」原則，與北境軍印改組共同標誌北境邊防體系的制度轉型。",
       "degree": 8,
       "monogram": "路冊",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_013_北境照護冊與守路冊_item.png",
       "color": "#CC7D62"
     },
     {
@@ -3075,7 +3075,7 @@
       "summary": "東海祭本見證龍庭與海域往來的歷史約定，而戰後推動的「共同看帳、替代供能與鮫人直接發言」制度，則標誌東海七十二城從單一王權走向多方共治的新階段。",
       "degree": 13,
       "monogram": "制度",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_014_東海祭本與共同看帳制度_item.png",
       "color": "#CC7D62"
     },
     {
@@ -3090,7 +3090,7 @@
       "summary": "麒麟古燈與遠域第十觀測站同屬太玄時期遺留、於正傳期間再度引發關鍵異常與守護線索的獨立古代設施／器物，兩者各自獨立於九座封界之外，展現古代遺存與當世現實的微妙距離。",
       "degree": 5,
       "monogram": "測站",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_015_麒麟古燈與第十觀測站_item.png",
       "color": "#CC7D62"
     },
     {
@@ -3104,7 +3104,7 @@
       "summary": "封存於北境白虎古域石殿內的古代記憶構件，於正傳卷四第 56 章與第 71 章揭示了白芷受困古代工程的珍貴影像，是追索白虎族過往與古代束縛史的關鍵證物。",
       "degree": 6,
       "monogram": "構件",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_016_北境石殿記憶構件_item.png",
       "color": "#CC7D62"
     },
     {
@@ -3119,7 +3119,7 @@
       "summary": "封存於河城太玄史錄庫地窖暗庫內的雙層交接重典，外層烏木暗鎖重匣收納景承曜以單左手落墨鈐印的《皇極甲卷・無帝承繼總綱》與《皇極乙卷》，奠定太玄從強人開國走向無帝紀元的最高制度邊界。",
       "degree": 7,
       "monogram": "重匣",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_017_皇極甲乙雙卷與烏木暗鎖重匣_item.png",
       "color": "#CC7D62"
     },
     {
@@ -3134,7 +3134,7 @@
       "summary": "典藏於河城太玄史錄庫的四角包鐵厚重原典，貫穿太玄立國二十一年風霜，以「實數不分大小」為編纂準則，記錄五院制度源流與關鍵決策底本，是檢驗朝政有無篡改史實的最高基準。",
       "degree": 6,
       "monogram": "原冊",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_018_太玄開國原冊_item.png",
       "color": "#CC7D62"
     },
     {
@@ -3149,7 +3149,7 @@
       "summary": "置於河城大議堂青石呈案上的太玄最高公器組合——重逾十斤的北境青玉公璽於太玄二十年臘月廿八日由景懷晏親手鎖入青玄公匣，分發五枚鎖鑰予五院代表，從此終結「個人獨斷取璽」的可能。",
       "degree": 11,
       "monogram": "公璽",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_019_青玄公匣與北境青玉公璽_item.png",
       "color": "#CC7D62"
     },
     {
@@ -3164,7 +3164,7 @@
       "summary": "原收納於河城大議堂青玄公匣中的太玄關鍵成文法規，賦予五院聯席在面對重大危機、禁檔啟封或權力越界時依法叫停與覆核的制度煞車，使凡人朝堂不至因一時狂熱而失控。",
       "degree": 10,
       "monogram": "停規",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_020_聯席審議叫停規_item.png",
       "color": "#CC7D62"
     },
     {
@@ -3179,7 +3179,7 @@
       "summary": "由已故老匠師墨承工傳下、太玄西郊天工院世代奉行的凡人量寸工具，分梨木與黃銅兩類材質，既是校驗曲轅犁與水車齒輪的日常準繩，也是拒絕誇飾、只認實測尺寸的匠心精神圖騰。",
       "degree": 4,
       "monogram": "短尺",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_021_十等分短尺_item.png",
       "color": "#CC7D62"
     },
     {
@@ -3194,7 +3194,7 @@
       "summary": "太玄西郊天工院於戰時緊急改良趕製的兩類凡人守城破敵器械，在北關血覆否決啟封冷油戰軀禁檔後，憑阿六、馮小滿與八十名匠徒的實測鍛造與木工齒輪，硬生生以凡人工藝抗衡冷鐵兵俑。",
       "degree": 6,
       "monogram": "絞車",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_022_沉音銅鐘破陣車與水力連發絞車_item.png",
       "color": "#CC7D62"
     },
     {
@@ -3209,7 +3209,7 @@
       "summary": "《九霄劍錄》人族武道的核心境界體系與代表絕學總覽，強調技藝、承載與代價並存。",
       "degree": 5,
       "monogram": "絕學",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_010_九霄武道六境與核心絕學_concept.png",
       "color": "#CF6484"
     },
     {
@@ -3224,7 +3224,7 @@
       "summary": "《九霄劍錄》古史 P 軸的最初時代，人類、龍族、鮫人、幽淵族與九大神獸各自生息，逐步走向跨族初識。",
       "degree": 3,
       "monogram": "各居",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_001_自然深時與萬靈各居_concept.png",
       "color": "#8AA85E"
     },
     {
@@ -3255,7 +3255,7 @@
       "summary": "太玄盛世走向崩解的歷史轉折，始於冬季供能與工場方案之爭，終致浩劫降臨與漫長文明長夜。",
       "degree": 5,
       "monogram": "長夜",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_003_冬季分歧與文明長夜_concept.png",
       "color": "#8AA85E"
     },
     {
@@ -3270,7 +3270,7 @@
       "summary": "人間走出文明長夜後的武道與政權復興期，歷經百宗林立、七國爭雄，最終歸一並奠定大胤當世格局。",
       "degree": 4,
       "monogram": "歸一",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_004_百宗爭鳴與七國歸一_concept.png",
       "color": "#8AA85E"
     },
     {
@@ -3285,7 +3285,7 @@
       "summary": "正傳展開前十二年的關鍵歷史分水嶺，牽動北境赤龍軍第三營、補天軍務院第五席空缺與人間守望者留書。",
       "degree": 6,
       "monogram": "盟約",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_005_承元十七年舊案與守望者盟約_concept.png",
       "color": "#8AA85E"
     },
     {
@@ -3300,7 +3300,7 @@
       "summary": "正傳卷一至卷三大事件總覽：六俠於青石鎮雨夜結緣，歷經皇城五榜、西荒自由城與東海蒼龍解縛。",
       "degree": 5,
       "monogram": "問天",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_006_承元二十九年江湖初逢至東海問天_concept.png",
       "color": "#8AA85E"
     },
     {
@@ -3315,7 +3315,7 @@
       "summary": "正傳卷四至卷七大事件總覽：北境蚩尤危機、萬生古城與百花谷變故、皇城天機公閱與大梵寺十九盞燈。",
       "degree": 6,
       "monogram": "一念",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_007_承元三十年北境悲歌至佛魔一念_concept.png",
       "color": "#8AA85E"
     },
     {
@@ -3331,7 +3331,7 @@
       "summary": "正傳最終兩卷與戰後三十年新秩序：無相鏡城見證雙舟對劍、九地撤民、歸墟拒行總終止與人間長明。",
       "degree": 4,
       "monogram": "長明",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_008_九天無相至人間長明_concept.png",
       "color": "#8AA85E"
     },
     {

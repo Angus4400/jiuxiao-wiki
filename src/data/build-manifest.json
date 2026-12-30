@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:25:16.553Z",
+  "generatedAt": "2026-12-30T20:56:00.325Z",
   "authorMode": false,
   "totalParsedEntries": 233,
   "countsByPillar": {
@@ -19,11 +19,11 @@
   "skippedPrivateFilesCount": 0,
   "skippedFolders": [],
   "strippedPrivateSectionsCount": 6,
-  "matchedPortraitCount": 146,
+  "matchedPortraitCount": 215,
   "matchedStorycardCount": 127,
-  "coverCount": 19,
+  "coverCount": 20,
   "artifactGalleryCount": 16,
-  "missingImageCount": 87,
+  "missingImageCount": 18,
   "missingImages": [
     {
       "id": "CHAR_091",
@@ -66,186 +66,6 @@
       "name": "梁警探"
     },
     {
-      "id": "LOC_007",
-      "name": "大胤皇城"
-    },
-    {
-      "id": "LOC_008",
-      "name": "洛川與醉月樓"
-    },
-    {
-      "id": "LOC_009",
-      "name": "寒石鎮與鎮北堡"
-    },
-    {
-      "id": "LOC_010",
-      "name": "長夜城與萬人之墓"
-    },
-    {
-      "id": "LOC_011",
-      "name": "黑石鎮與白石關"
-    },
-    {
-      "id": "LOC_012",
-      "name": "青石鎮與永夜村"
-    },
-    {
-      "id": "LOC_013",
-      "name": "百花谷與斷劍山"
-    },
-    {
-      "id": "LOC_014",
-      "name": "萬生之都"
-    },
-    {
-      "id": "LOC_015",
-      "name": "沉珠港與碧潮城"
-    },
-    {
-      "id": "LOC_016",
-      "name": "聚海天宮與海天之界"
-    },
-    {
-      "id": "LOC_017",
-      "name": "中州・藏劍山莊"
-    },
-    {
-      "id": "LOC_018",
-      "name": "大梵山・大梵寺"
-    },
-    {
-      "id": "LOC_019",
-      "name": "幽冥谷與九幽殿"
-    },
-    {
-      "id": "LOC_020",
-      "name": "中州・天機閣與八角議事堂"
-    },
-    {
-      "id": "LOC_021",
-      "name": "月狐城"
-    },
-    {
-      "id": "LOC_022",
-      "name": "開陽石壁與日環遺跡"
-    },
-    {
-      "id": "LOC_023",
-      "name": "北境軍府與三十二軍堡"
-    },
-    {
-      "id": "LOC_024",
-      "name": "東海龍庭與九龍殿"
-    },
-    {
-      "id": "LOC_025",
-      "name": "西荒大漠與沙海商道"
-    },
-    {
-      "id": "LOC_026",
-      "name": "北境幽淵族安置地"
-    },
-    {
-      "id": "LOC_027",
-      "name": "北境白虎古域與石殿"
-    },
-    {
-      "id": "LOC_028",
-      "name": "天淵五域地理總覽"
-    },
-    {
-      "id": "LOC_029",
-      "name": "太玄史錄庫"
-    },
-    {
-      "id": "LOC_030",
-      "name": "河城大議堂與財賦院"
-    },
-    {
-      "id": "LOC_031",
-      "name": "城南四城共醫舍"
-    },
-    {
-      "id": "LOC_032",
-      "name": "西郊天工院"
-    },
-    {
-      "id": "LOC_033",
-      "name": "極北雪峰古塔"
-    },
-    {
-      "id": "LOC_034",
-      "name": "西郊青松學舍"
-    },
-    {
-      "id": "LIFE_001",
-      "name": "龍族與龍裔"
-    },
-    {
-      "id": "LIFE_002",
-      "name": "鮫人"
-    },
-    {
-      "id": "LIFE_003",
-      "name": "白虎族"
-    },
-    {
-      "id": "LIFE_004",
-      "name": "月狐族"
-    },
-    {
-      "id": "LIFE_005",
-      "name": "幽淵族"
-    },
-    {
-      "id": "LIFE_006",
-      "name": "幽燼與阿墨"
-    },
-    {
-      "id": "LIFE_007",
-      "name": "空空與同行六小生靈總覽"
-    },
-    {
-      "id": "LIFE_008",
-      "name": "東海裂海玄鰲與滄海生靈"
-    },
-    {
-      "id": "LIFE_009",
-      "name": "西荒沙獸與九州凡獸總覽"
-    },
-    {
-      "id": "LIFE_010",
-      "name": "天地草木與百花本草圖志"
-    },
-    {
-      "id": "LIFE_011",
-      "name": "百花谷生命工程與特殊花木"
-    },
-    {
-      "id": "LIFE_012",
-      "name": "天淵五域生態系統與生命五層模型"
-    },
-    {
-      "id": "SECT_001",
-      "name": "大胤皇朝"
-    },
-    {
-      "id": "SECT_002",
-      "name": "北境軍府"
-    },
-    {
-      "id": "SECT_006",
-      "name": "藏劍山莊"
-    },
-    {
-      "id": "SECT_009",
-      "name": "九幽殿"
-    },
-    {
-      "id": "SECT_011",
-      "name": "人間守望者"
-    },
-    {
       "id": "SECT_013",
       "name": "補天軍務院"
     },
@@ -274,109 +94,13 @@
       "name": "太玄天律院"
     },
     {
-      "id": "SECT_020",
-      "name": "太玄財賦院"
-    },
-    {
-      "id": "SECT_021",
-      "name": "太玄史錄院"
-    },
-    {
-      "id": "SECT_022",
-      "name": "太玄工務院"
-    },
-    {
       "id": "SECT_023",
       "name": "太玄軍務院"
-    },
-    {
-      "id": "SECT_024",
-      "name": "四城共醫舍與青松學舍網絡"
-    },
-    {
-      "id": "ITEM_011",
-      "name": "長夜白花與疑似白花種子"
-    },
-    {
-      "id": "ITEM_012",
-      "name": "補天軍務院五席任命原簿"
-    },
-    {
-      "id": "ITEM_013",
-      "name": "北境照護冊與守路冊"
-    },
-    {
-      "id": "ITEM_014",
-      "name": "東海祭本與共同看帳制度"
-    },
-    {
-      "id": "ITEM_015",
-      "name": "麒麟古燈與第十觀測站"
-    },
-    {
-      "id": "ITEM_016",
-      "name": "北境石殿記憶構件"
-    },
-    {
-      "id": "ITEM_017",
-      "name": "皇極甲乙雙卷與烏木暗鎖重匣"
-    },
-    {
-      "id": "ITEM_018",
-      "name": "太玄開國原冊"
-    },
-    {
-      "id": "ITEM_019",
-      "name": "青玄公匣與北境青玉公璽"
-    },
-    {
-      "id": "ITEM_020",
-      "name": "聯席審議叫停規"
-    },
-    {
-      "id": "ITEM_021",
-      "name": "十等分短尺"
-    },
-    {
-      "id": "ITEM_022",
-      "name": "沉音銅鐘破陣車與水力連發絞車"
-    },
-    {
-      "id": "ITEM_010",
-      "name": "九霄武道六境與核心絕學"
-    },
-    {
-      "id": "ERA_001",
-      "name": "自然深時與萬靈各居"
-    },
-    {
-      "id": "ERA_003",
-      "name": "冬季分歧與文明長夜"
-    },
-    {
-      "id": "ERA_004",
-      "name": "百宗爭鳴與七國歸一"
-    },
-    {
-      "id": "ERA_005",
-      "name": "承元十七年舊案與守望者盟約"
-    },
-    {
-      "id": "ERA_006",
-      "name": "承元二十九年：江湖初逢至東海問天"
-    },
-    {
-      "id": "ERA_007",
-      "name": "承元三十年：北境悲歌至佛魔一念"
-    },
-    {
-      "id": "ERA_008",
-      "name": "九天無相至人間長明"
     }
   ],
   "layer2MatchedImages": [],
   "orphanImageCount": 0,
   "orphanImages": [],
   "missingLinkTargets": [],
-  "canonArtFileCount": 253
+  "canonArtFileCount": 319
 }

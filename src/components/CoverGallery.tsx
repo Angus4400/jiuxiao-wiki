@@ -108,7 +108,12 @@ export function CoverGallery({ covers }: CoverGalleryProps) {
     if (idx >= 0) setActiveCoverIndex(idx);
   };
 
-  const renderGroup = (title: string, subtitle: string, items: BookCover[]) => (
+  const renderGroup = (
+    title: string,
+    subtitle: string,
+    items: BookCover[],
+    series: 'main' | 'prequel',
+  ) => (
     <div className="space-y-3">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <h3 className="font-display text-lg font-bold text-[var(--fg-primary)]">{title}</h3>
@@ -116,9 +121,13 @@ export function CoverGallery({ covers }: CoverGalleryProps) {
       </div>
       <div
         className={
-          mobileLayout === 'scroll'
-            ? 'flex gap-3 overflow-x-auto pb-2 snap-x snap-mandatory sm:grid sm:grid-cols-3 sm:gap-4 sm:overflow-visible sm:pb-0 md:grid-cols-4 lg:grid-cols-5'
-            : 'grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 md:grid-cols-4 lg:grid-cols-5'
+          series === 'main'
+            ? mobileLayout === 'scroll'
+              ? 'flex gap-3 overflow-x-auto pb-2 snap-x snap-mandatory sm:grid sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:pb-0 lg:grid-cols-3'
+              : 'grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3'
+            : mobileLayout === 'scroll'
+              ? 'flex gap-3 overflow-x-auto pb-2 snap-x snap-mandatory sm:grid sm:grid-cols-3 sm:gap-4 sm:overflow-visible sm:pb-0 md:grid-cols-4 lg:grid-cols-5'
+              : 'grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 md:grid-cols-4 lg:grid-cols-5'
         }
       >
         {items.map((cover) => {
@@ -129,15 +138,23 @@ export function CoverGallery({ covers }: CoverGalleryProps) {
               type="button"
               onClick={() => openCover(cover)}
               className={`transition-surface group flex flex-col overflow-hidden rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-left hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)] ${
-                mobileLayout === 'scroll' ? 'w-40 shrink-0 snap-start sm:w-auto' : 'w-full'
+                mobileLayout === 'scroll'
+                  ? series === 'main'
+                    ? 'w-72 shrink-0 snap-start sm:w-auto'
+                    : 'w-40 shrink-0 snap-start sm:w-auto'
+                  : 'w-full'
               }`}
               aria-label={`放大檢視 ${cover.volumeLabel}《${cover.title}》書衣封面`}
             >
-              <div className="relative aspect-[2/3] w-full overflow-hidden bg-[var(--bg-elevated)]">
+              <div
+                className={`relative w-full overflow-hidden bg-[var(--bg-canvas)] ${
+                  series === 'main' ? 'aspect-[32/21]' : 'aspect-[7/10]'
+                }`}
+              >
                 <img
                   src={src}
                   alt={`${cover.volumeLabel}《${cover.title}》官方書衣封面`}
-                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                  className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.02]"
                   loading="lazy"
                   decoding="async"
                 />
@@ -171,7 +188,7 @@ export function CoverGallery({ covers }: CoverGalleryProps) {
             <span>全系列書衣封面牆</span>
           </h2>
           <p className="mt-1 text-sm text-[var(--fg-secondary)]">
-            典藏收錄正傳 9 卷與前傳 10 卷官方書衣，點擊任意封面即可開啟高畫質放大預覽。
+            典藏收錄正傳 {mainCovers.length} 卷與前傳 {prequelCovers.length} 卷官方書衣，點擊任意封面即可開啟高畫質放大預覽。
           </p>
         </div>
 
@@ -231,9 +248,9 @@ export function CoverGallery({ covers }: CoverGalleryProps) {
 
       <div className="space-y-8">
         {(seriesFilter === 'all' || seriesFilter === 'main') &&
-          renderGroup('正傳 9 卷', '《九霄劍錄》正傳書衣典藏', mainCovers)}
+          renderGroup(`正傳 ${mainCovers.length} 卷`, '《九霄劍錄》正傳完整全展書衣典藏', mainCovers, 'main')}
         {(seriesFilter === 'all' || seriesFilter === 'prequel') &&
-          renderGroup('前傳 10 卷', '含外傳卷零《雨城》及前傳各卷書衣', prequelCovers)}
+          renderGroup(`前傳 ${prequelCovers.length} 卷`, '含外傳卷零《雨城》及前傳卷一至卷十書衣', prequelCovers, 'prequel')}
       </div>
 
       {/* Native Modal Lightbox */}

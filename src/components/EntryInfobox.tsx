@@ -30,11 +30,13 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
     ? '候選原圖'
     : lowerImg.includes('_emblem.')
       ? '勢力徽記'
-      : lowerImg.includes('_concept.')
-        ? entry.category === 'chronicle'
-          ? '時代概念圖'
-          : '概念原圖'
-        : entry.category === 'location'
+      : lowerImg.includes('_item.')
+        ? '器物原圖'
+        : lowerImg.includes('_concept.')
+          ? entry.category === 'chronicle'
+            ? '時代概念圖'
+            : '概念原圖'
+          : entry.category === 'location'
           ? '場景原圖'
           : entry.category === 'polity'
             ? '勢力徽記'

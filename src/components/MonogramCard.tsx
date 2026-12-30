@@ -78,18 +78,30 @@ export function MonogramCard({
       );
     }
 
-    const isLandscapeVisual = category === 'location' || category === 'polity';
+    const isLandscapeVisual =
+      category === 'location' || category === 'polity' || category === 'myriad_life';
     const isSquareVisual =
       category === 'item' || category === 'martial_art' || category === 'chronicle';
+    const isEmblemImage = /_emblem\.(png|jpe?g|webp|avif)$/i.test(imagePath);
+    const isWideAsset = /_(?:item|concept)\.(png|jpe?g|webp|avif)$/i.test(imagePath);
+    const infoboxAspectClass = isEmblemImage
+      ? 'aspect-square w-full bg-[var(--bg-canvas)]'
+      : isSquareVisual && isWideAsset
+        ? 'aspect-[3/2] w-full'
+        : isLandscapeVisual
+          ? 'aspect-[4/3] w-full'
+          : isSquareVisual
+            ? 'aspect-square w-full'
+            : 'aspect-[4/5] w-full';
+    const imgFitClass =
+      variant === 'infobox' && isEmblemImage
+        ? 'object-contain p-2'
+        : `object-cover ${isLandscapeVisual || isSquareVisual ? 'object-center' : 'object-top'}`;
     return (
       <div
         className={`relative overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] ${
           variant === 'infobox'
-            ? isLandscapeVisual
-              ? 'aspect-[4/3] w-full'
-              : isSquareVisual
-                ? 'aspect-square w-full'
-                : 'aspect-[4/5] w-full'
+            ? infoboxAspectClass
             : variant === 'drawer'
               ? 'aspect-[4/3] w-full'
               : 'aspect-square w-16 shrink-0'
@@ -98,7 +110,7 @@ export function MonogramCard({
         <img
           src={resolvedSrc}
           alt={altText}
-          className={`h-full w-full object-cover ${isLandscapeVisual || isSquareVisual ? 'object-center' : 'object-top'}`}
+          className={`h-full w-full ${imgFitClass}`}
           loading={variant === 'infobox' ? 'eager' : 'lazy'}
           decoding="async"
         />
