@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:08:38.014Z",
+  "generatedAt": "2026-12-30T15:38:40.736Z",
   "authorMode": false,
   "totalParsedEntries": 227,
   "countsByPillar": {
@@ -18,183 +18,19 @@
   "skippedPrivateFilesCount": 0,
   "skippedFolders": [],
   "strippedPrivateSectionsCount": 6,
-  "matchedPortraitCount": 81,
-  "matchedStorycardCount": 68,
+  "matchedPortraitCount": 134,
+  "matchedStorycardCount": 117,
   "coverCount": 19,
   "artifactGalleryCount": 16,
-  "missingImageCount": 146,
+  "missingImageCount": 93,
   "missingImages": [
-    {
-      "id": "MECH_001",
-      "name": "天工・零號"
-    },
-    {
-      "id": "MECH_002",
-      "name": "琉璃"
-    },
-    {
-      "id": "MECH_003",
-      "name": "刑天"
-    },
-    {
-      "id": "MECH_004",
-      "name": "蚩尤"
-    },
-    {
-      "id": "MECH_005",
-      "name": "曜日"
-    },
-    {
-      "id": "MECH_006",
-      "name": "素問"
-    },
-    {
-      "id": "MECH_007",
-      "name": "武神無名"
-    },
-    {
-      "id": "MECH_008",
-      "name": "慈悲"
-    },
-    {
-      "id": "MECH_009",
-      "name": "銀河巡狩者"
-    },
-    {
-      "id": "CHAR_038",
-      "name": "顧晚棠"
-    },
-    {
-      "id": "CHAR_040",
-      "name": "柳若蘭"
-    },
-    {
-      "id": "CHAR_041",
-      "name": "葉知秋"
-    },
-    {
-      "id": "CHAR_042",
-      "name": "洪烈"
-    },
-    {
-      "id": "CHAR_043",
-      "name": "幽燼"
-    },
-    {
-      "id": "CHAR_045",
-      "name": "慧寂"
-    },
-    {
-      "id": "CHAR_046",
-      "name": "零號"
-    },
-    {
-      "id": "CHAR_047",
-      "name": "琉璃"
-    },
-    {
-      "id": "CHAR_048",
-      "name": "刑天"
-    },
-    {
-      "id": "CHAR_050",
-      "name": "武神無名"
-    },
-    {
-      "id": "CHAR_051",
-      "name": "敖玄"
-    },
-    {
-      "id": "CHAR_052",
-      "name": "玄冥"
-    },
-    {
-      "id": "CHAR_053",
-      "name": "白帝"
-    },
-    {
-      "id": "CHAR_054",
-      "name": "白澤知微"
-    },
-    {
-      "id": "CHAR_055",
-      "name": "白髮蕭寒舟"
-    },
-    {
-      "id": "CHAR_056",
-      "name": "林朝露"
-    },
-    {
-      "id": "CHAR_057",
-      "name": "蕭小舟"
-    },
-    {
-      "id": "CHAR_058",
-      "name": "敖天衡"
-    },
-    {
-      "id": "CHAR_059",
-      "name": "敖青璃"
-    },
     {
       "id": "CHAR_060",
       "name": "敖絕海"
     },
     {
-      "id": "CHAR_061",
-      "name": "慕容玄機"
-    },
-    {
-      "id": "CHAR_062",
-      "name": "歐陽明初"
-    },
-    {
-      "id": "CHAR_063",
-      "name": "銀河巡狩者"
-    },
-    {
-      "id": "CHAR_064",
-      "name": "曜日"
-    },
-    {
-      "id": "CHAR_065",
-      "name": "青祈"
-    },
-    {
       "id": "CHAR_066",
       "name": "林惜花"
-    },
-    {
-      "id": "CHAR_067",
-      "name": "沈阿寧"
-    },
-    {
-      "id": "CHAR_068",
-      "name": "天樞"
-    },
-    {
-      "id": "CHAR_069",
-      "name": "天璣"
-    },
-    {
-      "id": "CHAR_070",
-      "name": "天璇"
-    },
-    {
-      "id": "CHAR_071",
-      "name": "幽衡"
-    },
-    {
-      "id": "CHAR_072",
-      "name": "天權"
-    },
-    {
-      "id": "CHAR_073",
-      "name": "慈悲醫療智能"
-    },
-    {
-      "id": "CHAR_074",
-      "name": "霍長戈"
     },
     {
       "id": "CHAR_075",
@@ -211,54 +47,6 @@
     {
       "id": "CHAR_078",
       "name": "趙大勇"
-    },
-    {
-      "id": "CHAR_079",
-      "name": "赤離"
-    },
-    {
-      "id": "CHAR_080",
-      "name": "鯤鵬"
-    },
-    {
-      "id": "CHAR_081",
-      "name": "扶搖"
-    },
-    {
-      "id": "CHAR_082",
-      "name": "燭九陰"
-    },
-    {
-      "id": "CHAR_083",
-      "name": "沈觀弈"
-    },
-    {
-      "id": "CHAR_084",
-      "name": "姬明律"
-    },
-    {
-      "id": "CHAR_085",
-      "name": "洛星遙"
-    },
-    {
-      "id": "CHAR_086",
-      "name": "歸墟"
-    },
-    {
-      "id": "CHAR_087",
-      "name": "祝明燧"
-    },
-    {
-      "id": "CHAR_088",
-      "name": "顧知玄"
-    },
-    {
-      "id": "CHAR_089",
-      "name": "聞人念"
-    },
-    {
-      "id": "CHAR_090",
-      "name": "蘇青禾"
     },
     {
       "id": "CHAR_091",
@@ -613,5 +401,5 @@
   "orphanImageCount": 0,
   "orphanImages": [],
   "missingLinkTargets": [],
-  "canonArtFileCount": 175
+  "canonArtFileCount": 227
 }

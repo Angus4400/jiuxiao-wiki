@@ -161,7 +161,7 @@ function pickByRolePriority(
       : undefined;
   const anyFallback = sorted[0];
 
-  const storycardPath = storycardBySuffix?.webPath ?? storycardByRequest?.webPath ?? null;
+  const storycardPath = storycardByRequest?.webPath ?? storycardBySuffix?.webPath ?? null;
   const imagePath =
     portraitBySuffix?.webPath ??
     portraitByRequest?.webPath ??

@@ -52,7 +52,7 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
       ? entry.storycardPath
       : entry.imagePath ?? entry.storycardPath;
   const activeIsStorycard =
-    Boolean(activeImagePath) && activeImagePath === entry.storycardPath && (artView === 'storycard' || !entry.imagePath);
+    Boolean(activeImagePath) && activeImagePath === entry.storycardPath && (artView === 'storycard' || !hasBothImages);
 
   return (
     <div className="space-y-4">

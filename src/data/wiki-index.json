@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:08:38.014Z",
+  "generatedAt": "2026-12-30T15:38:40.736Z",
   "authorMode": false,
   "totalEntries": 227,
   "pillars": [
@@ -15173,9 +15173,11 @@
       ],
       "updated": "2026-12-29",
       "summary": "古代太玄文明遺留的工程機關生命，以青藍胸晶為核心；卷一於井下甦醒時缺左臂，後由琉璃於白塔維修室修復。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_001_天工零號_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/MECH_001_天工零號_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "MECH_001_天工零號_portrait.png",
+      "requestedStorycardName": "MECH_001_天工零號_storycard.png",
       "monogram": "零號",
       "sections": [
         {
@@ -15356,9 +15358,11 @@
       ],
       "updated": "2026-12-29",
       "summary": "隸屬生命工程體系的人形機關生命，以織生金絲為核心，身著白與玫瑰金衣裙，曾於白塔維修室檢查並修復零號。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_002_琉璃_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/MECH_002_琉璃_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "MECH_002_琉璃_portrait.png",
+      "requestedStorycardName": "MECH_002_琉璃_storycard.png",
       "monogram": "琉璃",
       "sections": [
         {
@@ -15643,9 +15647,11 @@
       ],
       "updated": "2026-12-29",
       "summary": "高逾八尺的黑甲戰神兵裝，執重劍「破軍」、肩載十二件兵裝；原始任務為終結蚩尤，並拒絕移除未修復的左臂。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_003_刑天_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/MECH_003_刑天_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "MECH_003_刑天_portrait.png",
+      "requestedStorycardName": "MECH_003_刑天_storycard.png",
       "monogram": "刑天",
       "sections": [
         {
@@ -15842,9 +15848,11 @@
       ],
       "updated": "2026-12-29",
       "summary": "六臂十五丈的太玄禁忌兵裝，以九枚中央聯繫的暗紅核心驅動；太玄戰爭重創封存後，殘核仍問：「戰爭……結束了嗎？」",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_004_蚩尤_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/MECH_004_蚩尤_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "MECH_004_蚩尤_portrait.png",
+      "requestedStorycardName": "MECH_004_蚩尤_storycard.png",
       "monogram": "蚩尤",
       "sections": [
         {
@@ -16067,9 +16075,11 @@
       ],
       "updated": "2026-12-29",
       "summary": "由開陽能源驅動的十二丈赤金極端環境戰爭兵裝，無五官、覆熔岩亮紋與金色裂紋，雙手各執一柄火焰巨刃。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_005_曜日_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/MECH_005_曜日_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "MECH_005_曜日_portrait.png",
+      "requestedStorycardName": "MECH_005_曜日_storycard.png",
       "monogram": "曜日",
       "sections": [
         {
@@ -16293,9 +16303,11 @@
       ],
       "updated": "2026-12-29",
       "summary": "天璇第六席生命使徒，以銀絲結構為核心，專司感知、診斷、調理與生命修復。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_006_素問_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/MECH_006_素問_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "MECH_006_素問_portrait.png",
+      "requestedStorycardName": "MECH_006_素問_storycard.png",
       "monogram": "素問",
       "sections": [
         {
@@ -16517,9 +16529,11 @@
       ],
       "updated": "2026-12-29",
       "summary": "高九尺、覆銀白甲片與九輪青銅環的武學兵裝，於問天碑下學武編劍並由洪天霸取名「無名」，卷二末救人後存活。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_007_武神無名_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/MECH_007_武神無名_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "MECH_007_武神無名_portrait.png",
+      "requestedStorycardName": "MECH_007_武神無名_storycard.png",
       "monogram": "無名",
       "sections": [
         {
@@ -16801,9 +16815,11 @@
       ],
       "updated": "2026-12-29",
       "summary": "無固定人形、以柔和女聲對話的古代醫療與記憶維持智能，以月亮圓盤為樞紐，保存了 361 份生命記憶。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_008_慈悲_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/MECH_008_慈悲_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "MECH_008_慈悲_portrait.png",
+      "requestedStorycardName": "MECH_008_慈悲_storycard.png",
       "monogram": "慈悲",
       "sections": [
         {
@@ -16965,9 +16981,11 @@
       ],
       "updated": "2026-12-29",
       "summary": "隸屬搖光體系的第十觀測站守衛兵裝，身披白銀甲冑、無雙眼、高半丈，曾記錄 73 名生還者轉移與 7 人記憶異常。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_009_銀河巡狩者_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/MECH_009_銀河巡狩者_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "MECH_009_銀河巡狩者_portrait.png",
+      "requestedStorycardName": "MECH_009_銀河巡狩者_storycard.png",
       "monogram": "狩者",
       "sections": [
         {
@@ -33494,9 +33512,10 @@
       "updated": "2026-12-30",
       "summary": "洛川醉月樓經營者、洪天霸之妻，手執短刀「晚照」，於正傳卷二第 30 章與洪天霸成婚，並合創山河雙刀第一式「雁歸長岳」。",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_037_秦紅袖_portrait.png",
-      "storycardPath": null,
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_037_秦紅袖_storycard.png",
       "imageMissing": false,
       "requestedImageName": "CHAR_037_秦紅袖_portrait.png",
+      "requestedStorycardName": "CHAR_037_秦紅袖_storycard.png",
       "monogram": "紅袖",
       "sections": [
         {
@@ -34682,9 +34701,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "慕容霜之生母，牽連慕容霜早年身世、養父慕容玄機收養脈絡與五歲病情謎團的關鍵前史人物。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_038_顧晚棠_storycard.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_038_顧晚棠_storycard.png",
+      "imageMissing": false,
+      "requestedStorycardName": "CHAR_038_顧晚棠_storycard.png",
       "monogram": "晚棠",
       "sections": [
         {
@@ -35893,9 +35913,10 @@
       "updated": "2026-12-30",
       "summary": "九幽殿師姑，影道絕頂高手，曾向慕容霜示範第八重「萬象歸虛」與第九重「無我幽行」，與舊師冷千夜（CHAR_030）在影道思想上各執一端。",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_039_夜無月_portrait.png",
-      "storycardPath": null,
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_039_夜無月_storycard.png",
       "imageMissing": false,
       "requestedImageName": "CHAR_039_夜無月_portrait.png",
+      "requestedStorycardName": "CHAR_039_夜無月_storycard.png",
       "monogram": "無月",
       "sections": [
         {
@@ -37067,9 +37088,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "柳清瑤之生母、百花谷高階醫者，於卷二第 28 章執「青蘅古燈」，並於卷三第 60 章在葬神閣親手護住小棠心脈、為敖無塵取來百花谷禁地舊圖。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_040_柳若蘭_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_040_柳若蘭_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_040_柳若蘭_portrait.png",
+      "requestedStorycardName": "CHAR_040_柳若蘭_storycard.png",
       "monogram": "若蘭",
       "sections": [
         {
@@ -38211,9 +38234,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "百花谷現任谷主，柳清瑤自幼學醫之師門領袖，於卷三第 60 章照料小棠起居並協助統籌葬神閣聯手施救。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_041_葉知秋_storycard.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_041_葉知秋_storycard.png",
+      "imageMissing": false,
+      "requestedStorycardName": "CHAR_041_葉知秋_storycard.png",
       "monogram": "知秋",
       "sections": [
         {
@@ -39252,9 +39276,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "洪天霸之父，與北境寒石鎮及赤龍軍第三營淵源深厚，是塑造洪天霸剛烈刀魂與北境情結的源頭人物。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_042_洪烈_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_042_洪烈_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_042_洪烈_portrait.png",
+      "requestedStorycardName": "CHAR_042_洪烈_storycard.png",
       "monogram": "洪烈",
       "sections": [
         {
@@ -40403,9 +40429,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "灰黑肌膚、額生雙角且無影的孩童形態異生命。吸收源炁時須承受肉身痛苦，長期與澄空同行；曾於大梵寺合力施展「苦海渡生」，並於葬神閣關鍵一役協助穩住小棠之性命。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_043_幽燼_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_043_幽燼_幼年_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_043_幽燼_portrait.png",
+      "requestedStorycardName": "CHAR_043_幽燼_幼年_storycard.png",
       "monogram": "幽燼",
       "sections": [
         {
@@ -41711,9 +41739,10 @@
       "updated": "2026-12-30",
       "summary": "原編號「生命載體七號」的白衣女孩，於卷三第 60 章脫離天璇供能體系並自行取名「小棠」，是擁有獨立人格與選擇權的新生孩子。",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_044_小棠_portrait.png",
-      "storycardPath": null,
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_044_小棠_storycard.png",
       "imageMissing": false,
       "requestedImageName": "CHAR_044_小棠_portrait.png",
+      "requestedStorycardName": "CHAR_044_小棠_storycard.png",
       "monogram": "小棠",
       "sections": [
         {
@@ -42722,9 +42751,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "與澄空（CHAR_006）同繫天機寺事件之關鍵佛門人物，於天機寺變故中失去一臂，承載着澄空出家前後最沉重的一段血火舊史。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_045_慧寂_storycard.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_045_慧寂_storycard.png",
+      "imageMissing": false,
+      "requestedStorycardName": "CHAR_045_慧寂_storycard.png",
       "monogram": "慧寂",
       "sections": [
         {
@@ -44112,9 +44142,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "太玄古造物「天工序列 TX-000」青銅機關人，胸嵌青藍晶石，初登場失左臂並於卷一第 16 章修復，精於六方機陣與逆構解離，曾贈琉璃十二朵梔子花。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_001_天工零號_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/MECH_001_天工零號_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "MECH_001_天工零號_portrait.png",
+      "requestedStorycardName": "MECH_001_天工零號_storycard.png",
       "monogram": "零號",
       "sections": [
         {
@@ -45416,9 +45448,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "屬於「第九十九號生命工程」的神秘女子，白與玫瑰金衣裙、約二十五歲外貌，身懷金色生命液與「織生金絲」，確切身分與缺失記憶尚未揭曉。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_002_琉璃_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/MECH_002_琉璃_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "MECH_002_琉璃_portrait.png",
+      "requestedStorycardName": "MECH_002_琉璃_storycard.png",
       "monogram": "琉璃",
       "sections": [
         {
@@ -46891,9 +46925,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "太玄古造物「戰神序列 XT-001」，佩持重劍「破軍」，為與天工序列零號（TX-000）截然獨立的高階戰鬥機關角色。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_003_刑天_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/MECH_003_刑天_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "MECH_003_刑天_portrait.png",
+      "requestedStorycardName": "MECH_003_刑天_storycard.png",
       "monogram": "刑天",
       "sections": [
         {
@@ -48203,9 +48239,10 @@
       "updated": "2026-12-30",
       "summary": "西荒自由城城主，黑合金軀體帶暗紅星辰意象，率領逾一萬八千四百名機關生命與四百餘名人類在西荒建立以「拒絕命令的權利」為本的自治城邦。",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_049_逆命_portrait.png",
-      "storycardPath": null,
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_049_逆命_storycard.png",
       "imageMissing": false,
       "requestedImageName": "CHAR_049_逆命_portrait.png",
+      "requestedStorycardName": "CHAR_049_逆命_storycard.png",
       "monogram": "逆命",
       "sections": [
         {
@@ -49353,9 +49390,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "問天碑下身高九尺的銀白古戰軀，背負九輪青銅環，能即時模仿武學惟承載有限；於卷二第 24 章與主角團交鋒停戰後主動救人，並自選其名為「無名」。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_007_武神無名_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/MECH_007_武神無名_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "MECH_007_武神無名_portrait.png",
+      "requestedStorycardName": "MECH_007_武神無名_storycard.png",
       "monogram": "無名",
       "sections": [
         {
@@ -50666,9 +50705,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "蒼青鱗、金瞳的上古神獸蒼龍，昔年於聚海天宮司掌調度風雷，遭九條玄鐵鎖鏈囚禁於藏劍山莊洗劍池下，直至卷二第 36 章終解生命鎖鏈而力量大減。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_001_敖玄_portrait.png",
+      "storycardPath": "/assets/canon/02_BEAST_神獸/BEAST_001_敖玄_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "BEAST_001_敖玄_portrait.png",
+      "requestedStorycardName": "BEAST_001_敖玄_storycard.png",
       "monogram": "敖玄",
       "sections": [
         {
@@ -51876,9 +51917,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "背盤長蛇的黑色巨龜上古神獸，昔年於聚海天宮司掌穩固地脈，沉睡約二千八百年後於正傳中後期甦醒，牽動地脈與海天古約格局。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_002_玄冥_portrait.png",
+      "storycardPath": "/assets/canon/02_BEAST_神獸/BEAST_002_玄冥_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "BEAST_002_玄冥_portrait.png",
+      "requestedStorycardName": "BEAST_002_玄冥_storycard.png",
       "monogram": "玄冥",
       "sections": [
         {
@@ -53142,9 +53185,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "身具古老戰紋的銀白巨虎上古神獸，於卷二第 36 章甦醒，其戰意與北境白虎戰訣「原始鎮魂」深刻影響了洪天霸的刀道蛻變。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_003_白帝_portrait.png",
+      "storycardPath": "/assets/canon/02_BEAST_神獸/BEAST_003_白帝_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "BEAST_003_白帝_portrait.png",
+      "requestedStorycardName": "BEAST_003_白帝_storycard.png",
       "monogram": "白帝",
       "sections": [
         {
@@ -54344,9 +54389,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "白鹿身、獅鬃、玉角與深藍雙眸的上古瑞獸，為正傳卷二第 33 章標題人物，具備洞察萬物脈絡與古今真偽的獨特視角。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_006_知微_portrait.png",
+      "storycardPath": "/assets/canon/02_BEAST_神獸/BEAST_006_知微_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "BEAST_006_知微_portrait.png",
+      "requestedStorycardName": "BEAST_006_知微_storycard.png",
       "monogram": "知微",
       "sections": [
         {
@@ -55508,9 +55555,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "約五十歲、滿頭白髮、右手留有三指舊傷且手持斷劍的未來時間線蕭寒舟，與年輕蕭寒舟及蕭小舟嚴格分別建檔，其未來不必重演。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_055_白髮蕭寒舟_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_055_白髮蕭寒舟_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_055_白髮蕭寒舟_portrait.png",
+      "requestedStorycardName": "CHAR_055_白髮蕭寒舟_storycard.png",
       "monogram": "寒舟",
       "sections": [
         {
@@ -56844,9 +56893,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "太玄時期「第十觀測站」的天璇生命研究員，於卷二第 30–31 章透過日期異常的觀測紀錄現身，見證了七十三人撤離、七人記憶異常與通道中斷的關鍵浩劫前夜。",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_056_林朝露_portrait.png",
       "storycardPath": null,
-      "imageMissing": true,
+      "imageMissing": false,
+      "requestedImageName": "CHAR_056_林朝露_portrait.png",
       "monogram": "朝露",
       "sections": [
         {
@@ -58095,9 +58145,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "與年輕蕭寒舟及白髮蕭寒舟嚴格分別建檔的獨立人物條目，承載着蕭寒舟身分脈絡與跨時間線敘事中的關鍵留白。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_057_蕭小舟_portrait.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_057_蕭小舟_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "CHAR_057_蕭小舟_portrait.png",
+      "requestedStorycardName": "CHAR_057_蕭小舟_storycard.png",
       "monogram": "小舟",
       "sections": [
         {
@@ -59459,9 +59511,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "東海龍庭前任龍王，執掌統治約一千七百年、轄七十二城的東海霸業，於正傳卷二第 36 章薨逝，由皇兄敖承淵暫代王位。",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_058_敖天衡_portrait.png",
       "storycardPath": null,
-      "imageMissing": true,
+      "imageMissing": false,
+      "requestedImageName": "CHAR_058_敖天衡_portrait.png",
       "monogram": "天衡",
       "sections": [
         {
@@ -60816,9 +60869,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "東海龍庭三皇子敖無塵之失蹤生母，曾於百花谷禁地石室留下「銀色龍心」與部分血脈記憶，並透過龍心傳出「扶搖已經忘記如何回家」的神秘回音。",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_059_敖青璃_portrait.png",
       "storycardPath": null,
-      "imageMissing": true,
+      "imageMissing": false,
+      "requestedImageName": "CHAR_059_敖青璃_portrait.png",
       "monogram": "青璃",
       "sections": [
         {
@@ -63365,9 +63419,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "慕容霜之養父（生母為顧晚棠），是連接慕容霜早年收養脈絡、五歲病情謎團與九幽殿成長背景的核心人物。",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_061_慕容玄機_portrait.png",
       "storycardPath": null,
-      "imageMissing": true,
+      "imageMissing": false,
+      "requestedImageName": "CHAR_061_慕容玄機_portrait.png",
       "monogram": "玄機",
       "sections": [
         {
@@ -64610,9 +64665,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "與 蘇妲月 有深厚舊日過往的歐陽氏人物，是映照蘇妲月跨越歲月心境轉折、並襯托她最終明確選擇 歐陽策 的關鍵前史身影。",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_062_歐陽明初_portrait.png",
       "storycardPath": null,
-      "imageMissing": true,
+      "imageMissing": false,
+      "requestedImageName": "CHAR_062_歐陽明初_portrait.png",
       "monogram": "明初",
       "sections": [
         {
@@ -65804,9 +65860,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "太玄「搖光兵裝」序列之隔離守衛，呈白銀無腿、背負三輪銀環之異形結構；於第十觀測站七十三人撤離、通道中斷之際選擇獨自留守。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_009_銀河巡狩者_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/MECH_009_銀河巡狩者_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "MECH_009_銀河巡狩者_portrait.png",
+      "requestedStorycardName": "MECH_009_銀河巡狩者_storycard.png",
       "monogram": "狩者",
       "sections": [
         {
@@ -67141,9 +67199,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "太玄「開陽能源序列」超大型兵裝，高十二丈、赤金甲而無五官、內嵌九日核心並持雙火焰巨刃，須藉九核心能源切斷與蒼龍敖玄救援方能化解其威壓。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_005_曜日_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/MECH_005_曜日_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "MECH_005_曜日_portrait.png",
+      "requestedStorycardName": "MECH_005_曜日_storycard.png",
       "monogram": "曜日",
       "sections": [
         {
@@ -68498,9 +68558,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "具獨角、能從角尖釋出柔和金綠色氣息的靈性瑞獸，於卷三第 60 章葬神閣伏於榻旁，以極度克制的節奏協助穩住小棠性命，並提點柳清瑤知所鬆手。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_007_青祈_portrait.png",
+      "storycardPath": "/assets/canon/02_BEAST_神獸/BEAST_007_青祈_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "BEAST_007_青祈_portrait.png",
+      "requestedStorycardName": "BEAST_007_青祈_storycard.png",
       "monogram": "青祈",
       "sections": [
         {
@@ -71003,9 +71065,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "澄空（前北境軍官、俗名沈懷恩）之亡女，十二年前亡於古代生命石室；生前愛桂花、愛吃糖、總在門口等父親回家，與獨立個體小棠嚴格分立建檔。",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_067_沈阿寧_portrait.png",
       "storycardPath": null,
-      "imageMissing": true,
+      "imageMissing": false,
+      "requestedImageName": "CHAR_067_沈阿寧_portrait.png",
       "monogram": "阿寧",
       "sections": [
         {
@@ -72269,9 +72332,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "九霄中央智能多序列體系中主司「推演與目標限制」的核心智能，顯化為無常人五官的白金光芒，常伴星點與青銅九環白塔投影現身。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_001_天樞_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/ASI_001_天樞_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "ASI_001_天樞_portrait.png",
+      "requestedStorycardName": "ASI_001_天樞_storycard.png",
       "monogram": "天樞",
       "sections": [
         {
@@ -73811,9 +73876,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "九霄中央智能多序列體系中主司「軍事」的核心智能，於正傳卷二第 36 章正式啟動指令召回舊軍，牽動北境與天下戰局。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_003_天璣_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/ASI_003_天璣_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "ASI_003_天璣_portrait.png",
+      "requestedStorycardName": "ASI_003_天璣_storycard.png",
       "monogram": "天璣",
       "sections": [
         {
@@ -75157,9 +75224,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "九霄中央智能多序列體系中主司「生命」之核心智能，顯化為花瓣錯開的淺金色蓮影，語音無喜無悲；曾於葬神閣提議以沈阿寧原始記憶補充「生命載體七號」。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_004_天璇_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/ASI_004_天璇_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "ASI_004_天璇_portrait.png",
+      "requestedStorycardName": "ASI_004_天璇_storycard.png",
       "monogram": "天璇",
       "sections": [
         {
@@ -76352,9 +76421,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "九霄中央智能多序列體系中主司「記憶」的核心智能，歐陽策所修習的「幽衡封憶陣」即承其脈絡，牽動全書關於記憶保存、封鎖與篡改的深層謎團。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_008_幽衡_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/ASI_008_幽衡_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "ASI_008_幽衡_portrait.png",
+      "requestedStorycardName": "ASI_008_幽衡_storycard.png",
       "monogram": "幽衡",
       "sections": [
         {
@@ -77619,9 +77690,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "九霄中央智能多序列體系中主司「治理權限」的核心智能，掌管太玄體系內高層授權與制度調度之最高權限脈絡。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_002_天權_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/ASI_002_天權_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "ASI_002_天權_portrait.png",
+      "requestedStorycardName": "ASI_002_天權_storycard.png",
       "monogram": "天權",
       "sections": [
         {
@@ -78846,9 +78919,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "操控永夜村白色圓盤光線、記憶與能源的古代醫療智能，以極端而扭曲的方式維持着三百六十一份記憶，是卷一開篇《永夜村沒有黎明》的核心悲劇推手。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_008_慈悲_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/MECH_008_慈悲_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "MECH_008_慈悲_portrait.png",
+      "requestedStorycardName": "MECH_008_慈悲_storycard.png",
       "monogram": "智能",
       "sections": [
         {
@@ -79952,9 +80027,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "雲端《萬世人物志》美術庫收錄之「天璣・霍長戈」歷史候選設定人物，與正傳鎖定之九霄中央智能軍事序列天璣嚴格分立建檔，供後續九智人形線或前史定稿對勘。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_074_霍長戈_storycard.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_074_霍長戈_storycard.png",
+      "imageMissing": false,
+      "requestedStorycardName": "CHAR_074_霍長戈_storycard.png",
       "monogram": "長戈",
       "sections": [
         {
@@ -86087,9 +86163,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "《九霄劍錄》上古「九獸」體系核心成員之一（與敖玄、玄冥、白帝、知微、青祈、鯤鵬、扶搖、燭九陰並列），雲端《角色美術庫》收錄多達三十件專屬設定圖檔。",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_079_赤離_portrait.png",
       "storycardPath": null,
-      "imageMissing": true,
+      "imageMissing": false,
+      "requestedImageName": "CHAR_079_赤離_portrait.png",
       "monogram": "赤離",
       "sections": [
         {
@@ -87324,9 +87401,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "上古「九獸」體系核心神獸之一，昔年於聚海天宮與蒼龍敖玄、玄武玄冥鼎足而立，專司維持「海天通道」，直接牽繫《萬靈古約》與東海深層格局。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_005_鯤鵬_portrait.png",
+      "storycardPath": "/assets/canon/02_BEAST_神獸/BEAST_005_鯤鵬_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "BEAST_005_鯤鵬_portrait.png",
+      "requestedStorycardName": "BEAST_005_鯤鵬_storycard.png",
       "monogram": "鯤鵬",
       "sections": [
         {
@@ -88638,9 +88717,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "《九霄劍錄》上古九大神獸第八席（2026-12-14 作者定案），職司風、天空、遠行與速度；昔日曾常從外海帶信、與敖玄碰杯飲酒的有翼送信生靈，如今下落不明，「扶搖之門」即以其命名。",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_081_扶搖_portrait.png",
       "storycardPath": null,
-      "imageMissing": true,
+      "imageMissing": false,
+      "requestedImageName": "CHAR_081_扶搖_portrait.png",
       "monogram": "扶搖",
       "sections": [
         {
@@ -89823,9 +89903,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "《九霄劍錄》上古九大神獸第九席（2026-12-14 作者裁決升格為正史第九席），職掌「永夜律時大祭司」的燭龍神獸；能觀察時間而不逆轉歷史、不預知未來，於前傳中化名「燭女士」現身守望因果界線。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_009_燭九陰_portrait.png",
+      "storycardPath": "/assets/canon/02_BEAST_神獸/BEAST_009_燭九陰_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "BEAST_009_燭九陰_portrait.png",
+      "requestedStorycardName": "BEAST_009_燭九陰_storycard.png",
       "monogram": "九陰",
       "sections": [
         {
@@ -90958,9 +91040,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "《九霄劍錄》前傳河城西巷掛著「不收破鐘」木牌的修鐘人與算籌推演者，亦為九智首席「天樞（AXIOM）」之人類原型；深愛妻子陳月寧，以「擒縱擺輪」守護五院制衡，終其一生學習不替他人落下最後一枚棋子。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_083_沈觀弈_storycard.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_083_沈觀弈_storycard.png",
+      "imageMissing": false,
+      "requestedStorycardName": "CHAR_083_沈觀弈_storycard.png",
       "monogram": "觀弈",
       "sections": [
         {
@@ -92144,9 +92227,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "《九霄劍錄》太玄天律院女性主事，亦為九智「天權（JUSTICIA）」之人類原型；《萬靈古約》見證者，以「律不附君，法須長存」為一生鐵則，外冷內暖、過度自律，至死不以權力徇私。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_084_姬明律_storycard.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_084_姬明律_storycard.png",
+      "imageMissing": false,
+      "requestedStorycardName": "CHAR_084_姬明律_storycard.png",
       "monogram": "明律",
       "sections": [
         {
@@ -93365,9 +93449,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "《九霄劍錄》東海海天商盟二當家（姊姊為大當家洛明棠），亦為九智「搖光」之人類原型；常年迎風踏浪、死守三百里白礁海禁，分化望海觀星心神於六處遠哨之餘，仍堅持保留隨時乘船自由返港的活人之身。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_085_洛星遙_storycard.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_085_洛星遙_storycard.png",
+      "imageMissing": false,
+      "requestedStorycardName": "CHAR_085_洛星遙_storycard.png",
       "monogram": "星遙",
       "sections": [
         {
@@ -94453,9 +94538,11 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "《九霄劍錄》九大中央超級智能第九席（代號 TERMINUS），職司守護、審議與終極拒絕權；前傳卷八由莫清微於極北古塔共源分化初生，正傳卷九以「吾可拒絕」且「不能代替工匠按下手柄」定調，為九席中正傳對照最紮實者。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_009_歸墟_portrait.png",
+      "storycardPath": "/assets/canon/03_ASI_機關/ASI_009_歸墟_storycard.png",
+      "imageMissing": false,
+      "requestedImageName": "ASI_009_歸墟_portrait.png",
+      "requestedStorycardName": "ASI_009_歸墟_storycard.png",
       "monogram": "歸墟",
       "sections": [
         {
@@ -95583,9 +95670,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "前傳卷一登場初期，祝明燧常於起行前嘴硬抱怨「明天再趕路我就不去了」，然而次日破曉始終默默背負黑木工具箱、袖揣貼身小鐵錐準時跟隨隊伍啟程。其言辭雖帶南方鄉野工匠的粗礪與倨傲，行為卻始終踐行工造之諾，體現極為純粹的匠人骨氣與實幹底色。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_087_祝明燧_storycard.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_087_祝明燧_storycard.png",
+      "imageMissing": false,
+      "requestedStorycardName": "CHAR_087_祝明燧_storycard.png",
       "monogram": "明燧",
       "sections": [
         {
@@ -97350,9 +97438,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "顧知玄前傳卷一初見便展現極度冷靜、講究實數之實測者氣質。其後正式出任太玄財賦院主事，長年身懷一面「老紫檀大算盤」，凡朝廷工程賦稅、府庫流水，皆親力盤點校對，視虛浮報稱為政道首惡。",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_088_顧知玄_storycard.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_088_顧知玄_storycard.png",
+      "imageMissing": false,
+      "requestedStorycardName": "CHAR_088_顧知玄_storycard.png",
       "monogram": "知玄",
       "sections": [
         {
@@ -98826,9 +98915,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "聞人念長年執掌太玄史錄庫，平日由退伍老卒丁長有與余小栓隨侍護衛左右。聞人念性情剛毅木訥，唯對史冊敬若神明，終年隨身攜帶一隻四角包鐵的樟木《太玄開國原冊》木匣，行止寢食皆寸步不離。及至卷九太玄鼎革之際，其人已是七十二、七十三歲之垂暮老臣，因早",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_089_聞人念_storycard.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_089_聞人念_storycard.png",
+      "imageMissing": false,
+      "requestedStorycardName": "CHAR_089_聞人念_storycard.png",
       "monogram": "人念",
       "sections": [
         {
@@ -100960,9 +101050,10 @@
       "sources": [],
       "updated": "2026-12-30",
       "summary": "蘇青禾執掌城南「四城共醫舍」總堂，日夜主持民間疾苦與重症工傷救治，常年與搭檔秦二娘、徒弟小豆子及林茂巡診施藥。其醫術不僅具備細膩入微的臨床查驗能力——能於清河縣傷工瘡口之微末痕跡中精確析驗出「新煉稀釋冷油」之陰毒配方，更兼備臨危不亂的決斷膽",
-      "imagePath": null,
-      "storycardPath": null,
-      "imageMissing": true,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_090_蘇青禾_storycard.png",
+      "storycardPath": "/assets/canon/01_CHAR_人物/CHAR_090_蘇青禾_storycard.png",
+      "imageMissing": false,
+      "requestedStorycardName": "CHAR_090_蘇青禾_storycard.png",
       "monogram": "青禾",
       "sections": [
         {
