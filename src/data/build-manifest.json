@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T05:17:00.716Z",
+  "generatedAt": "2026-12-30T07:06:59.871Z",
   "authorMode": false,
-  "totalParsedEntries": 121,
+  "totalParsedEntries": 147,
   "countsByPillar": {
     "character": 6,
     "creature": 9,
-    "featured_character": 30,
+    "featured_character": 56,
     "asi": 9,
     "mech": 9,
     "location": 16,
@@ -18,11 +18,11 @@
   "skippedPrivateFilesCount": 0,
   "skippedFolders": [],
   "strippedPrivateSectionsCount": 6,
-  "matchedPortraitCount": 77,
+  "matchedPortraitCount": 81,
   "matchedStorycardCount": 68,
   "coverCount": 19,
   "artifactGalleryCount": 16,
-  "missingImageCount": 44,
+  "missingImageCount": 66,
   "missingImages": [
     {
       "id": "MECH_001",
@@ -59,6 +59,94 @@
     {
       "id": "MECH_009",
       "name": "銀河巡狩者"
+    },
+    {
+      "id": "CHAR_038",
+      "name": "顧晚棠"
+    },
+    {
+      "id": "CHAR_040",
+      "name": "柳若蘭"
+    },
+    {
+      "id": "CHAR_041",
+      "name": "葉知秋"
+    },
+    {
+      "id": "CHAR_042",
+      "name": "洪烈"
+    },
+    {
+      "id": "CHAR_043",
+      "name": "幽燼"
+    },
+    {
+      "id": "CHAR_045",
+      "name": "慧寂"
+    },
+    {
+      "id": "CHAR_046",
+      "name": "零號"
+    },
+    {
+      "id": "CHAR_047",
+      "name": "琉璃"
+    },
+    {
+      "id": "CHAR_048",
+      "name": "刑天"
+    },
+    {
+      "id": "CHAR_050",
+      "name": "武神無名"
+    },
+    {
+      "id": "CHAR_051",
+      "name": "敖玄"
+    },
+    {
+      "id": "CHAR_052",
+      "name": "玄冥"
+    },
+    {
+      "id": "CHAR_053",
+      "name": "白帝"
+    },
+    {
+      "id": "CHAR_054",
+      "name": "白澤知微"
+    },
+    {
+      "id": "CHAR_055",
+      "name": "白髮蕭寒舟"
+    },
+    {
+      "id": "CHAR_056",
+      "name": "林朝露"
+    },
+    {
+      "id": "CHAR_057",
+      "name": "蕭小舟"
+    },
+    {
+      "id": "CHAR_058",
+      "name": "敖天衡"
+    },
+    {
+      "id": "CHAR_059",
+      "name": "敖青璃"
+    },
+    {
+      "id": "CHAR_060",
+      "name": "敖絕海"
+    },
+    {
+      "id": "CHAR_061",
+      "name": "慕容玄機"
+    },
+    {
+      "id": "CHAR_062",
+      "name": "歐陽明初"
     },
     {
       "id": "LOC_007",
@@ -205,5 +293,5 @@
   "orphanImageCount": 0,
   "orphanImages": [],
   "missingLinkTargets": [],
-  "canonArtFileCount": 171
+  "canonArtFileCount": 175
 }

@@ -9,7 +9,7 @@
         "正傳"
       ],
       "summary": "正傳六俠之首，出身南嶺青石鎮（江南蕭氏），持古劍「蒼瀾」行走江湖的年輕劍客，在父子舊案與命運迷霧中尋找屬於自己的劍道。",
-      "degree": 14,
+      "degree": 15,
       "monogram": "寒舟",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_001_蕭寒舟_portrait.png",
       "color": "#C5A059"
@@ -23,7 +23,7 @@
         "正傳"
       ],
       "summary": "百花谷出身的年輕醫者，仁慈細心且極有主見，持「青蘅針」與「葬花」輕劍行醫問道，在救人與承認生命極限之間反覆成長。",
-      "degree": 9,
+      "degree": 10,
       "monogram": "清瑤",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_002_柳清瑤_portrait.png",
       "color": "#C5A059"
@@ -37,7 +37,7 @@
         "正傳"
       ],
       "summary": "北境洪氏將門之後，豪爽忠義的重刀豪俠，在失去家傳烈陽罡氣後憑苦練重建刀道，最終領悟力量與守護家人的真諦。",
-      "degree": 6,
+      "degree": 7,
       "monogram": "天霸",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_003_洪天霸_portrait.png",
       "color": "#C5A059"
@@ -51,7 +51,7 @@
         "正傳"
       ],
       "summary": "出身九幽殿的冷峻雙刃刺客，銀白長髮、機敏重情且具冷幽默，在掙脫操控與身世陰影的過程中，逐步學會信任與建立歸屬。",
-      "degree": 2,
+      "degree": 4,
       "monogram": "容霜",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_004_慕容霜_portrait.png",
       "color": "#C5A059"
@@ -65,7 +65,7 @@
         "正傳"
       ],
       "summary": "天機閣少主與六俠智囊，月白長衫、羽扇綸巾，從自負於算盡天下變數，逐步學會尊重未知與同伴的自由意志。",
-      "degree": 1,
+      "degree": 2,
       "monogram": "陽策",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_005_歐陽策_portrait.png",
       "color": "#C5A059"
@@ -552,7 +552,7 @@
         "正傳"
       ],
       "summary": "出身幻月城、歐陽策之妻，於正傳主線佔有重要戲份的核心人物。",
-      "degree": 0,
+      "degree": 1,
       "monogram": "妲月",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_011_蘇妲月_portrait.png",
       "color": "#C48F56"
@@ -790,7 +790,7 @@
         "正傳"
       ],
       "summary": "正傳重點人物之一，於正傳龍族與四海勢力線中佔有重要位置。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 4,
+      "degree": 6,
       "monogram": "承淵",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_028_敖承淵_portrait.png",
       "color": "#C48F56"
@@ -905,6 +905,375 @@
       "degree": 1,
       "monogram": "秉文",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_036_周秉文_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_037",
+      "name": "秦紅袖",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "洛川醉月樓經營者、洪天霸之妻，手執短刀「晚照」，於正傳卷二第 30 章與洪天霸成婚，並合創山河雙刀第一式「雁歸長岳」。",
+      "degree": 1,
+      "monogram": "紅袖",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_037_秦紅袖_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_038",
+      "name": "顧晚棠",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "慕容霜之生母，牽連慕容霜早年身世、養父慕容玄機收養脈絡與五歲病情謎團的關鍵前史人物。",
+      "degree": 2,
+      "monogram": "晚棠",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_039",
+      "name": "夜無月",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "九幽殿師姑，影道絕頂高手，曾向慕容霜示範第八重「萬象歸虛」與第九重「無我幽行」，與舊師冷千夜（CHAR030）在影道思想上各執一端。",
+      "degree": 0,
+      "monogram": "無月",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_039_夜無月_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_040",
+      "name": "柳若蘭",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "柳清瑤之生母、百花谷高階醫者，於卷二第 28 章執「青蘅古燈」，並於卷三第 60 章在葬神閣親手護住小棠心脈、為敖無塵取來百花谷禁地舊圖。",
+      "degree": 1,
+      "monogram": "若蘭",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_041",
+      "name": "葉知秋",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "百花谷現任谷主，柳清瑤自幼學醫之師門領袖，於卷三第 60 章照料小棠起居並協助統籌葬神閣聯手施救。",
+      "degree": 0,
+      "monogram": "知秋",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_042",
+      "name": "洪烈",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "洪天霸之父，與北境寒石鎮及赤龍軍第三營淵源深厚，是塑造洪天霸剛烈刀魂與北境情結的源頭人物。",
+      "degree": 0,
+      "monogram": "洪烈",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_043",
+      "name": "幽燼",
+      "category": "featured_character",
+      "group": "正傳核心非人夥伴",
+      "era": [
+        "正傳"
+      ],
+      "summary": "灰黑肌膚、額生雙角且無影的孩童形態異生命。吸收源炁時須承受肉身痛苦，長期與澄空同行；曾於大梵寺合力施展「苦海渡生」，並於葬神閣關鍵一役協助穩住小棠之性命。",
+      "degree": 0,
+      "monogram": "幽燼",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_044",
+      "name": "小棠",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "原編號「生命載體七號」的白衣女孩，於卷三第 60 章脫離天璇供能體系並自行取名「小棠」，是擁有獨立人格與選擇權的新生孩子。",
+      "degree": 0,
+      "monogram": "小棠",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_044_小棠_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_045",
+      "name": "慧寂",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "與澄空（CHAR006）同繫天機寺事件之關鍵佛門人物，於天機寺變故中失去一臂，承載着澄空出家前後最沉重的一段血火舊史。",
+      "degree": 0,
+      "monogram": "慧寂",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_046",
+      "name": "零號",
+      "category": "featured_character",
+      "group": "正傳核心非人夥伴",
+      "era": [
+        "正傳"
+      ],
+      "summary": "太玄古造物「天工序列 TX-000」青銅機關人，胸嵌青藍晶石，初登場失左臂並於卷一第 16 章修復，精於六方機陣與逆構解離，曾贈琉璃十二朵梔子花。",
+      "degree": 1,
+      "monogram": "零號",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_047",
+      "name": "琉璃",
+      "category": "featured_character",
+      "group": "正傳核心非人夥伴",
+      "era": [
+        "正傳"
+      ],
+      "summary": "屬於「第九十九號生命工程」的神秘女子，白與玫瑰金衣裙、約二十五歲外貌，身懷金色生命液與「織生金絲」，確切身分與缺失記憶尚未揭曉。",
+      "degree": 1,
+      "monogram": "琉璃",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_048",
+      "name": "刑天",
+      "category": "featured_character",
+      "group": "正傳核心非人夥伴",
+      "era": [
+        "正傳"
+      ],
+      "summary": "太玄古造物「戰神序列 XT-001」，佩持重劍「破軍」，為與天工序列零號（TX-000）截然獨立的高階戰鬥機關角色。",
+      "degree": 0,
+      "monogram": "刑天",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_049",
+      "name": "逆命",
+      "category": "featured_character",
+      "group": "正傳核心非人領袖",
+      "era": [
+        "正傳"
+      ],
+      "summary": "西荒自由城城主，黑合金軀體帶暗紅星辰意象，率領逾一萬八千四百名機關生命與四百餘名人類在西荒建立以「拒絕命令的權利」為本的自治城邦。",
+      "degree": 0,
+      "monogram": "逆命",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_049_逆命_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_050",
+      "name": "武神無名",
+      "category": "featured_character",
+      "group": "正傳獨立古戰軀",
+      "era": [
+        "正傳"
+      ],
+      "summary": "問天碑下身高九尺的銀白古戰軀，背負九輪青銅環，能即時模仿武學惟承載有限；於卷二第 24 章與主角團交鋒停戰後主動救人，並自選其名為「無名」。",
+      "degree": 0,
+      "monogram": "無名",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_051",
+      "name": "敖玄",
+      "category": "featured_character",
+      "group": "上古神獸",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "蒼青鱗、金瞳的上古神獸蒼龍，昔年於聚海天宮司掌調度風雷，遭九條玄鐵鎖鏈囚禁於藏劍山莊洗劍池下，直至卷二第 36 章終解生命鎖鏈而力量大減。",
+      "degree": 0,
+      "monogram": "敖玄",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_052",
+      "name": "玄冥",
+      "category": "featured_character",
+      "group": "上古神獸",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "背盤長蛇的黑色巨龜上古神獸，昔年於聚海天宮司掌穩固地脈，沉睡約二千八百年後於正傳中後期甦醒，牽動地脈與海天古約格局。",
+      "degree": 0,
+      "monogram": "玄冥",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_053",
+      "name": "白帝",
+      "category": "featured_character",
+      "group": "上古神獸",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "身具古老戰紋的銀白巨虎上古神獸，於卷二第 36 章甦醒，其戰意與北境白虎戰訣「原始鎮魂」深刻影響了洪天霸的刀道蛻變。",
+      "degree": 0,
+      "monogram": "白帝",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_054",
+      "name": "白澤知微",
+      "category": "featured_character",
+      "group": "上古瑞獸",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "白鹿身、獅鬃、玉角與深藍雙眸的上古瑞獸，為正傳卷二第 33 章標題人物，具備洞察萬物脈絡與古今真偽的獨特視角。",
+      "degree": 0,
+      "monogram": "知微",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_055",
+      "name": "白髮蕭寒舟",
+      "category": "featured_character",
+      "group": "正傳核心時間線人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "約五十歲、滿頭白髮、右手留有三指舊傷且手持斷劍的未來時間線蕭寒舟，與年輕蕭寒舟及蕭小舟嚴格分別建檔，其未來不必重演。",
+      "degree": 1,
+      "monogram": "寒舟",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_056",
+      "name": "林朝露",
+      "category": "featured_character",
+      "group": "太玄古文明見證者",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "太玄時期「第十觀測站」的天璇生命研究員，於卷二第 30–31 章透過日期異常的觀測紀錄現身，見證了七十三人撤離、七人記憶異常與通道中斷的關鍵浩劫前夜。",
+      "degree": 0,
+      "monogram": "朝露",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_057",
+      "name": "蕭小舟",
+      "category": "featured_character",
+      "group": "正傳核心時間線人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "與年輕蕭寒舟及白髮蕭寒舟嚴格分別建檔的獨立人物條目，承載着蕭寒舟身分脈絡與跨時間線敘事中的關鍵留白。",
+      "degree": 0,
+      "monogram": "小舟",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_058",
+      "name": "敖天衡",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "東海龍庭前任龍王，執掌統治約一千七百年、轄七十二城的東海霸業，於正傳卷二第 36 章薨逝，由皇兄敖承淵暫代王位。",
+      "degree": 3,
+      "monogram": "天衡",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_059",
+      "name": "敖青璃",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "東海龍庭三皇子敖無塵之失蹤生母，曾於百花谷禁地石室留下「銀色龍心」與部分血脈記憶，並透過龍心傳出「扶搖已經忘記如何回家」的神秘回音。",
+      "degree": 1,
+      "monogram": "青璃",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_060",
+      "name": "敖絕海",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "東海龍庭兩大皇兄之一（與敖承淵並列，三皇子為敖無塵），於龍庭九子格局與東海七十二城權力交替之中佔據舉足輕重的地位。",
+      "degree": 2,
+      "monogram": "絕海",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_061",
+      "name": "慕容玄機",
+      "category": "featured_character",
+      "group": "正傳重點人物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "慕容霜之養父（生母為顧晚棠），是連接慕容霜早年收養脈絡、五歲病情謎團與九幽殿成長背景的核心人物。",
+      "degree": 2,
+      "monogram": "玄機",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_062",
+      "name": "歐陽明初",
+      "category": "featured_character",
+      "group": "正傳前史要角",
+      "era": [
+        "正傳"
+      ],
+      "summary": "與 蘇妲月 有深厚舊日過往的歐陽氏人物，是映照蘇妲月跨越歲月心境轉折、並襯托她最終明確選擇 歐陽策 的關鍵前史身影。",
+      "degree": 2,
+      "monogram": "明初",
+      "imagePath": null,
       "color": "#C48F56"
     },
     {
@@ -1911,6 +2280,71 @@
     {
       "source": "CHAR_025",
       "target": "CHAR_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_037",
+      "target": "CHAR_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_038",
+      "target": "CHAR_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_040",
+      "target": "CHAR_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_047",
+      "target": "CHAR_046",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_055",
+      "target": "CHAR_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_058",
+      "target": "CHAR_028",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_058",
+      "target": "CHAR_060",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_058",
+      "target": "CHAR_059",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_060",
+      "target": "CHAR_028",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_061",
+      "target": "CHAR_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_061",
+      "target": "CHAR_038",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_062",
+      "target": "CHAR_011",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_062",
+      "target": "CHAR_005",
       "kind": "wikilink"
     },
     {
