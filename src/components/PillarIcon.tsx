@@ -1,4 +1,4 @@
-import { Shield, Sparkles, Cpu, Flame, Compass, MapPin, Landmark, Swords, Gem, Users, ScrollText, Feather } from 'lucide-react';
+import { Shield, Sparkles, Cpu, Flame, Compass, MapPin, Landmark, Swords, Gem, Users, ScrollText, Feather, Cog } from 'lucide-react';
 import type { WikiCategoryKey } from '@/lib/wiki-types';
 
 export function PillarIcon({
@@ -31,6 +31,8 @@ export function PillarIcon({
       return <Gem className={className} strokeWidth={1.75} aria-hidden="true" />;
     case 'chronicle':
       return <ScrollText className={className} strokeWidth={1.75} aria-hidden="true" />;
+    case 'construct':
+      return <Cog className={className} strokeWidth={1.75} aria-hidden="true" />;
     default:
       return <Shield className={className} strokeWidth={1.75} aria-hidden="true" />;
   }
@@ -60,6 +62,8 @@ export function getPillarCssColor(category: WikiCategoryKey): string {
       return 'var(--pillar-martial)';
     case 'chronicle':
       return 'var(--pillar-chronicle)';
+    case 'construct':
+      return 'var(--pillar-construct)';
     default:
       return 'var(--pillar-extra)';
   }

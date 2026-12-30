@@ -407,7 +407,7 @@
         "正傳"
       ],
       "summary": "六臂十五丈的太玄禁忌兵裝，以九枚中央聯繫的暗紅核心驅動；太玄戰爭重創封存後，殘核仍問：「戰爭……結束了嗎？」",
-      "degree": 2,
+      "degree": 3,
       "monogram": "蚩尤",
       "imagePath": "/assets/canon/03_ASI_機關/MECH_004_蚩尤_portrait.png",
       "color": "#6BA68A"
@@ -580,7 +580,7 @@
         "前傳"
       ],
       "summary": "太玄帝君，前傳時代的核心帝王人物，牽動前傳朝局、帝業興衰與九霄大局。",
-      "degree": 4,
+      "degree": 6,
       "monogram": "承曜",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_013_景承曜_portrait.png",
       "color": "#C48F56"
@@ -594,7 +594,7 @@
         "前傳"
       ],
       "summary": "前傳核心重點人物，與 景承曜 同處前傳時代權力與命運變局的核心。",
-      "degree": 2,
+      "degree": 4,
       "monogram": "承霆",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_014_景承霆_portrait.png",
       "color": "#C48F56"
@@ -622,7 +622,7 @@
         "前傳"
       ],
       "summary": "前傳核心重點人物，與上古機關及守護靈影體系淵源深厚。",
-      "degree": 2,
+      "degree": 3,
       "monogram": "清微",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_016_莫清微_portrait.png",
       "color": "#C48F56"
@@ -1448,7 +1448,7 @@
         "太玄紀元"
       ],
       "summary": "雲端《萬世人物志》美術庫收錄之「天璣・霍長戈」歷史候選設定人物，與正傳鎖定之九霄中央智能軍事序列天璣嚴格分立建檔，供後續九智人形線或前史定稿對勘。",
-      "degree": 2,
+      "degree": 3,
       "monogram": "長戈",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_074_霍長戈_storycard.png",
       "color": "#C48F56"
@@ -1462,7 +1462,7 @@
         "前傳"
       ],
       "summary": "前傳景氏宗室脈絡重點人物，與景承曜、景承霆同屬「承」字輩，雲端《萬世人物志 R05》已收錄其專屬視覺設定圖。",
-      "degree": 2,
+      "degree": 3,
       "monogram": "承璟",
       "imagePath": null,
       "color": "#C48F56"
@@ -1609,7 +1609,7 @@
         "前傳"
       ],
       "summary": "《九霄劍錄》東海海天商盟二當家（姊姊為大當家洛明棠），亦為九智「搖光」之人類原型；常年迎風踏浪、死守三百里白礁海禁，分化望海觀星心神於六處遠哨之餘，仍堅持保留隨時乘船自由返港的活人之身。",
-      "degree": 1,
+      "degree": 2,
       "monogram": "星遙",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_085_洛星遙_storycard.png",
       "color": "#C48F56"
@@ -1639,7 +1639,7 @@
         "正傳"
       ],
       "summary": "前傳卷一登場初期，祝明燧常於起行前嘴硬抱怨「明天再趕路我就不去了」，然而次日破曉始終默默背負黑木工具箱、袖揣貼身小鐵錐準時跟隨隊伍啟程。其言辭雖帶南方鄉野工匠的粗礪與倨傲，行為卻始終踐行工造之諾，體現極為純粹的匠人骨氣與實幹底色。",
-      "degree": 12,
+      "degree": 13,
       "monogram": "明燧",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_087_祝明燧_storycard.png",
       "color": "#C48F56"
@@ -1684,7 +1684,7 @@
         "正傳"
       ],
       "summary": "蘇青禾執掌城南「四城共醫舍」總堂，日夜主持民間疾苦與重症工傷救治，常年與搭檔秦二娘、徒弟小豆子及林茂巡診施藥。其醫術不僅具備細膩入微的臨床查驗能力——能於清河縣傷工瘡口之微末痕跡中精確析驗出「新煉稀釋冷油」之陰毒配方，更兼備臨危不亂的決斷膽",
-      "degree": 7,
+      "degree": 8,
       "monogram": "青禾",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_090_蘇青禾_storycard.png",
       "color": "#C48F56"
@@ -1827,6 +1827,48 @@
       "degree": 1,
       "monogram": "警探",
       "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_101",
+      "name": "陸靜儀",
+      "category": "featured_character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "景氏家門長輩、景承曜、景承霆與景承璟景氏兄弟之母；以公私分帳、家簿針線與不改本心的花木舊夢守住家族分寸。",
+      "degree": 3,
+      "monogram": "靜儀",
+      "imagePath": "/assets/canon/01_CHAR_人物/19_陸靜儀_原生圖.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_102",
+      "name": "阿晏",
+      "category": "featured_character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "景氏幼子、少年未定名時期，為景承曜與莫清微之子，與莫清微的深青桐油粗布傘傳子情感線緊密互連。",
+      "degree": 3,
+      "monogram": "阿晏",
+      "imagePath": "/assets/canon/01_CHAR_人物/21_阿晏_原生圖.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_103",
+      "name": "荀度",
+      "category": "featured_character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "舊太醫局出身之北山舊醫官，遭除名離局後與異術造物無骨與雙骨暗傀一系緊密關聯。",
+      "degree": 3,
+      "monogram": "荀度",
+      "imagePath": "/assets/canon/01_CHAR_人物/22_荀度_原生圖.png",
       "color": "#C48F56"
     },
     {
@@ -2285,7 +2327,7 @@
         "前傳"
       ],
       "summary": "河城西郊以青磚高牆圍築的太玄百工營造與實測中樞，以已故老匠師墨承工留下的「十等分短尺」規矩為魂，北側設有嚴密鎖死的熟鐵封存庫，見證凡人匠心堅拒重啟冷油戰軀的道德底線。",
-      "degree": 10,
+      "degree": 11,
       "monogram": "工院",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -3075,7 +3117,7 @@
         "前傳"
       ],
       "summary": "封存於河城太玄史錄庫地窖暗庫內的雙層交接重典，外層烏木暗鎖重匣收納景承曜以單左手落墨鈐印的《皇極甲卷・無帝承繼總綱》與《皇極乙卷》，奠定太玄從強人開國走向無帝紀元的最高制度邊界。",
-      "degree": 6,
+      "degree": 7,
       "monogram": "重匣",
       "imagePath": null,
       "color": "#CC7D62"
@@ -3150,7 +3192,7 @@
         "前傳"
       ],
       "summary": "太玄西郊天工院於戰時緊急改良趕製的兩類凡人守城破敵器械，在北關血覆否決啟封冷油戰軀禁檔後，憑阿六、馮小滿與八十名匠徒的實測鍛造與木工齒輪，硬生生以凡人工藝抗衡冷鐵兵俑。",
-      "degree": 5,
+      "degree": 6,
       "monogram": "絞車",
       "imagePath": null,
       "color": "#CC7D62"
@@ -3291,6 +3333,48 @@
       "monogram": "長明",
       "imagePath": null,
       "color": "#8AA85E"
+    },
+    {
+      "id": "CONSTRUCT_001",
+      "name": "冷油影衛",
+      "category": "construct",
+      "group": "機關造物與暗衛",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳時期出現的人形偽裝機關造物統稱，涵蓋銀絲影衛與暴雨中胸膛無起伏之高階冷油影衛；與「九大機關生命」嚴格區隔。",
+      "degree": 10,
+      "monogram": "影衛",
+      "imagePath": "/assets/canon/08_CONSTRUCT_機關暗衛/M01_冷油影衛_原生圖.png",
+      "color": "#7A8C99"
+    },
+    {
+      "id": "CONSTRUCT_002",
+      "name": "無骨與雙骨暗傀",
+      "category": "construct",
+      "group": "機關造物與暗衛",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳荀度一系之異術暗傀造物，包含窄瘦類人之「無骨暗傀」與八尺巨體之「雙骨軟傀」，二者並非同一體的升級形態。",
+      "degree": 3,
+      "monogram": "暗傀",
+      "imagePath": "/assets/canon/08_CONSTRUCT_機關暗衛/M02_無骨與雙骨暗傀_原生圖.png",
+      "color": "#7A8C99"
+    },
+    {
+      "id": "CONSTRUCT_003",
+      "name": "暗鐵死士",
+      "category": "construct",
+      "group": "機關造物與暗衛",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳《山河易主》中由活人改造而成的半鐵死士（亦稱鐵皮人），外披暗鐵短打與低簷斗笠，並非純機械生命。",
+      "degree": 4,
+      "monogram": "死士",
+      "imagePath": "/assets/canon/08_CONSTRUCT_機關暗衛/M04_暗鐵死士_原生圖.png",
+      "color": "#7A8C99"
     }
   ],
   "links": [
@@ -3437,6 +3521,11 @@
     {
       "source": "CHAR_016",
       "target": "CHAR_017",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_016",
+      "target": "CHAR_102",
       "kind": "wikilink"
     },
     {
@@ -3822,6 +3911,46 @@
     {
       "source": "CHAR_100",
       "target": "CHAR_091",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_101",
+      "target": "CHAR_013",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_101",
+      "target": "CHAR_014",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_101",
+      "target": "CHAR_075",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_102",
+      "target": "CHAR_013",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_102",
+      "target": "ITEM_017",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_103",
+      "target": "CONSTRUCT_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_103",
+      "target": "CONSTRUCT_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_103",
+      "target": "CONSTRUCT_003",
       "kind": "wikilink"
     },
     {
@@ -6002,6 +6131,61 @@
     {
       "source": "ERA_008",
       "target": "ITEM_008",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CONSTRUCT_001",
+      "target": "LOC_032",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CONSTRUCT_001",
+      "target": "CHAR_087",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CONSTRUCT_001",
+      "target": "CHAR_014",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CONSTRUCT_001",
+      "target": "CHAR_074",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CONSTRUCT_001",
+      "target": "ITEM_022",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CONSTRUCT_001",
+      "target": "CHAR_090",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CONSTRUCT_001",
+      "target": "CHAR_085",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CONSTRUCT_001",
+      "target": "CONSTRUCT_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CONSTRUCT_001",
+      "target": "CONSTRUCT_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CONSTRUCT_002",
+      "target": "CONSTRUCT_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CONSTRUCT_003",
+      "target": "MECH_004",
       "kind": "wikilink"
     }
   ],

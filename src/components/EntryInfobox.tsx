@@ -25,25 +25,31 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
   const accent = getPillarCssColor(entry.category);
 
   const lowerImg = (entry.imagePath ?? '').toLowerCase();
-  const primaryLabel = lowerImg.includes('_emblem.')
-    ? '勢力徽記'
-    : lowerImg.includes('_concept.')
-      ? entry.category === 'chronicle'
-        ? '時代概念圖'
-        : '概念原圖'
-      : entry.category === 'location'
-        ? '場景原圖'
-        : entry.category === 'polity'
-          ? '勢力徽記'
-          : entry.category === 'item'
-            ? '神兵原圖'
-            : entry.category === 'martial_art'
-              ? '武學圖譜'
-              : entry.category === 'chronicle'
-                ? '時代概念圖'
-                : entry.category === 'myriad_life'
-                  ? '萬靈圖鑑'
-                  : '定妝原圖';
+  const isCandidateArt = Boolean(entry.artStatus);
+  const primaryLabel = isCandidateArt
+    ? '候選原圖'
+    : lowerImg.includes('_emblem.')
+      ? '勢力徽記'
+      : lowerImg.includes('_concept.')
+        ? entry.category === 'chronicle'
+          ? '時代概念圖'
+          : '概念原圖'
+        : entry.category === 'location'
+          ? '場景原圖'
+          : entry.category === 'polity'
+            ? '勢力徽記'
+            : entry.category === 'item'
+              ? '神兵原圖'
+              : entry.category === 'martial_art'
+                ? '武學圖譜'
+                : entry.category === 'chronicle'
+                  ? '時代概念圖'
+                  : entry.category === 'myriad_life'
+                    ? '萬靈圖鑑'
+                    : entry.category === 'construct'
+                      ? '造物原圖'
+                      : '定妝原圖';
+  const storycardTabLabel = isCandidateArt ? '萬世人物志' : '故事圖鑑卡';
   const hasBothImages = Boolean(
     entry.imagePath && entry.storycardPath && entry.imagePath !== entry.storycardPath,
   );
@@ -53,13 +59,15 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
       : entry.imagePath ?? entry.storycardPath;
   const activeIsStorycard =
     Boolean(activeImagePath) && activeImagePath === entry.storycardPath && (artView === 'storycard' || !hasBothImages);
+  const activeFit: 'cover' | 'contain' =
+    entry.imageFit === 'contain' || activeIsStorycard ? 'contain' : 'cover';
 
   return (
     <div className="space-y-4">
       {hasBothImages && (
         <div
           role="tablist"
-          aria-label={`切換${primaryLabel}與故事圖鑑卡`}
+          aria-label={`切換${primaryLabel}與${storycardTabLabel}`}
           className="grid grid-cols-2 gap-1 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-1"
         >
           <button
@@ -86,7 +94,7 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
                 : 'border border-transparent text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--fg-primary)]'
             }`}
           >
-            故事圖鑑卡
+            {storycardTabLabel}
           </button>
         </div>
       )}
@@ -100,14 +108,27 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
         imagePath={activeImagePath}
         palette={entry.palette}
         variant="infobox"
-        fit={activeIsStorycard ? 'contain' : 'cover'}
+        fit={activeFit}
         imageAlt={
-          activeIsStorycard
-            ? `${entry.name}（${entry.group}）官方故事圖鑑卡`
-            : `${entry.name}（${entry.group}）官方${primaryLabel}`
+          isCandidateArt
+            ? activeIsStorycard
+              ? `${entry.name}（${entry.group}）候選萬世人物志（${entry.artStatus}）`
+              : `${entry.name}（${entry.group}）候選原圖（${entry.artStatus}）`
+            : activeIsStorycard
+              ? `${entry.name}（${entry.group}）官方故事圖鑑卡`
+              : `${entry.name}（${entry.group}）官方${primaryLabel}`
         }
         showZoomLink={Boolean(activeImagePath)}
       />
+
+      {entry.artStatus && (
+        <div
+          role="note"
+          className="rounded-lg border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-3 py-2 text-center text-xs font-medium text-[var(--accent-gold)]"
+        >
+          造型標註｜{entry.artStatus}
+        </div>
+      )}
 
       <div className="flex flex-wrap items-center justify-between gap-2">
         <span className="inline-flex items-center gap-1.5 text-sm font-medium" style={{ color: accent }}>

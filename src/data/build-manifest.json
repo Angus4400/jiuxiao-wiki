@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T15:38:40.736Z",
+  "generatedAt": "2026-12-30T16:45:33.373Z",
   "authorMode": false,
-  "totalParsedEntries": 227,
+  "totalParsedEntries": 233,
   "countsByPillar": {
     "character": 6,
     "creature": 9,
-    "featured_character": 94,
+    "featured_character": 97,
     "asi": 9,
     "mech": 9,
     "location": 34,
@@ -13,13 +13,14 @@
     "item": 21,
     "martial_art": 1,
     "chronicle": 8,
-    "myriad_life": 12
+    "myriad_life": 12,
+    "construct": 3
   },
   "skippedPrivateFilesCount": 0,
   "skippedFolders": [],
   "strippedPrivateSectionsCount": 6,
-  "matchedPortraitCount": 134,
-  "matchedStorycardCount": 117,
+  "matchedPortraitCount": 140,
+  "matchedStorycardCount": 123,
   "coverCount": 19,
   "artifactGalleryCount": 16,
   "missingImageCount": 93,
@@ -401,5 +402,5 @@
   "orphanImageCount": 0,
   "orphanImages": [],
   "missingLinkTargets": [],
-  "canonArtFileCount": 227
+  "canonArtFileCount": 243
 }

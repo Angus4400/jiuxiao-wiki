@@ -9,11 +9,13 @@ export interface ImageMatchInput {
   category: string;
   requestedPortrait?: string;
   requestedStorycard?: string;
+  requestedGalleryFiles?: string[];
 }
 
 export interface ImageMatchResult {
   imagePath: string | null;
   storycardPath: string | null;
+  galleryPaths: Record<string, string>;
   imageMissing: boolean;
   matchLayer: 'id' | 'name' | 'none';
   matchedFiles: string[];
@@ -28,7 +30,7 @@ export interface BatchImageMatchSummary {
 }
 
 export const CANON_ID_PREFIX_RE =
-  /^(?:CHAR|BEAST|ASI|MECH|LOC|SECT|ART|ITEM|ERA|LIFE)_\d{3}(?:_|\.)/i;
+  /^(?:CHAR|BEAST|ASI|MECH|CONSTRUCT|LOC|SECT|ART|ITEM|ERA|LIFE)_\d{3}(?:_|\.)/i;
 
 export const BOOK_COVER_RE = /^COVER_(MAIN|PRE)_(\d+)_(.+)\.[^.]+$/i;
 
@@ -45,6 +47,7 @@ const PERSON_OR_BEING_CATEGORIES = new Set([
   'creature',
   'asi',
   'mech',
+  'construct',
 ]);
 
 export function isBookCoverImage(img: CanonImageFile): boolean {
@@ -226,25 +229,42 @@ export function matchCanonImagesBatch(
       nonCoverImages,
     );
 
+    const galleryPaths: Record<string, string> = {};
+    const galleryMatchedFiles: string[] = [];
+    for (const reqFile of entry.requestedGalleryFiles ?? []) {
+      const lowerReq = reqFile.toLowerCase();
+      const found = nonCoverImages.find(
+        (img) => img.filename === reqFile || img.filename.toLowerCase() === lowerReq,
+      );
+      if (found) {
+        galleryPaths[reqFile] = found.webPath;
+        claimedPaths.add(found.webPath);
+        galleryMatchedFiles.push(found.webPath);
+      }
+    }
+
     if (picked.imagePath) {
       layer1EntryCount++;
       for (const f of picked.matchedFiles) {
         claimedPaths.add(f.webPath);
       }
+      const allMatched = [...new Set([...picked.matchedFiles.map((f) => f.webPath), ...galleryMatchedFiles])];
       byId.set(entry.id, {
         imagePath: picked.imagePath,
         storycardPath: picked.storycardPath,
+        galleryPaths,
         imageMissing: false,
         matchLayer: 'id',
-        matchedFiles: picked.matchedFiles.map((f) => f.webPath),
+        matchedFiles: allMatched,
       });
     } else {
       byId.set(entry.id, {
         imagePath: null,
         storycardPath: null,
+        galleryPaths,
         imageMissing: true,
         matchLayer: 'none',
-        matchedFiles: [],
+        matchedFiles: galleryMatchedFiles,
       });
     }
   }
@@ -338,9 +358,10 @@ export function matchCanonImagesBatch(
       byId.set(entry.id, {
         imagePath: picked.imagePath,
         storycardPath: picked.storycardPath,
+        galleryPaths: current.galleryPaths,
         imageMissing: false,
         matchLayer: 'name',
-        matchedFiles: picked.matchedFiles.map((f) => f.webPath),
+        matchedFiles: [...new Set([...current.matchedFiles, ...picked.matchedFiles.map((f) => f.webPath)])],
       });
     }
   }

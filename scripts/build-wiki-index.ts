@@ -24,6 +24,7 @@ import type {
   ArtifactVisual,
   BookCover,
   BuildManifest,
+  EntryGalleryImage,
   GraphData,
   GraphLink,
   GraphNode,
@@ -82,6 +83,9 @@ const KNOWN_FRONTMATTER_KEYS = [
   'portrait_raw',
   'storycard',
   'image',
+  'image_fit',
+  'art_status',
+  'gallery',
   'palette',
   'emblem',
   'related_mechs',
@@ -99,7 +103,7 @@ const PRIVATE_MARKER_COMMENT_RE = /<!--\s*visibility\s*:\s*private\s*-->/i;
 const PRIVATE_HEADING_RE = /^#{1,6}\s+.*(?:作者私密|防劇透)/m;
 const PUBLIC_APPENDED_H2_ALLOWLIST_RE = /^##\s+(?:人物|靈寵)深度側寫/;
 const WIKILINK_RE = /\[\[([A-Za-z0-9_-]+)(?:\|([^\]]+))?\]\]/g;
-const ENTRY_ID_RE = /\b((?:CHAR|BEAST|ASI|MECH|LOC|SECT|ART|ITEM|ERA|LIFE)_\d{3})\b/g;
+const ENTRY_ID_RE = /\b((?:CHAR|BEAST|ASI|MECH|CONSTRUCT|LOC|SECT|ART|ITEM|ERA|LIFE)_\d{3})\b/g;
 const ENDGAME_TEXT_RE = /(?:卷八|卷九|終卷|終局|三十年後|離世|身亡|第\s*147\s*章|第\s*156\s*章|第\s*157\s*章|結局註記|永久代價)/;
 const MAIN_TEXT_RE = /^(?:正傳出場|正傳紀錄|正傳依據|正傳投影|正傳時期|正傳)/;
 
@@ -303,6 +307,32 @@ function asPaletteEntries(raw: unknown): PaletteEntry[] {
   return entries;
 }
 
+interface RawGallerySpec {
+  file: string;
+  title: string;
+  caption?: string;
+  roleLabel?: string;
+}
+
+function asRawGallerySpecs(raw: unknown): RawGallerySpec[] {
+  if (!Array.isArray(raw)) return [];
+  const specs: RawGallerySpec[] = [];
+  for (const item of raw) {
+    if (!item || typeof item !== 'object' || Array.isArray(item)) continue;
+    const obj = item as Record<string, unknown>;
+    const file = asString(obj.file) ?? asString(obj.filename);
+    if (!file) continue;
+    const title = asString(obj.title) ?? file.replace(/\.[^.]+$/, '');
+    specs.push({
+      file,
+      title,
+      caption: asString(obj.caption),
+      roleLabel: asString(obj.role) ?? asString(obj.roleLabel),
+    });
+  }
+  return specs;
+}
+
 function splitPrivateBody(body: string): { publicBody: string; privateBody: string | null } {
   const normalized = body.replace(/\r\n/g, '\n');
 
@@ -467,7 +497,7 @@ function getNodePlainText(node: WikiHastNode | RootContent | ElementContent): st
 function parseBareIdsInText(value: string, selfId?: string): WikiHastNode[] {
   const nodes: WikiHastNode[] = [];
   const upperSelf = selfId?.toUpperCase();
-  const idRe = /\b((?:CHAR|BEAST|ASI|MECH|LOC|SECT|ITEM|ERA|LIFE)_\d{3})\b/g;
+  const idRe = /\b((?:CHAR|BEAST|ASI|MECH|CONSTRUCT|LOC|SECT|ITEM|ERA|LIFE)_\d{3})\b/g;
   let lastIdx = 0;
   let match: RegExpExecArray | null;
   while ((match = idRe.exec(value)) !== null) {
@@ -543,7 +573,7 @@ function convertHastNode(
       return parseWikilinksInText(rawCode, selfId);
     }
     const codeIdMatch = rawCode.match(
-      /^((?:CHAR|BEAST|ASI|MECH|LOC|SECT|ITEM|ERA|LIFE)_\d{3})(?:_[^/\s]+\.md)?$/i,
+      /^((?:CHAR|BEAST|ASI|MECH|CONSTRUCT|LOC|SECT|ITEM|ERA|LIFE)_\d{3})(?:_[^/\s]+\.md)?$/i,
     );
     if (codeIdMatch) {
       const targetId = codeIdMatch[1].toUpperCase();
@@ -876,7 +906,7 @@ const ARTIFACT_GALLERY_CATALOG: ArtifactCatalogEntry[] = [
     title: '深青桐油粗布傘',
     group: 'relics_prequel',
     ownerLabel: '莫清微 → 阿晏',
-    ownerIds: ['CHAR_016'],
+    ownerIds: ['CHAR_016', 'CHAR_102'],
     eraLabel: '前傳',
     caption: '舊深青桐油粗布傘面，傘緣保留兩處明顯修補痕跡，竹柄環繫洗白月白布結。',
     order: 14,
@@ -989,6 +1019,7 @@ async function main(): Promise<void> {
   interface TempEntryRecord {
     entry: WikiEntry;
     extractedLinks: Array<{ targetId: string; label: string; contextText: string; kind: 'wikilink' | 'frontmatter' }>;
+    gallerySpecs: RawGallerySpec[];
   }
 
   const tempRecords: TempEntryRecord[] = [];
@@ -1007,7 +1038,7 @@ async function main(): Promise<void> {
     }
 
     const filenameBase = path.basename(filePath, '.md');
-    const idFromFile = filenameBase.match(/^((?:CHAR|BEAST|ASI|MECH|LOC|SECT|ART|ITEM|ERA|LIFE)_\d{3})/i)?.[1]?.toUpperCase();
+    const idFromFile = filenameBase.match(/^((?:CHAR|BEAST|ASI|MECH|CONSTRUCT|LOC|SECT|ART|ITEM|ERA|LIFE)_\d{3})/i)?.[1]?.toUpperCase();
     const id = (asString(data.id) ?? idFromFile ?? filenameBase).toUpperCase();
     const name = asString(data.name) ?? filenameBase;
 
@@ -1102,6 +1133,11 @@ async function main(): Promise<void> {
 
     const requestedImageName = asString(data.portrait) ?? asString(data.image);
     const requestedStorycardName = asString(data.storycard);
+    const rawFit = asString(data.image_fit)?.toLowerCase();
+    const imageFit: 'cover' | 'contain' | undefined =
+      rawFit === 'contain' ? 'contain' : rawFit === 'cover' ? 'cover' : undefined;
+    const artStatus = asString(data.art_status);
+    const gallerySpecs = asRawGallerySpecs(data.gallery);
 
     const extractedFromPublic: Array<{ targetId: string; label: string; contextText: string }> = [];
     for (const sec of publicSections) {
@@ -1174,6 +1210,8 @@ async function main(): Promise<void> {
       imagePath: null,
       storycardPath: null,
       imageMissing: true,
+      ...(imageFit ? { imageFit } : {}),
+      ...(artStatus ? { artStatus } : {}),
       requestedImageName,
       requestedStorycardName,
       monogram: computeMonogram(name),
@@ -1185,7 +1223,7 @@ async function main(): Promise<void> {
       sourceFolder,
     };
 
-    tempRecords.push({ entry, extractedLinks: combinedLinks });
+    tempRecords.push({ entry, extractedLinks: combinedLinks, gallerySpecs });
   }
 
   // Global two-layer automatic image matching (ID prefix -> Chinese canonical name fallback)
@@ -1196,6 +1234,7 @@ async function main(): Promise<void> {
       category: r.entry.category,
       requestedPortrait: r.entry.requestedImageName,
       requestedStorycard: r.entry.requestedStorycardName,
+      requestedGalleryFiles: r.gallerySpecs.map((g) => g.file),
     })),
     canonImages,
   );
@@ -1205,6 +1244,24 @@ async function main(): Promise<void> {
       rec.entry.imagePath = matched.imagePath;
       rec.entry.storycardPath = matched.storycardPath;
       rec.entry.imageMissing = matched.imageMissing;
+      if (rec.gallerySpecs.length > 0) {
+        const resolvedGallery: EntryGalleryImage[] = [];
+        for (const spec of rec.gallerySpecs) {
+          const webPath = matched.galleryPaths[spec.file];
+          if (webPath) {
+            resolvedGallery.push({
+              filename: spec.file,
+              imagePath: webPath,
+              title: spec.title,
+              ...(spec.caption ? { caption: spec.caption } : {}),
+              ...(spec.roleLabel ? { roleLabel: spec.roleLabel } : {}),
+            });
+          }
+        }
+        if (resolvedGallery.length > 0) {
+          rec.entry.gallery = resolvedGallery;
+        }
+      }
     }
   }
 
@@ -1221,6 +1278,7 @@ async function main(): Promise<void> {
     item: 9,
     martial_art: 10,
     chronicle: 11,
+    construct: 12,
   };
   tempRecords.sort((a, b) => {
     const pa = pillarOrder[a.entry.category] ?? 99;

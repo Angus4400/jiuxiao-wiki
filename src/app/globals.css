@@ -53,6 +53,8 @@
   --pillar-martial-dark: #df7594;
   --pillar-chronicle-light: #4d662e;
   --pillar-chronicle-dark: #9ab86e;
+  --pillar-construct-light: #4a5f6d;
+  --pillar-construct-dark: #8ea4b5;
   --pillar-extra-light: #6b5539;
   --pillar-extra-dark: #c4a47a;
 
@@ -91,6 +93,7 @@
   --pillar-item: var(--pillar-item-light);
   --pillar-martial: var(--pillar-martial-light);
   --pillar-chronicle: var(--pillar-chronicle-light);
+  --pillar-construct: var(--pillar-construct-light);
   --pillar-extra: var(--pillar-extra-light);
   --private-crimson: var(--private-crimson-light);
   --private-bg: var(--private-bg-light);
@@ -126,6 +129,7 @@
     --pillar-item: var(--pillar-item-dark);
     --pillar-martial: var(--pillar-martial-dark);
     --pillar-chronicle: var(--pillar-chronicle-dark);
+    --pillar-construct: var(--pillar-construct-dark);
     --pillar-extra: var(--pillar-extra-dark);
     --private-crimson: var(--private-crimson-dark);
     --private-bg: var(--private-bg-dark);
@@ -158,6 +162,7 @@
     --pillar-item: light-dark(var(--pillar-item-light), var(--pillar-item-dark));
     --pillar-martial: light-dark(var(--pillar-martial-light), var(--pillar-martial-dark));
     --pillar-chronicle: light-dark(var(--pillar-chronicle-light), var(--pillar-chronicle-dark));
+    --pillar-construct: light-dark(var(--pillar-construct-light), var(--pillar-construct-dark));
     --pillar-extra: light-dark(var(--pillar-extra-light), var(--pillar-extra-dark));
     --private-crimson: light-dark(var(--private-crimson-light), var(--private-crimson-dark));
     --private-bg: light-dark(var(--private-bg-light), var(--private-bg-dark));
@@ -199,6 +204,7 @@
     --pillar-item: var(--pillar-item-dark);
     --pillar-martial: var(--pillar-martial-dark);
     --pillar-chronicle: var(--pillar-chronicle-dark);
+    --pillar-construct: var(--pillar-construct-dark);
     --pillar-extra: var(--pillar-extra-dark);
     --private-crimson: var(--private-crimson-dark);
     --private-bg: var(--private-bg-dark);
@@ -228,6 +234,7 @@
     --pillar-item: var(--pillar-item-light);
     --pillar-martial: var(--pillar-martial-light);
     --pillar-chronicle: var(--pillar-chronicle-light);
+    --pillar-construct: var(--pillar-construct-light);
     --pillar-extra: var(--pillar-extra-light);
     --private-crimson: var(--private-crimson-light);
     --private-bg: var(--private-bg-light);

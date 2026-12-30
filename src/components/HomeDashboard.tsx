@@ -547,6 +547,7 @@ export function HomeDashboard({
                       group={entry.group}
                       imagePath={entry.imagePath}
                       variant="card"
+                      fit={entry.imageFit === 'contain' ? 'contain' : 'cover'}
                     />
                     <div className="min-w-0 flex-1">
                       <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
@@ -580,6 +581,11 @@ export function HomeDashboard({
                           {e}
                         </span>
                       ))}
+                      {entry.artStatus && (
+                        <span className="rounded border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-2 py-0.5 text-xs font-medium text-[var(--accent-gold)]">
+                          造型候選
+                        </span>
+                      )}
                     </div>
                     {entry.status && (
                       <span className="inline-flex items-center gap-1 text-xs text-[var(--fg-muted)]">

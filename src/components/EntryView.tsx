@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { ArrowLeft, Link2, Lock, Maximize2, Network, Swords } from 'lucide-react';
+import { ArrowLeft, Images, Link2, Lock, Maximize2, Network, Swords } from 'lucide-react';
 import type { ArtifactVisual, GraphData, WikiCategoryKey, WikiEntry } from '@/lib/wiki-types';
 import { EntryInfobox } from './EntryInfobox';
 import { HastRenderer } from './HastRenderer';
@@ -79,6 +79,16 @@ export function EntryView({
                       </a>
                     </li>
                   ))}
+                  {entry.gallery && entry.gallery.length > 0 && (
+                    <li>
+                      <a
+                        href="#extended-gallery"
+                        className="block rounded px-2 py-1 text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--accent-gold)]"
+                      >
+                        延伸圖鑑（{entry.gallery.length}）
+                      </a>
+                    </li>
+                  )}
                   <li>
                     <a
                       href="#backlinks-section"
@@ -140,6 +150,11 @@ export function EntryView({
                   {era}
                 </span>
               ))}
+              {entry.artStatus && (
+                <span className="rounded border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-2 py-0.5 font-medium text-[var(--accent-gold)]">
+                  {entry.artStatus}
+                </span>
+              )}
             </div>
 
             <h1 className="mt-3 font-display text-[clamp(1.9rem,1.5rem+1.6vw,2.75rem)] font-black leading-tight text-[var(--fg-primary)]">
@@ -191,6 +206,83 @@ export function EntryView({
               </section>
             ))}
           </div>
+
+          {/* Inline Extended Gallery (e.g. 冷油影衛 M08 / M09 / M10) */}
+          {entry.gallery && entry.gallery.length > 0 && (
+            <section
+              id="extended-gallery"
+              aria-labelledby="extended-gallery-heading"
+              className="mt-10 scroll-mt-24 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 sm:p-5"
+            >
+              <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border-subtle)] pb-3">
+                <h2
+                  id="extended-gallery-heading"
+                  className="inline-flex items-center gap-2 font-display text-lg font-bold text-[var(--fg-primary)] sm:text-xl"
+                >
+                  <Images className="h-5 w-5 text-[var(--accent-gold)]" strokeWidth={1.75} aria-hidden="true" />
+                  <span>延伸圖鑑</span>
+                </h2>
+                <span className="rounded border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-2.5 py-0.5 text-xs font-medium text-[var(--accent-gold)]">
+                  {entry.artStatus ?? '造型候選／待作者裁決'}
+                </span>
+              </div>
+              <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+                {entry.gallery.map((img) => {
+                  const src = resolveAssetSrc(img.imagePath);
+                  const altText = `${img.title}（${entry.artStatus ?? '造型候選／待作者裁決'}）`;
+                  return (
+                    <figure
+                      key={img.filename}
+                      className="flex flex-col overflow-hidden rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)]"
+                    >
+                      <div className="relative bg-[var(--bg-canvas)]">
+                        <img
+                          src={src}
+                          alt={altText}
+                          className="h-auto max-h-[460px] w-full object-contain"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                        <a
+                          href={src}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`在新分頁開啟「${img.title}」高畫質原圖`}
+                          title="檢視高畫質原圖"
+                          className="transition-surface absolute top-2 right-2 inline-flex min-h-9 items-center gap-1 rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)]/90 px-2.5 py-1 text-xs font-medium text-[var(--fg-primary)] backdrop-blur-xs hover:bg-[var(--bg-elevated)] hover:text-[var(--accent-gold)]"
+                        >
+                          <Maximize2 className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
+                          <span>檢視原圖</span>
+                        </a>
+                      </div>
+                      <figcaption className="flex flex-1 flex-col gap-1.5 border-t border-[var(--border-subtle)] p-3.5">
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <span className="font-display text-base font-bold text-[var(--fg-primary)]">
+                            {img.title}
+                          </span>
+                          <div className="flex flex-wrap items-center gap-1.5">
+                            {img.roleLabel && (
+                              <span className="rounded bg-[var(--bg-elevated)] px-2 py-0.5 text-[0.7rem] text-[var(--fg-secondary)]">
+                                {img.roleLabel}
+                              </span>
+                            )}
+                            <span className="rounded border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-2 py-0.5 text-[0.7rem] font-medium text-[var(--accent-gold)]">
+                              造型候選／待作者裁決
+                            </span>
+                          </div>
+                        </div>
+                        {img.caption && (
+                          <p className="text-xs leading-relaxed text-[var(--fg-secondary)]">
+                            {img.caption}
+                          </p>
+                        )}
+                      </figcaption>
+                    </figure>
+                  );
+                })}
+              </div>
+            </section>
+          )}
 
           {/* Author Private Mode Section (STRICTLY only rendered if NEXT_PUBLIC_AUTHOR_MODE=true at build time) */}
           {authorMode && entry.privateSections && entry.privateSections.length > 0 && (

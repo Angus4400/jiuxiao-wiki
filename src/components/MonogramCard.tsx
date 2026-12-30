@@ -39,6 +39,19 @@ export function MonogramCard({
     const altText = imageAlt ?? `${name}（${group}）官方定妝圖`;
 
     if (fit === 'contain') {
+      if (variant === 'card') {
+        return (
+          <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)]">
+            <img
+              src={resolvedSrc}
+              alt={altText}
+              className="h-full w-full object-contain p-0.5"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        );
+      }
       return (
         <div className="relative overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)]">
           <img
@@ -119,7 +132,9 @@ export function MonogramCard({
               ? '官方時代概念圖待補'
               : category === 'myriad_life'
                 ? '官方萬靈圖鑑待補'
-                : '官方定妝圖待補';
+                : category === 'construct'
+                  ? '官方機關造物圖待補'
+                  : '官方定妝圖待補';
 
   if (variant === 'card') {
     return (

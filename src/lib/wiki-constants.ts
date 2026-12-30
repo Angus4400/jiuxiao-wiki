@@ -122,6 +122,16 @@ export const CATEGORY_DESCRIPTORS: Record<string, CategoryDescriptor> = {
     order: 11,
     isCorePillar: false,
   },
+  construct: {
+    key: 'construct',
+    label: '機關造物與暗衛',
+    shortLabel: '機關暗衛',
+    description: '前傳冷油影衛、無骨雙骨暗傀與暗鐵死士等非九大機關生命之造物與改造體',
+    accentHex: '#7A8C99',
+    accentToken: 'var(--pillar-construct)',
+    order: 12,
+    isCorePillar: false,
+  },
 };
 
 export function normalizeCategoryKey(
@@ -153,6 +163,16 @@ export function normalizeCategoryKey(
   if (value === 'martial_art' || value === '武學') return 'martial_art';
   if (value === 'item' || value === '器物') return 'item';
   if (value === 'chronicle' || value === 'era' || value === '編年史') return 'chronicle';
+  if (
+    value === 'construct' ||
+    value === 'shadow_guard' ||
+    value === '機關造物與暗衛' ||
+    value === '機關造物' ||
+    value === '機關暗衛' ||
+    value === '暗衛'
+  ) {
+    return 'construct';
+  }
   return (value || 'character') as WikiCategoryKey;
 }
 
@@ -244,6 +264,16 @@ export function resolveCategoryQueryParam(raw: string | null | undefined): Categ
   ) {
     return 'chronicle';
   }
+  if (
+    value === 'construct' ||
+    value === 'shadow_guard' ||
+    value === '機關暗衛' ||
+    value === '機關造物' ||
+    value === '暗衛' ||
+    value === '機關造物與暗衛'
+  ) {
+    return 'construct';
+  }
   return normalizeCategoryKey(value);
 }
 
@@ -289,6 +319,7 @@ export const CATEGORY_NAV_ITEMS: Array<{
   { key: 'creature', queryValue: 'divine_beast', label: '九大神獸', shortLabel: '神獸' },
   { key: 'asi', queryValue: 'asi', label: '九大 ASI', shortLabel: 'ASI' },
   { key: 'mech', queryValue: 'mechanical_life', label: '九大機關生命', shortLabel: '機關' },
+  { key: 'construct', queryValue: 'construct', label: '機關造物與暗衛', shortLabel: '機關暗衛' },
   { key: 'location', queryValue: 'location', label: '核心場景與地理', shortLabel: '場景' },
   { key: 'myriad_life', queryValue: 'myriad_life', label: '九州萬靈與天下異族', shortLabel: '萬靈異族' },
   { key: 'polity', queryValue: 'polity', label: '核心勢力與門派', shortLabel: '勢力' },

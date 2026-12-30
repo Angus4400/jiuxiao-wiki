@@ -10,11 +10,20 @@ export type WikiCategoryKey =
   | 'martial_art'
   | 'item'
   | 'chronicle'
+  | 'construct'
   | (string & {});
 
 export type SpoilerTier = 'safe' | 'prequel' | 'main' | 'endgame';
 
 export type SpoilerLevel = 'spoiler-free' | 'prequel-read' | 'full-canon';
+
+export interface EntryGalleryImage {
+  filename: string;
+  imagePath: string;
+  title: string;
+  caption?: string;
+  roleLabel?: string;
+}
 
 export interface PillarMeta {
   key: WikiCategoryKey;
@@ -114,6 +123,9 @@ export interface WikiEntry {
   imagePath: string | null;
   storycardPath: string | null;
   imageMissing: boolean;
+  imageFit?: 'cover' | 'contain';
+  artStatus?: string;
+  gallery?: EntryGalleryImage[];
   requestedImageName?: string;
   requestedStorycardName?: string;
   monogram: string;
