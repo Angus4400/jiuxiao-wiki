@@ -51,7 +51,7 @@
         "正傳"
       ],
       "summary": "出身九幽殿的冷峻雙刃刺客，銀白長髮、機敏重情且具冷幽默，在掙脫操控與身世陰影的過程中，逐步學會信任與建立歸屬。",
-      "degree": 4,
+      "degree": 5,
       "monogram": "容霜",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_004_慕容霜_portrait.png",
       "color": "#C5A059"
@@ -552,7 +552,7 @@
         "正傳"
       ],
       "summary": "出身幻月城、歐陽策之妻，於正傳主線佔有重要戲份的核心人物。",
-      "degree": 2,
+      "degree": 4,
       "monogram": "妲月",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_011_蘇妲月_portrait.png",
       "color": "#C48F56"
@@ -692,7 +692,7 @@
         "正傳"
       ],
       "summary": "《九霄劍錄》正傳「六小生靈」成員之一，與正傳六俠線相伴同行。（詳細生平與互動紀錄待後續補完）",
-      "degree": 0,
+      "degree": 2,
       "monogram": "火寶",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_021_火寶_portrait.png",
       "color": "#C48F56"
@@ -706,7 +706,7 @@
         "正傳"
       ],
       "summary": "《九霄劍錄》正傳「六小生靈」成員之一，與正傳六俠線相伴同行。（詳細生平與互動紀錄待後續補完）",
-      "degree": 1,
+      "degree": 2,
       "monogram": "雪丸",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_022_雪丸_portrait.png",
       "color": "#C48F56"
@@ -748,7 +748,7 @@
         "正傳"
       ],
       "summary": "藏劍山莊四公子，正傳重要配角之一，與 蕭寒舟 及藏劍山莊線有所淵源。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 3,
+      "degree": 4,
       "monogram": "雲庭",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_025_謝雲庭_portrait.png",
       "color": "#C48F56"
@@ -790,7 +790,7 @@
         "正傳"
       ],
       "summary": "正傳重點人物之一，於正傳龍族與四海勢力線中佔有重要位置。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 6,
+      "degree": 8,
       "monogram": "承淵",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_028_敖承淵_portrait.png",
       "color": "#C48F56"
@@ -804,7 +804,7 @@
         "正傳"
       ],
       "summary": "正傳重點人物之一，於正傳龍族與四海勢力線中扮演關鍵角色。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 4,
+      "degree": 6,
       "monogram": "璃音",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_029_敖璃音_portrait.png",
       "color": "#C48F56"
@@ -818,7 +818,7 @@
         "正傳"
       ],
       "summary": "正傳重點配角之一，於正傳江湖與勢力交鋒中扮演重要角色。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 2,
+      "degree": 3,
       "monogram": "千夜",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_030_冷千夜_portrait.png",
       "color": "#C48F56"
@@ -986,7 +986,7 @@
         "正傳"
       ],
       "summary": "洪天霸之父，與北境寒石鎮及赤龍軍第三營淵源深厚，是塑造洪天霸剛烈刀魂與北境情結的源頭人物。",
-      "degree": 0,
+      "degree": 2,
       "monogram": "洪烈",
       "imagePath": null,
       "color": "#C48F56"
@@ -1028,7 +1028,7 @@
         "正傳"
       ],
       "summary": "與澄空（CHAR_006）同繫天機寺事件之關鍵佛門人物，於天機寺變故中失去一臂，承載着澄空出家前後最沉重的一段血火舊史。",
-      "degree": 1,
+      "degree": 2,
       "monogram": "慧寂",
       "imagePath": null,
       "color": "#C48F56"
@@ -1143,7 +1143,7 @@
         "正傳"
       ],
       "summary": "身具古老戰紋的銀白巨虎上古神獸，於卷二第 36 章甦醒，其戰意與北境白虎戰訣「原始鎮魂」深刻影響了洪天霸的刀道蛻變。",
-      "degree": 0,
+      "degree": 3,
       "monogram": "白帝",
       "imagePath": null,
       "color": "#C48F56"
@@ -1215,7 +1215,7 @@
         "正傳"
       ],
       "summary": "東海龍庭前任龍王，執掌統治約一千七百年、轄七十二城的東海霸業，於正傳卷二第 36 章薨逝，由皇兄敖承淵暫代王位。",
-      "degree": 3,
+      "degree": 5,
       "monogram": "天衡",
       "imagePath": null,
       "color": "#C48F56"
@@ -1243,7 +1243,7 @@
         "正傳"
       ],
       "summary": "東海龍庭兩大皇兄之一（與敖承淵並列，三皇子為敖無塵），於龍庭九子格局與東海七十二城權力交替之中佔據舉足輕重的地位。",
-      "degree": 2,
+      "degree": 4,
       "monogram": "絕海",
       "imagePath": null,
       "color": "#C48F56"
@@ -1257,7 +1257,7 @@
         "正傳"
       ],
       "summary": "慕容霜之養父（生母為顧晚棠），是連接慕容霜早年收養脈絡、五歲病情謎團與九幽殿成長背景的核心人物。",
-      "degree": 2,
+      "degree": 3,
       "monogram": "玄機",
       "imagePath": null,
       "color": "#C48F56"
@@ -1271,7 +1271,7 @@
         "正傳"
       ],
       "summary": "與 蘇妲月 有深厚舊日過往的歐陽氏人物，是映照蘇妲月跨越歲月心境轉折、並襯托她最終明確選擇 歐陽策 的關鍵前史身影。",
-      "degree": 2,
+      "degree": 3,
       "monogram": "明初",
       "imagePath": null,
       "color": "#C48F56"
@@ -1301,7 +1301,7 @@
         "正傳"
       ],
       "summary": "太玄「開陽能源序列」超大型兵裝，高十二丈、赤金甲而無五官、內嵌九日核心並持雙火焰巨刃，須藉九核心能源切斷與蒼龍敖玄救援方能化解其威壓。",
-      "degree": 2,
+      "degree": 3,
       "monogram": "曜日",
       "imagePath": null,
       "color": "#C48F56"
@@ -1520,7 +1520,7 @@
         "正傳"
       ],
       "summary": "《九霄劍錄》上古「九獸」體系核心成員之一（與敖玄、玄冥、白帝、知微、青祈、鯤鵬、扶搖、燭九陰並列），雲端《角色美術庫》收錄多達三十件專屬設定圖檔。",
-      "degree": 2,
+      "degree": 3,
       "monogram": "赤離",
       "imagePath": null,
       "color": "#C48F56"
@@ -1639,7 +1639,7 @@
         "正傳"
       ],
       "summary": "前傳卷一登場初期，祝明燧常於起行前嘴硬抱怨「明天再趕路我就不去了」，然而次日破曉始終默默背負黑木工具箱、袖揣貼身小鐵錐準時跟隨隊伍啟程。其言辭雖帶南方鄉野工匠的粗礪與倨傲，行為卻始終踐行工造之諾，體現極為純粹的匠人骨氣與實幹底色。",
-      "degree": 4,
+      "degree": 10,
       "monogram": "明燧",
       "imagePath": null,
       "color": "#C48F56"
@@ -1654,7 +1654,7 @@
         "正傳"
       ],
       "summary": "顧知玄前傳卷一初見便展現極度冷靜、講究實數之實測者氣質。其後正式出任太玄財賦院主事，長年身懷一面「老紫檀大算盤」，凡朝廷工程賦稅、府庫流水，皆親力盤點校對，視虛浮報稱為政道首惡。",
-      "degree": 1,
+      "degree": 4,
       "monogram": "知玄",
       "imagePath": null,
       "color": "#C48F56"
@@ -1669,7 +1669,7 @@
         "正傳"
       ],
       "summary": "聞人念長年執掌太玄史錄庫，平日由退伍老卒丁長有與余小栓隨侍護衛左右。聞人念性情剛毅木訥，唯對史冊敬若神明，終年隨身攜帶一隻四角包鐵的樟木《太玄開國原冊》木匣，行止寢食皆寸步不離。及至卷九太玄鼎革之際，其人已是七十二、七十三歲之垂暮老臣，因早",
-      "degree": 2,
+      "degree": 9,
       "monogram": "人念",
       "imagePath": null,
       "color": "#C48F56"
@@ -1684,7 +1684,7 @@
         "正傳"
       ],
       "summary": "蘇青禾執掌城南「四城共醫舍」總堂，日夜主持民間疾苦與重症工傷救治，常年與搭檔秦二娘、徒弟小豆子及林茂巡診施藥。其醫術不僅具備細膩入微的臨床查驗能力——能於清河縣傷工瘡口之微末痕跡中精確析驗出「新煉稀釋冷油」之陰毒配方，更兼備臨危不亂的決斷膽",
-      "degree": 3,
+      "degree": 6,
       "monogram": "青禾",
       "imagePath": null,
       "color": "#C48F56"
@@ -1854,7 +1854,7 @@
         "正傳"
       ],
       "summary": "深藏山腹之內的巨大銀壁結構，象徵《九霄劍錄》世界觀中跨越人間疆界與上古文明的關鍵遺跡節點。",
-      "degree": 0,
+      "degree": 1,
       "monogram": "之外",
       "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_002_山腹銀壁_portrait.png",
       "color": "#5C7FA8"
@@ -1883,7 +1883,7 @@
         "正傳"
       ],
       "summary": "以機關自治為核心的獨立文明城邦，展現《九霄劍錄》武俠與科幻交匯的獨特秩序與工藝美學。",
-      "degree": 2,
+      "degree": 4,
       "monogram": "文明",
       "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_004_自由城_portrait.png",
       "color": "#5C7FA8"
@@ -1912,7 +1912,7 @@
         "正傳"
       ],
       "summary": "矗立於蒼茫海面之上的九環白色巨塔遺跡，承載跨越紀元的古老秘密與九霄文明記憶。",
-      "degree": 3,
+      "degree": 5,
       "monogram": "遺跡",
       "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_006_九環白塔_portrait.png",
       "color": "#5C7FA8"
@@ -1926,7 +1926,7 @@
         "正傳"
       ],
       "summary": "大胤皇朝於中州的政治首都，二十四丈高牆與護城河內外並存着王朝官署、市井商旅與古代地下遺存。",
-      "degree": 4,
+      "degree": 7,
       "monogram": "皇城",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -1940,7 +1940,7 @@
         "正傳"
       ],
       "summary": "中州核心河運商埠與江湖生活重心，匯聚醉月樓、河街公閱所及近郊藏劍山莊、嵩陽峰等關鍵地標。",
-      "degree": 8,
+      "degree": 12,
       "monogram": "月樓",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -1954,7 +1954,7 @@
         "正傳"
       ],
       "summary": "北境風雪寒原上最具代表性的軍民聚落，見證赤龍軍舊憶與人族、幽淵族共居互助的戰後重建。",
-      "degree": 6,
+      "degree": 12,
       "monogram": "北堡",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -1969,7 +1969,7 @@
         "正傳"
       ],
       "summary": "北境三大失落與地下軍事遺跡群，串聯幽淵族地下古城記憶、赤龍軍衣冠塚與太玄時期四層軍事堡城。",
-      "degree": 10,
+      "degree": 13,
       "monogram": "之墓",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -1983,7 +1983,7 @@
         "正傳"
       ],
       "summary": "西荒商道與礦業核心節點，由東緣關隘白石關深入荒漠，串聯黑石鎮礦場、岳家客店與自由城地下空間工場。",
-      "degree": 6,
+      "degree": 8,
       "monogram": "石關",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -1997,7 +1997,7 @@
         "正傳"
       ],
       "summary": "《九霄劍錄》正傳故事的起點山鎮青石鎮與浮生客棧，以及深藏地下生命保存設施與十二年時序謎團的永夜村。",
-      "degree": 6,
+      "degree": 8,
       "monogram": "夜村",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -2011,7 +2011,7 @@
         "正傳"
       ],
       "summary": "南嶺青山間的醫道聖地與劍道交流古谷，涵蓋百花谷藥圃、九瓣海棠石門、葬神閣及斷劍山葬劍谷。",
-      "degree": 9,
+      "degree": 12,
       "monogram": "劍山",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -2026,7 +2026,7 @@
         "正傳"
       ],
       "summary": "可由南嶺山道與山壁通路抵達的三大失落都市之一，保存着活態古代醫療生活系統與獨立隔離時序。",
-      "degree": 9,
+      "degree": 10,
       "monogram": "之都",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -2040,7 +2040,7 @@
         "正傳"
       ],
       "summary": "東海七十二城的陸海門戶沉珠港與深海二百七十丈的水下都市碧潮城，展現東方海洋文明的水幕維生奇觀。",
-      "degree": 9,
+      "degree": 15,
       "monogram": "潮城",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -2055,8 +2055,268 @@
         "正傳"
       ],
       "summary": "東海王權與跨族學術中樞聚海天宮、鮫人學宮，以及外海觀測地標分潮臺、落鴻礁與神秘異常空間海天之界。",
-      "degree": 11,
+      "degree": 14,
       "monogram": "之界",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_017",
+      "name": "中州・藏劍山莊",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "正傳"
+      ],
+      "summary": "坐落於中州腹地的劍道名門駐地，以謝氏家族師承、鑄劍鍛爐與藏劍樓閣聞名天下，是正傳江湖與朝野之間舉足輕重的武道地標。",
+      "degree": 5,
+      "monogram": "山莊",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_018",
+      "name": "大梵山・大梵寺",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "正傳"
+      ],
+      "summary": "巍立於大梵山深處的佛門正統古剎，以嚴明戒律、佛門教學照護與江湖問事見證著稱，在紛亂朝野之間守住一方清淨莊嚴之地。",
+      "degree": 4,
+      "monogram": "梵寺",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_019",
+      "name": "幽冥谷與九幽殿",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "正傳"
+      ],
+      "summary": "盤踞幽冥谷深處的隱秘宗門總壇，由殿主慕容玄機執掌，內部按影宗、噬宗、冥宗三脈分區而建，是正傳江湖中最令人忌憚的秘境要塞。",
+      "degree": 7,
+      "monogram": "幽殿",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_020",
+      "name": "中州・天機閣與八角議事堂",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "正傳"
+      ],
+      "summary": "矗立於中州腹地的情報紀錄、古卷典藏與公閱查證中樞，以標誌性的「八角議事堂」與嚴密的分權鑰匙密庫維繫數百年中立制度。",
+      "degree": 8,
+      "monogram": "事堂",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_021",
+      "name": "月狐城",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "月狐族世代傳承的故地與歷史記憶錨點，透過正傳人物蘇妲月的追憶見於正史，折射出長壽智慧族群的日常文化、記憶保存與時代抉擇。",
+      "degree": 7,
+      "monogram": "狐城",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_022",
+      "name": "開陽石壁與日環遺跡",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "正傳卷三現蹤的太玄古代能源遺跡節點，石壁能浮現赤金色「開陽」神像與三輪日環投影，見證上古分區供應網跨越數千年的沉默運轉。",
+      "degree": 7,
+      "monogram": "遺跡",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_023",
+      "name": "北境軍府與三十二軍堡",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "正傳"
+      ],
+      "summary": "北境軍府與三十二處軍堡構成《九霄劍錄》正傳北境邊防的核心軍事與軍民治理網絡，既承擔寒地戍守、冬糧調度與物資接應，也是戰後軍印改組與照護分流的重要現場。",
+      "degree": 11,
+      "monogram": "軍堡",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_024",
+      "name": "東海龍庭與九龍殿",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "正傳"
+      ],
+      "summary": "東海龍庭為東海七十二城的王權與議事中樞，以「九龍殿」為核心政務場域，串聯長老會、各路水師衛隊、鮫人學宮、東海商盟與北城醫署，是正傳東海篇權力運轉與戰後協作改革的核心舞臺。",
+      "degree": 16,
+      "monogram": "龍殿",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_025",
+      "name": "西荒大漠與沙海商道",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "正傳"
+      ],
+      "summary": "西荒大漠與沙海商道為《九霄劍錄》正傳天淵五域中最為乾旱遼闊的荒漠通道，貫連自由城與黑石鎮、白石關，以綠洲、暗渠與地下水維繫商旅命脈，亦潛伏著令商隊聞風色變的西荒沙獸。",
+      "degree": 8,
+      "monogram": "商道",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_026",
+      "name": "北境幽淵族安置地",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "正傳"
+      ],
+      "summary": "北境幽淵族安置地是原居地下長夜城的幽淵族於戰後逐步遷往北境地表的聚落空間，涵蓋普通家庭、工匠作坊、織布坊與學堂，亦承載著源炁環境適配與長夜記憶延續的雙重課題。",
+      "degree": 12,
+      "monogram": "置地",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_027",
+      "name": "北境白虎古域與石殿",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "正傳"
+      ],
+      "summary": "北境白虎古域與石殿是與白虎族古代記憶緊密相連的北境遺跡區，正傳卷四在此透過石殿與記憶構件揭開白芷受困古代工程的往事，亦是串聯白帝與白虎血脈線索的關鍵空間。",
+      "degree": 8,
+      "monogram": "石殿",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_028",
+      "name": "天淵五域地理總覽",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "正傳"
+      ],
+      "summary": "天淵五域（中州、東海、北境、南嶺、西荒）連同特殊地下空間「長夜城」與卷九跨域古代設施，構成《九霄劍錄》正傳完整而層次分明的世界地理與生態框架。",
+      "degree": 25,
+      "monogram": "總覽",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_029",
+      "name": "太玄史錄庫",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "太玄都城河城內城北側的官方檔案與史錄中樞，終年飄散陳年桑皮紙、乾柏木與防蟲艾草氣息，由老史官聞人念執掌，封存《太玄開國原冊》與烏木暗鎖重匣，是守住「實數不分大小」與無帝紀元交接的歷史地基。",
+      "degree": 8,
+      "monogram": "錄庫",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_030",
+      "name": "河城大議堂與財賦院",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "太玄河城五院聯席議政的核心中樞，結合素樸平視的「大議堂」與掌管實數核帳的「財賦院」，見證了從《聯席審議叫停規》立規、青玉公璽歸匣，到無帝紀元初成的每一個歷史時刻。",
+      "degree": 10,
+      "monogram": "賦院",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_031",
+      "name": "城南四城共醫舍",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "河城城南的三進青磚公共醫舍，懸「共醫同脈」素木匾，由蘇青禾與秦二娘主持，長年飄散陳皮、炙甘草與老薑藥香，並承接二十年民生醫賑舊卷與陣亡將士家小終身照護實冊。",
+      "degree": 8,
+      "monogram": "醫舍",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_032",
+      "name": "西郊天工院",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "河城西郊以青磚高牆圍築的太玄百工營造與實測中樞，以已故老匠師墨承工留下的「十等分短尺」規矩為魂，北側設有嚴密鎖死的熟鐵封存庫，見證凡人匠心堅拒重啟冷油戰軀的道德底線。",
+      "degree": 7,
+      "monogram": "工院",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_033",
+      "name": "極北雪峰古塔",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "矗立於極北雪峰、三十里無相暗裂冰隙彼端的三十丈漆黑冷石高塔，內無炭火油燈，頂層敞開直通百里雪白長裂，為前傳卷八《諸神黃昏》素管事與景承曜、莫清微終局對坐的極寒中樞。",
+      "degree": 4,
+      "monogram": "古塔",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_034",
+      "name": "西郊青松學舍",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "矗立於河城西郊的民間獨立學舍與「免誓粥棚」救助網絡源頭，由女先生伊蘭創立、廖仲承續火種，堅守「不入朝堂、不領公餉、永遠站在桌子外頭盯著權力」的民間良心。",
+      "degree": 5,
+      "monogram": "學舍",
       "imagePath": null,
       "color": "#5C7FA8"
     },
@@ -2071,7 +2331,7 @@
         "正傳"
       ],
       "summary": "活躍於東海龍庭、海城及九州商路的獨立智慧族群；擁有獨立的政治、軍事、武學與日常文化，與神獸蒼龍敖玄並非全族等同。",
-      "degree": 6,
+      "degree": 10,
       "monogram": "龍裔",
       "imagePath": null,
       "color": "#40B59A"
@@ -2087,7 +2347,7 @@
         "正傳"
       ],
       "summary": "長期生息於東海沉珠港、海城與沿岸水域的智慧居民；涵蓋學宮教師、水道工匠、海藻採集者與潮汐觀測者，參與東海跨族議席治理。",
-      "degree": 5,
+      "degree": 9,
       "monogram": "鮫人",
       "imagePath": null,
       "color": "#40B59A"
@@ -2103,7 +2363,7 @@
         "正傳"
       ],
       "summary": "與北境古代記憶緊密相連的獨立智慧族群；以白帝、白芷及其長子為正史核心錨點，重視家庭親情與武道承擔，生理修復力強但再生時仍承受真實痛楚。",
-      "degree": 5,
+      "degree": 8,
       "monogram": "虎族",
       "imagePath": null,
       "color": "#40B59A"
@@ -2119,7 +2379,7 @@
         "正傳"
       ],
       "summary": "以長壽記憶、文化傳承與幻術見稱的智慧族群；透過蘇妲月與月狐城回憶見於正史，並折射出長壽族群面對記憶研究與當代選擇的深層倫理矛盾。",
-      "degree": 2,
+      "degree": 3,
       "monogram": "狐族",
       "imagePath": null,
       "color": "#40B59A"
@@ -2134,7 +2394,7 @@
         "正傳"
       ],
       "summary": "生息於地下「長夜城」並在戰後逐步遷往安置地的智慧族群；以守夜軍、晶石照明、織布工匠與學校家庭構成完整社群，部分居民對源炁環境有特定適配需求。",
-      "degree": 5,
+      "degree": 10,
       "monogram": "淵族",
       "imagePath": null,
       "color": "#40B59A"
@@ -2148,7 +2408,7 @@
         "正傳"
       ],
       "summary": "正傳中登場的兩位獨立智慧生命孩童（絕非可捕獲之普通靈獸）；分別連結晶石異炁照護與長夜城尋親線索，二者族屬與真實祖源均保留未知。",
-      "degree": 5,
+      "degree": 6,
       "monogram": "阿墨",
       "imagePath": null,
       "color": "#40B59A"
@@ -2190,7 +2450,7 @@
         "正傳"
       ],
       "summary": "收錄西荒商道最具威脅性的正史區域異獸「西荒沙獸」，以及貫穿九州人間日常的 14 類正史實見凡獸與昆蟲名錄，並附 160 條候選生物資料庫七大分類索引。",
-      "degree": 4,
+      "degree": 5,
       "monogram": "總覽",
       "imagePath": null,
       "color": "#40B59A"
@@ -2236,7 +2496,7 @@
         "正傳"
       ],
       "summary": "《九霄劍錄》萬靈生態的底層總論：以「統一生命五層模型」與「十二項研究限制」界定自然生命、源炁代謝與工程生命之邊界，並總覽天淵五域及特殊地下空間之正史生態錨點。",
-      "degree": 19,
+      "degree": 24,
       "monogram": "模型",
       "imagePath": null,
       "color": "#40B59A"
@@ -2250,7 +2510,7 @@
         "正傳"
       ],
       "summary": "正傳當世中州核心政權，由姬氏皇室領銜，下設兵部、戶部、巡天司與補天軍務院等官署體系。",
-      "degree": 7,
+      "degree": 12,
       "monogram": "皇朝",
       "imagePath": null,
       "color": "#A470B8"
@@ -2264,7 +2524,7 @@
         "正傳"
       ],
       "summary": "鎮守北境邊防的核心軍事與軍民治理體系，涵蓋三十二處軍堡、鎮北堡、守夜軍及赤龍軍舊部。",
-      "degree": 8,
+      "degree": 12,
       "monogram": "軍府",
       "imagePath": null,
       "color": "#A470B8"
@@ -2279,7 +2539,7 @@
         "正傳"
       ],
       "summary": "東海七十二城的王權與議事中樞，涵蓋九龍殿、王衛、東北海軍、長老會及鮫人學宮等多元機構。",
-      "degree": 8,
+      "degree": 13,
       "monogram": "龍庭",
       "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_003_東海龍庭_portrait.png",
       "color": "#A470B8"
@@ -2309,7 +2569,7 @@
         "太玄紀元"
       ],
       "summary": "古史 P 軸的人類、萬靈與高階智能協作文明，開創四城聯席、太玄天工院與萬靈古約的歷史源頭。",
-      "degree": 16,
+      "degree": 23,
       "monogram": "文明",
       "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_005_太玄古文明_portrait.png",
       "color": "#A470B8"
@@ -2323,7 +2583,7 @@
         "正傳"
       ],
       "summary": "中州最具聲望的劍道名門之一，以謝氏家族與師承傳承為核心，在正傳江湖與朝野之間舉足輕重。",
-      "degree": 4,
+      "degree": 6,
       "monogram": "山莊",
       "imagePath": null,
       "color": "#A470B8"
@@ -2337,7 +2597,7 @@
         "正傳"
       ],
       "summary": "南嶺享負盛名的醫道宗門，以師承醫術、藥田培育與共同藥棚公共照護聞名江湖。",
-      "degree": 5,
+      "degree": 9,
       "monogram": "花谷",
       "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_007_百花谷_portrait.png",
       "color": "#A470B8"
@@ -2351,7 +2611,7 @@
         "正傳"
       ],
       "summary": "坐落於大梵山的佛門正統古剎，以嚴明戒律、佛門教學照護與江湖問事見證著稱。",
-      "degree": 2,
+      "degree": 3,
       "monogram": "梵寺",
       "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_008_大梵寺_portrait.png",
       "color": "#A470B8"
@@ -2365,7 +2625,7 @@
         "正傳"
       ],
       "summary": "盤踞幽冥谷的隱秘宗門，由殿主慕容玄機執掌，下轄影宗、噬宗與冥宗三大分支。",
-      "degree": 1,
+      "degree": 4,
       "monogram": "幽殿",
       "imagePath": null,
       "color": "#A470B8"
@@ -2379,7 +2639,7 @@
         "正傳"
       ],
       "summary": "中州專司情報紀錄、古卷保管與公閱查證的宗門機構，以嚴密的鑰匙分權制度維繫中立。",
-      "degree": 6,
+      "degree": 8,
       "monogram": "機閣",
       "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_010_天機閣_portrait.png",
       "color": "#A470B8"
@@ -2394,7 +2654,7 @@
         "正傳"
       ],
       "summary": "跨越五域與宗門界線的古老守望同盟，由七位公開席位與匿名第八席組成，故盟無主。",
-      "degree": 5,
+      "degree": 7,
       "monogram": "望者",
       "imagePath": null,
       "color": "#A470B8"
@@ -2408,9 +2668,93 @@
         "正傳"
       ],
       "summary": "串聯五域貨運、藥材、票據與市井消息的跨地商貿與民間企業集合，各號獨立自主經營。",
-      "degree": 7,
+      "degree": 11,
       "monogram": "商號",
       "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_012_商盟與民間商號_portrait.png",
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_013",
+      "name": "補天軍務院",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "summary": "大胤皇朝體系下負責跨地軍務與工程協調的核心機構，設軍事、財政、生命、古代封鎖與最高覆核五類執行席；承元十七年後因第五席未依法補任，成為正傳核查程序合法性的關鍵焦點。",
+      "degree": 6,
+      "monogram": "務院",
+      "imagePath": null,
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_014",
+      "name": "守夜軍",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "summary": "駐守北境的關鍵防衛武裝之一，隸屬北境軍府防務脈絡，與夜璃及戰後北境幽淵族安置聚落保持緊密聯繫，承擔寒地戍守與秩序護衛職責。",
+      "degree": 6,
+      "monogram": "夜軍",
+      "imagePath": null,
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_015",
+      "name": "鮫人學宮",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "summary": "代表鮫人族群獨立聲音的東海學宮與公共議事機構，於東海龍庭體系內保有獨立發言代表地位，是正傳東海篇落實「鮫人本人直接發言」與跨族共治的重要平臺。",
+      "degree": 6,
+      "monogram": "學宮",
+      "imagePath": null,
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_016",
+      "name": "北城醫署",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "summary": "負責東海龍庭周邊日常醫療與戰後照護的公共醫務機構，以恪守「患者自主」原則著稱，與南嶺百花谷共同藥棚一樣，體現了《九霄劍錄》正傳不將醫療綁定權力交換的照護倫理。",
+      "degree": 9,
+      "monogram": "醫署",
+      "imagePath": null,
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_017",
+      "name": "東海商盟",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "summary": "主理東海船運、物料流通與港口商貿協調的區域商業聯盟，於東海龍庭經濟基建中承擔海運、漁業與晶石轉運命脈，並參與戰後共同看帳體系。",
+      "degree": 6,
+      "monogram": "商盟",
+      "imagePath": null,
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_018",
+      "name": "嶺南藥盟",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "正傳"
+      ],
+      "summary": "扎根南嶺的區域藥材商業與協查聯盟，主理南嶺山區藥材流通與品質核查，並與百花谷共同藥棚及周邊村鎮保持互助協作，維繫五域醫藥供應的穩健與透明。",
+      "degree": 5,
+      "monogram": "藥盟",
+      "imagePath": null,
       "color": "#A470B8"
     },
     {
@@ -2451,7 +2795,7 @@
         "正傳"
       ],
       "summary": "神獸白虎 BEAST_001（白帝）人形戰體所持長刀，以剛猛沉雄之力點轉換與白虎七戰聞名。",
-      "degree": 3,
+      "degree": 4,
       "monogram": "天刀",
       "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_003_白虎鎮天刀_portrait.png",
       "color": "#CC7D62"
@@ -2494,7 +2838,7 @@
         "正傳"
       ],
       "summary": "月狐蘇妲月關聯的幻術器物，與「鏡花水月」能力相輔，但外部鏡象亦可反過來干擾施術者本人。",
-      "degree": 2,
+      "degree": 3,
       "monogram": "璃珠",
       "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_006_夢璃珠_portrait.png",
       "color": "#CC7D62"
@@ -2510,7 +2854,7 @@
         "正傳"
       ],
       "summary": "貫穿太玄紀元與正傳當世的跨族契約文書與權限信物，見證從古約原則到當世五項治理程序的演變。",
-      "degree": 5,
+      "degree": 8,
       "monogram": "古印",
       "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_007_萬靈古約與古印_portrait.png",
       "color": "#CC7D62"
@@ -2525,7 +2869,7 @@
         "正傳"
       ],
       "summary": "太玄時期遺留的跨地工程網絡與地脈校驗晶石，維繫五域能源觀測與隔離防護，戰後明確不再全域重連。",
-      "degree": 5,
+      "degree": 7,
       "monogram": "晶石",
       "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_008_地脈晶石與麒麟古燈_portrait.png",
       "color": "#CC7D62"
@@ -2541,9 +2885,184 @@
         "正傳"
       ],
       "summary": "涵蓋蚩尤、刑天、曜日、銀河巡狩者與武神無名等太玄高階兵裝體系，強調兵裝載體與獨立人格分離。",
-      "degree": 4,
+      "degree": 5,
       "monogram": "裝譜",
       "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_009_太玄神兵譜_portrait.png",
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_011",
+      "name": "長夜白花與疑似白花種子",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "長夜白花（FC015）與疑似白花種子（FC016）是串聯幽淵族地下舊居「長夜城」與北境地表安置地記憶的關鍵微物，見證部分地下家庭以花送別親人的日常習俗，以及戰後遷徙過程中的微光寄託。",
+      "degree": 4,
+      "monogram": "種子",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_012",
+      "name": "補天軍務院五席任命原簿",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "承元十七年後留存的跨地軍務與工程協調法定原簿，完整載明補天軍務院「五類執行席」的授權結構，亦是正傳查證第五席缺位爭議與程序合法性的核心公文書證。",
+      "degree": 6,
+      "monogram": "原簿",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_013",
+      "name": "北境照護冊與守路冊",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "北境戰後治理將人員登記拆分為「照護冊」與「守路冊」兩套獨立帳冊，落實「退役自願、照護不等同服役條件」原則，與北境軍印改組共同標誌北境邊防體系的制度轉型。",
+      "degree": 8,
+      "monogram": "路冊",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_014",
+      "name": "東海祭本與共同看帳制度",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "東海祭本見證龍庭與海域往來的歷史約定，而戰後推動的「共同看帳、替代供能與鮫人直接發言」制度，則標誌東海七十二城從單一王權走向多方共治的新階段。",
+      "degree": 13,
+      "monogram": "制度",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_015",
+      "name": "麒麟古燈與第十觀測站",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "麒麟古燈與遠域第十觀測站同屬太玄時期遺留、於正傳期間再度引發關鍵異常與守護線索的獨立古代設施／器物，兩者各自獨立於九座封界之外，展現古代遺存與當世現實的微妙距離。",
+      "degree": 5,
+      "monogram": "測站",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_016",
+      "name": "北境石殿記憶構件",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "正傳"
+      ],
+      "summary": "封存於北境白虎古域石殿內的古代記憶構件，於正傳卷四第 56 章與第 71 章揭示了白芷受困古代工程的珍貴影像，是追索白虎族過往與古代束縛史的關鍵證物。",
+      "degree": 6,
+      "monogram": "構件",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_017",
+      "name": "皇極甲乙雙卷與烏木暗鎖重匣",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "封存於河城太玄史錄庫地窖暗庫內的雙層交接重典，外層烏木暗鎖重匣收納景承曜以單左手落墨鈐印的《皇極甲卷・無帝承繼總綱》與《皇極乙卷》，奠定太玄從強人開國走向無帝紀元的最高制度邊界。",
+      "degree": 4,
+      "monogram": "重匣",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_018",
+      "name": "太玄開國原冊",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "典藏於河城太玄史錄庫的四角包鐵厚重原典，貫穿太玄立國二十一年風霜，以「實數不分大小」為編纂準則，記錄五院制度源流與關鍵決策底本，是檢驗朝政有無篡改史實的最高基準。",
+      "degree": 5,
+      "monogram": "原冊",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_019",
+      "name": "青玄公匣與北境青玉公璽",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "置於河城大議堂青石呈案上的太玄最高公器組合——重逾十斤的北境青玉公璽於太玄二十年臘月廿八日由景懷晏親手鎖入青玄公匣，分發五枚鎖鑰予五院代表，從此終結「個人獨斷取璽」的可能。",
+      "degree": 6,
+      "monogram": "公璽",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_020",
+      "name": "聯席審議叫停規",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "原收納於河城大議堂青玄公匣中的太玄關鍵成文法規，賦予五院聯席在面對重大危機、禁檔啟封或權力越界時依法叫停與覆核的制度煞車，使凡人朝堂不至因一時狂熱而失控。",
+      "degree": 7,
+      "monogram": "停規",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_021",
+      "name": "十等分短尺",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "由已故老匠師墨承工傳下、太玄西郊天工院世代奉行的凡人量寸工具，分梨木與黃銅兩類材質，既是校驗曲轅犁與水車齒輪的日常準繩，也是拒絕誇飾、只認實測尺寸的匠心精神圖騰。",
+      "degree": 3,
+      "monogram": "短尺",
+      "imagePath": null,
+      "color": "#CC7D62"
+    },
+    {
+      "id": "ITEM_022",
+      "name": "沉音銅鐘破陣車與水力連發絞車",
+      "category": "item",
+      "group": "神兵與核心器物",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "太玄西郊天工院於戰時緊急改良趕製的兩類凡人守城破敵器械，在北關血覆否決啟封冷油戰軀禁檔後，憑阿六、馮小滿與八十名匠徒的實測鍛造與木工齒輪，硬生生以凡人工藝抗衡冷鐵兵俑。",
+      "degree": 4,
+      "monogram": "絞車",
+      "imagePath": null,
       "color": "#CC7D62"
     },
     {
@@ -2587,7 +3106,7 @@
         "古史 P 軸"
       ],
       "summary": "古史 P 軸文明鼎盛期，人類、萬靈與九大高階智能協作共建太玄四城、天工院與萬靈古約。",
-      "degree": 5,
+      "degree": 7,
       "monogram": "古約",
       "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_002_太玄盛世_concept.png",
       "color": "#8AA85E"
@@ -2602,7 +3121,7 @@
         "古史 P 軸"
       ],
       "summary": "太玄盛世走向崩解的歷史轉折，始於冬季供能與工場方案之爭，終致浩劫降臨與漫長文明長夜。",
-      "degree": 4,
+      "degree": 5,
       "monogram": "長夜",
       "imagePath": null,
       "color": "#8AA85E"
@@ -2632,7 +3151,7 @@
         "當世 M 軸"
       ],
       "summary": "正傳展開前十二年的關鍵歷史分水嶺，牽動北境赤龍軍第三營、補天軍務院第五席空缺與人間守望者留書。",
-      "degree": 4,
+      "degree": 6,
       "monogram": "盟約",
       "imagePath": null,
       "color": "#8AA85E"
@@ -3446,6 +3965,591 @@
       "kind": "wikilink"
     },
     {
+      "source": "LOC_017",
+      "target": "CHAR_025",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_017",
+      "target": "SECT_006",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_017",
+      "target": "SECT_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_017",
+      "target": "SECT_010",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_018",
+      "target": "SECT_008",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_018",
+      "target": "SECT_011",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_018",
+      "target": "CHAR_045",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_019",
+      "target": "CHAR_061",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_019",
+      "target": "CHAR_030",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_019",
+      "target": "LIFE_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_019",
+      "target": "CHAR_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_019",
+      "target": "SECT_009",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_020",
+      "target": "CHAR_062",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_020",
+      "target": "LOC_008",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_020",
+      "target": "SECT_010",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_020",
+      "target": "SECT_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_020",
+      "target": "SECT_006",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_021",
+      "target": "CHAR_011",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_021",
+      "target": "CHAR_090",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_021",
+      "target": "CHAR_022",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_021",
+      "target": "LIFE_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_021",
+      "target": "LIFE_012",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_022",
+      "target": "CHAR_087",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_022",
+      "target": "CHAR_064",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_022",
+      "target": "CHAR_079",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_022",
+      "target": "SECT_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_022",
+      "target": "LOC_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_022",
+      "target": "LOC_006",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_023",
+      "target": "LOC_009",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_023",
+      "target": "LOC_026",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_023",
+      "target": "SECT_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_023",
+      "target": "SECT_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_023",
+      "target": "SECT_011",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_023",
+      "target": "LOC_027",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_023",
+      "target": "LOC_028",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_023",
+      "target": "CHAR_042",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_023",
+      "target": "LIFE_012",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_024",
+      "target": "LOC_015",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_024",
+      "target": "LOC_016",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_024",
+      "target": "CHAR_028",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_024",
+      "target": "CHAR_060",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_024",
+      "target": "CHAR_058",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_024",
+      "target": "CHAR_029",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_024",
+      "target": "LIFE_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_024",
+      "target": "LIFE_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_024",
+      "target": "SECT_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_024",
+      "target": "SECT_012",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_024",
+      "target": "LOC_028",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_024",
+      "target": "LIFE_012",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_025",
+      "target": "LOC_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_025",
+      "target": "LOC_011",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_025",
+      "target": "CHAR_053",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_025",
+      "target": "LIFE_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_025",
+      "target": "LOC_028",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_025",
+      "target": "LIFE_009",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_025",
+      "target": "LIFE_012",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_026",
+      "target": "LOC_010",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_026",
+      "target": "LIFE_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_026",
+      "target": "SECT_009",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_026",
+      "target": "LOC_019",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_026",
+      "target": "LIFE_006",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_026",
+      "target": "LOC_009",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_026",
+      "target": "LOC_028",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_026",
+      "target": "SECT_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_027",
+      "target": "CHAR_053",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_027",
+      "target": "CHAR_021",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_027",
+      "target": "LIFE_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_027",
+      "target": "LOC_025",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_027",
+      "target": "LOC_009",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_027",
+      "target": "LOC_028",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_007",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_008",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_017",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_018",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_020",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_015",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_016",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_009",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_012",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_013",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_014",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_011",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_010",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LIFE_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_019",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_021",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LOC_022",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_028",
+      "target": "LIFE_012",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_029",
+      "target": "CHAR_089",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_029",
+      "target": "LOC_020",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_029",
+      "target": "SECT_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_029",
+      "target": "ERA_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_029",
+      "target": "LOC_030",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_030",
+      "target": "CHAR_088",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_030",
+      "target": "SECT_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_030",
+      "target": "ERA_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_030",
+      "target": "LOC_032",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_030",
+      "target": "CHAR_089",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_031",
+      "target": "CHAR_090",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_031",
+      "target": "LOC_034",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_031",
+      "target": "CHAR_011",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_031",
+      "target": "LOC_021",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_031",
+      "target": "SECT_007",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_031",
+      "target": "SECT_016",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_031",
+      "target": "LOC_029",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_031",
+      "target": "SECT_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_032",
+      "target": "CHAR_087",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_032",
+      "target": "SECT_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_032",
+      "target": "LOC_034",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_033",
+      "target": "LOC_006",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_033",
+      "target": "ERA_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_033",
+      "target": "ITEM_008",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_033",
+      "target": "CHAR_089",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_034",
+      "target": "LOC_030",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_034",
+      "target": "SECT_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_034",
+      "target": "CHAR_090",
+      "kind": "wikilink"
+    },
+    {
       "source": "LIFE_001",
       "target": "BEAST_001",
       "kind": "wikilink"
@@ -3856,6 +4960,186 @@
       "kind": "wikilink"
     },
     {
+      "source": "SECT_013",
+      "target": "SECT_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_013",
+      "target": "ITEM_012",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_013",
+      "target": "ITEM_007",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_013",
+      "target": "ERA_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_013",
+      "target": "LOC_007",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_013",
+      "target": "LOC_008",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_014",
+      "target": "SECT_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_014",
+      "target": "LOC_009",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_014",
+      "target": "LIFE_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_014",
+      "target": "LOC_026",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_014",
+      "target": "ITEM_013",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_014",
+      "target": "LOC_023",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_015",
+      "target": "SECT_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_015",
+      "target": "ITEM_014",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_015",
+      "target": "LIFE_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_015",
+      "target": "LIFE_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_015",
+      "target": "LOC_024",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_015",
+      "target": "LOC_015",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_016",
+      "target": "SECT_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_016",
+      "target": "SECT_017",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_016",
+      "target": "LOC_024",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_016",
+      "target": "ITEM_013",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_016",
+      "target": "SECT_007",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_016",
+      "target": "LOC_015",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_016",
+      "target": "LIFE_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_016",
+      "target": "LIFE_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_017",
+      "target": "SECT_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_017",
+      "target": "SECT_012",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_017",
+      "target": "ITEM_014",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_017",
+      "target": "LOC_015",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_017",
+      "target": "LOC_024",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_018",
+      "target": "SECT_012",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_018",
+      "target": "SECT_007",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_018",
+      "target": "LOC_012",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_018",
+      "target": "LOC_013",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_018",
+      "target": "LOC_028",
+      "kind": "wikilink"
+    },
+    {
       "source": "ITEM_001",
       "target": "CHAR_001",
       "kind": "wikilink"
@@ -3978,6 +5262,311 @@
     {
       "source": "ITEM_009",
       "target": "SECT_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_011",
+      "target": "LOC_026",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_011",
+      "target": "LOC_010",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_011",
+      "target": "LIFE_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_011",
+      "target": "SECT_009",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_012",
+      "target": "SECT_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_012",
+      "target": "LOC_008",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_012",
+      "target": "ITEM_007",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_012",
+      "target": "ERA_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_012",
+      "target": "LOC_007",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_013",
+      "target": "SECT_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_013",
+      "target": "LOC_009",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_013",
+      "target": "LOC_026",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_013",
+      "target": "LOC_023",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_013",
+      "target": "ITEM_007",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_013",
+      "target": "CHAR_042",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_014",
+      "target": "CHAR_029",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_014",
+      "target": "SECT_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_014",
+      "target": "LOC_024",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_014",
+      "target": "LOC_015",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_014",
+      "target": "LIFE_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_014",
+      "target": "LIFE_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_014",
+      "target": "SECT_012",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_014",
+      "target": "LOC_016",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_014",
+      "target": "CHAR_058",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_014",
+      "target": "CHAR_028",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_014",
+      "target": "CHAR_060",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_015",
+      "target": "SECT_007",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_015",
+      "target": "ITEM_008",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_015",
+      "target": "ITEM_009",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_015",
+      "target": "LOC_013",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_015",
+      "target": "SECT_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_016",
+      "target": "LOC_027",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_016",
+      "target": "ITEM_006",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_016",
+      "target": "CHAR_021",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_016",
+      "target": "ITEM_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_016",
+      "target": "CHAR_053",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_016",
+      "target": "LIFE_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_017",
+      "target": "LOC_029",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_017",
+      "target": "CHAR_089",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_017",
+      "target": "ITEM_018",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_017",
+      "target": "ITEM_019",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_018",
+      "target": "LOC_029",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_018",
+      "target": "CHAR_089",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_018",
+      "target": "LOC_020",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_018",
+      "target": "LOC_030",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_019",
+      "target": "LOC_030",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_019",
+      "target": "ITEM_020",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_019",
+      "target": "CHAR_088",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_019",
+      "target": "CHAR_089",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_019",
+      "target": "CHAR_087",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_020",
+      "target": "LOC_030",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_020",
+      "target": "CHAR_088",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_020",
+      "target": "CHAR_087",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_020",
+      "target": "LOC_032",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_020",
+      "target": "CHAR_089",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_021",
+      "target": "LOC_032",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_021",
+      "target": "CHAR_087",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_021",
+      "target": "ITEM_022",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_022",
+      "target": "LOC_032",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_022",
+      "target": "CHAR_087",
+      "kind": "wikilink"
+    },
+    {
+      "source": "ITEM_022",
+      "target": "ITEM_020",
       "kind": "wikilink"
     },
     {

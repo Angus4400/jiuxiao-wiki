@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-30T08:02:02.105Z",
+  "generatedAt": "2026-12-30T13:06:31.799Z",
   "authorMode": false,
-  "totalParsedEntries": 185,
+  "totalParsedEntries": 221,
   "countsByPillar": {
     "character": 6,
     "creature": 9,
     "featured_character": 94,
     "asi": 9,
     "mech": 9,
-    "location": 16,
-    "polity": 12,
-    "item": 9,
+    "location": 34,
+    "polity": 18,
+    "item": 21,
     "martial_art": 1,
     "chronicle": 8,
     "myriad_life": 12
@@ -22,7 +22,7 @@
   "matchedStorycardCount": 68,
   "coverCount": 19,
   "artifactGalleryCount": 16,
-  "missingImageCount": 104,
+  "missingImageCount": 140,
   "missingImages": [
     {
       "id": "MECH_001",
@@ -341,6 +341,78 @@
       "name": "聚海天宮與海天之界"
     },
     {
+      "id": "LOC_017",
+      "name": "中州・藏劍山莊"
+    },
+    {
+      "id": "LOC_018",
+      "name": "大梵山・大梵寺"
+    },
+    {
+      "id": "LOC_019",
+      "name": "幽冥谷與九幽殿"
+    },
+    {
+      "id": "LOC_020",
+      "name": "中州・天機閣與八角議事堂"
+    },
+    {
+      "id": "LOC_021",
+      "name": "月狐城"
+    },
+    {
+      "id": "LOC_022",
+      "name": "開陽石壁與日環遺跡"
+    },
+    {
+      "id": "LOC_023",
+      "name": "北境軍府與三十二軍堡"
+    },
+    {
+      "id": "LOC_024",
+      "name": "東海龍庭與九龍殿"
+    },
+    {
+      "id": "LOC_025",
+      "name": "西荒大漠與沙海商道"
+    },
+    {
+      "id": "LOC_026",
+      "name": "北境幽淵族安置地"
+    },
+    {
+      "id": "LOC_027",
+      "name": "北境白虎古域與石殿"
+    },
+    {
+      "id": "LOC_028",
+      "name": "天淵五域地理總覽"
+    },
+    {
+      "id": "LOC_029",
+      "name": "太玄史錄庫"
+    },
+    {
+      "id": "LOC_030",
+      "name": "河城大議堂與財賦院"
+    },
+    {
+      "id": "LOC_031",
+      "name": "城南四城共醫舍"
+    },
+    {
+      "id": "LOC_032",
+      "name": "西郊天工院"
+    },
+    {
+      "id": "LOC_033",
+      "name": "極北雪峰古塔"
+    },
+    {
+      "id": "LOC_034",
+      "name": "西郊青松學舍"
+    },
+    {
       "id": "LIFE_001",
       "name": "龍族與龍裔"
     },
@@ -407,6 +479,78 @@
     {
       "id": "SECT_011",
       "name": "人間守望者"
+    },
+    {
+      "id": "SECT_013",
+      "name": "補天軍務院"
+    },
+    {
+      "id": "SECT_014",
+      "name": "守夜軍"
+    },
+    {
+      "id": "SECT_015",
+      "name": "鮫人學宮"
+    },
+    {
+      "id": "SECT_016",
+      "name": "北城醫署"
+    },
+    {
+      "id": "SECT_017",
+      "name": "東海商盟"
+    },
+    {
+      "id": "SECT_018",
+      "name": "嶺南藥盟"
+    },
+    {
+      "id": "ITEM_011",
+      "name": "長夜白花與疑似白花種子"
+    },
+    {
+      "id": "ITEM_012",
+      "name": "補天軍務院五席任命原簿"
+    },
+    {
+      "id": "ITEM_013",
+      "name": "北境照護冊與守路冊"
+    },
+    {
+      "id": "ITEM_014",
+      "name": "東海祭本與共同看帳制度"
+    },
+    {
+      "id": "ITEM_015",
+      "name": "麒麟古燈與第十觀測站"
+    },
+    {
+      "id": "ITEM_016",
+      "name": "北境石殿記憶構件"
+    },
+    {
+      "id": "ITEM_017",
+      "name": "皇極甲乙雙卷與烏木暗鎖重匣"
+    },
+    {
+      "id": "ITEM_018",
+      "name": "太玄開國原冊"
+    },
+    {
+      "id": "ITEM_019",
+      "name": "青玄公匣與北境青玉公璽"
+    },
+    {
+      "id": "ITEM_020",
+      "name": "聯席審議叫停規"
+    },
+    {
+      "id": "ITEM_021",
+      "name": "十等分短尺"
+    },
+    {
+      "id": "ITEM_022",
+      "name": "沉音銅鐘破陣車與水力連發絞車"
     },
     {
       "id": "ITEM_010",
