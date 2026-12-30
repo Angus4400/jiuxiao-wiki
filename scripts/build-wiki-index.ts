@@ -464,14 +464,43 @@ function getNodePlainText(node: WikiHastNode | RootContent | ElementContent): st
   return '';
 }
 
-function parseWikilinksInText(value: string): WikiHastNode[] {
+function parseBareIdsInText(value: string, selfId?: string): WikiHastNode[] {
+  const nodes: WikiHastNode[] = [];
+  const upperSelf = selfId?.toUpperCase();
+  const idRe = /\b((?:CHAR|BEAST|ASI|MECH|LOC|SECT|ITEM|ERA|LIFE)_\d{3})\b/g;
+  let lastIdx = 0;
+  let match: RegExpExecArray | null;
+  while ((match = idRe.exec(value)) !== null) {
+    const targetId = match[1].toUpperCase();
+    if (upperSelf && targetId === upperSelf) continue;
+    if (match.index > lastIdx) {
+      nodes.push({ type: 'text', value: value.slice(lastIdx, match.index) });
+    }
+    nodes.push({
+      type: 'element',
+      tagName: 'wikilink',
+      properties: {
+        dataId: targetId,
+        dataLabel: targetId,
+      },
+      children: [{ type: 'text', value: targetId }],
+    });
+    lastIdx = match.index + match[0].length;
+  }
+  if (lastIdx < value.length) {
+    nodes.push({ type: 'text', value: value.slice(lastIdx) });
+  }
+  return nodes.length > 0 ? nodes : [{ type: 'text', value }];
+}
+
+function parseWikilinksInText(value: string, selfId?: string): WikiHastNode[] {
   const nodes: WikiHastNode[] = [];
   let lastIdx = 0;
   WIKILINK_RE.lastIndex = 0;
   let match: RegExpExecArray | null;
   while ((match = WIKILINK_RE.exec(value)) !== null) {
     if (match.index > lastIdx) {
-      nodes.push({ type: 'text', value: value.slice(lastIdx, match.index) });
+      nodes.push(...parseBareIdsInText(value.slice(lastIdx, match.index), selfId));
     }
     const targetId = match[1].trim();
     const label = (match[2] ?? targetId).trim();
@@ -487,14 +516,18 @@ function parseWikilinksInText(value: string): WikiHastNode[] {
     lastIdx = match.index + match[0].length;
   }
   if (lastIdx < value.length) {
-    nodes.push({ type: 'text', value: value.slice(lastIdx) });
+    nodes.push(...parseBareIdsInText(value.slice(lastIdx), selfId));
   }
   return nodes.length > 0 ? nodes : [{ type: 'text', value }];
 }
 
-function convertHastNode(node: RootContent | ElementContent, parentSpoilerTier: SpoilerTier): WikiHastNode[] {
+function convertHastNode(
+  node: RootContent | ElementContent,
+  parentSpoilerTier: SpoilerTier,
+  selfId?: string,
+): WikiHastNode[] {
   if (node.type === 'text') {
-    return parseWikilinksInText(node.value);
+    return parseWikilinksInText(node.value, selfId);
   }
   if (node.type !== 'element') {
     return [];
@@ -503,17 +536,36 @@ function convertHastNode(node: RootContent | ElementContent, parentSpoilerTier: 
   const el = node as Element;
   const tagName = el.tagName;
 
-  // Handle inline code containing strictly a wikilink like `[[CHAR_002]]`
+  // Handle inline code containing strictly a wikilink like `[[CHAR_002]]` or an ID / ID markdown ref like `CHAR_070_天璇.md`
   if (tagName === 'code' && el.children.length === 1 && el.children[0].type === 'text') {
     const rawCode = el.children[0].value.trim();
     if (/^\[\[[A-Za-z0-9_-]+(?:\|[^\]]+)?\]\]$/.test(rawCode)) {
-      return parseWikilinksInText(rawCode);
+      return parseWikilinksInText(rawCode, selfId);
+    }
+    const codeIdMatch = rawCode.match(
+      /^((?:CHAR|BEAST|ASI|MECH|LOC|SECT|ITEM|ERA|LIFE)_\d{3})(?:_[^/\s]+\.md)?$/i,
+    );
+    if (codeIdMatch) {
+      const targetId = codeIdMatch[1].toUpperCase();
+      if (!selfId || targetId !== selfId.toUpperCase()) {
+        return [
+          {
+            type: 'element',
+            tagName: 'wikilink',
+            properties: {
+              dataId: targetId,
+              dataLabel: rawCode,
+            },
+            children: [{ type: 'text', value: rawCode }],
+          },
+        ];
+      }
     }
   }
 
   const children: WikiHastNode[] = [];
   for (const child of el.children) {
-    children.push(...convertHastNode(child, parentSpoilerTier));
+    children.push(...convertHastNode(child, parentSpoilerTier, selfId));
   }
 
   const props: Record<string, string | string[] | number | boolean | undefined> = {};
@@ -548,12 +600,16 @@ function convertHastNode(node: RootContent | ElementContent, parentSpoilerTier: 
   ];
 }
 
-async function markdownToWikiHast(markdown: string, sectionTier: SpoilerTier): Promise<WikiHastNode[]> {
+async function markdownToWikiHast(
+  markdown: string,
+  sectionTier: SpoilerTier,
+  selfId?: string,
+): Promise<WikiHastNode[]> {
   const mdast = markdownProcessor.parse(markdown);
   const hast = (await markdownProcessor.run(mdast)) as Root;
   const out: WikiHastNode[] = [];
   for (const child of hast.children) {
-    out.push(...convertHastNode(child, sectionTier));
+    out.push(...convertHastNode(child, sectionTier, selfId));
   }
   return out;
 }
@@ -579,7 +635,8 @@ function collectLinksFromHast(nodes: WikiHastNode[], out: Array<{ targetId: stri
 function stripMarkdownToPlainText(markdown: string): string {
   return markdown
     .replace(WIKILINK_RE, (_m, id: string, label?: string) => (label ?? id).trim())
-    .replace(/[`*_>#~]/g, '')
+    .replace(/[`*>#~]/g, '')
+    .replace(/(?<!\w)_|_(?!\w)/g, '')
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     .replace(/\s+/g, ' ')
     .trim();
@@ -973,7 +1030,7 @@ async function main(): Promise<void> {
         summary = stripMarkdownToPlainText(sec.body);
       }
       const tier = classifySectionSpoilerTier(sec.title, sec.body);
-      const children = await markdownToWikiHast(sec.body, tier);
+      const children = await markdownToWikiHast(sec.body, tier, id);
       plainChunks.push(stripMarkdownToPlainText(sec.body));
       publicSections.push({
         id: slugifySectionId(sec.title, i),
@@ -985,7 +1042,33 @@ async function main(): Promise<void> {
     }
 
     if (!summary) {
-      summary = plainChunks[0]?.slice(0, 100) ?? `${name}（條目簡介待補）`;
+      const metadataOrVisualTitleRe = /元數據|基礎資料|核心檔案|分層總表|視覺檔案/;
+      let narrativeFallback = '';
+      for (const sec of rawSections) {
+        if (!sec.body) continue;
+        if (sec.title === '總覽' || metadataOrVisualTitleRe.test(sec.title)) continue;
+        if (sec.body.trimStart().startsWith('|')) continue;
+        const bodyLines = sec.body.split('\n');
+        const paraLines: string[] = [];
+        for (const rawLine of bodyLines) {
+          const trimmed = rawLine.trim();
+          if (!trimmed) {
+            if (paraLines.length > 0) break;
+            continue;
+          }
+          if (/^#{1,6}\s+/.test(trimmed) || trimmed.startsWith('|')) continue;
+          if (paraLines.length === 0 && /^[-*]\s+/.test(trimmed)) {
+            paraLines.push(trimmed.replace(/^[-*]\s+/, '').trim());
+            break;
+          }
+          paraLines.push(trimmed);
+        }
+        if (paraLines.length > 0) {
+          narrativeFallback = stripMarkdownToPlainText(paraLines.join(' ')).slice(0, 120);
+          if (narrativeFallback) break;
+        }
+      }
+      summary = narrativeFallback || plainChunks[0]?.slice(0, 100) || `${name}（條目簡介待補）`;
     }
 
     // ONLY parse private body when NEXT_PUBLIC_AUTHOR_MODE === 'true'
@@ -1000,7 +1083,7 @@ async function main(): Promise<void> {
         // Drop duplicated H2 markdown heading inside body if present
         const bodyWithoutHeading = psec.body.replace(/^#{1,6}\s+.*$/m, '').trim();
         if (!bodyWithoutHeading) continue;
-        const children = await markdownToWikiHast(bodyWithoutHeading, 'endgame');
+        const children = await markdownToWikiHast(bodyWithoutHeading, 'endgame', id);
         privateSections.push({
           id: `private-sec-${i + 1}`,
           title: headingTitle,

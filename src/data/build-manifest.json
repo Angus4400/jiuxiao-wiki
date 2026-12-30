@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T07:06:59.871Z",
+  "generatedAt": "2026-12-30T08:02:02.105Z",
   "authorMode": false,
-  "totalParsedEntries": 147,
+  "totalParsedEntries": 185,
   "countsByPillar": {
     "character": 6,
     "creature": 9,
-    "featured_character": 56,
+    "featured_character": 94,
     "asi": 9,
     "mech": 9,
     "location": 16,
@@ -22,7 +22,7 @@
   "matchedStorycardCount": 68,
   "coverCount": 19,
   "artifactGalleryCount": 16,
-  "missingImageCount": 66,
+  "missingImageCount": 104,
   "missingImages": [
     {
       "id": "MECH_001",
@@ -147,6 +147,158 @@
     {
       "id": "CHAR_062",
       "name": "歐陽明初"
+    },
+    {
+      "id": "CHAR_063",
+      "name": "銀河巡狩者"
+    },
+    {
+      "id": "CHAR_064",
+      "name": "曜日"
+    },
+    {
+      "id": "CHAR_065",
+      "name": "青祈"
+    },
+    {
+      "id": "CHAR_066",
+      "name": "林惜花"
+    },
+    {
+      "id": "CHAR_067",
+      "name": "沈阿寧"
+    },
+    {
+      "id": "CHAR_068",
+      "name": "天樞"
+    },
+    {
+      "id": "CHAR_069",
+      "name": "天璣"
+    },
+    {
+      "id": "CHAR_070",
+      "name": "天璇"
+    },
+    {
+      "id": "CHAR_071",
+      "name": "幽衡"
+    },
+    {
+      "id": "CHAR_072",
+      "name": "天權"
+    },
+    {
+      "id": "CHAR_073",
+      "name": "慈悲醫療智能"
+    },
+    {
+      "id": "CHAR_074",
+      "name": "霍長戈"
+    },
+    {
+      "id": "CHAR_075",
+      "name": "景承璟"
+    },
+    {
+      "id": "CHAR_076",
+      "name": "Adrian"
+    },
+    {
+      "id": "CHAR_077",
+      "name": "阿滿"
+    },
+    {
+      "id": "CHAR_078",
+      "name": "趙大勇"
+    },
+    {
+      "id": "CHAR_079",
+      "name": "赤離"
+    },
+    {
+      "id": "CHAR_080",
+      "name": "鯤鵬"
+    },
+    {
+      "id": "CHAR_081",
+      "name": "扶搖"
+    },
+    {
+      "id": "CHAR_082",
+      "name": "燭九陰"
+    },
+    {
+      "id": "CHAR_083",
+      "name": "沈觀弈"
+    },
+    {
+      "id": "CHAR_084",
+      "name": "姬明律"
+    },
+    {
+      "id": "CHAR_085",
+      "name": "洛星遙"
+    },
+    {
+      "id": "CHAR_086",
+      "name": "歸墟"
+    },
+    {
+      "id": "CHAR_087",
+      "name": "祝明燧"
+    },
+    {
+      "id": "CHAR_088",
+      "name": "顧知玄"
+    },
+    {
+      "id": "CHAR_089",
+      "name": "聞人念"
+    },
+    {
+      "id": "CHAR_090",
+      "name": "蘇青禾"
+    },
+    {
+      "id": "CHAR_091",
+      "name": "江若岑"
+    },
+    {
+      "id": "CHAR_092",
+      "name": "Vera"
+    },
+    {
+      "id": "CHAR_093",
+      "name": "Noah"
+    },
+    {
+      "id": "CHAR_094",
+      "name": "Sora"
+    },
+    {
+      "id": "CHAR_095",
+      "name": "維克多・斯特林"
+    },
+    {
+      "id": "CHAR_096",
+      "name": "艾琳娜・卡森"
+    },
+    {
+      "id": "CHAR_097",
+      "name": "普里雅・梅農"
+    },
+    {
+      "id": "CHAR_098",
+      "name": "高崎健司"
+    },
+    {
+      "id": "CHAR_099",
+      "name": "克萊爾・斯特林"
+    },
+    {
+      "id": "CHAR_100",
+      "name": "梁警探"
     },
     {
       "id": "LOC_007",

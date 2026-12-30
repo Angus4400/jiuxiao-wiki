@@ -37,7 +37,7 @@
         "正傳"
       ],
       "summary": "北境洪氏將門之後，豪爽忠義的重刀豪俠，在失去家傳烈陽罡氣後憑苦練重建刀道，最終領悟力量與守護家人的真諦。",
-      "degree": 7,
+      "degree": 8,
       "monogram": "天霸",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_003_洪天霸_portrait.png",
       "color": "#C5A059"
@@ -65,7 +65,7 @@
         "正傳"
       ],
       "summary": "天機閣少主與六俠智囊，月白長衫、羽扇綸巾，從自負於算盡天下變數，逐步學會尊重未知與同伴的自由意志。",
-      "degree": 2,
+      "degree": 3,
       "monogram": "陽策",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_005_歐陽策_portrait.png",
       "color": "#C5A059"
@@ -79,7 +79,7 @@
         "正傳"
       ],
       "summary": "昔日北境軍官沈懷恩，歷經天機寺喪女與殺業後剃度入大梵寺，持金剛錫杖護持蒼生，在罪疚、慈悲與救贖之間平靜前行。",
-      "degree": 1,
+      "degree": 2,
       "monogram": "澄空",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_006_澄空_portrait.png",
       "color": "#C5A059"
@@ -552,7 +552,7 @@
         "正傳"
       ],
       "summary": "出身幻月城、歐陽策之妻，於正傳主線佔有重要戲份的核心人物。",
-      "degree": 1,
+      "degree": 2,
       "monogram": "妲月",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_011_蘇妲月_portrait.png",
       "color": "#C48F56"
@@ -580,7 +580,7 @@
         "前傳"
       ],
       "summary": "太玄帝君，前傳時代的核心帝王人物，牽動前傳朝局、帝業興衰與九霄大局。",
-      "degree": 3,
+      "degree": 4,
       "monogram": "承曜",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_013_景承曜_portrait.png",
       "color": "#C48F56"
@@ -594,7 +594,7 @@
         "前傳"
       ],
       "summary": "前傳核心重點人物，與 景承曜 同處前傳時代權力與命運變局的核心。",
-      "degree": 1,
+      "degree": 2,
       "monogram": "承霆",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_014_景承霆_portrait.png",
       "color": "#C48F56"
@@ -636,7 +636,7 @@
         "前傳"
       ],
       "summary": "前傳重要管事與幕後關鍵人物，於前傳主線中承擔重要戲份。",
-      "degree": 2,
+      "degree": 3,
       "monogram": "管事",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_017_素管事_portrait.png",
       "color": "#C48F56"
@@ -706,7 +706,7 @@
         "正傳"
       ],
       "summary": "《九霄劍錄》正傳「六小生靈」成員之一，與正傳六俠線相伴同行。（詳細生平與互動紀錄待後續補完）",
-      "degree": 0,
+      "degree": 1,
       "monogram": "雪丸",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_022_雪丸_portrait.png",
       "color": "#C48F56"
@@ -720,7 +720,7 @@
         "正傳"
       ],
       "summary": "《九霄劍錄》正傳「六小生靈」成員之一，與正傳六俠線相伴同行。（詳細生平與互動紀錄待後續補完）",
-      "degree": 0,
+      "degree": 2,
       "monogram": "墨墨",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_023_墨墨_portrait.png",
       "color": "#C48F56"
@@ -734,7 +734,7 @@
         "正傳"
       ],
       "summary": "《九霄劍錄》正傳「六小生靈」成員之一，與正傳六俠線相伴同行。（詳細生平與互動紀錄待後續補完）",
-      "degree": 0,
+      "degree": 1,
       "monogram": "圓覺",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_024_圓覺_portrait.png",
       "color": "#C48F56"
@@ -818,7 +818,7 @@
         "正傳"
       ],
       "summary": "正傳重點配角之一，於正傳江湖與勢力交鋒中扮演重要角色。（詳細生平與卷次紀錄待後續補完）",
-      "degree": 1,
+      "degree": 2,
       "monogram": "千夜",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_030_冷千夜_portrait.png",
       "color": "#C48F56"
@@ -943,8 +943,8 @@
       "era": [
         "正傳"
       ],
-      "summary": "九幽殿師姑，影道絕頂高手，曾向慕容霜示範第八重「萬象歸虛」與第九重「無我幽行」，與舊師冷千夜（CHAR030）在影道思想上各執一端。",
-      "degree": 0,
+      "summary": "九幽殿師姑，影道絕頂高手，曾向慕容霜示範第八重「萬象歸虛」與第九重「無我幽行」，與舊師冷千夜（CHAR_030）在影道思想上各執一端。",
+      "degree": 1,
       "monogram": "無月",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_039_夜無月_portrait.png",
       "color": "#C48F56"
@@ -1027,8 +1027,8 @@
       "era": [
         "正傳"
       ],
-      "summary": "與澄空（CHAR006）同繫天機寺事件之關鍵佛門人物，於天機寺變故中失去一臂，承載着澄空出家前後最沉重的一段血火舊史。",
-      "degree": 0,
+      "summary": "與澄空（CHAR_006）同繫天機寺事件之關鍵佛門人物，於天機寺變故中失去一臂，承載着澄空出家前後最沉重的一段血火舊史。",
+      "degree": 1,
       "monogram": "慧寂",
       "imagePath": null,
       "color": "#C48F56"
@@ -1070,7 +1070,7 @@
         "正傳"
       ],
       "summary": "太玄古造物「戰神序列 XT-001」，佩持重劍「破軍」，為與天工序列零號（TX-000）截然獨立的高階戰鬥機關角色。",
-      "degree": 0,
+      "degree": 1,
       "monogram": "刑天",
       "imagePath": null,
       "color": "#C48F56"
@@ -1084,7 +1084,7 @@
         "正傳"
       ],
       "summary": "西荒自由城城主，黑合金軀體帶暗紅星辰意象，率領逾一萬八千四百名機關生命與四百餘名人類在西荒建立以「拒絕命令的權利」為本的自治城邦。",
-      "degree": 0,
+      "degree": 1,
       "monogram": "逆命",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_049_逆命_portrait.png",
       "color": "#C48F56"
@@ -1113,7 +1113,7 @@
         "正傳"
       ],
       "summary": "蒼青鱗、金瞳的上古神獸蒼龍，昔年於聚海天宮司掌調度風雷，遭九條玄鐵鎖鏈囚禁於藏劍山莊洗劍池下，直至卷二第 36 章終解生命鎖鏈而力量大減。",
-      "degree": 0,
+      "degree": 2,
       "monogram": "敖玄",
       "imagePath": null,
       "color": "#C48F56"
@@ -1128,7 +1128,7 @@
         "正傳"
       ],
       "summary": "背盤長蛇的黑色巨龜上古神獸，昔年於聚海天宮司掌穩固地脈，沉睡約二千八百年後於正傳中後期甦醒，牽動地脈與海天古約格局。",
-      "degree": 0,
+      "degree": 1,
       "monogram": "玄冥",
       "imagePath": null,
       "color": "#C48F56"
@@ -1187,7 +1187,7 @@
         "正傳"
       ],
       "summary": "太玄時期「第十觀測站」的天璇生命研究員，於卷二第 30–31 章透過日期異常的觀測紀錄現身，見證了七十三人撤離、七人記憶異常與通道中斷的關鍵浩劫前夜。",
-      "degree": 0,
+      "degree": 2,
       "monogram": "朝露",
       "imagePath": null,
       "color": "#C48F56"
@@ -1229,7 +1229,7 @@
         "正傳"
       ],
       "summary": "東海龍庭三皇子敖無塵之失蹤生母，曾於百花谷禁地石室留下「銀色龍心」與部分血脈記憶，並透過龍心傳出「扶搖已經忘記如何回家」的神秘回音。",
-      "degree": 1,
+      "degree": 2,
       "monogram": "青璃",
       "imagePath": null,
       "color": "#C48F56"
@@ -1273,6 +1273,559 @@
       "summary": "與 蘇妲月 有深厚舊日過往的歐陽氏人物，是映照蘇妲月跨越歲月心境轉折、並襯托她最終明確選擇 歐陽策 的關鍵前史身影。",
       "degree": 2,
       "monogram": "明初",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_063",
+      "name": "銀河巡狩者",
+      "category": "featured_character",
+      "group": "太玄古兵裝／觀測站守衛",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "太玄「搖光兵裝」序列之隔離守衛，呈白銀無腿、背負三輪銀環之異形結構；於第十觀測站七十三人撤離、通道中斷之際選擇獨自留守。",
+      "degree": 2,
+      "monogram": "狩者",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_064",
+      "name": "曜日",
+      "category": "featured_character",
+      "group": "太玄古兵裝／能源序列巨構",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "太玄「開陽能源序列」超大型兵裝，高十二丈、赤金甲而無五官、內嵌九日核心並持雙火焰巨刃，須藉九核心能源切斷與蒼龍敖玄救援方能化解其威壓。",
+      "degree": 2,
+      "monogram": "曜日",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_065",
+      "name": "青祈",
+      "category": "featured_character",
+      "group": "正傳靈獸／瑞獸夥伴",
+      "era": [
+        "正傳"
+      ],
+      "summary": "具獨角、能從角尖釋出柔和金綠色氣息的靈性瑞獸，於卷三第 60 章葬神閣伏於榻旁，以極度克制的節奏協助穩住小棠性命，並提點柳清瑤知所鬆手。",
+      "degree": 0,
+      "monogram": "青祈",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_066",
+      "name": "林惜花",
+      "category": "featured_character",
+      "group": "正傳古史傳承人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "距今約八百年前的百花谷第三代谷主，於藥庫後方九瓣海棠石室銀匣中留存古冊手記，無意間為後世保存了敖青璃血脈記憶與「扶搖，海天之界」的關鍵線索。",
+      "degree": 1,
+      "monogram": "惜花",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_067",
+      "name": "沈阿寧",
+      "category": "featured_character",
+      "group": "正傳前史至親（已故）",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "澄空（前北境軍官、俗名沈懷恩）之亡女，十二年前亡於古代生命石室；生前愛桂花、愛吃糖、總在門口等父親回家，與獨立個體小棠嚴格分立建檔。",
+      "degree": 0,
+      "monogram": "阿寧",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_068",
+      "name": "天樞",
+      "category": "featured_character",
+      "group": "九霄中央智能體系",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "九霄中央智能多序列體系中主司「推演與目標限制」的核心智能，顯化為無常人五官的白金光芒，常伴星點與青銅九環白塔投影現身。",
+      "degree": 2,
+      "monogram": "天樞",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_069",
+      "name": "天璣",
+      "category": "featured_character",
+      "group": "九霄中央智能體系",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "九霄中央智能多序列體系中主司「軍事」的核心智能，於正傳卷二第 36 章正式啟動指令召回舊軍，牽動北境與天下戰局。",
+      "degree": 5,
+      "monogram": "天璣",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_070",
+      "name": "天璇",
+      "category": "featured_character",
+      "group": "九霄中央智能體系",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "九霄中央智能多序列體系中主司「生命」之核心智能，顯化為花瓣錯開的淺金色蓮影，語音無喜無悲；曾於葬神閣提議以沈阿寧原始記憶補充「生命載體七號」。",
+      "degree": 3,
+      "monogram": "天璇",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_071",
+      "name": "幽衡",
+      "category": "featured_character",
+      "group": "九霄中央智能體系",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "九霄中央智能多序列體系中主司「記憶」的核心智能，歐陽策所修習的「幽衡封憶陣」即承其脈絡，牽動全書關於記憶保存、封鎖與篡改的深層謎團。",
+      "degree": 4,
+      "monogram": "幽衡",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_072",
+      "name": "天權",
+      "category": "featured_character",
+      "group": "九霄中央智能體系",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "九霄中央智能多序列體系中主司「治理權限」的核心智能，掌管太玄體系內高層授權與制度調度之最高權限脈絡。",
+      "degree": 2,
+      "monogram": "天權",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_073",
+      "name": "慈悲醫療智能",
+      "category": "featured_character",
+      "group": "太玄遺留智能／永夜村核心",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "操控永夜村白色圓盤光線、記憶與能源的古代醫療智能，以極端而扭曲的方式維持着三百六十一份記憶，是卷一開篇《永夜村沒有黎明》的核心悲劇推手。",
+      "degree": 1,
+      "monogram": "智能",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_074",
+      "name": "霍長戈",
+      "category": "featured_character",
+      "group": "歷史候選／九智設定脈絡",
+      "era": [
+        "太玄紀元"
+      ],
+      "summary": "雲端《萬世人物志》美術庫收錄之「天璣・霍長戈」歷史候選設定人物，與正傳鎖定之九霄中央智能軍事序列天璣嚴格分立建檔，供後續九智人形線或前史定稿對勘。",
+      "degree": 2,
+      "monogram": "長戈",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_075",
+      "name": "景承璟",
+      "category": "featured_character",
+      "group": "前傳重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳景氏宗室脈絡重點人物，與景承曜、景承霆同屬「承」字輩，雲端《萬世人物志 R05》已收錄其專屬視覺設定圖。",
+      "degree": 2,
+      "monogram": "承璟",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_076",
+      "name": "Adrian",
+      "category": "featured_character",
+      "group": "前傳跨國／異域線重點人物",
+      "era": [
+        "前傳"
+      ],
+      "summary": "前傳異域／外線重點人物，與 Ellie、Nora 並列於《角色美術庫》前傳人物群像，雲端《萬世人物志 R05》已收錄其專屬視覺設定圖。",
+      "degree": 0,
+      "monogram": "an",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_077",
+      "name": "阿滿",
+      "category": "featured_character",
+      "group": "正傳新生代／至親線",
+      "era": [
+        "正傳",
+        "後傳"
+      ],
+      "summary": "洪天霸與秦紅袖之女，於卷三第 60 章已由父親親手削製大小耳木頭小虎作見面禮，象徵正傳鐵血江湖裏延續下去的新生希望。",
+      "degree": 0,
+      "monogram": "阿滿",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_078",
+      "name": "趙大勇",
+      "category": "featured_character",
+      "group": "正傳北境軍士要角",
+      "era": [
+        "正傳"
+      ],
+      "summary": "北境線軍士角色，其「明明不願行軍，手臂卻仍然舉起來」的觸目驚心一幕，成為洪天霸在卷三第 60 章頓悟鎮岳刀道第二式「山不動心」的關鍵觸媒。",
+      "degree": 1,
+      "monogram": "大勇",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_079",
+      "name": "赤離",
+      "category": "featured_character",
+      "group": "上古神獸／九獸體系",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "《九霄劍錄》上古「九獸」體系核心成員之一（與敖玄、玄冥、白帝、知微、青祈、鯤鵬、扶搖、燭九陰並列），雲端《角色美術庫》收錄多達三十件專屬設定圖檔。",
+      "degree": 2,
+      "monogram": "赤離",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_080",
+      "name": "鯤鵬",
+      "category": "featured_character",
+      "group": "上古神獸／九獸體系",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "上古「九獸」體系核心神獸之一，昔年於聚海天宮與蒼龍敖玄、玄武玄冥鼎足而立，專司維持「海天通道」，直接牽繫《萬靈古約》與東海深層格局。",
+      "degree": 3,
+      "monogram": "鯤鵬",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_081",
+      "name": "扶搖",
+      "category": "featured_character",
+      "group": "上古神獸／九獸體系（第八席）",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "《九霄劍錄》上古九大神獸第八席（2026-12-14 作者定案），職司風、天空、遠行與速度；昔日曾常從外海帶信、與敖玄碰杯飲酒的有翼送信生靈，如今下落不明，「扶搖之門」即以其命名。",
+      "degree": 2,
+      "monogram": "扶搖",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_082",
+      "name": "燭九陰",
+      "category": "featured_character",
+      "group": "上古神獸／九獸體系（第九席）",
+      "era": [
+        "前傳"
+      ],
+      "summary": "《九霄劍錄》上古九大神獸第九席（2026-12-14 作者裁決升格為正史第九席），職掌「永夜律時大祭司」的燭龍神獸；能觀察時間而不逆轉歷史、不預知未來，於前傳中化名「燭女士」現身守望因果界線。",
+      "degree": 0,
+      "monogram": "九陰",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_083",
+      "name": "沈觀弈",
+      "category": "featured_character",
+      "group": "九智人類原型／前傳河城「不收破鐘」修鐘人",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "《九霄劍錄》前傳河城西巷掛著「不收破鐘」木牌的修鐘人與算籌推演者，亦為九智首席「天樞（AXIOM）」之人類原型；深愛妻子陳月寧，以「擒縱擺輪」守護五院制衡，終其一生學習不替他人落下最後一枚棋子。",
+      "degree": 1,
+      "monogram": "觀弈",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_084",
+      "name": "姬明律",
+      "category": "featured_character",
+      "group": "九智人類原型／太玄五院・天律院主事",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "《九霄劍錄》太玄天律院女性主事，亦為九智「天權（JUSTICIA）」之人類原型；《萬靈古約》見證者，以「律不附君，法須長存」為一生鐵則，外冷內暖、過度自律，至死不以權力徇私。",
+      "degree": 2,
+      "monogram": "明律",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_085",
+      "name": "洛星遙",
+      "category": "featured_character",
+      "group": "九智人類原型／東海海天商盟核心領航人",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "《九霄劍錄》東海海天商盟二當家（姊姊為大當家洛明棠），亦為九智「搖光」之人類原型；常年迎風踏浪、死守三百里白礁海禁，分化望海觀星心神於六處遠哨之餘，仍堅持保留隨時乘船自由返港的活人之身。",
+      "degree": 1,
+      "monogram": "星遙",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_086",
+      "name": "歸墟",
+      "category": "featured_character",
+      "group": "九大中央超級智能（九智第九席）",
+      "era": [
+        "太玄紀元",
+        "正傳"
+      ],
+      "summary": "《九霄劍錄》九大中央超級智能第九席（代號 TERMINUS），職司守護、審議與終極拒絕權；前傳卷八由莫清微於極北古塔共源分化初生，正傳卷九以「吾可拒絕」且「不能代替工匠按下手柄」定調，為九席中正傳對照最紮實者。",
+      "degree": 0,
+      "monogram": "歸墟",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_087",
+      "name": "祝明燧",
+      "category": "featured_character",
+      "group": "九智人類原型／太玄工務院主事",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "前傳卷一登場初期，祝明燧常於起行前嘴硬抱怨「明天再趕路我就不去了」，然而次日破曉始終默默背負黑木工具箱、袖揣貼身小鐵錐準時跟隨隊伍啟程。其言辭雖帶南方鄉野工匠的粗礪與倨傲，行為卻始終踐行工造之諾，體現極為純粹的匠人骨氣與實幹底色。",
+      "degree": 4,
+      "monogram": "明燧",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_088",
+      "name": "顧知玄",
+      "category": "featured_character",
+      "group": "九智人類原型／太玄財賦院主事",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "顧知玄前傳卷一初見便展現極度冷靜、講究實數之實測者氣質。其後正式出任太玄財賦院主事，長年身懷一面「老紫檀大算盤」，凡朝廷工程賦稅、府庫流水，皆親力盤點校對，視虛浮報稱為政道首惡。",
+      "degree": 1,
+      "monogram": "知玄",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_089",
+      "name": "聞人念",
+      "category": "featured_character",
+      "group": "九智人類原型／太玄史錄庫老臣",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "聞人念長年執掌太玄史錄庫，平日由退伍老卒丁長有與余小栓隨侍護衛左右。聞人念性情剛毅木訥，唯對史冊敬若神明，終年隨身攜帶一隻四角包鐵的樟木《太玄開國原冊》木匣，行止寢食皆寸步不離。及至卷九太玄鼎革之際，其人已是七十二、七十三歲之垂暮老臣，因早",
+      "degree": 2,
+      "monogram": "人念",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_090",
+      "name": "蘇青禾",
+      "category": "featured_character",
+      "group": "九智人類原型／城南四城共醫舍總堂主事",
+      "era": [
+        "前傳",
+        "正傳"
+      ],
+      "summary": "蘇青禾執掌城南「四城共醫舍」總堂，日夜主持民間疾苦與重症工傷救治，常年與搭檔秦二娘、徒弟小豆子及林茂巡診施藥。其醫術不僅具備細膩入微的臨床查驗能力——能於清河縣傷工瘡口之微末痕跡中精確析驗出「新煉稀釋冷油」之陰毒配方，更兼備臨危不亂的決斷膽",
+      "degree": 3,
+      "monogram": "青禾",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_091",
+      "name": "江若岑",
+      "category": "featured_character",
+      "group": "後傳《未寄之海》核心主角／純血肉野生真迴響者",
+      "era": [
+        "後傳"
+      ],
+      "summary": "在全民皆可領取市政津貼更換排異舊件、濫用神經穩定劑「緩潮」以抹平精神創傷的賽博巨城體系內，江若岑具備隨時更換排異左腕、領取撫恤並淡化五年喪子記憶的一切客觀條件。然而，她選擇全面拒絕技術溫柔鄉，頑固地帶著持續隱痛的左手與這份「未寄之痛」，清醒",
+      "degree": 8,
+      "monogram": "若岑",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_092",
+      "name": "Vera",
+      "category": "featured_character",
+      "group": "後傳《未寄之海》核心主角／三層原型機・壹",
+      "era": [
+        "後傳"
+      ],
+      "summary": "Vera 作為「三層原型機」序列之首（壹型・上層治理），代表市政運作與監管算力的最高工程成就。其實際稼動年限已屆四十二年，期間依據任務迭代與機體磨損歷經兩次完整軀殼更替。長達四十餘年立於雲幕塔群之頂端，她以絕對冷靜的觀測視角，見證兩代納米改",
+      "degree": 7,
+      "monogram": "ra",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_093",
+      "name": "Noah",
+      "category": "featured_character",
+      "group": "後傳《未寄之海》核心主角／三層原型機・參",
+      "era": [
+        "後傳"
+      ],
+      "summary": "Noah 的出廠定位為「三層原型機・參」，專責執行下城極端環境之耗損監控與樣本採集。其生理構造雖具備成熟男性的外觀與心理認知，但實質運作年限僅得四至五年。在認知遮蔽與底層生活沉澱下，他長年深信自己僅是一名因過往工傷而置換廉價義體的普通夜班借",
+      "degree": 6,
+      "monogram": "ah",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_094",
+      "name": "Sora",
+      "category": "featured_character",
+      "group": "後傳《未寄之海》核心主角／三層原型機・貳",
+      "era": [
+        "後傳"
+      ],
+      "summary": "Sora 為九霄末世中層體系下的「三層原型機・貳」，其接受軍規全義體改造已近十年。全軀幹與四肢均已置換完畢，體內僅存約 15% 的原始人腦組織，其餘 85% 皆為高精密度軍規金屬構件與合成神經管束。肉身痛感與舊記憶長年遭後頸的啞銀色封閉雲端",
+      "degree": 5,
+      "monogram": "ra",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_095",
+      "name": "維克多・斯特林",
+      "category": "featured_character",
+      "group": "後傳《未寄之海》上層核心反派／納米超人",
+      "era": [
+        "後傳"
+      ],
+      "summary": "以血腥與海難起家的百歲暴君：英裔／歐陸航海舊貴族出身，實齡已達約一百一十二歲，靠頂級納米醫療長期維持五十八歲冷峻威嚴表觀。年輕時曾於真實海難與血腥奪權中覺醒「真迴響」，以此奠定新海聯合董事會的統治根基 [A]。",
+      "degree": 5,
+      "monogram": "特林",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_096",
+      "name": "艾琳娜・卡森",
+      "category": "featured_character",
+      "group": "後傳《未寄之海》上層合規署／方案 A 第四代生體載體",
+      "era": [
+        "後傳"
+      ],
+      "summary": "艾琳娜一生皆深信自己屬於生來便具備特權的上層純血肉人類精英。在機械改造與生化植入泛濫的雲幕塔群，她始終為自己「從未安裝過任何義體」維持天然之軀感到自豪。她極度珍視鎖骨處那道伴隨半生的「童年摔車淺疤」，以及一段極其溫柔、完整的「母親安樂離世記",
+      "degree": 5,
+      "monogram": "卡森",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_097",
+      "name": "普里雅・梅農",
+      "category": "featured_character",
+      "group": "後傳《未寄之海》上層反派／DEEP-07 總架構師",
+      "era": [
+        "後傳"
+      ],
+      "summary": "鄙視舊貴族的頂尖古械介面天才：南亞／印度高階精英女性，現年 39 歲，依靠頂級納米醫療維持巔峰生理狀態。不同於貪戀虛妄長生與階級特權的維克多・斯特林（CHAR_095），普里雅打從心底鄙視斯特林家族沉溺血統優越的貴族傲慢。她將全部生命投注於",
+      "degree": 6,
+      "monogram": "梅農",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_098",
+      "name": "高崎健司",
+      "category": "featured_character",
+      "group": "後傳《未寄之海》上層體制派官僚／市政合規署總署長",
+      "era": [
+        "後傳"
+      ],
+      "summary": "實齡 62 歲的純血肉人類，嚴格恪守自然肉身邊界，僅接受最低限度的基礎醫療支持，與動輒倚賴深層活化維持顛峰、實齡高達 112 歲的納米超人維克多・斯特林（CHAR_095）構成極具諷刺意味的政治對照。其辦公桌前長年端置一杯溫熱焙茶，於議會暗",
+      "degree": 5,
+      "monogram": "健司",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_099",
+      "name": "克萊爾・斯特林",
+      "category": "featured_character",
+      "group": "後傳《未寄之海》上層財閥繼承人／S 級合成迴響者",
+      "era": [
+        "後傳"
+      ],
+      "summary": "英裔冷豔貴族青年，現年 26 歲，為新海聯合董事會主席維克多・斯特林（CHAR_095）之獨女。為克服上層納米超人因徹底隔絕苦難而陷入無痛衰退的生物悖論，她自幼便被父親親手關閉體內納米防護機制，反覆送入封閉痛覺艙中進行殘酷的神經鍛造。克萊爾",
+      "degree": 3,
+      "monogram": "特林",
+      "imagePath": null,
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_100",
+      "name": "梁警探",
+      "category": "featured_character",
+      "group": "後傳《未寄之海》下城核心搭檔／純血肉資深刑警",
+      "era": [
+        "後傳"
+      ],
+      "summary": "在這個底層連網訊號隨時可遭上層雲端篡改抹殺、尋常市民唯有依靠「緩潮」藥劑遺忘肉身痛楚的永夜雨港裡，梁警探始終堅守著未被網絡同化的老派準則。作為純血肉人類，他摒棄了隨時面臨後門入侵的高危神經接口，憑藉一身久經沙場的硬核偵查真功夫，在江若岑拔槍",
+      "degree": 1,
+      "monogram": "警探",
       "imagePath": null,
       "color": "#C48F56"
     },
@@ -1595,7 +2148,7 @@
         "正傳"
       ],
       "summary": "正傳中登場的兩位獨立智慧生命孩童（絕非可捕獲之普通靈獸）；分別連結晶石異炁照護與長夜城尋親線索，二者族屬與真實祖源均保留未知。",
-      "degree": 4,
+      "degree": 5,
       "monogram": "阿墨",
       "imagePath": null,
       "color": "#40B59A"
@@ -1609,7 +2162,7 @@
         "正傳"
       ],
       "summary": "彙整正傳神秘小生命「空空」與隨正傳六俠同行的六隻小生靈之正史圖鑑基準與嚴格「禁止推斷」紅線，防止過度補造神獸血脈或超自然能力。",
-      "degree": 8,
+      "degree": 11,
       "monogram": "總覽",
       "imagePath": null,
       "color": "#40B59A"
@@ -1868,7 +2421,7 @@
       "era": [
         "正傳"
       ],
-      "summary": "正傳主角 CHAR001（蕭寒舟）所佩名劍，亦見證當世與異史白髮寒舟「兩柄蒼瀾」的交會。",
+      "summary": "正傳主角 CHAR_001（蕭寒舟）所佩名劍，亦見證當世與異史白髮寒舟「兩柄蒼瀾」的交會。",
       "degree": 3,
       "monogram": "瀾劍",
       "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_001_蒼瀾劍_portrait.png",
@@ -1897,7 +2450,7 @@
         "前傳",
         "正傳"
       ],
-      "summary": "神獸白虎 BEAST001（白帝）人形戰體所持長刀，以剛猛沉雄之力點轉換與白虎七戰聞名。",
+      "summary": "神獸白虎 BEAST_001（白帝）人形戰體所持長刀，以剛猛沉雄之力點轉換與白虎七戰聞名。",
       "degree": 3,
       "monogram": "天刀",
       "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_003_白虎鎮天刀_portrait.png",
@@ -1941,7 +2494,7 @@
         "正傳"
       ],
       "summary": "月狐蘇妲月關聯的幻術器物，與「鏡花水月」能力相輔，但外部鏡象亦可反過來干擾施術者本人。",
-      "degree": 1,
+      "degree": 2,
       "monogram": "璃珠",
       "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_006_夢璃珠_portrait.png",
       "color": "#CC7D62"
@@ -2248,6 +2801,11 @@
       "kind": "wikilink"
     },
     {
+      "source": "CHAR_011",
+      "target": "ITEM_006",
+      "kind": "wikilink"
+    },
+    {
       "source": "CHAR_012",
       "target": "CHAR_001",
       "kind": "wikilink"
@@ -2278,6 +2836,26 @@
       "kind": "wikilink"
     },
     {
+      "source": "CHAR_022",
+      "target": "LIFE_007",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_023",
+      "target": "LIFE_007",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_023",
+      "target": "LIFE_006",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_024",
+      "target": "LIFE_007",
+      "kind": "wikilink"
+    },
+    {
       "source": "CHAR_025",
       "target": "CHAR_001",
       "kind": "wikilink"
@@ -2293,8 +2871,18 @@
       "kind": "wikilink"
     },
     {
+      "source": "CHAR_039",
+      "target": "CHAR_030",
+      "kind": "wikilink"
+    },
+    {
       "source": "CHAR_040",
       "target": "CHAR_002",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_045",
+      "target": "CHAR_006",
       "kind": "wikilink"
     },
     {
@@ -2345,6 +2933,286 @@
     {
       "source": "CHAR_062",
       "target": "CHAR_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_063",
+      "target": "CHAR_056",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_064",
+      "target": "CHAR_051",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_066",
+      "target": "CHAR_059",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_069",
+      "target": "CHAR_074",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_069",
+      "target": "CHAR_068",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_069",
+      "target": "CHAR_070",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_069",
+      "target": "CHAR_071",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_069",
+      "target": "CHAR_072",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_070",
+      "target": "CHAR_056",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_071",
+      "target": "CHAR_005",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_071",
+      "target": "CHAR_073",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_075",
+      "target": "CHAR_013",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_075",
+      "target": "CHAR_014",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_078",
+      "target": "CHAR_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_080",
+      "target": "CHAR_051",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_080",
+      "target": "CHAR_052",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_081",
+      "target": "CHAR_080",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_083",
+      "target": "CHAR_068",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_084",
+      "target": "CHAR_072",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_085",
+      "target": "CHAR_063",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_087",
+      "target": "CHAR_064",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_087",
+      "target": "CHAR_079",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_087",
+      "target": "CHAR_090",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_087",
+      "target": "CHAR_088",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_089",
+      "target": "CHAR_071",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_089",
+      "target": "CHAR_084",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_090",
+      "target": "CHAR_070",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_090",
+      "target": "CHAR_074",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_091",
+      "target": "CHAR_092",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_091",
+      "target": "CHAR_095",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_091",
+      "target": "CHAR_096",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_092",
+      "target": "CHAR_095",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_092",
+      "target": "CHAR_096",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_092",
+      "target": "CHAR_093",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_092",
+      "target": "CHAR_094",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_093",
+      "target": "CHAR_079",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_093",
+      "target": "CHAR_096",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_093",
+      "target": "CHAR_091",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_093",
+      "target": "CHAR_094",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_094",
+      "target": "CHAR_081",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_094",
+      "target": "CHAR_048",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_096",
+      "target": "CHAR_049",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_097",
+      "target": "CHAR_017",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_097",
+      "target": "CHAR_095",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_097",
+      "target": "CHAR_091",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_097",
+      "target": "CHAR_092",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_097",
+      "target": "CHAR_093",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_097",
+      "target": "CHAR_094",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_098",
+      "target": "CHAR_095",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_098",
+      "target": "CHAR_092",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_098",
+      "target": "CHAR_096",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_098",
+      "target": "CHAR_091",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_099",
+      "target": "CHAR_091",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_099",
+      "target": "CHAR_095",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_099",
+      "target": "CHAR_098",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_100",
+      "target": "CHAR_091",
       "kind": "wikilink"
     },
     {
