@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:45:33.373Z",
+  "generatedAt": "2026-12-30T18:40:53.599Z",
   "authorMode": false,
   "totalParsedEntries": 233,
   "countsByPillar": {
@@ -19,36 +19,12 @@
   "skippedPrivateFilesCount": 0,
   "skippedFolders": [],
   "strippedPrivateSectionsCount": 6,
-  "matchedPortraitCount": 140,
-  "matchedStorycardCount": 123,
+  "matchedPortraitCount": 146,
+  "matchedStorycardCount": 127,
   "coverCount": 19,
   "artifactGalleryCount": 16,
-  "missingImageCount": 93,
+  "missingImageCount": 87,
   "missingImages": [
-    {
-      "id": "CHAR_060",
-      "name": "敖絕海"
-    },
-    {
-      "id": "CHAR_066",
-      "name": "林惜花"
-    },
-    {
-      "id": "CHAR_075",
-      "name": "景承璟"
-    },
-    {
-      "id": "CHAR_076",
-      "name": "Adrian"
-    },
-    {
-      "id": "CHAR_077",
-      "name": "阿滿"
-    },
-    {
-      "id": "CHAR_078",
-      "name": "趙大勇"
-    },
     {
       "id": "CHAR_091",
       "name": "江若岑"
@@ -402,5 +378,5 @@
   "orphanImageCount": 0,
   "orphanImages": [],
   "missingLinkTargets": [],
-  "canonArtFileCount": 243
+  "canonArtFileCount": 253
 }
