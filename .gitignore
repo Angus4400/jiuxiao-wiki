@@ -14,6 +14,9 @@ next-env.d.ts
 content/
 scripts/sync-drive-content.ts
 
+# Local staging & non-destructive backups
+_staging/
+
 # Nested workspace clone directory created by project attachment
 Angus4400/
 

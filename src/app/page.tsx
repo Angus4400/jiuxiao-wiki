@@ -9,6 +9,7 @@ export default function HomePage() {
       eras={wikiIndex.eras}
       tags={wikiIndex.tags}
       covers={wikiIndex.covers}
+      artifacts={wikiIndex.artifacts ?? []}
       entries={wikiIndex.entries}
     />
   );

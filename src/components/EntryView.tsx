@@ -1,8 +1,8 @@
 'use client';
 
 import Link from 'next/link';
-import { ArrowLeft, Link2, Lock, Network } from 'lucide-react';
-import type { GraphData, WikiCategoryKey, WikiEntry } from '@/lib/wiki-types';
+import { ArrowLeft, Link2, Lock, Maximize2, Network, Swords } from 'lucide-react';
+import type { ArtifactVisual, GraphData, WikiCategoryKey, WikiEntry } from '@/lib/wiki-types';
 import { EntryInfobox } from './EntryInfobox';
 import { HastRenderer } from './HastRenderer';
 import { SpoilerVeil } from './SpoilerVeil';
@@ -11,15 +11,30 @@ import { PillarIcon, getPillarCssColor } from './PillarIcon';
 import { getCategoryQueryValue } from '@/lib/wiki-constants';
 import type { EntrySummaryLite } from './WikiLinkChip';
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+
+function resolveAssetSrc(imagePath: string): string {
+  const raw = imagePath.startsWith('/') ? `${BASE_PATH}${imagePath}` : imagePath;
+  return encodeURI(raw);
+}
+
 interface EntryViewProps {
   entry: WikiEntry;
   siblings: Array<{ id: string; name: string; seat?: number }>;
   entryMap: Record<string, EntrySummaryLite>;
   graph: GraphData;
   authorMode: boolean;
+  relatedArtifacts?: ArtifactVisual[];
 }
 
-export function EntryView({ entry, siblings, entryMap, graph, authorMode }: EntryViewProps) {
+export function EntryView({
+  entry,
+  siblings,
+  entryMap,
+  graph,
+  authorMode,
+  relatedArtifacts = [],
+}: EntryViewProps) {
   const accent = getPillarCssColor(entry.category);
 
   return (
@@ -203,6 +218,95 @@ export function EntryView({ entry, siblings, entryMap, graph, authorMode }: Entr
                     </div>
                   </div>
                 ))}
+              </div>
+            </section>
+          )}
+
+          {/* Related Weapons & Artifacts Preview Cards */}
+          {relatedArtifacts.length > 0 && (
+            <section
+              aria-labelledby="related-artifacts-heading"
+              className="mt-10 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 sm:p-5"
+            >
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                <h2
+                  id="related-artifacts-heading"
+                  className="inline-flex items-center gap-2 font-display text-base font-bold text-[var(--fg-primary)] sm:text-lg"
+                >
+                  <Swords className="h-4 w-4 text-[var(--accent-gold)]" strokeWidth={1.75} aria-hidden="true" />
+                  <span>隨身佩兵／核心信物圖鑑</span>
+                </h2>
+                <Link
+                  href="/#artifact-gallery"
+                  className="text-xs font-medium text-[var(--accent-gold)] underline-offset-4 hover:underline"
+                >
+                  瀏覽完整器物圖鑑
+                </Link>
+              </div>
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                {relatedArtifacts.map((item) => {
+                  const src = resolveAssetSrc(item.imagePath);
+                  return (
+                    <div
+                      key={item.id}
+                      className="flex items-start gap-3.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3"
+                    >
+                      <a
+                        href={src}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`在新分頁開啟「${item.title}」高畫質原圖`}
+                        className="group relative aspect-square w-20 shrink-0 overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)]"
+                      >
+                        <img
+                          src={src}
+                          alt={`${item.title}（${item.ownerLabel}）官方器物定妝圖`}
+                          className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                        <span
+                          className="absolute right-1 bottom-1 inline-flex h-5 w-5 items-center justify-center rounded bg-[var(--bg-surface)]/85 text-[var(--fg-primary)] opacity-80 group-hover:text-[var(--accent-gold)]"
+                          aria-hidden="true"
+                        >
+                          <Maximize2 className="h-3 w-3" strokeWidth={1.75} />
+                        </span>
+                      </a>
+                      <div className="min-w-0 flex-1 space-y-1">
+                        <div className="flex flex-wrap items-center justify-between gap-1">
+                          <h3 className="font-display text-sm font-bold text-[var(--fg-primary)] sm:text-base">
+                            {item.title}
+                          </h3>
+                          <span className="rounded bg-[var(--bg-elevated)] px-1.5 py-0.5 text-[0.7rem] text-[var(--fg-secondary)]">
+                            {item.eraLabel}
+                          </span>
+                        </div>
+                        <p className="text-xs leading-relaxed text-[var(--fg-secondary)]">
+                          {item.caption}
+                        </p>
+                        <div className="flex flex-wrap items-center gap-3 pt-0.5 text-xs">
+                          <a
+                            href={src}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="font-medium text-[var(--fg-muted)] underline-offset-4 hover:text-[var(--accent-gold)] hover:underline"
+                          >
+                            檢視原圖
+                          </a>
+                          {item.linkedEntryId && item.linkedEntryId !== entry.id && (
+                            <Link
+                              href={`/entry/${item.linkedEntryId}/`}
+                              prefetch={false}
+                              className="font-medium text-[var(--accent-gold)] underline-offset-4 hover:underline"
+                            >
+                              查看器物詳情（{item.linkedEntryId}）
+                            </Link>
+                          )}
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
               </div>
             </section>
           )}

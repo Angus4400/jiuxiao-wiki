@@ -32,6 +32,9 @@ export const CANON_ID_PREFIX_RE =
 
 export const BOOK_COVER_RE = /^COVER_(MAIN|PRE)_(\d+)_(.+)\.[^.]+$/i;
 
+export const ARTIFACT_GALLERY_EXTRA_RE =
+  /^(?:六俠|前傳)_.+_(?:portrait|concept|storycard)\.[^.]+$/i;
+
 const ROLE_SUFFIX_RE = /_(portrait|concept|emblem|storycard)(?=\.[^.]+$)/i;
 const PUNCT_AND_SPACE_RE = /[\s・·•：:（）()「」『』《》—–\-_、，,。.]/g;
 const ERA_DATE_PREFIX_RE = /^承元[一二三四五六七八九十百\d]+年$/;
@@ -46,6 +49,10 @@ const PERSON_OR_BEING_CATEGORIES = new Set([
 
 export function isBookCoverImage(img: CanonImageFile): boolean {
   return BOOK_COVER_RE.test(img.filename);
+}
+
+export function isArtifactGalleryExtraImage(img: CanonImageFile): boolean {
+  return ARTIFACT_GALLERY_EXTRA_RE.test(img.filename);
 }
 
 export function stripPunctuation(raw: string): string {
@@ -187,11 +194,14 @@ export function matchCanonImagesBatch(
   canonImages: CanonImageFile[],
 ): BatchImageMatchSummary {
   const bookCoverPaths = new Set<string>();
+  const galleryExtraPaths = new Set<string>();
   const nonCoverImages: CanonImageFile[] = [];
 
   for (const img of canonImages) {
     if (isBookCoverImage(img)) {
       bookCoverPaths.add(img.webPath);
+    } else if (isArtifactGalleryExtraImage(img)) {
+      galleryExtraPaths.add(img.webPath);
     } else {
       nonCoverImages.push(img);
     }
@@ -336,7 +346,12 @@ export function matchCanonImagesBatch(
   }
 
   const orphanImages = canonImages
-    .filter((img) => !bookCoverPaths.has(img.webPath) && !claimedPaths.has(img.webPath))
+    .filter(
+      (img) =>
+        !bookCoverPaths.has(img.webPath) &&
+        !galleryExtraPaths.has(img.webPath) &&
+        !claimedPaths.has(img.webPath),
+    )
     .sort((a, b) => a.webPath.localeCompare(b.webPath, 'en'));
 
   return {

@@ -1,6 +1,6 @@
 import wikiIndexJson from '@/data/wiki-index.json';
 import graphDataJson from '@/data/graph-data.json';
-import type { GraphData, WikiEntry, WikiIndex } from './wiki-types';
+import type { ArtifactVisual, GraphData, WikiEntry, WikiIndex } from './wiki-types';
 
 export const wikiIndex = wikiIndexJson as unknown as WikiIndex;
 export const graphData = graphDataJson as unknown as GraphData;
@@ -16,6 +16,13 @@ export function getAllEntries(): WikiEntry[] {
 
 export function getEntryById(id: string): WikiEntry | undefined {
   return entryByIdMap.get(id.toUpperCase());
+}
+
+export function getArtifactsForEntry(entryId: string): ArtifactVisual[] {
+  const upper = entryId.toUpperCase();
+  return (wikiIndex.artifacts ?? []).filter((a) =>
+    a.ownerIds.some((oid) => oid.toUpperCase() === upper),
+  );
 }
 
 export function getAllEntrySummaries(): Record<

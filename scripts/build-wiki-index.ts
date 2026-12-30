@@ -14,8 +14,14 @@ import {
   LOCKED_ERAS,
   normalizeCategoryKey,
 } from '../src/lib/wiki-constants';
-import { isBookCoverImage, matchCanonImagesBatch } from '../src/lib/canon-image-matcher';
+import {
+  isArtifactGalleryExtraImage,
+  isBookCoverImage,
+  matchCanonImagesBatch,
+} from '../src/lib/canon-image-matcher';
 import type {
+  ArtifactGroupKey,
+  ArtifactVisual,
   BookCover,
   BuildManifest,
   GraphData,
@@ -91,6 +97,7 @@ const IMAGE_EXTENSIONS = new Set(['.png', '.jpg', '.jpeg', '.webp', '.avif']);
 
 const PRIVATE_MARKER_COMMENT_RE = /<!--\s*visibility\s*:\s*private\s*-->/i;
 const PRIVATE_HEADING_RE = /^#{1,6}\s+.*(?:作者私密|防劇透)/m;
+const PUBLIC_APPENDED_H2_ALLOWLIST_RE = /^##\s+(?:人物|靈寵)深度側寫/;
 const WIKILINK_RE = /\[\[([A-Za-z0-9_-]+)(?:\|([^\]]+))?\]\]/g;
 const ENTRY_ID_RE = /\b((?:CHAR|BEAST|ASI|MECH|LOC|SECT|ART|ITEM|ERA|LIFE)_\d{3})\b/g;
 const ENDGAME_TEXT_RE = /(?:卷八|卷九|終卷|終局|三十年後|離世|身亡|第\s*147\s*章|第\s*156\s*章|第\s*157\s*章|結局註記|永久代價)/;
@@ -297,26 +304,53 @@ function asPaletteEntries(raw: unknown): PaletteEntry[] {
 }
 
 function splitPrivateBody(body: string): { publicBody: string; privateBody: string | null } {
-  const commentMatch = PRIVATE_MARKER_COMMENT_RE.exec(body);
-  const headingMatch = PRIVATE_HEADING_RE.exec(body);
+  const normalized = body.replace(/\r\n/g, '\n');
 
-  let cutIndex = -1;
+  // Rule 1 (hard cutoff): HTML visibility comment always strips everything until EOF
+  const commentMatch = PRIVATE_MARKER_COMMENT_RE.exec(normalized);
   if (commentMatch && commentMatch.index !== undefined) {
-    cutIndex = commentMatch.index;
-  }
-  if (headingMatch && headingMatch.index !== undefined) {
-    if (cutIndex === -1 || headingMatch.index < cutIndex) {
-      cutIndex = headingMatch.index;
-    }
+    return {
+      publicBody: normalized.slice(0, commentMatch.index).trimEnd(),
+      privateBody: normalized.slice(commentMatch.index).trim(),
+    };
   }
 
-  if (cutIndex === -1) {
-    return { publicBody: body, privateBody: null };
+  // Rule 2 (fail-closed section-level stripping): strip private heading sections until
+  // an explicitly allowlisted public appended H2 (`人物深度側寫` / `靈寵深度側寫`) appears.
+  const lines = normalized.split('\n');
+  const publicLines: string[] = [];
+  const privateLines: string[] = [];
+  let inPrivate = false;
+  let sawPrivate = false;
+
+  for (const line of lines) {
+    if (!inPrivate && PRIVATE_HEADING_RE.test(line)) {
+      inPrivate = true;
+      sawPrivate = true;
+      privateLines.push(line);
+      continue;
+    }
+
+    if (inPrivate) {
+      if (PUBLIC_APPENDED_H2_ALLOWLIST_RE.test(line)) {
+        inPrivate = false;
+        publicLines.push(line);
+        continue;
+      }
+      privateLines.push(line);
+      continue;
+    }
+
+    publicLines.push(line);
+  }
+
+  if (!sawPrivate) {
+    return { publicBody: normalized, privateBody: null };
   }
 
   return {
-    publicBody: body.slice(0, cutIndex).trimEnd(),
-    privateBody: body.slice(cutIndex).trim(),
+    publicBody: publicLines.join('\n').replace(/\n{3,}/g, '\n\n').trimEnd(),
+    privateBody: privateLines.join('\n').trim() || null,
   };
 }
 
@@ -604,6 +638,270 @@ function scanBookCovers(canonImages: Array<{ filename: string; webPath: string }
   });
 }
 
+const ARTIFACT_GROUP_LABELS: Record<ArtifactGroupKey, string> = {
+  six_heroes: '正傳六俠佩兵',
+  divine_taixuan: '神獸與太玄神兵',
+  relics_prequel: '核心器物與前傳信物',
+};
+
+interface ArtifactCatalogEntry {
+  filename: string;
+  id: string;
+  title: string;
+  group: ArtifactGroupKey;
+  ownerLabel: string;
+  ownerIds: string[];
+  linkedEntryId?: string;
+  eraLabel: string;
+  caption: string;
+  order: number;
+}
+
+const ARTIFACT_GALLERY_CATALOG: ArtifactCatalogEntry[] = [
+  // 正傳六俠隨身佩兵（6）
+  {
+    filename: 'ITEM_001_蒼瀾劍_portrait.png',
+    id: 'ART_ITEM_001',
+    title: '蒼瀾劍',
+    group: 'six_heroes',
+    ownerLabel: '蕭寒舟',
+    ownerIds: ['CHAR_001'],
+    linkedEntryId: 'ITEM_001',
+    eraLabel: '正傳',
+    caption: '正傳主角蕭寒舟所佩名劍，見證當世與異史「兩柄蒼瀾」的交會。',
+    order: 1,
+  },
+  {
+    filename: '六俠_葬花劍與青蘅針_portrait.png',
+    id: 'ART_HERO_002',
+    title: '葬花劍與青蘅針',
+    group: 'six_heroes',
+    ownerLabel: '柳清瑤',
+    ownerIds: ['CHAR_002'],
+    eraLabel: '正傳',
+    caption: '暗青木鞘刻九瓣海棠細紋之輕薄長劍，配深綠布捲銀針與舊杉木小藥箱。',
+    order: 2,
+  },
+  {
+    filename: 'ITEM_002_開山刀_portrait.png',
+    id: 'ART_ITEM_002',
+    title: '開山刀',
+    group: 'six_heroes',
+    ownerLabel: '洪天霸',
+    ownerIds: ['CHAR_003'],
+    linkedEntryId: 'ITEM_002',
+    eraLabel: '正傳',
+    caption: '四十八斤厚背熟鐵重刀，寬刃沉實帶冷鍛錘紋與舊紅布纏柄。',
+    order: 3,
+  },
+  {
+    filename: '六俠_九幽影刃與殘月_portrait.png',
+    id: 'ART_HERO_004',
+    title: '九幽影刃與殘月',
+    group: 'six_heroes',
+    ownerLabel: '慕容霜',
+    ownerIds: ['CHAR_004'],
+    eraLabel: '正傳',
+    caption: '右手直短刃、左手微彎短刃之啞光黑鋼雙主刃，另佩纖細冷銀研究短刃「殘月」。',
+    order: 4,
+  },
+  {
+    filename: '六俠_羽扇與銀符_portrait.png',
+    id: 'ART_HERO_005',
+    title: '羽扇與銀符',
+    group: 'six_heroes',
+    ownerLabel: '歐陽策',
+    ownerIds: ['CHAR_005'],
+    eraLabel: '正傳',
+    caption: '素淨白羽長扇配暗銀舊竹扇骨，內藏細小銀符片，腰配銀符囊與缺角青玉佩。',
+    order: 5,
+  },
+  {
+    filename: '六俠_金剛錫杖_portrait.png',
+    id: 'ART_HERO_006',
+    title: '金剛錫杖',
+    group: 'six_heroes',
+    ownerLabel: '澄空',
+    ownerIds: ['CHAR_006'],
+    eraLabel: '正傳',
+    caption: '一人高厚實老木杖身配古銅六環杖首與深棕木念珠，樸實厚重。',
+    order: 6,
+  },
+  // 神獸、龍庭與太玄神兵（4）
+  {
+    filename: 'ITEM_003_白虎鎮天刀_portrait.png',
+    id: 'ART_ITEM_003',
+    title: '白虎鎮天刀',
+    group: 'divine_taixuan',
+    ownerLabel: '白帝・凌曜',
+    ownerIds: ['BEAST_003'],
+    linkedEntryId: 'ITEM_003',
+    eraLabel: '太玄紀元／正傳',
+    caption: '巨型長柄銀白寒鐵重刀（刀非劍），配炭黑幾何虎紋護手。',
+    order: 7,
+  },
+  {
+    filename: 'ITEM_004_滄溟戟_portrait.png',
+    id: 'ART_ITEM_004',
+    title: '滄溟戟',
+    group: 'divine_taixuan',
+    ownerLabel: '敖無塵（東海龍庭）',
+    ownerIds: [],
+    linkedEntryId: 'ITEM_004',
+    eraLabel: '正傳',
+    caption: '東海龍庭三皇子敖無塵所持長戟，深海青鋼單側月牙枝刃配潮汐銀紋長柄。',
+    order: 8,
+  },
+  {
+    filename: 'ITEM_005_重劍破軍_portrait.png',
+    id: 'ART_ITEM_005',
+    title: '重劍破軍',
+    group: 'divine_taixuan',
+    ownerLabel: '刑天（XT-001）',
+    ownerIds: ['MECH_003'],
+    linkedEntryId: 'ITEM_005',
+    eraLabel: '太玄紀元／正傳',
+    caption: '消光黑鐵重型寬刃巨劍，配古銅結構鉚線與極克制暗赤核心縫。',
+    order: 9,
+  },
+  {
+    filename: 'ITEM_009_太玄神兵譜_portrait.png',
+    id: 'ART_ITEM_009',
+    title: '太玄神兵譜',
+    group: 'divine_taixuan',
+    ownerLabel: '太玄機關兵裝群',
+    ownerIds: ['MECH_004', 'MECH_005', 'MECH_007', 'MECH_009'],
+    linkedEntryId: 'ITEM_009',
+    eraLabel: '太玄紀元／正傳',
+    caption: '嚴格區分蚩尤、曜日、銀河巡狩者與武神無名四機形制與色系之兵裝總譜。',
+    order: 10,
+  },
+  // 核心器物與前傳信物（6）
+  {
+    filename: 'ITEM_006_夢璃珠_portrait.png',
+    id: 'ART_ITEM_006',
+    title: '夢璃珠',
+    group: 'relics_prequel',
+    ownerLabel: '蘇妲月',
+    ownerIds: ['CHAR_011'],
+    linkedEntryId: 'ITEM_006',
+    eraLabel: '正傳',
+    caption: '掌心大小半透明乳白微紫圓珠，內蘊淡霧水紋；與機關生命「琉璃」無關。',
+    order: 11,
+  },
+  {
+    filename: 'ITEM_007_萬靈古約與古印_portrait.png',
+    id: 'ART_ITEM_007',
+    title: '萬靈古約與古印',
+    group: 'relics_prequel',
+    ownerLabel: '太玄／皇室／北境／天機閣',
+    ownerIds: [],
+    linkedEntryId: 'ITEM_007',
+    eraLabel: '太玄紀元／正傳',
+    caption: '靛藍布包古卷、太玄監國印、皇室金印、北境軍印與天機閣外門三銅匙。',
+    order: 12,
+  },
+  {
+    filename: 'ITEM_008_地脈晶石與麒麟古燈_portrait.png',
+    id: 'ART_ITEM_008',
+    title: '地脈晶石與麒麟古燈',
+    group: 'relics_prequel',
+    ownerLabel: '玄冥／青祈相關器物',
+    ownerIds: ['BEAST_002', 'BEAST_007'],
+    linkedEntryId: 'ITEM_008',
+    eraLabel: '太玄紀元／正傳',
+    caption: '玄冥託付之多面青藍校驗晶石，配舊青銅鏤空油燈，燈火溫小如豆。',
+    order: 13,
+  },
+  {
+    filename: '前傳_深青桐油粗布傘_portrait.png',
+    id: 'ART_PRE_001',
+    title: '深青桐油粗布傘',
+    group: 'relics_prequel',
+    ownerLabel: '莫清微 → 阿晏',
+    ownerIds: ['CHAR_016'],
+    eraLabel: '前傳',
+    caption: '舊深青桐油粗布傘面，傘緣保留兩處明顯修補痕跡，竹柄環繫洗白月白布結。',
+    order: 14,
+  },
+  {
+    filename: '前傳_太玄史錄庫包鐵樟木匣_portrait.png',
+    id: 'ART_PRE_002',
+    title: '太玄史錄庫包鐵樟木匣',
+    group: 'relics_prequel',
+    ownerLabel: '前傳卷七・太玄史錄庫',
+    ownerIds: [],
+    eraLabel: '前傳',
+    caption: '沉實深棕樟木方匣，四角包黑熟鐵護片，內盛靛藍布包史冊，象徵「原冊不可改」。',
+    order: 15,
+  },
+  {
+    filename: '前傳_掌大銅油燈與羊骨小鈴_portrait.png',
+    id: 'ART_PRE_003',
+    title: '掌大銅油燈與羊骨小鈴',
+    group: 'relics_prequel',
+    ownerLabel: '燭女士／北境',
+    ownerIds: [],
+    eraLabel: '前傳／正傳',
+    caption: '巴掌大小舊紅銅油燈配豆大橘焰，以及手工磨製米白北境羊骨小鈴配舊麻繩。',
+    order: 16,
+  },
+];
+
+function scanArtifactGallery(canonImages: Array<{ filename: string; webPath: string }>): ArtifactVisual[] {
+  const byFilename = new Map(canonImages.map((img) => [img.filename, img]));
+  const items: ArtifactVisual[] = [];
+  const used = new Set<string>();
+
+  for (const spec of ARTIFACT_GALLERY_CATALOG) {
+    const img = byFilename.get(spec.filename);
+    if (!img) continue;
+    used.add(spec.filename);
+    items.push({
+      id: spec.id,
+      filename: img.filename,
+      title: spec.title,
+      group: spec.group,
+      groupLabel: ARTIFACT_GROUP_LABELS[spec.group],
+      ownerLabel: spec.ownerLabel,
+      ownerIds: spec.ownerIds,
+      ...(spec.linkedEntryId ? { linkedEntryId: spec.linkedEntryId } : {}),
+      eraLabel: spec.eraLabel,
+      caption: spec.caption,
+      imagePath: img.webPath,
+      order: spec.order,
+    });
+  }
+
+  // Zero-maintenance fallback for future `六俠_*` / `前傳_*` portraits dropped into 00_CANON_PUBLISHED
+  let extraOrder = 100;
+  for (const img of canonImages) {
+    if (used.has(img.filename)) continue;
+    if (!isArtifactGalleryExtraImage(img)) continue;
+    const isHero = img.filename.startsWith('六俠_');
+    const group: ArtifactGroupKey = isHero ? 'six_heroes' : 'relics_prequel';
+    const rawTitle = img.filename
+      .replace(/^(?:六俠|前傳)_/, '')
+      .replace(/_(?:portrait|concept|storycard)\.[^.]+$/i, '')
+      .trim();
+    items.push({
+      id: `ART_EXTRA_${extraOrder}`,
+      filename: img.filename,
+      title: rawTitle || img.filename,
+      group,
+      groupLabel: ARTIFACT_GROUP_LABELS[group],
+      ownerLabel: isHero ? '正傳六俠' : '前傳／正史器物',
+      ownerIds: [],
+      eraLabel: isHero ? '正傳' : '前傳',
+      caption: '官方已發布隨身器物原圖。',
+      imagePath: img.webPath,
+      order: extraOrder++,
+    });
+  }
+
+  return items.sort((a, b) => a.order - b.order);
+}
+
 async function main(): Promise<void> {
   const rootDir = process.cwd();
   const contentRoot = path.join(rootDir, 'content');
@@ -800,7 +1098,7 @@ async function main(): Promise<void> {
       ...(authorMode && privateSections && privateSections.length > 0 ? { privateSections } : {}),
       outgoingLinks: [],
       backlinks: [],
-      plainText: plainChunks.join(' ').slice(0, 2000),
+      plainText: plainChunks.join(' ').slice(0, 4000),
       sourceFolder,
     };
 
@@ -953,6 +1251,7 @@ async function main(): Promise<void> {
   const generatedAt = new Date().toISOString();
 
   const covers = scanBookCovers(canonImages);
+  const artifacts = scanArtifactGallery(canonImages);
 
   const wikiIndex: WikiIndex = {
     generatedAt,
@@ -962,6 +1261,7 @@ async function main(): Promise<void> {
     eras,
     tags,
     covers,
+    artifacts,
     entries,
   };
 
@@ -1004,6 +1304,7 @@ async function main(): Promise<void> {
     matchedPortraitCount,
     matchedStorycardCount,
     coverCount: covers.length,
+    artifactGalleryCount: artifacts.length,
     missingImageCount: missingImages.length,
     missingImages,
     layer2MatchedImages: imageMatchSummary.layer2Matches,
@@ -1028,7 +1329,7 @@ async function main(): Promise<void> {
   console.log(`已剝離私密備註區塊數：${strippedPrivateSectionsCount}`);
   console.log(`圖譜節點／連線：${graphNodes.length} / ${graphLinks.length}`);
   console.log(
-    `官方圖庫檔案數：${canonImages.length}｜主圖：${matchedPortraitCount}（ID 前綴：${imageMatchSummary.layer1EntryCount}／中文正名防呆：${imageMatchSummary.layer2EntryCount}）｜故事圖鑑卡：${matchedStorycardCount}｜書衣封面：${covers.length}｜缺圖佔位數：${missingImages.length}`,
+    `官方圖庫檔案數：${canonImages.length}｜主圖：${matchedPortraitCount}（ID 前綴：${imageMatchSummary.layer1EntryCount}／中文正名防呆：${imageMatchSummary.layer2EntryCount}）｜故事圖鑑卡：${matchedStorycardCount}｜器物圖鑑：${artifacts.length}｜書衣封面：${covers.length}｜缺圖佔位數：${missingImages.length}`,
   );
   if (imageMatchSummary.layer2Matches.length > 0) {
     console.log('第二層中文正名防呆匹配清單：');

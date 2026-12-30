@@ -1502,7 +1502,7 @@
       "summary": "正傳主角 CHAR001（蕭寒舟）所佩名劍，亦見證當世與異史白髮寒舟「兩柄蒼瀾」的交會。",
       "degree": 3,
       "monogram": "瀾劍",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_001_蒼瀾劍_portrait.png",
       "color": "#CC7D62"
     },
     {
@@ -1516,7 +1516,7 @@
       "summary": "正傳六俠之一洪天霸隨身重刀，伴隨其從烈陽舊道走向紅塵刀道與北境鎮岳守路。",
       "degree": 3,
       "monogram": "山刀",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_002_開山刀_portrait.png",
       "color": "#CC7D62"
     },
     {
@@ -1531,7 +1531,7 @@
       "summary": "神獸白虎 BEAST001（白帝）人形戰體所持長刀，以剛猛沉雄之力點轉換與白虎七戰聞名。",
       "degree": 3,
       "monogram": "天刀",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_003_白虎鎮天刀_portrait.png",
       "color": "#CC7D62"
     },
     {
@@ -1545,7 +1545,7 @@
       "summary": "東海龍庭三皇子敖無塵所持長戟，配合滄海龍皇訣與滄海戟道第一式「龍行萬川」征戰海域。",
       "degree": 4,
       "monogram": "溟戟",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_004_滄溟戟_portrait.png",
       "color": "#CC7D62"
     },
     {
@@ -1560,7 +1560,7 @@
       "summary": "戰神序列機關生命刑天（XT-001）所持主戰重劍，與其肩部十二件兵裝共同構成太玄高階武裝。",
       "degree": 3,
       "monogram": "破軍",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_005_重劍破軍_portrait.png",
       "color": "#CC7D62"
     },
     {
@@ -1574,7 +1574,7 @@
       "summary": "月狐蘇妲月關聯的幻術器物，與「鏡花水月」能力相輔，但外部鏡象亦可反過來干擾施術者本人。",
       "degree": 1,
       "monogram": "璃珠",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_006_夢璃珠_portrait.png",
       "color": "#CC7D62"
     },
     {
@@ -1590,7 +1590,7 @@
       "summary": "貫穿太玄紀元與正傳當世的跨族契約文書與權限信物，見證從古約原則到當世五項治理程序的演變。",
       "degree": 5,
       "monogram": "古印",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_007_萬靈古約與古印_portrait.png",
       "color": "#CC7D62"
     },
     {
@@ -1605,7 +1605,7 @@
       "summary": "太玄時期遺留的跨地工程網絡與地脈校驗晶石，維繫五域能源觀測與隔離防護，戰後明確不再全域重連。",
       "degree": 5,
       "monogram": "晶石",
-      "imagePath": null,
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_008_地脈晶石與麒麟古燈_portrait.png",
       "color": "#CC7D62"
     },
     {

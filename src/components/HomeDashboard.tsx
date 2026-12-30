@@ -2,8 +2,8 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
-import { RotateCcw, Network, EyeOff, BookMarked } from 'lucide-react';
-import type { BookCover, EraCount, PillarMeta, TagCount, WikiEntry } from '@/lib/wiki-types';
+import { RotateCcw, Network, EyeOff, BookMarked, Swords } from 'lucide-react';
+import type { ArtifactVisual, BookCover, EraCount, PillarMeta, TagCount, WikiEntry } from '@/lib/wiki-types';
 import {
   type CategoryFilterKey,
   getCategoryDescriptor,
@@ -16,6 +16,7 @@ import { MonogramCard } from './MonogramCard';
 import { PillarIcon, getPillarCssColor } from './PillarIcon';
 import { useSpoilerShield } from './SpoilerProvider';
 import { CoverGallery } from './CoverGallery';
+import { ArtifactGallery } from './ArtifactGallery';
 
 interface HomeDashboardProps {
   totalEntries: number;
@@ -23,10 +24,19 @@ interface HomeDashboardProps {
   eras: EraCount[];
   tags: TagCount[];
   covers: BookCover[];
+  artifacts: ArtifactVisual[];
   entries: WikiEntry[];
 }
 
-export function HomeDashboard({ totalEntries, pillars, eras, tags, covers, entries }: HomeDashboardProps) {
+export function HomeDashboard({
+  totalEntries,
+  pillars,
+  eras,
+  tags,
+  covers,
+  artifacts,
+  entries,
+}: HomeDashboardProps) {
   const { shouldMaskStatus } = useSpoilerShield();
   const [selectedCategory, setSelectedCategory] = useState<CategoryFilterKey>('all');
   const [selectedEra, setSelectedEra] = useState<string>('all');
@@ -239,6 +249,13 @@ export function HomeDashboard({ totalEntries, pillars, eras, tags, covers, entri
               <Network className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
               <span>探索互動關聯圖譜</span>
             </Link>
+            <a
+              href="#artifact-gallery"
+              className="transition-surface inline-flex min-h-11 items-center gap-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-4 py-2 font-medium text-[var(--fg-primary)] hover:border-[var(--border-strong)] hover:text-[var(--accent-gold)]"
+            >
+              <Swords className="h-4 w-4 text-[var(--accent-gold)]" strokeWidth={1.75} aria-hidden="true" />
+              <span>神兵器物圖鑑（{artifacts.length}）</span>
+            </a>
             <a
               href="#cover-gallery"
               className="transition-surface inline-flex min-h-11 items-center gap-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-4 py-2 font-medium text-[var(--fg-primary)] hover:border-[var(--border-strong)] hover:text-[var(--accent-gold)]"
@@ -584,6 +601,7 @@ export function HomeDashboard({ totalEntries, pillars, eras, tags, covers, entri
         )}
       </section>
 
+      <ArtifactGallery artifacts={artifacts} />
       <CoverGallery covers={covers} />
     </div>
   );

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:26:10.508Z",
+  "generatedAt": "2026-12-30T05:17:00.716Z",
   "authorMode": false,
   "totalParsedEntries": 121,
   "countsByPillar": {
@@ -18,10 +18,11 @@
   "skippedPrivateFilesCount": 0,
   "skippedFolders": [],
   "strippedPrivateSectionsCount": 6,
-  "matchedPortraitCount": 69,
+  "matchedPortraitCount": 77,
   "matchedStorycardCount": 68,
   "coverCount": 19,
-  "missingImageCount": 52,
+  "artifactGalleryCount": 16,
+  "missingImageCount": 44,
   "missingImages": [
     {
       "id": "MECH_001",
@@ -168,38 +169,6 @@
       "name": "人間守望者"
     },
     {
-      "id": "ITEM_001",
-      "name": "蒼瀾劍"
-    },
-    {
-      "id": "ITEM_002",
-      "name": "開山刀"
-    },
-    {
-      "id": "ITEM_003",
-      "name": "白虎鎮天刀"
-    },
-    {
-      "id": "ITEM_004",
-      "name": "滄溟戟"
-    },
-    {
-      "id": "ITEM_005",
-      "name": "重劍破軍"
-    },
-    {
-      "id": "ITEM_006",
-      "name": "夢璃珠"
-    },
-    {
-      "id": "ITEM_007",
-      "name": "萬靈古約與古印"
-    },
-    {
-      "id": "ITEM_008",
-      "name": "九座封界與地脈晶石"
-    },
-    {
       "id": "ITEM_010",
       "name": "九霄武道六境與核心絕學"
     },
@@ -236,5 +205,5 @@
   "orphanImageCount": 0,
   "orphanImages": [],
   "missingLinkTargets": [],
-  "canonArtFileCount": 156
+  "canonArtFileCount": 171
 }

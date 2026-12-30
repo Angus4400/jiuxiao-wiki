@@ -1,6 +1,13 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { getAllEntries, getAllEntrySummaries, getEntryById, graphData, wikiIndex } from '@/lib/wiki-data';
+import {
+  getAllEntries,
+  getAllEntrySummaries,
+  getArtifactsForEntry,
+  getEntryById,
+  graphData,
+  wikiIndex,
+} from '@/lib/wiki-data';
 import { EntryView } from '@/components/EntryView';
 
 interface PageProps {
@@ -37,6 +44,7 @@ export default async function EntryDetailPage({ params }: PageProps) {
     .map((e) => ({ id: e.id, name: e.name, seat: e.seat }));
 
   const entryMap = getAllEntrySummaries();
+  const relatedArtifacts = getArtifactsForEntry(entry.id);
 
   return (
     <EntryView
@@ -45,6 +53,7 @@ export default async function EntryDetailPage({ params }: PageProps) {
       entryMap={entryMap}
       graph={graphData}
       authorMode={wikiIndex.authorMode}
+      relatedArtifacts={relatedArtifacts}
     />
   );
 }

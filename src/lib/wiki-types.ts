@@ -178,6 +178,23 @@ export interface BookCover {
   imagePath: string;
 }
 
+export type ArtifactGroupKey = 'six_heroes' | 'divine_taixuan' | 'relics_prequel';
+
+export interface ArtifactVisual {
+  id: string;
+  filename: string;
+  title: string;
+  group: ArtifactGroupKey;
+  groupLabel: string;
+  ownerLabel: string;
+  ownerIds: string[];
+  linkedEntryId?: string;
+  eraLabel: string;
+  caption: string;
+  imagePath: string;
+  order: number;
+}
+
 export interface WikiIndex {
   generatedAt: string;
   authorMode: boolean;
@@ -186,6 +203,7 @@ export interface WikiIndex {
   eras: EraCount[];
   tags: TagCount[];
   covers: BookCover[];
+  artifacts: ArtifactVisual[];
   entries: WikiEntry[];
 }
 
@@ -200,6 +218,7 @@ export interface BuildManifest {
   matchedPortraitCount: number;
   matchedStorycardCount: number;
   coverCount: number;
+  artifactGalleryCount: number;
   missingImageCount: number;
   missingImages: Array<{ id: string; name: string; requested?: string }>;
   layer2MatchedImages?: Array<{ id: string; name: string; imagePath: string }>;
