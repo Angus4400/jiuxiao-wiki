@@ -552,7 +552,7 @@
         "正傳"
       ],
       "summary": "出身幻月城、歐陽策之妻，於正傳主線佔有重要戲份的核心人物。",
-      "degree": 4,
+      "degree": 5,
       "monogram": "妲月",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_011_蘇妲月_portrait.png",
       "color": "#C48F56"
@@ -1639,7 +1639,7 @@
         "正傳"
       ],
       "summary": "前傳卷一登場初期，祝明燧常於起行前嘴硬抱怨「明天再趕路我就不去了」，然而次日破曉始終默默背負黑木工具箱、袖揣貼身小鐵錐準時跟隨隊伍啟程。其言辭雖帶南方鄉野工匠的粗礪與倨傲，行為卻始終踐行工造之諾，體現極為純粹的匠人骨氣與實幹底色。",
-      "degree": 10,
+      "degree": 12,
       "monogram": "明燧",
       "imagePath": null,
       "color": "#C48F56"
@@ -1654,7 +1654,7 @@
         "正傳"
       ],
       "summary": "顧知玄前傳卷一初見便展現極度冷靜、講究實數之實測者氣質。其後正式出任太玄財賦院主事，長年身懷一面「老紫檀大算盤」，凡朝廷工程賦稅、府庫流水，皆親力盤點校對，視虛浮報稱為政道首惡。",
-      "degree": 4,
+      "degree": 6,
       "monogram": "知玄",
       "imagePath": null,
       "color": "#C48F56"
@@ -1669,7 +1669,7 @@
         "正傳"
       ],
       "summary": "聞人念長年執掌太玄史錄庫，平日由退伍老卒丁長有與余小栓隨侍護衛左右。聞人念性情剛毅木訥，唯對史冊敬若神明，終年隨身攜帶一隻四角包鐵的樟木《太玄開國原冊》木匣，行止寢食皆寸步不離。及至卷九太玄鼎革之際，其人已是七十二、七十三歲之垂暮老臣，因早",
-      "degree": 9,
+      "degree": 11,
       "monogram": "人念",
       "imagePath": null,
       "color": "#C48F56"
@@ -1684,7 +1684,7 @@
         "正傳"
       ],
       "summary": "蘇青禾執掌城南「四城共醫舍」總堂，日夜主持民間疾苦與重症工傷救治，常年與搭檔秦二娘、徒弟小豆子及林茂巡診施藥。其醫術不僅具備細膩入微的臨床查驗能力——能於清河縣傷工瘡口之微末痕跡中精確析驗出「新煉稀釋冷油」之陰毒配方，更兼備臨危不亂的決斷膽",
-      "degree": 6,
+      "degree": 7,
       "monogram": "青禾",
       "imagePath": null,
       "color": "#C48F56"
@@ -2111,7 +2111,7 @@
         "正傳"
       ],
       "summary": "矗立於中州腹地的情報紀錄、古卷典藏與公閱查證中樞，以標誌性的「八角議事堂」與嚴密的分權鑰匙密庫維繫數百年中立制度。",
-      "degree": 8,
+      "degree": 9,
       "monogram": "事堂",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -2126,7 +2126,7 @@
         "正傳"
       ],
       "summary": "月狐族世代傳承的故地與歷史記憶錨點，透過正傳人物蘇妲月的追憶見於正史，折射出長壽智慧族群的日常文化、記憶保存與時代抉擇。",
-      "degree": 7,
+      "degree": 8,
       "monogram": "狐城",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -2240,7 +2240,7 @@
         "前傳"
       ],
       "summary": "太玄都城河城內城北側的官方檔案與史錄中樞，終年飄散陳年桑皮紙、乾柏木與防蟲艾草氣息，由老史官聞人念執掌，封存《太玄開國原冊》與烏木暗鎖重匣，是守住「實數不分大小」與無帝紀元交接的歷史地基。",
-      "degree": 8,
+      "degree": 10,
       "monogram": "錄庫",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -2255,7 +2255,7 @@
         "前傳"
       ],
       "summary": "太玄河城五院聯席議政的核心中樞，結合素樸平視的「大議堂」與掌管實數核帳的「財賦院」，見證了從《聯席審議叫停規》立規、青玉公璽歸匣，到無帝紀元初成的每一個歷史時刻。",
-      "degree": 10,
+      "degree": 13,
       "monogram": "賦院",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -2270,7 +2270,7 @@
         "前傳"
       ],
       "summary": "河城城南的三進青磚公共醫舍，懸「共醫同脈」素木匾，由蘇青禾與秦二娘主持，長年飄散陳皮、炙甘草與老薑藥香，並承接二十年民生醫賑舊卷與陣亡將士家小終身照護實冊。",
-      "degree": 8,
+      "degree": 9,
       "monogram": "醫舍",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -2285,7 +2285,7 @@
         "前傳"
       ],
       "summary": "河城西郊以青磚高牆圍築的太玄百工營造與實測中樞，以已故老匠師墨承工留下的「十等分短尺」規矩為魂，北側設有嚴密鎖死的熟鐵封存庫，見證凡人匠心堅拒重啟冷油戰軀的道德底線。",
-      "degree": 7,
+      "degree": 10,
       "monogram": "工院",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -2315,7 +2315,7 @@
         "前傳"
       ],
       "summary": "矗立於河城西郊的民間獨立學舍與「免誓粥棚」救助網絡源頭，由女先生伊蘭創立、廖仲承續火種，堅守「不入朝堂、不領公餉、永遠站在桌子外頭盯著權力」的民間良心。",
-      "degree": 5,
+      "degree": 6,
       "monogram": "學舍",
       "imagePath": null,
       "color": "#5C7FA8"
@@ -2510,7 +2510,7 @@
         "正傳"
       ],
       "summary": "正傳當世中州核心政權，由姬氏皇室領銜，下設兵部、戶部、巡天司與補天軍務院等官署體系。",
-      "degree": 12,
+      "degree": 13,
       "monogram": "皇朝",
       "imagePath": null,
       "color": "#A470B8"
@@ -2569,7 +2569,7 @@
         "太玄紀元"
       ],
       "summary": "古史 P 軸的人類、萬靈與高階智能協作文明，開創四城聯席、太玄天工院與萬靈古約的歷史源頭。",
-      "degree": 23,
+      "degree": 24,
       "monogram": "文明",
       "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_005_太玄古文明_portrait.png",
       "color": "#A470B8"
@@ -2597,7 +2597,7 @@
         "正傳"
       ],
       "summary": "南嶺享負盛名的醫道宗門，以師承醫術、藥田培育與共同藥棚公共照護聞名江湖。",
-      "degree": 9,
+      "degree": 10,
       "monogram": "花谷",
       "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_007_百花谷_portrait.png",
       "color": "#A470B8"
@@ -2639,7 +2639,7 @@
         "正傳"
       ],
       "summary": "中州專司情報紀錄、古卷保管與公閱查證的宗門機構，以嚴密的鑰匙分權制度維繫中立。",
-      "degree": 8,
+      "degree": 9,
       "monogram": "機閣",
       "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_010_天機閣_portrait.png",
       "color": "#A470B8"
@@ -2682,7 +2682,7 @@
         "正傳"
       ],
       "summary": "大胤皇朝體系下負責跨地軍務與工程協調的核心機構，設軍事、財政、生命、古代封鎖與最高覆核五類執行席；承元十七年後因第五席未依法補任，成為正傳核查程序合法性的關鍵焦點。",
-      "degree": 6,
+      "degree": 7,
       "monogram": "務院",
       "imagePath": null,
       "color": "#A470B8"
@@ -2724,7 +2724,7 @@
         "正傳"
       ],
       "summary": "負責東海龍庭周邊日常醫療與戰後照護的公共醫務機構，以恪守「患者自主」原則著稱，與南嶺百花谷共同藥棚一樣，體現了《九霄劍錄》正傳不將醫療綁定權力交換的照護倫理。",
-      "degree": 9,
+      "degree": 10,
       "monogram": "醫署",
       "imagePath": null,
       "color": "#A470B8"
@@ -2754,6 +2754,96 @@
       "summary": "扎根南嶺的區域藥材商業與協查聯盟，主理南嶺山區藥材流通與品質核查，並與百花谷共同藥棚及周邊村鎮保持互助協作，維繫五域醫藥供應的穩健與透明。",
       "degree": 5,
       "monogram": "藥盟",
+      "imagePath": null,
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_019",
+      "name": "太玄天律院",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "太玄河城五院聯席的核心律法與審查中樞，執掌「天律明尺」之印，負責守住大議堂「平視無跪禮、公器歸院」的程序界線，並與工務院共管熟鐵封存庫、與史錄及觀星合封《皇極乙卷》。",
+      "degree": 10,
+      "monogram": "律院",
+      "imagePath": null,
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_020",
+      "name": "太玄財賦院",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "太玄河城五院聯席中專司錢糧核算、實地查倉與戰時後勤調度之機構，由主事顧知玄領銜，憑一把暗紅漆木紫檀大算盤匣守住「每一兩銀、每一石糧皆須落回實數」的民生底線。",
+      "degree": 5,
+      "monogram": "賦院",
+      "imagePath": null,
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_021",
+      "name": "太玄史錄院",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "太玄河城五院聯席中執掌檔案典藏、史筆紀錄與「太玄史錄」法印之機構，駐於內城北側太玄史錄庫，由七旬老史官聞人念主持，堅守「實數不分大小」的紀錄鐵律。",
+      "degree": 7,
+      "monogram": "錄院",
+      "imagePath": null,
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_022",
+      "name": "太玄工務院",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "太玄河城五院聯席中統籌百工營造、水利農具、守城器械與禁檔共管的實務機構，以西郊天工院為核心基地，由主事祝明燧執掌，傳承墨承工「十等分短尺」規矩，堅拒重啟冷油戰軀秘爐。",
+      "degree": 7,
+      "monogram": "務院",
+      "imagePath": null,
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_023",
+      "name": "太玄軍務院",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "太玄河城五院聯席中專司邊關軍令協調、戰線支援與防務聯署的軍事機構，銜接北關景承霆與霍長戈等前線將領；於太玄二十年五鑰歸院後，與其餘四院共鎖青玉公璽，嚴禁私兵干政。",
+      "degree": 6,
+      "monogram": "務院",
+      "imagePath": null,
+      "color": "#A470B8"
+    },
+    {
+      "id": "SECT_024",
+      "name": "四城共醫舍與青松學舍網絡",
+      "category": "polity",
+      "group": "核心勢力與門派",
+      "era": [
+        "太玄紀元",
+        "前傳"
+      ],
+      "summary": "獨立於太玄五院編制之外、貫穿城南醫賑與西郊民間救災的雙軸互助網絡——由蘇青禾主理的城南「四城共醫舍」與伊蘭創立、廖仲承續的西郊「青松學舍／免誓粥棚」互為支撐，堅守「不入朝堂、不領公餉、永遠站在桌子外頭盯著權力」的民間良心。",
+      "degree": 8,
+      "monogram": "網絡",
       "imagePath": null,
       "color": "#A470B8"
     },
@@ -2985,7 +3075,7 @@
         "前傳"
       ],
       "summary": "封存於河城太玄史錄庫地窖暗庫內的雙層交接重典，外層烏木暗鎖重匣收納景承曜以單左手落墨鈐印的《皇極甲卷・無帝承繼總綱》與《皇極乙卷》，奠定太玄從強人開國走向無帝紀元的最高制度邊界。",
-      "degree": 4,
+      "degree": 6,
       "monogram": "重匣",
       "imagePath": null,
       "color": "#CC7D62"
@@ -3000,7 +3090,7 @@
         "前傳"
       ],
       "summary": "典藏於河城太玄史錄庫的四角包鐵厚重原典，貫穿太玄立國二十一年風霜，以「實數不分大小」為編纂準則，記錄五院制度源流與關鍵決策底本，是檢驗朝政有無篡改史實的最高基準。",
-      "degree": 5,
+      "degree": 6,
       "monogram": "原冊",
       "imagePath": null,
       "color": "#CC7D62"
@@ -3015,7 +3105,7 @@
         "前傳"
       ],
       "summary": "置於河城大議堂青石呈案上的太玄最高公器組合——重逾十斤的北境青玉公璽於太玄二十年臘月廿八日由景懷晏親手鎖入青玄公匣，分發五枚鎖鑰予五院代表，從此終結「個人獨斷取璽」的可能。",
-      "degree": 6,
+      "degree": 11,
       "monogram": "公璽",
       "imagePath": null,
       "color": "#CC7D62"
@@ -3030,7 +3120,7 @@
         "前傳"
       ],
       "summary": "原收納於河城大議堂青玄公匣中的太玄關鍵成文法規，賦予五院聯席在面對重大危機、禁檔啟封或權力越界時依法叫停與覆核的制度煞車，使凡人朝堂不至因一時狂熱而失控。",
-      "degree": 7,
+      "degree": 10,
       "monogram": "停規",
       "imagePath": null,
       "color": "#CC7D62"
@@ -3045,7 +3135,7 @@
         "前傳"
       ],
       "summary": "由已故老匠師墨承工傳下、太玄西郊天工院世代奉行的凡人量寸工具，分梨木與黃銅兩類材質，既是校驗曲轅犁與水車齒輪的日常準繩，也是拒絕誇飾、只認實測尺寸的匠心精神圖騰。",
-      "degree": 3,
+      "degree": 4,
       "monogram": "短尺",
       "imagePath": null,
       "color": "#CC7D62"
@@ -3060,7 +3150,7 @@
         "前傳"
       ],
       "summary": "太玄西郊天工院於戰時緊急改良趕製的兩類凡人守城破敵器械，在北關血覆否決啟封冷油戰軀禁檔後，憑阿六、馮小滿與八十名匠徒的實測鍛造與木工齒輪，硬生生以凡人工藝抗衡冷鐵兵俑。",
-      "degree": 4,
+      "degree": 5,
       "monogram": "絞車",
       "imagePath": null,
       "color": "#CC7D62"
@@ -5137,6 +5227,211 @@
     {
       "source": "SECT_018",
       "target": "LOC_028",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_019",
+      "target": "LOC_030",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_019",
+      "target": "ITEM_019",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_019",
+      "target": "ITEM_017",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_019",
+      "target": "SECT_022",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_019",
+      "target": "LOC_032",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_019",
+      "target": "ITEM_020",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_019",
+      "target": "CHAR_089",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_019",
+      "target": "CHAR_088",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_019",
+      "target": "CHAR_087",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_019",
+      "target": "LOC_029",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_020",
+      "target": "CHAR_088",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_020",
+      "target": "LOC_030",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_020",
+      "target": "ITEM_019",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_020",
+      "target": "ITEM_020",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_020",
+      "target": "SECT_001",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_021",
+      "target": "LOC_029",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_021",
+      "target": "CHAR_089",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_021",
+      "target": "ITEM_018",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_021",
+      "target": "ITEM_017",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_021",
+      "target": "ITEM_019",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_021",
+      "target": "LOC_020",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_021",
+      "target": "SECT_010",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_022",
+      "target": "LOC_032",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_022",
+      "target": "CHAR_087",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_022",
+      "target": "ITEM_021",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_022",
+      "target": "ITEM_022",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_022",
+      "target": "ITEM_019",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_023",
+      "target": "LOC_030",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_023",
+      "target": "ITEM_019",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_023",
+      "target": "LOC_032",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_023",
+      "target": "SECT_022",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_023",
+      "target": "SECT_013",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_023",
+      "target": "ITEM_020",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_024",
+      "target": "LOC_031",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_024",
+      "target": "CHAR_090",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_024",
+      "target": "LOC_034",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_024",
+      "target": "CHAR_011",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_024",
+      "target": "LOC_021",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_024",
+      "target": "SECT_007",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_024",
+      "target": "SECT_016",
+      "kind": "wikilink"
+    },
+    {
+      "source": "SECT_024",
+      "target": "SECT_005",
       "kind": "wikilink"
     },
     {

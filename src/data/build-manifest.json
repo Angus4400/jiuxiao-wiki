@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T13:06:31.799Z",
+  "generatedAt": "2026-12-30T15:08:38.014Z",
   "authorMode": false,
-  "totalParsedEntries": 221,
+  "totalParsedEntries": 227,
   "countsByPillar": {
     "character": 6,
     "creature": 9,
@@ -9,7 +9,7 @@
     "asi": 9,
     "mech": 9,
     "location": 34,
-    "polity": 18,
+    "polity": 24,
     "item": 21,
     "martial_art": 1,
     "chronicle": 8,
@@ -22,7 +22,7 @@
   "matchedStorycardCount": 68,
   "coverCount": 19,
   "artifactGalleryCount": 16,
-  "missingImageCount": 140,
+  "missingImageCount": 146,
   "missingImages": [
     {
       "id": "MECH_001",
@@ -503,6 +503,30 @@
     {
       "id": "SECT_018",
       "name": "嶺南藥盟"
+    },
+    {
+      "id": "SECT_019",
+      "name": "太玄天律院"
+    },
+    {
+      "id": "SECT_020",
+      "name": "太玄財賦院"
+    },
+    {
+      "id": "SECT_021",
+      "name": "太玄史錄院"
+    },
+    {
+      "id": "SECT_022",
+      "name": "太玄工務院"
+    },
+    {
+      "id": "SECT_023",
+      "name": "太玄軍務院"
+    },
+    {
+      "id": "SECT_024",
+      "name": "四城共醫舍與青松學舍網絡"
     },
     {
       "id": "ITEM_011",
