@@ -1,12 +1,13 @@
 {
-  "generatedAt": "2027-01-02T08:38:32.560Z",
+  "generatedAt": "2027-01-02T00:00:00.000Z",
   "summary": {
     "totalEntries": 246,
-    "canonCount": 225,
-    "candidateCount": 14,
-    "legacyCount": 1,
-    "needsReviewCount": 2,
-    "missingCount": 4,
+    "canonCount": 230,
+    "locationRefCount": 4,
+    "candidateCount": 12,
+    "legacyCount": 0,
+    "needsReviewCount": 0,
+    "missingCount": 0,
     "coverCount": 22
   },
   "entries": [
@@ -18,10 +19,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_001_蕭寒舟_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_001_蕭寒舟_portrait.png",
-      "sha256": "781732aafee529171f51fdf2086c0408968412672b6e97fe4ea54ddad8a588db"
+      "filename": "CHAR_001_蕭寒舟_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_001_蕭寒舟_portrait.webp",
+      "sha256": "b66f1a55921b8683a16314dc12fa43cbaa7a8e6f1c9fa55c831d3f7afc96c6f9"
     },
     {
       "id": "CHAR_002",
@@ -31,10 +33,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_002_柳清瑤_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_002_柳清瑤_portrait.png",
-      "sha256": "5a73856df381d27c2010fdf93fe396029015c40409b0f30d6290fc42fdf5ae1b"
+      "filename": "CHAR_002_柳清瑤_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_002_柳清瑤_portrait.webp",
+      "sha256": "f96c8f885d4e8b3503a965b6597afe6c82f9a5035151229d4dba306f07c68631"
     },
     {
       "id": "CHAR_003",
@@ -44,10 +47,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_003_洪天霸_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_003_洪天霸_portrait.png",
-      "sha256": "32936672d03edf5ae431419e1805300a77cc7e466cb6830a76b6ebafff6b0e8e"
+      "filename": "CHAR_003_洪天霸_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_003_洪天霸_portrait.webp",
+      "sha256": "34e39f9c317aff1767d746926d965e7705aae62c902514f21b19413a25db5a2f"
     },
     {
       "id": "CHAR_004",
@@ -57,10 +61,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_004_慕容霜_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_004_慕容霜_portrait.png",
-      "sha256": "d4de9a993cbbcdd853bdaa5dba5666895d49507771f1c445886bdfc9f918729f"
+      "filename": "CHAR_004_慕容霜_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_004_慕容霜_portrait.webp",
+      "sha256": "72049d88b744457b1078822f36050b795536f612ff944a38c7c2b177ad1555c5"
     },
     {
       "id": "CHAR_005",
@@ -70,10 +75,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_005_歐陽策_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_005_歐陽策_portrait.png",
-      "sha256": "e17d44f8d56d8b5f52e6b265859f11e5d87de989a4a2c6d2340771aaf4e4f726"
+      "filename": "CHAR_005_歐陽策_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_005_歐陽策_portrait.webp",
+      "sha256": "0f8217c6a065134d61695a7b7755c5ad03b9031d00bb48723cf0ab88110b7f8d"
     },
     {
       "id": "CHAR_006",
@@ -83,10 +89,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_006_澄空_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_006_澄空_portrait.png",
-      "sha256": "10f32e2f556886629f2430e52d3f7fd3688fab8773557d65255c1a42d14cdba8"
+      "filename": "CHAR_006_澄空_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_006_澄空_portrait.webp",
+      "sha256": "684e4d6f3d96dde5e40906c12e3f75c4810d26fb0c00ecefb24e715d7f159b08"
     },
     {
       "id": "BEAST_001",
@@ -97,10 +104,15 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "BEAST_001_敖玄_portrait.png",
-      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_001_敖玄_portrait.png",
-      "sha256": "eb07f8f02393d1668e567ad7ff27cd26789a890bcefcb7e08b159ffe9fb9d5f2"
+      "filename": "BEAST_001_敖玄_portrait.webp",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_001_敖玄_portrait.webp",
+      "sha256": "10cac7f2c03d007bb993233e44b16e4f7834ddf18375084d6efba8cb85f076c3",
+      "assetId": "ASSET_BEAST_001_AOXUAN",
+      "sharedAssetWith": [
+        "CHAR_051"
+      ]
     },
     {
       "id": "BEAST_002",
@@ -111,10 +123,15 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "BEAST_002_玄冥_portrait.png",
-      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_002_玄冥_portrait.png",
-      "sha256": "2d51b2084ad09c0aa6853be87e9cfa69d600bc173f26eb44b8542bf1f141eb89"
+      "filename": "BEAST_002_玄冥_portrait.webp",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_002_玄冥_portrait.webp",
+      "sha256": "9ba1f0c56e820b1a03c43299a7ccf474e0b49a970c6e4679371c90ae328572dc",
+      "assetId": "ASSET_BEAST_002_XUANMING",
+      "sharedAssetWith": [
+        "CHAR_052"
+      ]
     },
     {
       "id": "BEAST_003",
@@ -126,10 +143,15 @@
         "正傳",
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "BEAST_003_白帝_portrait.png",
-      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_003_白帝_portrait.png",
-      "sha256": "3514ee716ca1501bb81bdc594fd0e05f7dfcb0a3c6b943afba07bc602c958ab6"
+      "filename": "BEAST_003_白帝_portrait.webp",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_003_白帝_portrait.webp",
+      "sha256": "a0e8dcb42920e556010539b4a7ddb53779bf8636b10e30f703c5dc7e24e4088a",
+      "assetId": "ASSET_BEAST_003_BAIDI",
+      "sharedAssetWith": [
+        "CHAR_053"
+      ]
     },
     {
       "id": "BEAST_004",
@@ -140,10 +162,11 @@
         "前傳",
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "BEAST_004_赤離_portrait.png",
-      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_004_赤離_portrait.png",
-      "sha256": "21b4a21a715707073ad93189b9a512280b5d14a1dba791448114c4420cfb4c95"
+      "filename": "BEAST_004_赤離_portrait.webp",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_004_赤離_portrait.webp",
+      "sha256": "0dc5778ed364e3657ade8d6663a0e78d2f4828d2006e5d45201e8e290d2d0e47"
     },
     {
       "id": "BEAST_005",
@@ -154,10 +177,15 @@
         "前傳",
         "正傳（側面提及）"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "BEAST_005_鯤鵬_portrait.png",
-      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_005_鯤鵬_portrait.png",
-      "sha256": "8fd2ec663869a76a92913ee38edb50e37bfc13acef16a2cd42cbd2b1671fc54a"
+      "filename": "BEAST_005_鯤鵬_portrait.webp",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_005_鯤鵬_portrait.webp",
+      "sha256": "47aaf9bd5c5611ae7a20d2d7c7c14f8e0745ead9cad6da799733b8d4e039bdd4",
+      "assetId": "ASSET_BEAST_005_KUNPENG",
+      "sharedAssetWith": [
+        "CHAR_080"
+      ]
     },
     {
       "id": "BEAST_006",
@@ -168,10 +196,15 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "BEAST_006_知微_portrait.png",
-      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_006_知微_portrait.png",
-      "sha256": "4d91e277519e564e12dbee8fc2eb0aeb96b240a86666b4be0ade33b7064340c7"
+      "filename": "BEAST_006_知微_portrait.webp",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_006_知微_portrait.webp",
+      "sha256": "8143d909c8d95fa32ccc77a14455411c9918ef7c6fa9b728305531b2e2744978",
+      "assetId": "ASSET_BEAST_006_ZHIWEI",
+      "sharedAssetWith": [
+        "CHAR_054"
+      ]
     },
     {
       "id": "BEAST_007",
@@ -182,10 +215,15 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "BEAST_007_青祈_portrait.png",
-      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_007_青祈_portrait.png",
-      "sha256": "4d548de1e6451e65b57e3c64932358707a470637d974ead8e62794832d1492f5"
+      "filename": "BEAST_007_青祈_portrait.webp",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_007_青祈_portrait.webp",
+      "sha256": "c036eb149bc18c6babc9beafe70b5a4742b09f287831ce9ab28d9b4a2f411995",
+      "assetId": "ASSET_BEAST_007_QINGQI",
+      "sharedAssetWith": [
+        "CHAR_065"
+      ]
     },
     {
       "id": "BEAST_008",
@@ -197,10 +235,11 @@
         "正傳（回憶提及）",
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "BEAST_008_扶搖_portrait.png",
-      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_008_扶搖_portrait.png",
-      "sha256": "31a945f7130391be045ef4e1c5bbef3e072f7f42557ed9874301e8f44e083f9d"
+      "filename": "BEAST_008_扶搖_portrait.webp",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_008_扶搖_portrait.webp",
+      "sha256": "6636d9f6b9714e622fa00b6305a2a8a9de3d506ad7ab7145bf2701d58fad9bfc"
     },
     {
       "id": "BEAST_009",
@@ -210,10 +249,15 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "BEAST_009_燭九陰_portrait.png",
-      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_009_燭九陰_portrait.png",
-      "sha256": "d24c88e1d58229f3b76207863786238199f68f558f9787efbf6d4f7a33cf805e"
+      "filename": "BEAST_009_燭九陰_portrait.webp",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_009_燭九陰_portrait.webp",
+      "sha256": "91b193d1cdb271cb2cb20f3dc3174d3bbf8f004815e4e38076c4493aa6848980",
+      "assetId": "ASSET_BEAST_009_ZHUJIUYIN",
+      "sharedAssetWith": [
+        "CHAR_082"
+      ]
     },
     {
       "id": "ASI_001",
@@ -224,10 +268,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ASI_001_天樞_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/ASI_001_天樞_portrait.png",
-      "sha256": "99823aa4d7afad7cf2cfacf4abec4dd84a64e89c90046ae744b9442540d66a29"
+      "filename": "ASI_001_天樞_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_001_天樞_portrait.webp",
+      "sha256": "680c49e50bb5bb5a01ae4afca857efec31a4e87340b76d40614eecb702858dbf",
+      "assetId": "ASSET_ASI_001_TIANSHU",
+      "sharedAssetWith": [
+        "CHAR_068"
+      ]
     },
     {
       "id": "ASI_002",
@@ -238,10 +287,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ASI_002_天權_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/ASI_002_天權_portrait.png",
-      "sha256": "8f97b72644a4e9968bcd230fba88b8163d459769310dd0400022d933661910c1"
+      "filename": "ASI_002_天權_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_002_天權_portrait.webp",
+      "sha256": "11ced7c0bb32e9c4fcf113d5824c08d39c64ca4a710ac53736e65d019fb2b3dc",
+      "assetId": "ASSET_ASI_002_TIANQUAN",
+      "sharedAssetWith": [
+        "CHAR_072"
+      ]
     },
     {
       "id": "ASI_003",
@@ -252,10 +306,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ASI_003_天璣_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/ASI_003_天璣_portrait.png",
-      "sha256": "c4bd3fc0438eec77de942282ce6f22390df25ee7ec8d979429919186067433ff"
+      "filename": "ASI_003_天璣_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_003_天璣_portrait.webp",
+      "sha256": "2f2743effe2f874b8f14e9b443069095307d891dbd249eb3563227e3d75c5088",
+      "assetId": "ASSET_ASI_003_TIANJI",
+      "sharedAssetWith": [
+        "CHAR_069"
+      ]
     },
     {
       "id": "ASI_004",
@@ -266,10 +325,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ASI_004_天璇_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/ASI_004_天璇_portrait.png",
-      "sha256": "477fa228260ef6cef1c262cfa24c21c477cec62bc77f0e2ee7bbe7e36f38ff59"
+      "filename": "ASI_004_天璇_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_004_天璇_portrait.webp",
+      "sha256": "ebc04a578d500275ebe598bafb09289f07307f86bc86758e3d77639322a31945",
+      "assetId": "ASSET_ASI_004_TIANXUAN",
+      "sharedAssetWith": [
+        "CHAR_070"
+      ]
     },
     {
       "id": "ASI_005",
@@ -280,10 +344,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ASI_005_搖光_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/ASI_005_搖光_portrait.png",
-      "sha256": "d70a11a8a79ca058acc6be9a127ebd04d7246f4a9ad21694bf13118ca29b8e33"
+      "filename": "ASI_005_搖光_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_005_搖光_portrait.webp",
+      "sha256": "abf94b9d25efa00f2d11c01143f0e87c4b3279059d6d9fdc16c82fa5af50b25e"
     },
     {
       "id": "ASI_006",
@@ -294,10 +359,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ASI_006_開陽_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/ASI_006_開陽_portrait.png",
-      "sha256": "e0b127f14723cf74588f0b48e1c1fde93d7799b2040215d83d2a8bab4243c2b1"
+      "filename": "ASI_006_開陽_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_006_開陽_portrait.webp",
+      "sha256": "98a168a6ad41f82d27f458affac5b6db859d17354473768a9b005d0f14e9a0b2"
     },
     {
       "id": "ASI_007",
@@ -308,10 +374,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ASI_007_玉衡_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/ASI_007_玉衡_portrait.png",
-      "sha256": "06fdb53e92ff6d67a71d5a34a658cb43a85053b117d7998f315fe23797b27c25"
+      "filename": "ASI_007_玉衡_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_007_玉衡_portrait.webp",
+      "sha256": "05a283fee965934987eeeab3bf2714b09d326e96d9047598a21facf87132f13b"
     },
     {
       "id": "ASI_008",
@@ -322,10 +389,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ASI_008_幽衡_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/ASI_008_幽衡_portrait.png",
-      "sha256": "3237900f2cd7c60608307c32f17267c4af12dc90a6ac23637dafcae34e98ea49"
+      "filename": "ASI_008_幽衡_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_008_幽衡_portrait.webp",
+      "sha256": "301b831a84f4cf3548ed2210de3866c48ba2efb6db1916f983fed74a1f6d716e",
+      "assetId": "ASSET_ASI_008_YOUHENG",
+      "sharedAssetWith": [
+        "CHAR_071"
+      ]
     },
     {
       "id": "ASI_009",
@@ -336,10 +408,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ASI_009_歸墟_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/ASI_009_歸墟_portrait.png",
-      "sha256": "b614301888b7028d15497aa7e3427ef087087f60ee666a7bf4af601f39be82b2"
+      "filename": "ASI_009_歸墟_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_009_歸墟_portrait.webp",
+      "sha256": "7f8f160cf78d974b7395d0c88bd209acbd475d6abeeacb21d3bbb93fba64461c",
+      "assetId": "ASSET_ASI_009_GUIXU",
+      "sharedAssetWith": [
+        "CHAR_086"
+      ]
     },
     {
       "id": "MECH_001",
@@ -350,10 +427,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "MECH_001_天工零號_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/MECH_001_天工零號_portrait.png",
-      "sha256": "2f9901a5049e9b06de86cd15ac6752abdb5290b7bf80d931c31a56f3adc68005"
+      "filename": "MECH_001_天工零號_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_001_天工零號_portrait.webp",
+      "sha256": "1ac42897cda128d0fd1f355f3631aa97cca2185cd349c9545189779bb03e1203",
+      "assetId": "ASSET_MECH_001_ZERO",
+      "sharedAssetWith": [
+        "CHAR_046"
+      ]
     },
     {
       "id": "MECH_002",
@@ -364,10 +446,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "MECH_002_琉璃_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/MECH_002_琉璃_portrait.png",
-      "sha256": "ba274a05ec9c3cdf214d96b89a664fa4c89b857cf65feaddab7e3a9eafcbc1f2"
+      "filename": "MECH_002_琉璃_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_002_琉璃_portrait.webp",
+      "sha256": "50c8a8f7be12e3b59c12ffa93f9c615aed19312b26ed7c4bc4bda1c824c1293e",
+      "assetId": "ASSET_MECH_002_LIULI",
+      "sharedAssetWith": [
+        "CHAR_047"
+      ]
     },
     {
       "id": "MECH_003",
@@ -379,10 +466,15 @@
         "正傳",
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "MECH_003_刑天_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/MECH_003_刑天_portrait.png",
-      "sha256": "2ce1bd35d791892f4cd1bc8dd9270841aa816096d8a7d9acab355083f8d699c8"
+      "filename": "MECH_003_刑天_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_003_刑天_portrait.webp",
+      "sha256": "8c1e5397cab52fc884d75f9e555d26cd8318c96faf7d4033597ff87fd9667d7d",
+      "assetId": "ASSET_MECH_003_XINGTIAN",
+      "sharedAssetWith": [
+        "CHAR_048"
+      ]
     },
     {
       "id": "MECH_004",
@@ -393,10 +485,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "MECH_004_蚩尤_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/MECH_004_蚩尤_portrait.png",
-      "sha256": "6599b8f630799a21473335e72008b06803ff4ef3401641d05bdd4daf1dd30a3d"
+      "filename": "MECH_004_蚩尤_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_004_蚩尤_portrait.webp",
+      "sha256": "f33e35307cfa5844688653b0347c7905873d20a297c6d24865f37d91eb18b392"
     },
     {
       "id": "MECH_005",
@@ -407,10 +500,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "MECH_005_曜日_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/MECH_005_曜日_portrait.png",
-      "sha256": "1843bc992eb26067fa3795af074ecb5f1bf57b8ac60e9da2e2d3bcbcd0cad9a4"
+      "filename": "MECH_005_曜日_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_005_曜日_portrait.webp",
+      "sha256": "60dbafa25143f5e9c3bd32c9ebc814ba3641dc2311278c9e90275233572dfd11",
+      "assetId": "ASSET_MECH_005_YAORI",
+      "sharedAssetWith": [
+        "CHAR_064"
+      ]
     },
     {
       "id": "MECH_006",
@@ -421,10 +519,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "MECH_006_素問_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/MECH_006_素問_portrait.png",
-      "sha256": "4076d4467099799031698fcfa76c9c1b6ca58369e6e815dd9f0d04a49a467ac1"
+      "filename": "MECH_006_素問_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_006_素問_portrait.webp",
+      "sha256": "f8e7cc91cd4d3fcf329b10ede712b23bc96889c1b08a7679884966ecbffb571e"
     },
     {
       "id": "MECH_007",
@@ -435,10 +534,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "MECH_007_武神無名_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/MECH_007_武神無名_portrait.png",
-      "sha256": "6825a310f2775fff3c329ac1339abc1c7b8680c5da385df13ab429f2982fcc60"
+      "filename": "MECH_007_武神無名_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_007_武神無名_portrait.webp",
+      "sha256": "be788dcbfca603ae92ea538c56f2e961850b690195864acb74ef2181db1f90d5",
+      "assetId": "ASSET_MECH_007_WUSHEN",
+      "sharedAssetWith": [
+        "CHAR_050"
+      ]
     },
     {
       "id": "MECH_008",
@@ -449,10 +553,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "MECH_008_慈悲_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/MECH_008_慈悲_portrait.png",
-      "sha256": "59fa3a5dcf4785a0f247bac221ca550138d1ccdd6d045c0c16f96eb83f956819"
+      "filename": "MECH_008_慈悲_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_008_慈悲_portrait.webp",
+      "sha256": "d03d647986f033ee3c0c8e4dc1e29f9b8396f18d2485942c54e80f7540628005",
+      "assetId": "ASSET_MECH_008_CIBEI",
+      "sharedAssetWith": [
+        "CHAR_073"
+      ]
     },
     {
       "id": "MECH_009",
@@ -463,10 +572,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "MECH_009_銀河巡狩者_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/MECH_009_銀河巡狩者_portrait.png",
-      "sha256": "c156e0b03088fe9c6a9df739ca4046ee4a5718ea01251e2b322eb7dc7b3cd978"
+      "filename": "MECH_009_銀河巡狩者_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_009_銀河巡狩者_portrait.webp",
+      "sha256": "99f6ee36511f4d55067b56389f343c36dd2a17fcd788b06fcc08e4bc9c6e46fe",
+      "assetId": "ASSET_MECH_009_XUNSHOU",
+      "sharedAssetWith": [
+        "CHAR_063"
+      ]
     },
     {
       "id": "CHAR_007",
@@ -476,10 +590,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_007_燕長歌_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_007_燕長歌_portrait.png",
-      "sha256": "8c60962bf913b5799cb652fc9a79f01bf5d612d60f223e15335a19b944933a27"
+      "filename": "CHAR_007_燕長歌_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_007_燕長歌_portrait.webp",
+      "sha256": "30fd0f6c731e062e26123f3046904247b820c18d3523f191a859dfe81ee6175f"
     },
     {
       "id": "CHAR_008",
@@ -489,10 +604,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_008_裴十三_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_008_裴十三_portrait.png",
-      "sha256": "5364dfe7a73ebc5f41a0d18945649e5b6263f820c5e219bf7b126b5336563a35"
+      "filename": "CHAR_008_裴十三_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_008_裴十三_portrait.webp",
+      "sha256": "0a59c4086803690532e4bcdf41603d02a3822409c22b1448603a4c2bd4f218c5"
     },
     {
       "id": "CHAR_009",
@@ -502,10 +618,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_009_蕭遠山_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_009_蕭遠山_portrait.png",
-      "sha256": "4ce00e5eb51e8ce6e363eb323b141c985b1374eb432470c5d185c3111c08c2b3"
+      "filename": "CHAR_009_蕭遠山_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_009_蕭遠山_portrait.webp",
+      "sha256": "48c2451f55d31f6433bfd90b26c42225a52b85254847603a779b6a08fce8fe58"
     },
     {
       "id": "CHAR_010",
@@ -515,10 +632,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_010_姬明玥_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_010_姬明玥_portrait.png",
-      "sha256": "8812923ca9276b30322e15efc2efa8c1a73f38e953a91384b4e4d0ebbb8b98e8"
+      "filename": "CHAR_010_姬明玥_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_010_姬明玥_portrait.webp",
+      "sha256": "41ccabdc7c85a4acb203a9c7774aa106cc1f21055f9bf98847644d86726e6c40"
     },
     {
       "id": "CHAR_011",
@@ -528,10 +646,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_011_蘇妲月_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_011_蘇妲月_portrait.png",
-      "sha256": "33ac1bca6ba3e8e127e7f3890ff7b281414f3b2b87e702fe83af9ad91b0f40a9"
+      "filename": "CHAR_011_蘇妲月_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_011_蘇妲月_portrait.webp",
+      "sha256": "46f194ef8683bc96fc1af705e068d5734bf939cee0d962c9e896c2f3ed0c8eb3"
     },
     {
       "id": "CHAR_012",
@@ -541,10 +660,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_012_空空_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_012_空空_portrait.png",
-      "sha256": "7fbca9680343acaaa7c379131cc5ab161b7d267b4fa29465739e6e87407acc7f"
+      "filename": "CHAR_012_空空_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_012_空空_portrait.webp",
+      "sha256": "4a90a85175ec4a27d571bbcd4b561f2c15dd7341a8b5d9641f5c616ae7da4fb7"
     },
     {
       "id": "CHAR_013",
@@ -554,10 +674,11 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_013_景承曜_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_013_景承曜_portrait.png",
-      "sha256": "c0e711635cda61a5ae71d0c1288350f45a490930449deee390b50443a37fbe56"
+      "filename": "CHAR_013_景承曜_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_013_景承曜_portrait.webp",
+      "sha256": "524b75d3de40094ed84ef687f468fe92ce61aeab3a477c092ad2cb2cb933f8b3"
     },
     {
       "id": "CHAR_014",
@@ -567,10 +688,11 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_014_景承霆_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_014_景承霆_portrait.png",
-      "sha256": "2e52077971f9786764e3ea35786a9e759ad83906d148e7603fdc7803bb674777"
+      "filename": "CHAR_014_景承霆_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_014_景承霆_portrait.webp",
+      "sha256": "49e03bbc8e527758b64044e8bdd2b3735795dbc2726eb9e9e3435c4e7dd50007"
     },
     {
       "id": "CHAR_015",
@@ -580,10 +702,11 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_015_嬴扶蘇_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_015_嬴扶蘇_portrait.png",
-      "sha256": "49f2d0f47fb172a18fb595264af9ccc5202a6b92d876bece59691dd8918f6088"
+      "filename": "CHAR_015_嬴扶蘇_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_015_嬴扶蘇_portrait.webp",
+      "sha256": "4054bba8e8d09e27011ea2677fcbc2a8aef6064d7c842919bd7a8939b83b711a"
     },
     {
       "id": "CHAR_016",
@@ -593,10 +716,11 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_016_莫清微_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_016_莫清微_portrait.png",
-      "sha256": "082a5e050aa4494b07dfc8057f068d0be61f95b7e784b062616e63552bd74f45"
+      "filename": "CHAR_016_莫清微_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_016_莫清微_portrait.webp",
+      "sha256": "af168f271baaa0ff647158c2e912037ae479da16d7edcd1926002b5cf914c24e"
     },
     {
       "id": "CHAR_017",
@@ -607,10 +731,11 @@
         "前傳",
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_017_素管事_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_017_素管事_portrait.png",
-      "sha256": "830fd7e9ed0955507b6531c204f02768f0a2c71268f4f16bd3cd047d12b74805"
+      "filename": "CHAR_017_素管事_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_017_素管事_portrait.webp",
+      "sha256": "794af7398c11c94580c5ff6b9faf1caa7a587916223bc130a3d69fe5cf778343"
     },
     {
       "id": "CHAR_018",
@@ -620,10 +745,11 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_018_嚴敬_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_018_嚴敬_portrait.png",
-      "sha256": "b8a8fbe0c3605146e0778fb1f08415a0daaa31a9576be7b87fa907fd6c150c41"
+      "filename": "CHAR_018_嚴敬_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_018_嚴敬_portrait.webp",
+      "sha256": "fc77f0a64921b596329091f12c21ab5d0e258207f3af464985d1a874638b5272"
     },
     {
       "id": "CHAR_019",
@@ -633,10 +759,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_019_小蒼_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_019_小蒼_portrait.png",
-      "sha256": "9ad6eefa247b75e0bca596bc01d6a5c5c2a4f055b77b8dc6cd96275a48fc765e"
+      "filename": "CHAR_019_小蒼_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_019_小蒼_portrait.webp",
+      "sha256": "50ae47898d9f6e9d7a5b920f75197e3f9aa975fa55c88e3a73af0e142fe7ec51"
     },
     {
       "id": "CHAR_020",
@@ -646,10 +773,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_020_花糰_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_020_花糰_portrait.png",
-      "sha256": "080522d497ab1476ec032475726d3c3fbfb419f2cdbb1b8552655c3e43b1603b"
+      "filename": "CHAR_020_花糰_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_020_花糰_portrait.webp",
+      "sha256": "3e8bb58d61a9497d29159a7299b5b9a0e7be45fd1e733aa3ab065358cfb9b66e"
     },
     {
       "id": "CHAR_021",
@@ -659,10 +787,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_021_火寶_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_021_火寶_portrait.png",
-      "sha256": "7c83e4484e85c83415e5753f10cf4b6e748ab2a56b497db978ac46c707426bf3"
+      "filename": "CHAR_021_火寶_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_021_火寶_portrait.webp",
+      "sha256": "a687e5cabc70cd4e8696625d63be6ad6c229cd98a11607a430229ac3aeb13d49"
     },
     {
       "id": "CHAR_022",
@@ -672,10 +801,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_022_雪丸_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_022_雪丸_portrait.png",
-      "sha256": "a0157d3f062fd9f98a7d6d932e2b1f85add7f9eef61ae954ddcb63947f97b304"
+      "filename": "CHAR_022_雪丸_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_022_雪丸_portrait.webp",
+      "sha256": "fd4815ccb003a89307a6e1ee28383ecf5213479fd25434c107a0e96fb7feb4ab"
     },
     {
       "id": "CHAR_023",
@@ -685,10 +815,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_023_墨墨_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_023_墨墨_portrait.png",
-      "sha256": "76f187a0fc1377679ef8f6cb9878bd283218c3cb5090189149394ae7497693e1"
+      "filename": "CHAR_023_墨墨_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_023_墨墨_portrait.webp",
+      "sha256": "f20711fbecebf341e400b2b8e88a701f9d8df778900d569436f70ce5a15c99b7"
     },
     {
       "id": "CHAR_024",
@@ -698,10 +829,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_024_圓覺_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_024_圓覺_portrait.png",
-      "sha256": "4228e0ccc3340ba422765fa30cb7664d04b6bbc589f56c4a06e2bdbd6c8afb1a"
+      "filename": "CHAR_024_圓覺_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_024_圓覺_portrait.webp",
+      "sha256": "ec1c1c1c72498033d78528142030f1d07f0acaa9a6a529d7619ff3c030257bc2"
     },
     {
       "id": "CHAR_025",
@@ -711,10 +843,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_025_謝雲庭_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_025_謝雲庭_portrait.png",
-      "sha256": "e7ceddf68cc4e1237b4a909ae1ed6b941a9302184ab59898f1403ceffd43c3d6"
+      "filename": "CHAR_025_謝雲庭_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_025_謝雲庭_portrait.webp",
+      "sha256": "34179d814f5d7021e6dca68432a167a2bf6fd727146b1fae204d30ea908729f8"
     },
     {
       "id": "CHAR_026",
@@ -724,10 +857,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_026_花無憂_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_026_花無憂_portrait.png",
-      "sha256": "3abc164ddc42648f150372e0294c4dd3476467ace4a19e570ba9772888ebe96a"
+      "filename": "CHAR_026_花無憂_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_026_花無憂_portrait.webp",
+      "sha256": "53918d1435aaf3c0952c5a0917e2b183050b14286ff2b33ac6ca61f01ca1a2c1"
     },
     {
       "id": "CHAR_027",
@@ -737,10 +871,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_027_甲乙帝君_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_027_甲乙帝君_portrait.png",
-      "sha256": "4a293df6c54898a1f5fb431d1094025f90e2aab81d6386ed155fd14be6629466"
+      "filename": "CHAR_027_甲乙帝君_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_027_甲乙帝君_portrait.webp",
+      "sha256": "9ed8d8f6932c48104084bd2655bd8de125eed243bd6674712761220fd4b242a8"
     },
     {
       "id": "CHAR_028",
@@ -750,10 +885,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_028_敖承淵_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_028_敖承淵_portrait.png",
-      "sha256": "15810c756baa27126d18dec81e78b22678b5cc89232faf4c8f75dbafc94cfd6e"
+      "filename": "CHAR_028_敖承淵_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_028_敖承淵_portrait.webp",
+      "sha256": "9c3bafca7f4f5f67c9f086c7a53a7b59550f3fc03bbf6ce3a8cc5fc9a646a4f6"
     },
     {
       "id": "CHAR_029",
@@ -763,10 +899,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_029_敖璃音_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_029_敖璃音_portrait.png",
-      "sha256": "83fb3d93111aa3ee3224aa6d0ea08a09cacf4281a680c749cb7927976dbcd5cc"
+      "filename": "CHAR_029_敖璃音_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_029_敖璃音_portrait.webp",
+      "sha256": "46b07de8a31cf47d444d04accd977c8030a5e393fd909c542a2d931cf5fccc5a"
     },
     {
       "id": "CHAR_030",
@@ -776,10 +913,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_030_冷千夜_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_030_冷千夜_portrait.png",
-      "sha256": "7e1a0eeb0b02a93548a3bfbeff6e7dc9369289913082903552297b22f69d3e9d"
+      "filename": "CHAR_030_冷千夜_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_030_冷千夜_portrait.webp",
+      "sha256": "a5b4d7c2ea45a8fd8b4120e3858c29c9031d1e0967719a5640a5cd96cb459cef"
     },
     {
       "id": "CHAR_031",
@@ -789,10 +927,11 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_031_許正謙_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_031_許正謙_portrait.png",
-      "sha256": "e8674830b510f3b441c416a7c93d1c046c99a52cce7b985db784b5fed56a099e"
+      "filename": "CHAR_031_許正謙_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_031_許正謙_portrait.webp",
+      "sha256": "3928bbce5495fc7ea0251d91f19521e2762bf3efcce3d4dc5965ef6f87112a4e"
     },
     {
       "id": "CHAR_032",
@@ -802,10 +941,11 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_032_程越_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_032_程越_portrait.png",
-      "sha256": "d0eea33480787c92e0d4e3df0b323e19babb1e57c0508f0a24bc78fb66bcd670"
+      "filename": "CHAR_032_程越_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_032_程越_portrait.webp",
+      "sha256": "0ed128c49344672b8fbc1b3391fef30b771ef73a1607517527e2a833a16a15c6"
     },
     {
       "id": "CHAR_033",
@@ -815,10 +955,11 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_033_鄭明遠_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_033_鄭明遠_portrait.png",
-      "sha256": "237a6e91cd2ff979c2837a7bc75b9e5c2d91302225f10c8b0253f9e91a18453a"
+      "filename": "CHAR_033_鄭明遠_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_033_鄭明遠_portrait.webp",
+      "sha256": "f7d2fd35555c650fdd79cf739eb3aa5f242d5c28b0241ef5ab37c19d269d2960"
     },
     {
       "id": "CHAR_034",
@@ -828,10 +969,11 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_034_齊明_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_034_齊明_portrait.png",
-      "sha256": "0a5fda37caab20a4f9aafae094a6faeeab7969cd7ffa8921346f8d7e63a58303"
+      "filename": "CHAR_034_齊明_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_034_齊明_portrait.webp",
+      "sha256": "b4369ea12fdced9a2b9b7f2d6b89c8e3166967eb2e14bb759ce8c8d5814a4ee6"
     },
     {
       "id": "CHAR_035",
@@ -841,10 +983,11 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_035_鄭啟元_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_035_鄭啟元_portrait.png",
-      "sha256": "84d77c2877621663ffc61ae4242f031fd21410161302eaf16bd6ad114fd0a009"
+      "filename": "CHAR_035_鄭啟元_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_035_鄭啟元_portrait.webp",
+      "sha256": "5f96877d92f8fb808a7cba7732c352490e2169607ab75e7f825c45633aecb0ba"
     },
     {
       "id": "CHAR_036",
@@ -854,10 +997,11 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_036_周秉文_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_036_周秉文_portrait.png",
-      "sha256": "cebfec35134be75bd1c45f60914069823f18127ba606ad32fb06c5b88923fe8f"
+      "filename": "CHAR_036_周秉文_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_036_周秉文_portrait.webp",
+      "sha256": "13f9fed7c12c344f1022449addb19af59e2359132053cf327001b4d65bea7a63"
     },
     {
       "id": "CHAR_037",
@@ -867,10 +1011,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_037_秦紅袖_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_037_秦紅袖_portrait.png",
-      "sha256": "97e10c8396b048ca4d0ae199553355bf3a20e6d8d5683e1e7093c26b6864cacf"
+      "filename": "CHAR_037_秦紅袖_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_037_秦紅袖_portrait.webp",
+      "sha256": "b95054a30f025de854c42fa27d72010b6a88d56158f8b8ccf5d763beef129d7f"
     },
     {
       "id": "CHAR_038",
@@ -880,10 +1025,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_038_顧晚棠_storycard.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_038_顧晚棠_storycard.png",
-      "sha256": "298677132a62f46439dfff6ebd5167ae0d8e8aa8f96c9960caccfea670ff057d"
+      "filename": "CHAR_038_顧晚棠_storycard.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_038_顧晚棠_storycard.webp",
+      "sha256": "5636c6d510beb18d05d38daeadb13b6c041822f395399b13731e56e6325c8b07"
     },
     {
       "id": "CHAR_039",
@@ -893,10 +1039,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_039_夜無月_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_039_夜無月_portrait.png",
-      "sha256": "15c21257fea573ad1cd399b9a097f82394711d41bb80a90c756829b1b5000ccb"
+      "filename": "CHAR_039_夜無月_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_039_夜無月_portrait.webp",
+      "sha256": "55052f878768e720b512b3dee8c7696c2235ef013b8d09911b66c8dc020a06e5"
     },
     {
       "id": "CHAR_040",
@@ -906,10 +1053,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_040_柳若蘭_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_040_柳若蘭_portrait.png",
-      "sha256": "59a1e70b064bf40117946ca85d02c46049932710035414da832102f2206c41a2"
+      "filename": "CHAR_040_柳若蘭_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_040_柳若蘭_portrait.webp",
+      "sha256": "31daf3c1fb2c36b7d45dac269d8aae83a857368ea61b0b514343260e591b3f58"
     },
     {
       "id": "CHAR_041",
@@ -919,10 +1067,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_041_葉知秋_storycard.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_041_葉知秋_storycard.png",
-      "sha256": "a49a43a456da43cb12f35b747c93ec504476225d558d573cec649f4c1d7d6a95"
+      "filename": "CHAR_041_葉知秋_storycard.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_041_葉知秋_storycard.webp",
+      "sha256": "4f7d152f378ada667e71f80d846d045c863c994290b4dc96ef0a1f6b99a1ef6d"
     },
     {
       "id": "CHAR_042",
@@ -932,10 +1081,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_042_洪烈_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_042_洪烈_portrait.png",
-      "sha256": "3b5219a620068a9f15fe423b62f52e863187e21dd81e1c9a31e72d76c9149c14"
+      "filename": "CHAR_042_洪烈_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_042_洪烈_portrait.webp",
+      "sha256": "db0ae36c296dc04c023c9e94aad37a288a904b8cdb55d38b41789b438a114bfe"
     },
     {
       "id": "CHAR_043",
@@ -945,10 +1095,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_043_幽燼_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_043_幽燼_portrait.png",
-      "sha256": "e555f1b67493c554879dc22ea34994434a60bf0c9e34a3d29396288d5e7f8629"
+      "filename": "CHAR_043_幽燼_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_043_幽燼_portrait.webp",
+      "sha256": "e14eb9589d218dd94c61d55dd58dffe1915a759938e1fd7e01a4a36d061b3442"
     },
     {
       "id": "CHAR_044",
@@ -958,10 +1109,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_044_小棠_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_044_小棠_portrait.png",
-      "sha256": "01765be97dfc424289de11e66275eb71d52553894cade57e38ffb48e170bd2e3"
+      "filename": "CHAR_044_小棠_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_044_小棠_portrait.webp",
+      "sha256": "e218819d2d4ed1175b41592104ac7c58b553e1ead571ae5fba4aee66be564f19"
     },
     {
       "id": "CHAR_045",
@@ -971,10 +1123,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_045_慧寂_storycard.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_045_慧寂_storycard.png",
-      "sha256": "fdd50856637a87ac72398325f2fa7c63042a7d2b5c37d6a5cda3ea6d164a4470"
+      "filename": "CHAR_045_慧寂_storycard.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_045_慧寂_storycard.webp",
+      "sha256": "b63e4a754d8b5328da6955da5b8e7cb25305715eeb6dfacd33c4d3f05641c8e6"
     },
     {
       "id": "CHAR_046",
@@ -984,10 +1137,15 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "MECH_001_天工零號_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/MECH_001_天工零號_portrait.png",
-      "sha256": "2f9901a5049e9b06de86cd15ac6752abdb5290b7bf80d931c31a56f3adc68005"
+      "filename": "MECH_001_天工零號_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_001_天工零號_portrait.webp",
+      "sha256": "1ac42897cda128d0fd1f355f3631aa97cca2185cd349c9545189779bb03e1203",
+      "assetId": "ASSET_MECH_001_ZERO",
+      "sharedAssetWith": [
+        "MECH_001"
+      ]
     },
     {
       "id": "CHAR_047",
@@ -997,10 +1155,15 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "MECH_002_琉璃_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/MECH_002_琉璃_portrait.png",
-      "sha256": "ba274a05ec9c3cdf214d96b89a664fa4c89b857cf65feaddab7e3a9eafcbc1f2"
+      "filename": "MECH_002_琉璃_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_002_琉璃_portrait.webp",
+      "sha256": "50c8a8f7be12e3b59c12ffa93f9c615aed19312b26ed7c4bc4bda1c824c1293e",
+      "assetId": "ASSET_MECH_002_LIULI",
+      "sharedAssetWith": [
+        "MECH_002"
+      ]
     },
     {
       "id": "CHAR_048",
@@ -1011,10 +1174,15 @@
         "正傳",
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "MECH_003_刑天_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/MECH_003_刑天_portrait.png",
-      "sha256": "2ce1bd35d791892f4cd1bc8dd9270841aa816096d8a7d9acab355083f8d699c8"
+      "filename": "MECH_003_刑天_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_003_刑天_portrait.webp",
+      "sha256": "8c1e5397cab52fc884d75f9e555d26cd8318c96faf7d4033597ff87fd9667d7d",
+      "assetId": "ASSET_MECH_003_XINGTIAN",
+      "sharedAssetWith": [
+        "MECH_003"
+      ]
     },
     {
       "id": "CHAR_049",
@@ -1025,10 +1193,11 @@
         "正傳",
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_049_逆命_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_049_逆命_portrait.png",
-      "sha256": "58cc3eebeee67931b4cce04a54adbdf1d2d7caaba5fce86665894a39c1c5845c"
+      "filename": "CHAR_049_逆命_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_049_逆命_portrait.webp",
+      "sha256": "9af9ceaede352d958b1867bb555a1875b9138aa122f415b1800007694dfebc9b"
     },
     {
       "id": "CHAR_050",
@@ -1038,10 +1207,15 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "MECH_007_武神無名_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/MECH_007_武神無名_portrait.png",
-      "sha256": "6825a310f2775fff3c329ac1339abc1c7b8680c5da385df13ab429f2982fcc60"
+      "filename": "MECH_007_武神無名_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_007_武神無名_portrait.webp",
+      "sha256": "be788dcbfca603ae92ea538c56f2e961850b690195864acb74ef2181db1f90d5",
+      "assetId": "ASSET_MECH_007_WUSHEN",
+      "sharedAssetWith": [
+        "MECH_007"
+      ]
     },
     {
       "id": "CHAR_051",
@@ -1052,10 +1226,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "BEAST_001_敖玄_portrait.png",
-      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_001_敖玄_portrait.png",
-      "sha256": "eb07f8f02393d1668e567ad7ff27cd26789a890bcefcb7e08b159ffe9fb9d5f2"
+      "filename": "BEAST_001_敖玄_portrait.webp",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_001_敖玄_portrait.webp",
+      "sha256": "10cac7f2c03d007bb993233e44b16e4f7834ddf18375084d6efba8cb85f076c3",
+      "assetId": "ASSET_BEAST_001_AOXUAN",
+      "sharedAssetWith": [
+        "BEAST_001"
+      ]
     },
     {
       "id": "CHAR_052",
@@ -1066,10 +1245,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "BEAST_002_玄冥_portrait.png",
-      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_002_玄冥_portrait.png",
-      "sha256": "2d51b2084ad09c0aa6853be87e9cfa69d600bc173f26eb44b8542bf1f141eb89"
+      "filename": "BEAST_002_玄冥_portrait.webp",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_002_玄冥_portrait.webp",
+      "sha256": "9ba1f0c56e820b1a03c43299a7ccf474e0b49a970c6e4679371c90ae328572dc",
+      "assetId": "ASSET_BEAST_002_XUANMING",
+      "sharedAssetWith": [
+        "BEAST_002"
+      ]
     },
     {
       "id": "CHAR_053",
@@ -1081,10 +1265,15 @@
         "正傳",
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "BEAST_003_白帝_portrait.png",
-      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_003_白帝_portrait.png",
-      "sha256": "3514ee716ca1501bb81bdc594fd0e05f7dfcb0a3c6b943afba07bc602c958ab6"
+      "filename": "BEAST_003_白帝_portrait.webp",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_003_白帝_portrait.webp",
+      "sha256": "a0e8dcb42920e556010539b4a7ddb53779bf8636b10e30f703c5dc7e24e4088a",
+      "assetId": "ASSET_BEAST_003_BAIDI",
+      "sharedAssetWith": [
+        "BEAST_003"
+      ]
     },
     {
       "id": "CHAR_054",
@@ -1095,10 +1284,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "BEAST_006_知微_portrait.png",
-      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_006_知微_portrait.png",
-      "sha256": "4d91e277519e564e12dbee8fc2eb0aeb96b240a86666b4be0ade33b7064340c7"
+      "filename": "BEAST_006_知微_portrait.webp",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_006_知微_portrait.webp",
+      "sha256": "8143d909c8d95fa32ccc77a14455411c9918ef7c6fa9b728305531b2e2744978",
+      "assetId": "ASSET_BEAST_006_ZHIWEI",
+      "sharedAssetWith": [
+        "BEAST_006"
+      ]
     },
     {
       "id": "CHAR_055",
@@ -1108,10 +1302,12 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_055_白髮蕭寒舟_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_055_白髮蕭寒舟_portrait.png",
-      "sha256": "581470ae894edb5e5a9f0798774f037f0be277c96c671930d85d4ed94d297764"
+      "filename": "CHAR_055_白髮蕭寒舟_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_055_白髮蕭寒舟_portrait.webp",
+      "sha256": "da8ce7a4cbeaaf8e38f4aa739e4e4f14eb00f264f65bf1198a6d838aa9b98e2f",
+      "note": "AR-07：保留 MASTER 立繪 + 00_CANON_PUBLISHED 核准 CANON 故事卡"
     },
     {
       "id": "CHAR_056",
@@ -1122,10 +1318,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_056_林朝露_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_056_林朝露_portrait.png",
-      "sha256": "69fe54f1b2423be1d1224477b0f8de9691c37ed77f707778f4e279ae6c2b940f"
+      "filename": "CHAR_056_林朝露_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_056_林朝露_portrait.webp",
+      "sha256": "74238d09d8c91f88e9365fee31e23954fddc759515177033b0899e543fedd76b"
     },
     {
       "id": "CHAR_057",
@@ -1135,10 +1332,12 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_057_蕭小舟_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_057_蕭小舟_portrait.png",
-      "sha256": "4886d596672caca74b91ed957ec23ef2dd996f0edd33cece25de94aece892547"
+      "filename": "CHAR_057_蕭小舟_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_057_蕭小舟_portrait.webp",
+      "sha256": "74735a7ec802a737fd4488e95eaa5c5769f6877fcd090e0ca9c233b553e13d93",
+      "note": "AR-07：保留 MASTER 立繪 + 00_CANON_PUBLISHED 核准 CANON 故事卡"
     },
     {
       "id": "CHAR_058",
@@ -1148,10 +1347,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_058_敖天衡_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_058_敖天衡_portrait.png",
-      "sha256": "030191df009a2edd5b684d80ee147208b51a8fc92e613776a76cf3b91ac37947"
+      "filename": "CHAR_058_敖天衡_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_058_敖天衡_portrait.webp",
+      "sha256": "de60cae6f2c52b93d42a706ab8a85e5046d78bd0e48bb04c124637158233add4"
     },
     {
       "id": "CHAR_059",
@@ -1161,10 +1361,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_059_敖青璃_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_059_敖青璃_portrait.png",
-      "sha256": "69a884e5c69eaa3e6aca633ce230a7ff39fb1fab6d55e641455ac7ea213816bb"
+      "filename": "CHAR_059_敖青璃_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_059_敖青璃_portrait.webp",
+      "sha256": "bda1f80ada0fcc7b875262e6ef703663d46a4fb901a5de0bc0e57dde4f91c316"
     },
     {
       "id": "CHAR_060",
@@ -1174,11 +1375,13 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANDIDATE",
-      "filename": "敖絕海_R22_原圖候選.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/敖絕海_R22_原圖候選.png",
-      "sha256": "144d89d8019d4eee7cb4ed88e21d891413bb289b05ad2ef67ff316f1dfedf291",
-      "artStatus": "造型候選／待作者裁決"
+      "filename": null,
+      "imagePath": null,
+      "sha256": null,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
     },
     {
       "id": "CHAR_061",
@@ -1188,10 +1391,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_061_慕容玄機_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_061_慕容玄機_portrait.png",
-      "sha256": "e45946e2be43047ec7bbbe3b39c019a852b8d1a30c8787f22a26d56491b9567e"
+      "filename": "CHAR_061_慕容玄機_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_061_慕容玄機_portrait.webp",
+      "sha256": "363fc56d2bd2ffd77948edc59b12c071bc6bc231f8c75dbb633a37969c760394"
     },
     {
       "id": "CHAR_062",
@@ -1201,10 +1405,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_062_歐陽明初_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_062_歐陽明初_portrait.png",
-      "sha256": "f04e5a8dcb558a9786d2e44ebcbd95193a8e2855dcd281d2e8a3c785e341d52d"
+      "filename": "CHAR_062_歐陽明初_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_062_歐陽明初_portrait.webp",
+      "sha256": "c1f380648bd6ea22ebf9aad41b5da54bc276ac3320ec992a0829661f142a0af9"
     },
     {
       "id": "CHAR_063",
@@ -1215,10 +1420,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "MECH_009_銀河巡狩者_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/MECH_009_銀河巡狩者_portrait.png",
-      "sha256": "c156e0b03088fe9c6a9df739ca4046ee4a5718ea01251e2b322eb7dc7b3cd978"
+      "filename": "MECH_009_銀河巡狩者_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_009_銀河巡狩者_portrait.webp",
+      "sha256": "99f6ee36511f4d55067b56389f343c36dd2a17fcd788b06fcc08e4bc9c6e46fe",
+      "assetId": "ASSET_MECH_009_XUNSHOU",
+      "sharedAssetWith": [
+        "MECH_009"
+      ]
     },
     {
       "id": "CHAR_064",
@@ -1229,10 +1439,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "MECH_005_曜日_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/MECH_005_曜日_portrait.png",
-      "sha256": "1843bc992eb26067fa3795af074ecb5f1bf57b8ac60e9da2e2d3bcbcd0cad9a4"
+      "filename": "MECH_005_曜日_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_005_曜日_portrait.webp",
+      "sha256": "60dbafa25143f5e9c3bd32c9ebc814ba3641dc2311278c9e90275233572dfd11",
+      "assetId": "ASSET_MECH_005_YAORI",
+      "sharedAssetWith": [
+        "MECH_005"
+      ]
     },
     {
       "id": "CHAR_065",
@@ -1242,10 +1457,15 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "BEAST_007_青祈_portrait.png",
-      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_007_青祈_portrait.png",
-      "sha256": "4d548de1e6451e65b57e3c64932358707a470637d974ead8e62794832d1492f5"
+      "filename": "BEAST_007_青祈_portrait.webp",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_007_青祈_portrait.webp",
+      "sha256": "c036eb149bc18c6babc9beafe70b5a4742b09f287831ce9ab28d9b4a2f411995",
+      "assetId": "ASSET_BEAST_007_QINGQI",
+      "sharedAssetWith": [
+        "BEAST_007"
+      ]
     },
     {
       "id": "CHAR_066",
@@ -1255,11 +1475,13 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANDIDATE",
-      "filename": "CHAR_066_林惜花_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_066_林惜花_portrait.png",
-      "sha256": "23c261f4bfe333c5e18225da3f14cd6c559efb28ec9b1935e5a32908b64f1935",
-      "artStatus": "造型候選／待作者裁決"
+      "filename": null,
+      "imagePath": null,
+      "sha256": null,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
     },
     {
       "id": "CHAR_067",
@@ -1270,10 +1492,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_067_沈阿寧_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_067_沈阿寧_portrait.png",
-      "sha256": "fc028e590c395a9faa943e147f412a001a82b1ea95342feb2a867cde8ecfc70f"
+      "filename": "CHAR_067_沈阿寧_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_067_沈阿寧_portrait.webp",
+      "sha256": "35604a1289f38e258873b7ba4b39a3e361b8745d365b572adb04ea67cd30d952"
     },
     {
       "id": "CHAR_068",
@@ -1284,10 +1507,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ASI_001_天樞_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/ASI_001_天樞_portrait.png",
-      "sha256": "99823aa4d7afad7cf2cfacf4abec4dd84a64e89c90046ae744b9442540d66a29"
+      "filename": "ASI_001_天樞_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_001_天樞_portrait.webp",
+      "sha256": "680c49e50bb5bb5a01ae4afca857efec31a4e87340b76d40614eecb702858dbf",
+      "assetId": "ASSET_ASI_001_TIANSHU",
+      "sharedAssetWith": [
+        "ASI_001"
+      ]
     },
     {
       "id": "CHAR_069",
@@ -1298,10 +1526,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ASI_003_天璣_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/ASI_003_天璣_portrait.png",
-      "sha256": "c4bd3fc0438eec77de942282ce6f22390df25ee7ec8d979429919186067433ff"
+      "filename": "ASI_003_天璣_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_003_天璣_portrait.webp",
+      "sha256": "2f2743effe2f874b8f14e9b443069095307d891dbd249eb3563227e3d75c5088",
+      "assetId": "ASSET_ASI_003_TIANJI",
+      "sharedAssetWith": [
+        "ASI_003"
+      ]
     },
     {
       "id": "CHAR_070",
@@ -1312,10 +1545,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ASI_004_天璇_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/ASI_004_天璇_portrait.png",
-      "sha256": "477fa228260ef6cef1c262cfa24c21c477cec62bc77f0e2ee7bbe7e36f38ff59"
+      "filename": "ASI_004_天璇_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_004_天璇_portrait.webp",
+      "sha256": "ebc04a578d500275ebe598bafb09289f07307f86bc86758e3d77639322a31945",
+      "assetId": "ASSET_ASI_004_TIANXUAN",
+      "sharedAssetWith": [
+        "ASI_004"
+      ]
     },
     {
       "id": "CHAR_071",
@@ -1326,10 +1564,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ASI_008_幽衡_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/ASI_008_幽衡_portrait.png",
-      "sha256": "3237900f2cd7c60608307c32f17267c4af12dc90a6ac23637dafcae34e98ea49"
+      "filename": "ASI_008_幽衡_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_008_幽衡_portrait.webp",
+      "sha256": "301b831a84f4cf3548ed2210de3866c48ba2efb6db1916f983fed74a1f6d716e",
+      "assetId": "ASSET_ASI_008_YOUHENG",
+      "sharedAssetWith": [
+        "ASI_008"
+      ]
     },
     {
       "id": "CHAR_072",
@@ -1340,10 +1583,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ASI_002_天權_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/ASI_002_天權_portrait.png",
-      "sha256": "8f97b72644a4e9968bcd230fba88b8163d459769310dd0400022d933661910c1"
+      "filename": "ASI_002_天權_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_002_天權_portrait.webp",
+      "sha256": "11ced7c0bb32e9c4fcf113d5824c08d39c64ca4a710ac53736e65d019fb2b3dc",
+      "assetId": "ASSET_ASI_002_TIANQUAN",
+      "sharedAssetWith": [
+        "ASI_002"
+      ]
     },
     {
       "id": "CHAR_073",
@@ -1354,10 +1602,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "MECH_008_慈悲_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/MECH_008_慈悲_portrait.png",
-      "sha256": "59fa3a5dcf4785a0f247bac221ca550138d1ccdd6d045c0c16f96eb83f956819"
+      "filename": "MECH_008_慈悲_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_008_慈悲_portrait.webp",
+      "sha256": "d03d647986f033ee3c0c8e4dc1e29f9b8396f18d2485942c54e80f7540628005",
+      "assetId": "ASSET_MECH_008_CIBEI",
+      "sharedAssetWith": [
+        "MECH_008"
+      ]
     },
     {
       "id": "CHAR_074",
@@ -1367,10 +1620,11 @@
       "era": [
         "太玄紀元"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_074_霍長戈_storycard.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_074_霍長戈_storycard.png",
-      "sha256": "6f37b5bfb54e7e978839d63212c90fd1c0bfca3bcf6d46508954d4fd7ae26eee"
+      "filename": "CHAR_074_霍長戈_storycard.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_074_霍長戈_storycard.webp",
+      "sha256": "afb816f3ac0090ebb325eb2647f92fb6ad3c5b5ca22bac4c51dfc7f113182179"
     },
     {
       "id": "CHAR_075",
@@ -1380,11 +1634,13 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANDIDATE",
-      "filename": "20_景承璟_原生圖.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/20_景承璟_原生圖.png",
-      "sha256": "20731464bb8010aec8b21ba4759ba9221c7ffee948868adc7558bfb5a99b9381",
-      "artStatus": "造型候選／待作者裁決"
+      "filename": null,
+      "imagePath": null,
+      "sha256": null,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
     },
     {
       "id": "CHAR_076",
@@ -1394,11 +1650,13 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANDIDATE",
-      "filename": "18_Adrian_原生圖.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/18_Adrian_原生圖.png",
-      "sha256": "0221960f264ca983526f56edab8afba54e0d2c7253bb560c08b05ea4121754b6",
-      "artStatus": "造型候選／待作者裁決"
+      "filename": null,
+      "imagePath": null,
+      "sha256": null,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
     },
     {
       "id": "CHAR_077",
@@ -1409,11 +1667,13 @@
         "正傳",
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANDIDATE",
-      "filename": "阿滿_R26_原圖候選.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/阿滿_R26_原圖候選.png",
-      "sha256": "b59cdd070a658946a4488e134b0ccb64cc856059ee4bc0eabe963d1e16053d3c",
-      "artStatus": "造型候選／待作者裁決"
+      "filename": null,
+      "imagePath": null,
+      "sha256": null,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
     },
     {
       "id": "CHAR_078",
@@ -1423,11 +1683,13 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANDIDATE",
-      "filename": "CHAR_078_趙大勇_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_078_趙大勇_portrait.png",
-      "sha256": "fdb8fe35190b200de282e25acd508899b52f035f6b949384249fa9d8ad2853d1",
-      "artStatus": "造型候選／待作者裁決"
+      "filename": null,
+      "imagePath": null,
+      "sha256": null,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
     },
     {
       "id": "CHAR_079",
@@ -1439,10 +1701,11 @@
         "正傳",
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_079_赤離_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_079_赤離_portrait.png",
-      "sha256": "d383cf26684451218d8b495a276ab4468535034ec3cd4b244d2f13718cd5128d"
+      "filename": "CHAR_079_赤離_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_079_赤離_portrait.webp",
+      "sha256": "eec1cbdb316132cc6b2d40ccc6a41ceab06af30bdc43f1cd1cf2a784d3e51465"
     },
     {
       "id": "CHAR_080",
@@ -1453,10 +1716,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "BEAST_005_鯤鵬_portrait.png",
-      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_005_鯤鵬_portrait.png",
-      "sha256": "8fd2ec663869a76a92913ee38edb50e37bfc13acef16a2cd42cbd2b1671fc54a"
+      "filename": "BEAST_005_鯤鵬_portrait.webp",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_005_鯤鵬_portrait.webp",
+      "sha256": "47aaf9bd5c5611ae7a20d2d7c7c14f8e0745ead9cad6da799733b8d4e039bdd4",
+      "assetId": "ASSET_BEAST_005_KUNPENG",
+      "sharedAssetWith": [
+        "BEAST_005"
+      ]
     },
     {
       "id": "CHAR_081",
@@ -1468,10 +1736,11 @@
         "正傳",
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_081_扶搖_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_081_扶搖_portrait.png",
-      "sha256": "28d57db600d153aee5dcab7b00500c9ff5e33cd1a0252af86cbffdd1a60194f8"
+      "filename": "CHAR_081_扶搖_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_081_扶搖_portrait.webp",
+      "sha256": "d84ddd188f358d3d76335b08cc942204a862a139120c03b46ebe9fc706644483"
     },
     {
       "id": "CHAR_082",
@@ -1481,10 +1750,15 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "BEAST_009_燭九陰_portrait.png",
-      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_009_燭九陰_portrait.png",
-      "sha256": "d24c88e1d58229f3b76207863786238199f68f558f9787efbf6d4f7a33cf805e"
+      "filename": "BEAST_009_燭九陰_portrait.webp",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_009_燭九陰_portrait.webp",
+      "sha256": "91b193d1cdb271cb2cb20f3dc3174d3bbf8f004815e4e38076c4493aa6848980",
+      "assetId": "ASSET_BEAST_009_ZHUJIUYIN",
+      "sharedAssetWith": [
+        "BEAST_009"
+      ]
     },
     {
       "id": "CHAR_083",
@@ -1495,10 +1769,11 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_083_沈觀弈_storycard.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_083_沈觀弈_storycard.png",
-      "sha256": "8828572fd439932f0aad2afeb7a4fbd3706c3da562e5f11cd63c89251d5ca1f0"
+      "filename": "CHAR_083_沈觀弈_storycard.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_083_沈觀弈_storycard.webp",
+      "sha256": "40dd92200e025d41e6cd2cd4d31b70e08b553580107dedc5e1fa2922132b546e"
     },
     {
       "id": "CHAR_084",
@@ -1509,10 +1784,11 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_084_姬明律_storycard.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_084_姬明律_storycard.png",
-      "sha256": "9145f5259e125a1a46d94d0d99569a0812ae575f877822f2c22f91dbf773c322"
+      "filename": "CHAR_084_姬明律_storycard.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_084_姬明律_storycard.webp",
+      "sha256": "a0a35cc9febbcd849661565dc11965917a7b5e068fd13346a21fe416e1e5a1c6"
     },
     {
       "id": "CHAR_085",
@@ -1523,10 +1799,11 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_085_洛星遙_storycard.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_085_洛星遙_storycard.png",
-      "sha256": "f9b8475e04ba51bbf94b080811c080e280cb90abff044f420514714a1f766936"
+      "filename": "CHAR_085_洛星遙_storycard.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_085_洛星遙_storycard.webp",
+      "sha256": "f91a554213b0e3d0fc9214fa48d7a6a8d1c8c2fbeba5834c43f6e35e12e6f785"
     },
     {
       "id": "CHAR_086",
@@ -1537,10 +1814,15 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ASI_009_歸墟_portrait.png",
-      "imagePath": "/assets/canon/03_ASI_機關/ASI_009_歸墟_portrait.png",
-      "sha256": "b614301888b7028d15497aa7e3427ef087087f60ee666a7bf4af601f39be82b2"
+      "filename": "ASI_009_歸墟_portrait.webp",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_009_歸墟_portrait.webp",
+      "sha256": "7f8f160cf78d974b7395d0c88bd209acbd475d6abeeacb21d3bbb93fba64461c",
+      "assetId": "ASSET_ASI_009_GUIXU",
+      "sharedAssetWith": [
+        "ASI_009"
+      ]
     },
     {
       "id": "CHAR_087",
@@ -1551,10 +1833,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_087_祝明燧_storycard.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_087_祝明燧_storycard.png",
-      "sha256": "e9d3e609a5e58fa68c03b575c54f00281817dd32ba73ff42272dff775fabcfdd"
+      "filename": "CHAR_087_祝明燧_storycard.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_087_祝明燧_storycard.webp",
+      "sha256": "5686771e67c4d24109320be770f7cf8ea488bc0e8e418a3f1ee672eb7eb28107"
     },
     {
       "id": "CHAR_088",
@@ -1565,10 +1848,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_088_顧知玄_storycard.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_088_顧知玄_storycard.png",
-      "sha256": "da13343c2c29187bdadb5912040d5a6c12cc1f4c601cacb02719b9385dde701f"
+      "filename": "CHAR_088_顧知玄_storycard.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_088_顧知玄_storycard.webp",
+      "sha256": "cc69fa1f27b1025eb130644e245dbbe0740ca6edc345c407a22f6805e383faa2"
     },
     {
       "id": "CHAR_089",
@@ -1579,10 +1863,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_089_聞人念_storycard.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_089_聞人念_storycard.png",
-      "sha256": "b83881213acee72fb6ed7ee2421d19c78cefd3e0701ebb8e4c351c6fe1bb044a"
+      "filename": "CHAR_089_聞人念_storycard.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_089_聞人念_storycard.webp",
+      "sha256": "0225b49f05490c067098f1b43d56b46f81230676a90832a900b400b48edc08a2"
     },
     {
       "id": "CHAR_090",
@@ -1593,10 +1878,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_090_蘇青禾_storycard.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_090_蘇青禾_storycard.png",
-      "sha256": "b7399c8feab5a943f56f718ee5108281cfa41edf9725d64ab4a3d31a71b7306a"
+      "filename": "CHAR_090_蘇青禾_storycard.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_090_蘇青禾_storycard.webp",
+      "sha256": "fe928ead3401cbf98418b330930ac4fbdfea1ebc2bfb6da6bbfa6a9d94029bb4"
     },
     {
       "id": "CHAR_091",
@@ -1606,10 +1892,11 @@
       "era": [
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_091_江若岑_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_091_江若岑_portrait.png",
-      "sha256": "d0081f6828937df4e1588356790afd66aeab6e0244569a5cb1fbac1a52b777d8"
+      "filename": "CHAR_091_江若岑_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_091_江若岑_portrait.webp",
+      "sha256": "44c2ee6f84e07656f5d87a3e31507aa052dfc2f7a96db7a31cf764a33a5561d0"
     },
     {
       "id": "CHAR_092",
@@ -1619,10 +1906,11 @@
       "era": [
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_092_Vera_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_092_Vera_portrait.png",
-      "sha256": "2c2e3cb835b0652b82076dd73c1ebc048f76071e857a2a6bc39458d0433c404e"
+      "filename": "CHAR_092_Vera_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_092_Vera_portrait.webp",
+      "sha256": "e5af8d70c3441ad99e4f1db2e1e0a4c4923a2af8cdfde8fb4a2571032bc6dc29"
     },
     {
       "id": "CHAR_093",
@@ -1632,10 +1920,11 @@
       "era": [
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_093_Noah_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_093_Noah_portrait.png",
-      "sha256": "2a6eb9771bce029e624c8e4c66bd1e3960c0311ccd3d6dafc0a602b2ef41bcfb"
+      "filename": "CHAR_093_Noah_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_093_Noah_portrait.webp",
+      "sha256": "31c2e1e657dd5dbc2a6b457f48726b1522c113349dc91d9dccdba4b5fad4bb9b"
     },
     {
       "id": "CHAR_094",
@@ -1645,10 +1934,11 @@
       "era": [
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "CHAR_094_Sora_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_094_Sora_portrait.png",
-      "sha256": "69205523f117b8efb0af24f8eb6578df69f92e126bd88fe35a9e536e07e830b3"
+      "filename": "CHAR_094_Sora_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_094_Sora_portrait.webp",
+      "sha256": "dd9c4d1583dbe3bdcfda933d79bea7e4793bd82e2da66eb7f0c3616d29baedd2"
     },
     {
       "id": "CHAR_095",
@@ -1658,11 +1948,11 @@
       "era": [
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "WHFS_UND_CHAR_U01_ViktorSterling_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U01_ViktorSterling_portrait.png",
-      "sha256": "d1ad9ab59f75116386fdf213de7ecef815cb93458bbc08972a0bfe5c69ad01c8",
-      "driveFileId": "1pLdENkVvumb3PRelbtv7CtWyFJGhbsJI"
+      "filename": "WHFS_UND_CHAR_U01_ViktorSterling_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U01_ViktorSterling_portrait.webp",
+      "sha256": "53b9a4c1008f1f69a2769dad58884bf416cd3082fcb5cba9ef113f752bdb97fc"
     },
     {
       "id": "CHAR_096",
@@ -1672,12 +1962,12 @@
       "era": [
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "WHFS_UND_CHAR_U06_ElenaCarson_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U06_ElenaCarson_portrait.png",
-      "sha256": "27035f74b6e2d6b95bc592053b142277af1afe2b411b0dd08a78ba76d172d756",
-      "driveFileId": "1oFEhMk9ljvAygNmAhVPgj_qtW_b9ORZD",
-      "note": "嚴禁以 U06B 劇情反轉變體取代主立繪"
+      "filename": "WHFS_UND_CHAR_U06_ElenaCarson_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U06_ElenaCarson_portrait.webp",
+      "sha256": "53822d10757a4e90d747167636dcad7745963f53950d0db22e95aa45395e861e",
+      "note": "正式主立繪已鎖定（嚴禁以劇情反轉變體覆蓋）"
     },
     {
       "id": "CHAR_097",
@@ -1687,11 +1977,11 @@
       "era": [
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "WHFS_UND_CHAR_U02_PriyaMenon_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U02_PriyaMenon_portrait.png",
-      "sha256": "c9c349b315687af2681563237813452d9f3bac81c506f8f11dcfcb32217fcc54",
-      "driveFileId": "1p7p-gfxdkq5BBAjrjPYwA_F6QgODRE4u"
+      "filename": "WHFS_UND_CHAR_U02_PriyaMenon_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U02_PriyaMenon_portrait.webp",
+      "sha256": "cbfc539806bcc1e5a453a4604f18ac9628071543c624ad117e5ee3a544b9a445"
     },
     {
       "id": "CHAR_098",
@@ -1701,11 +1991,11 @@
       "era": [
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "WHFS_UND_CHAR_U03_KenjiTakasaki_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U03_KenjiTakasaki_portrait.png",
-      "sha256": "6b03dd6fe4ed6c554cda74e2902c88bd05eff9ae51c1d182741f6bd57d8c7dc2",
-      "driveFileId": "1UiZq5W1wvpWtkoxX8ZKdpLu0JYczihAW"
+      "filename": "WHFS_UND_CHAR_U03_KenjiTakasaki_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U03_KenjiTakasaki_portrait.webp",
+      "sha256": "6576edd16ff114af45008bfdc60b41d845b5f75b78b44d14527082a2c0742615"
     },
     {
       "id": "CHAR_099",
@@ -1715,27 +2005,11 @@
       "era": [
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "WHFS_UND_CHAR_U04_ClaireSterling_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U04_ClaireSterling_portrait.png",
-      "sha256": "fbdbef203ebda61ce16c4cbf2bf67b86c8a79d2ade8713c0ac5dc2efe82cfa9e",
-      "driveFileId": "1wDDLAph4DoE3g-AID7Irn43G-xCpJD0B"
-    },
-    {
-      "id": "CHAR_100",
-      "name": "梁警探",
-      "category": "featured_character",
-      "group": "後傳《未寄之海》下城核心搭檔／純血肉資深刑警",
-      "era": [
-        "後傳"
-      ],
-      "status": "LEGACY",
-      "filename": "WHFS_UND_CHAR_L01_DetectiveLeung_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/legacy/WHFS_UND_CHAR_L01_DetectiveLeung_portrait.png",
-      "sha256": "94866a89bc386636511bdde769c3e8e1f5dde4327d305342225d6a8d80a6d1e8",
-      "driveFileId": "1-cXvlYrjp70k6N7qgr3Ki7ubTGKubrXv",
-      "artStatus": "LEGACY／非現行正史（卷一 v3 已淘汰）",
-      "note": "卷一 v3 已淘汰原有職能及稱謂；保留舊圖與歷史條目，排除於現行缺圖清單之外，嚴禁錯配給其他角色"
+      "filename": "WHFS_UND_CHAR_U04_ClaireSterling_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U04_ClaireSterling_portrait.webp",
+      "sha256": "9975785bd13f87f6b1a49f5dbd10691a2f302cf383e6756865d719375bd36f89"
     },
     {
       "id": "CHAR_101",
@@ -1745,11 +2019,13 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANDIDATE",
-      "filename": "19_陸靜儀_原生圖.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/19_陸靜儀_原生圖.png",
-      "sha256": "59704baee75f30427a6feda2cab3214c761646bc4484387e9727752c3086b14f",
-      "artStatus": "造型候選／待作者裁決"
+      "filename": null,
+      "imagePath": null,
+      "sha256": null,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
     },
     {
       "id": "CHAR_102",
@@ -1759,11 +2035,13 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANDIDATE",
-      "filename": "21_阿晏_原生圖.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/21_阿晏_原生圖.png",
-      "sha256": "fba3267945e7c06dadd2905b77e3aa2d575df5bb33b47949323e313de12a6d8a",
-      "artStatus": "造型候選／待作者裁決"
+      "filename": null,
+      "imagePath": null,
+      "sha256": null,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
     },
     {
       "id": "CHAR_103",
@@ -1773,11 +2051,13 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANDIDATE",
-      "filename": "22_荀度_原生圖.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/22_荀度_原生圖.png",
-      "sha256": "d39ad080aac39ab30518fe144cd24764be3ae3683d20431a938b1a4d0fd04c10",
-      "artStatus": "造型候選／待作者裁決"
+      "filename": null,
+      "imagePath": null,
+      "sha256": null,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
     },
     {
       "id": "CHAR_104",
@@ -1787,13 +2067,12 @@
       "era": [
         "後傳"
       ],
-      "status": "CANDIDATE",
-      "filename": "WHFS_UN_CHAR_ChenGuodong_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/candidates/WHFS_UN_CHAR_ChenGuodong_portrait.png",
-      "sha256": "4575dc5596fb240f3020da0f9495da6c0f4916a020b0d8373b3d7312c009ec4b",
-      "driveFileId": "1D3eW1R3q6T9-apvUzq4dxGc55Z8bdbpg",
-      "artStatus": "候選預覽／待作者批准",
-      "note": "暫列候選預覽；未經作者批准不升格正式正史主圖"
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "WHFS_UN_CHAR_ChenGuodong_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UN_CHAR_ChenGuodong_portrait.webp",
+      "sha256": "937bc5fb5f4a353dd923a639c79186a9422b6836476a5d1f43132aeef453d0bf",
+      "note": "AR-03 驗收通過升格（純血肉、右機械義腿、廉價薄荷鐵盒、舊港碼頭）"
     },
     {
       "id": "CHAR_105",
@@ -1803,11 +2082,11 @@
       "era": [
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "WHFS_UND_CHAR_M03_MatteoRossi_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_M03_MatteoRossi_portrait.png",
-      "sha256": "643120643d66cbcda1e14709d40db6bd6168b751db209ecd799d601247e0c4e2",
-      "driveFileId": "1EyL-ZUQn6DbYn-p4qg3KIJQC_9i6XZ7h"
+      "filename": "WHFS_UND_CHAR_M03_MatteoRossi_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_M03_MatteoRossi_portrait.webp",
+      "sha256": "36a10edd40db79050b0d8bc0f2b490326d613185379fbc3b98f21f1ed4c484b8"
     },
     {
       "id": "CHAR_106",
@@ -1817,11 +2096,11 @@
       "era": [
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "WHFS_UND_CHAR_L04_HannahOkafor_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_L04_HannahOkafor_portrait.png",
-      "sha256": "480738113d47070193b7e278c15c1a498dd2600863e7ee4fec3a4ba4ce55b0bc",
-      "driveFileId": "1QQEH4v4yC5VN1CV0cWmdb4dB_Ch8WU5i"
+      "filename": "WHFS_UND_CHAR_L04_HannahOkafor_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_L04_HannahOkafor_portrait.webp",
+      "sha256": "8943534e146cd420dfd06a49c24f399d6ccd71a7fc69ef02379f2c9ad121eaa1"
     },
     {
       "id": "CHAR_107",
@@ -1831,11 +2110,11 @@
       "era": [
         "後傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "WHFS_UND_CHAR_L02_CarlosMendoza_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_L02_CarlosMendoza_portrait.png",
-      "sha256": "2399636a095e485b4c1641ef756373ef3c2f555735508708a0e9931cca20976a",
-      "driveFileId": "1xbqwxB6ASaEAV5OH_j7yRenOzYL8eQXJ"
+      "filename": "WHFS_UND_CHAR_L02_CarlosMendoza_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_L02_CarlosMendoza_portrait.webp",
+      "sha256": "a3fdbb4eed5f005a97fc08aa30e2d5802b82cc0783e067e76090f3a71c7621fd"
     },
     {
       "id": "CHAR_108",
@@ -1845,13 +2124,28 @@
       "era": [
         "後傳"
       ],
-      "status": "CANDIDATE",
-      "filename": "WHFS_UN_COUNCIL_03_Magnus_portrait.png",
-      "imagePath": "/assets/canon/01_CHAR_人物/candidates/WHFS_UN_COUNCIL_03_Magnus_portrait.png",
-      "sha256": "42e2fa97e177404a57e0a88185678fc2a37b5ee69e8d4e5414c2f64183f247a0",
-      "driveFileId": "1z33ze_Ak-t07XJzSlcrnGFVdm_R88A_R",
-      "artStatus": "候選預覽／待作者批准",
-      "note": "暫列候選預覽；未經作者批准不升格正式正史主圖"
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "WHFS_UN_COUNCIL_03_Magnus_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UN_COUNCIL_03_Magnus_portrait.webp",
+      "sha256": "3ac37e9b9841563278f37c5a7eddf02f0c030712d46d5a284221e5c101927033",
+      "imageSpoilerTier": "endgame",
+      "note": "AR-03 驗收通過升格（純自然人形，無嵌體裝甲，戰甲外置）"
+    },
+    {
+      "id": "CHAR_109",
+      "name": "娜迪亞",
+      "category": "featured_character",
+      "group": "重點人物",
+      "era": [
+        "後傳"
+      ],
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "WHFS_UND_CHAR_L05_Nadia_portrait.webp",
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_L05_Nadia_portrait.webp",
+      "sha256": "3298b844221d4131409400084d19374927e79af5fb2ca17185a87f45c4119e69",
+      "note": "AR-02 獨立正史條目（五年前外海失蹤未歸，狀態未定；不與阿晴或海事聯絡員合併）"
     },
     {
       "id": "LOC_001",
@@ -1862,10 +2156,11 @@
         "前傳",
         "雨城"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_001_雨城空中航廊_portrait.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_001_雨城空中航廊_portrait.png",
-      "sha256": "bc1d69a37eda1a4c3bba1d74e267224c167c6ea97b2455500e91432836c9cd75"
+      "filename": "LOC_001_雨城空中航廊_portrait.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_001_雨城空中航廊_portrait.webp",
+      "sha256": "fb5d9f660ba0ce615cd30edd6b73efcab175a6669b03ede9dd9e10e072cc836e"
     },
     {
       "id": "LOC_002",
@@ -1876,10 +2171,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_002_山腹銀壁_portrait.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_002_山腹銀壁_portrait.png",
-      "sha256": "c484200cc1b6fa1555fef68adcaf8e5be18f3cb1f5944a90df9df212bc26893f"
+      "filename": "LOC_002_山腹銀壁_portrait.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_002_山腹銀壁_portrait.webp",
+      "sha256": "07491c906e98c3ec5fc83b94ad0648580d0f3b066ddac5574ae695c193bd9d69"
     },
     {
       "id": "LOC_003",
@@ -1889,10 +2185,11 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_003_太玄初立開國授印_portrait.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_003_太玄初立開國授印_portrait.png",
-      "sha256": "229f8f99da81ca592f9877864be4eeeb58bfdda371e44c0540d9afa9fffc336c"
+      "filename": "LOC_003_太玄初立開國授印_portrait.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_003_太玄初立開國授印_portrait.webp",
+      "sha256": "2279115be34b3b7df1bb35de1853006f4e7ada8e592ea4342f3a31a58d2800fb"
     },
     {
       "id": "LOC_004",
@@ -1903,10 +2200,15 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_004_自由城_portrait.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_004_自由城_portrait.png",
-      "sha256": "5c9b66026fc741bb5bdb124cbc04d13d36d10a54e5941972429f06db78e7d329"
+      "filename": "LOC_004_自由城_portrait.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_004_自由城_portrait.webp",
+      "sha256": "a42c601073554b4cd23c54cebb96008664b21bfb6c03b3fac7e4b28eba5864f2",
+      "assetId": "ASSET_LOC_004_FREE_CITY",
+      "sharedAssetWith": [
+        "SECT_004"
+      ]
     },
     {
       "id": "LOC_005",
@@ -1916,10 +2218,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_005_無相鏡城外廊_portrait.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_005_無相鏡城外廊_portrait.png",
-      "sha256": "b141083612b585608b3e58dcdc6591955f8e577d416ed0bf578734ce15028967"
+      "filename": "LOC_005_無相鏡城外廊_portrait.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_005_無相鏡城外廊_portrait.webp",
+      "sha256": "bcf1a9ceb5c6e7c716ffbf62a1d13abdc8fe15393c4cb348212caa271f0e04df"
     },
     {
       "id": "LOC_006",
@@ -1930,10 +2233,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_006_九環白塔_portrait.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_006_九環白塔_portrait.png",
-      "sha256": "43222cf320619485e823f75f80f94335d18358afb0252830979325c51e75c34b"
+      "filename": "LOC_006_九環白塔_portrait.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_006_九環白塔_portrait.webp",
+      "sha256": "632199d603eb9914b691a417bb50b039c2a2eb606e25f264eb6bc0d70a0c611a"
     },
     {
       "id": "LOC_007",
@@ -1943,10 +2247,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_007_大胤皇城_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_007_大胤皇城_concept.png",
-      "sha256": "b164b8bac35704ebc0003a47b22c2f08079b775fbade3f3bef71fb9d5adc1f5d"
+      "filename": "LOC_007_大胤皇城_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_007_大胤皇城_concept.webp",
+      "sha256": "4953cff26975e27d31c30f9f21e43cd36e165a5a8199d420ccc48a66388fc3f9"
     },
     {
       "id": "LOC_008",
@@ -1956,10 +2261,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_008_洛川與醉月樓_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_008_洛川與醉月樓_concept.png",
-      "sha256": "ef6941f047cfd94321c674ed8e74c4b24a5f6c946e56dbb80de9fc4f6dacf631"
+      "filename": "LOC_008_洛川與醉月樓_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_008_洛川與醉月樓_concept.webp",
+      "sha256": "b4433ede02cf282f9fa185c43b602ea4649fce30f18963bb84b400c72f742df3"
     },
     {
       "id": "LOC_009",
@@ -1969,10 +2275,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_009_寒石鎮與鎮北堡_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_009_寒石鎮與鎮北堡_concept.png",
-      "sha256": "e5027a4077080adaa82b8575d4efd9cc178d3e9df74b7b75e914d54fa5960d82"
+      "filename": "LOC_009_寒石鎮與鎮北堡_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_009_寒石鎮與鎮北堡_concept.webp",
+      "sha256": "94243909aa772e3f73cd4529ea4b48537ef7baecfbc6b4ccef2b1f1ce22edba9"
     },
     {
       "id": "LOC_010",
@@ -1983,10 +2290,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_010_長夜城與萬人之墓_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_010_長夜城與萬人之墓_concept.png",
-      "sha256": "b86c9c6711194ccb94d0974d2b35787db1558f02e8fadd1bf2858a500bee1266"
+      "filename": "LOC_010_長夜城與萬人之墓_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_010_長夜城與萬人之墓_concept.webp",
+      "sha256": "86f86b255f109b85c0b653a3c8098b70498730843cb5301bd7786d82e5309e08"
     },
     {
       "id": "LOC_011",
@@ -1996,10 +2304,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_011_黑石鎮與白石關_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_011_黑石鎮與白石關_concept.png",
-      "sha256": "1d5b0c6e906f4409f231f3115fe0db3ecc4a1bdaa6c8127a5a763c767384d531"
+      "filename": "LOC_011_黑石鎮與白石關_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_011_黑石鎮與白石關_concept.webp",
+      "sha256": "70d29660e504525cdd80332ce682c9f6a3d8f75a8c4db5f4eeec20ac95630fdc"
     },
     {
       "id": "LOC_012",
@@ -2009,10 +2318,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_012_青石鎮與永夜村_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_012_青石鎮與永夜村_concept.png",
-      "sha256": "572ee787fc72beeeec5666b7100e48c543807e9043872da2e36fc03af949570b"
+      "filename": "LOC_012_青石鎮與永夜村_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_012_青石鎮與永夜村_concept.webp",
+      "sha256": "bbbc2de2d9593a4bf95f197b7beead783556fbaf9af540e2b9b848a565952de3"
     },
     {
       "id": "LOC_013",
@@ -2022,10 +2332,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_013_百花谷與斷劍山_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_013_百花谷與斷劍山_concept.png",
-      "sha256": "558a6d69b4ae2b3ca756bce7ce9aad18a2ed051045128a849eeb9e4d1076d22a"
+      "filename": "LOC_013_百花谷與斷劍山_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_013_百花谷與斷劍山_concept.webp",
+      "sha256": "96f1e0a2717a9aa288a323de62ac717a870da2d07377a710357f727e394d0773"
     },
     {
       "id": "LOC_014",
@@ -2036,10 +2347,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_014_萬生之都_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_014_萬生之都_concept.png",
-      "sha256": "327df2e708ec435b06ee927eb1d6c0961a8f5c1e90ef3b64754b900d6d91da64"
+      "filename": "LOC_014_萬生之都_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_014_萬生之都_concept.webp",
+      "sha256": "7c8cc8d9008e6f7652ef38eeaa7769752c29a4d4808226ffd54aa462d71be0e4"
     },
     {
       "id": "LOC_015",
@@ -2049,10 +2361,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_015_沉珠港與碧潮城_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_015_沉珠港與碧潮城_concept.png",
-      "sha256": "7dac98dd6f7e418ce35159764b240fb3c0dbcfeb6f437cbe18990e7d87f13624"
+      "filename": "LOC_015_沉珠港與碧潮城_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_015_沉珠港與碧潮城_concept.webp",
+      "sha256": "d58f88ea9055c27719dabb1a88794785cd84edfe3bc20e1d032ba29a15633ea6"
     },
     {
       "id": "LOC_016",
@@ -2063,10 +2376,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_016_聚海天宮與海天之界_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_016_聚海天宮與海天之界_concept.png",
-      "sha256": "e1ba8ca4be62339ee70965027e0687f93f1cbe180eb0565d270b2f588e9a0de3"
+      "filename": "LOC_016_聚海天宮與海天之界_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_016_聚海天宮與海天之界_concept.webp",
+      "sha256": "0172d461a6b3a74b754d16e9f482786e30b971636b40a2a051c779cc46a6e615"
     },
     {
       "id": "LOC_017",
@@ -2076,10 +2390,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_017_中州藏劍山莊_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_017_中州藏劍山莊_concept.png",
-      "sha256": "cca11db72276fbb3a213d4184cf567829c6d813c0bc073293898a9f5ed43d6b7"
+      "filename": "LOC_017_中州藏劍山莊_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_017_中州藏劍山莊_concept.webp",
+      "sha256": "2a2cd5ffb8c019b9d9e4819732ac9a971db2c4282eee9f7e7e0af0a3790eb7fe"
     },
     {
       "id": "LOC_018",
@@ -2089,10 +2404,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_018_大梵山古寺_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_018_大梵山古寺_concept.png",
-      "sha256": "79cade231b272f2991f663e9ba8debe0920e8874c9bfd3888ae9d429e7b76107"
+      "filename": "LOC_018_大梵山古寺_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_018_大梵山古寺_concept.webp",
+      "sha256": "8cd9abaaaf38f5ee1a9080eff1652de59a4f84cd31de082b29552c8b5eb06d2e"
     },
     {
       "id": "LOC_019",
@@ -2102,10 +2418,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_019_幽冥谷與九幽殿_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_019_幽冥谷與九幽殿_concept.png",
-      "sha256": "8570dd82fdee59d884fc03932e8735d14b9e769a079b676d0c0f5d5e290baf37"
+      "filename": "LOC_019_幽冥谷與九幽殿_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_019_幽冥谷與九幽殿_concept.webp",
+      "sha256": "d3c05a82ae4a325750baec649de981724f67b0cf58267c9f03d9a8abb813332c"
     },
     {
       "id": "LOC_020",
@@ -2115,10 +2432,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_020_中州天機閣與八角議事堂_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_020_中州天機閣與八角議事堂_concept.png",
-      "sha256": "c67092bfe2d8a7978c9fcae4ea6ab2429432e32f7f464ad1f42b84a028219356"
+      "filename": "LOC_020_中州天機閣與八角議事堂_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_020_中州天機閣與八角議事堂_concept.webp",
+      "sha256": "e4c6c709a7013f42ce8cbfeaa5ab17f25c95427d79cfbf508fe953884d776be3"
     },
     {
       "id": "LOC_021",
@@ -2129,10 +2447,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_021_月狐城_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_021_月狐城_concept.png",
-      "sha256": "778c536b806b638f5b748916086d143fd8da253f49bd24af8202864216b1c7ce"
+      "filename": "LOC_021_月狐城_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_021_月狐城_concept.webp",
+      "sha256": "fb377871088d0834897facdaebb3cd912ad00d1b993e84ecb976fc8de77c31c7"
     },
     {
       "id": "LOC_022",
@@ -2143,10 +2462,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_022_開陽石壁與日環遺跡_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_022_開陽石壁與日環遺跡_concept.png",
-      "sha256": "505bd8612a60d82aa442e4ff531c2d3413962694f93e250bfe43f9a2b0c54c36"
+      "filename": "LOC_022_開陽石壁與日環遺跡_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_022_開陽石壁與日環遺跡_concept.webp",
+      "sha256": "53b44a8a218d6fc664e9fe863c3ba6e39670bfc515b6e415f9b53986cf9b8da0"
     },
     {
       "id": "LOC_023",
@@ -2156,10 +2476,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_023_北境軍府與三十二軍堡_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_023_北境軍府與三十二軍堡_concept.png",
-      "sha256": "2c64103e1bb22b31ce43b27aa0818bcd60d8b9d2da90843f8a1542bb0bcca980"
+      "filename": "LOC_023_北境軍府與三十二軍堡_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_023_北境軍府與三十二軍堡_concept.webp",
+      "sha256": "5174636d2f04ff025920d9f571a0f6734872fd5b1614d11a00971e5badb46199"
     },
     {
       "id": "LOC_024",
@@ -2169,10 +2490,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_024_東海龍庭與九龍殿_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_024_東海龍庭與九龍殿_concept.png",
-      "sha256": "749267c4b3bceeb7cbacd87d82a6baa9b9b4d3d6d036f8bfaa2754aaba83509d"
+      "filename": "LOC_024_東海龍庭與九龍殿_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_024_東海龍庭與九龍殿_concept.webp",
+      "sha256": "8a4245a92794949b9261580a10f4c45e04f5f8c792faf526f83c74407915f638"
     },
     {
       "id": "LOC_025",
@@ -2182,10 +2504,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_025_西荒大漠與沙海商道_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_025_西荒大漠與沙海商道_concept.png",
-      "sha256": "6695e5613fe07372c554615ecfd6f474b610195bac99567a3ed0679b50fbffcb"
+      "filename": "LOC_025_西荒大漠與沙海商道_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_025_西荒大漠與沙海商道_concept.webp",
+      "sha256": "bc5a968427f1693444faa7e751a79256c2c7adcf1814a39e3989adcadc331f2a"
     },
     {
       "id": "LOC_026",
@@ -2195,10 +2518,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_026_北境幽淵族安置地_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_026_北境幽淵族安置地_concept.png",
-      "sha256": "f917f3f39c07945c36a8bd6cbe5362f303ebbd1d80c85b2794a28fb37c59b01e"
+      "filename": "LOC_026_北境幽淵族安置地_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_026_北境幽淵族安置地_concept.webp",
+      "sha256": "c0330444752b2393fb19adb9ce1ff8231e53fecf773e396ecac79b15b8638fb8"
     },
     {
       "id": "LOC_027",
@@ -2208,10 +2532,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_027_北境白虎古域與石殿_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_027_北境白虎古域與石殿_concept.png",
-      "sha256": "b35670888122773a1a631c9ed8799952f801dbefec85fffbcec2e77941bac030"
+      "filename": "LOC_027_北境白虎古域與石殿_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_027_北境白虎古域與石殿_concept.webp",
+      "sha256": "be448e46f62b0243804d265a9de2be9a375d205e8d747d0513b3adb5bbd42281"
     },
     {
       "id": "LOC_028",
@@ -2221,10 +2546,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_028_天淵五域地理總覽_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_028_天淵五域地理總覽_concept.png",
-      "sha256": "ddce914d724313a825fef31b85c41830726b2a96a4cf146a89b4a449b76a063b"
+      "filename": "LOC_028_天淵五域地理總覽_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_028_天淵五域地理總覽_concept.webp",
+      "sha256": "1aa37443ea883911ee2645c4b09ac876404992035d682bdee60447333c0a73ae"
     },
     {
       "id": "LOC_029",
@@ -2235,10 +2561,15 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_029_太玄史錄庫_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_029_太玄史錄庫_concept.png",
-      "sha256": "2ab8a160cb04f5eee9bb4ad53688190fd494ea3d50c4f6571877ede471f5f1e1"
+      "filename": "LOC_029_太玄史錄庫_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_029_太玄史錄庫_concept.webp",
+      "sha256": "340891eae013541f2ace790174c2aa74ee367a9b07536c230fe63a9fc23e2d06",
+      "assetId": "ASSET_LOC_029_SHILUKU",
+      "sharedAssetWith": [
+        "SECT_021"
+      ]
     },
     {
       "id": "LOC_030",
@@ -2249,10 +2580,15 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_030_河城大議堂與財賦院_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_030_河城大議堂與財賦院_concept.png",
-      "sha256": "a49cf0cf1b334cf8465c1dd99458f6788b2c243f99433c2ad9abdb18b9280085"
+      "filename": "LOC_030_河城大議堂與財賦院_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_030_河城大議堂與財賦院_concept.webp",
+      "sha256": "0a6c70ceef460028bb4036937a7e4f7d4be6e5df06823df893895a465f5eb598",
+      "assetId": "ASSET_LOC_030_HECHENG",
+      "sharedAssetWith": [
+        "SECT_020"
+      ]
     },
     {
       "id": "LOC_031",
@@ -2263,10 +2599,15 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_031_城南四城共醫舍_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_031_城南四城共醫舍_concept.png",
-      "sha256": "c0e354fe67f102f87cd2464f3a30d2b460edd5bf74194d7bc4249d46723ee7ad"
+      "filename": "LOC_031_城南四城共醫舍_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_031_城南四城共醫舍_concept.webp",
+      "sha256": "d39b9d4c5e6a4fadceeb2e4a48f55ed86a6988af1ef8407f9bc34a6192b9f1e6",
+      "assetId": "ASSET_LOC_031_YISHE",
+      "sharedAssetWith": [
+        "SECT_024"
+      ]
     },
     {
       "id": "LOC_032",
@@ -2277,10 +2618,15 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_032_西郊天工院_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_032_西郊天工院_concept.png",
-      "sha256": "e32bd31be834f21db3e46c1b65f5715b81d82b1f3fddaf9c7308f68ef3bb2eea"
+      "filename": "LOC_032_西郊天工院_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_032_西郊天工院_concept.webp",
+      "sha256": "438c4a6a6bd766b4914d17e690ff71773e91e58fc6b97dfb7c1abfb614028d11",
+      "assetId": "ASSET_LOC_032_TIANGONG",
+      "sharedAssetWith": [
+        "SECT_022"
+      ]
     },
     {
       "id": "LOC_033",
@@ -2291,10 +2637,11 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_033_極北雪峰古塔_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_033_極北雪峰古塔_concept.png",
-      "sha256": "858f185222f9caaa3378d9339815c98983d6e2cce5b1bb152af5942895ad3e1d"
+      "filename": "LOC_033_極北雪峰古塔_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_033_極北雪峰古塔_concept.webp",
+      "sha256": "9f97398cb68bf2cc611677492ac2d88767f326cee7cf4b4ae754293bb1784b1b"
     },
     {
       "id": "LOC_034",
@@ -2305,10 +2652,11 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_034_西郊青松學舍_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_034_西郊青松學舍_concept.png",
-      "sha256": "192d5b285e97da5bda6cd7cf8520b1caa302ecc9fcf3f51380d4f87b50648dc1"
+      "filename": "LOC_034_西郊青松學舍_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_034_西郊青松學舍_concept.webp",
+      "sha256": "8871056a21b99c814667f8d89188ce60860c1efdca2b669e2cf90e026e71cc8e"
     },
     {
       "id": "LOC_035",
@@ -2318,23 +2666,15 @@
       "era": [
         "後傳"
       ],
-      "status": "NEEDS_REVIEW",
-      "filename": null,
-      "imagePath": null,
-      "sha256": null,
-      "unresolvedReason": "Tier 2 找到 2 張同名候選圖，為避免誤配暫不自動指定主圖",
-      "reviewCandidates": [
-        {
-          "filename": "下城舊港與雲幕塔群_concept.png",
-          "webPath": "/assets/scenes/sequel_v1/下城舊港與雲幕塔群_concept.png",
-          "sha256": "8286e1e6ec5a37d21dd9fc51a57e1a3c4a5c2b562a2e37ae57562e9f9611e77d"
-        },
-        {
-          "filename": "盲波破曉的下城舊港_concept.png",
-          "webPath": "/assets/scenes/sequel_v1/盲波破曉的下城舊港_concept.png",
-          "sha256": "64e0aa2b6677d002e9d3a2b4eab9e47e161e647d3926d944654fe371e74d9962"
-        }
-      ]
+      "entryCanonStatus": "CANON",
+      "status": "LOCATION_REFERENCE",
+      "filename": "下城舊港與雲幕塔群_concept.webp",
+      "imagePath": "/assets/scenes/sequel_v1/下城舊港與雲幕塔群_concept.webp",
+      "sha256": "e77b6a1e462d20c2feb39ded35cb8a1821963d286719fbe102c80a3cfb6c995c",
+      "assetId": "sequel_v1__下城舊港與雲幕塔群",
+      "imageSpoilerTier": "sequel",
+      "artStatus": "核定場景參考（共用卷一第01章場景圖）",
+      "note": "AR-04：鎖定正史確認「潮下舊港＝下城舊港」，共用單一 WebP"
     },
     {
       "id": "LOC_036",
@@ -2344,10 +2684,15 @@
       "era": [
         "後傳"
       ],
-      "status": "CANON",
-      "filename": "雲幕塔群百零八樓董事會_concept.png",
-      "imagePath": "/assets/scenes/sequel_v1/雲幕塔群百零八樓董事會_concept.png",
-      "sha256": "60c60ff965b526b1174795d7dacf080a4ec05dc0375fd1a5ae6c59bd33d2df4d"
+      "entryCanonStatus": "CANON",
+      "status": "LOCATION_REFERENCE",
+      "filename": "雲幕塔群百零八樓董事會_concept.webp",
+      "imagePath": "/assets/scenes/sequel_v1/雲幕塔群百零八樓董事會_concept.webp",
+      "sha256": "5fcd9162a2b5d9d065f15192b10a04a9572e416e84996cf8cef317b6baed2f66",
+      "assetId": "sequel_v1__雲幕塔群百零八樓董事會",
+      "imageSpoilerTier": "sequel",
+      "artStatus": "核定場景參考（共用卷一第14章場景圖）",
+      "note": "AR-05：沿用 16:9 場景橫幅，完整顯示不裁切"
     },
     {
       "id": "LOC_037",
@@ -2357,23 +2702,15 @@
       "era": [
         "後傳"
       ],
-      "status": "NEEDS_REVIEW",
-      "filename": null,
-      "imagePath": null,
-      "sha256": null,
-      "unresolvedReason": "Tier 2 找到 2 張同名候選圖，為避免誤配暫不自動指定主圖",
-      "reviewCandidates": [
-        {
-          "filename": "DEEP07水下接駁巨廳_concept.png",
-          "webPath": "/assets/scenes/sequel_v1/DEEP07水下接駁巨廳_concept.png",
-          "sha256": "1617a1f0a59449f7b29572fbb178d5bd7dfb36d6f96398997a99a240e4027f78"
-        },
-        {
-          "filename": "深海主控巨殿_concept.png",
-          "webPath": "/assets/scenes/sequel_v1/深海主控巨殿_concept.png",
-          "sha256": "3336d8832ba0bf3be87fa913cf68ed116d1d5fa08c1216920c3a1190536dffd0"
-        }
-      ]
+      "entryCanonStatus": "CANON",
+      "status": "LOCATION_REFERENCE",
+      "filename": "深海主控巨殿_concept.webp",
+      "imagePath": "/assets/scenes/sequel_v1/深海主控巨殿_concept.webp",
+      "sha256": "5796401b3835cde8da37c8e4f108b7b3ef459788caf7f4f484283464781386e7",
+      "assetId": "sequel_v1__深海主控巨殿",
+      "imageSpoilerTier": "endgame",
+      "artStatus": "核定場景參考（共用卷一第25章場景圖）",
+      "note": "AR-04：鎖定正史確認匹配，共用單一 WebP，依章節劇透級別保護"
     },
     {
       "id": "LOC_038",
@@ -2383,11 +2720,14 @@
       "era": [
         "後傳"
       ],
-      "status": "MISSING",
-      "filename": null,
-      "imagePath": null,
-      "sha256": null,
-      "note": "尚未找到符合正文的正式環境圖，保留 MISSING 狀態，嚴禁以其他劇情圖冒充",
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "LOC_038_新自由城海上自治群島_concept.webp",
+      "imagePath": "/assets/scenes/sequel_v2/LOC_038_新自由城海上自治群島_concept.webp",
+      "sha256": "2485adb2f291f652860de9c14ad17c81e719c30a701d5a2aa630aa292bdd5696",
+      "assetId": "sequel_v2__LOC_038_新自由城海上自治群島",
+      "imageSpoilerTier": "sequel",
+      "note": "AR-06：已核對鎖定卷二第02章並通過視覺驗收，正式 WebP 上線",
       "chapterNote": "卷二第02章"
     },
     {
@@ -2398,11 +2738,14 @@
       "era": [
         "後傳"
       ],
-      "status": "MISSING",
-      "filename": null,
-      "imagePath": null,
-      "sha256": null,
-      "note": "尚未找到符合正文的正式環境圖，保留 MISSING 狀態，嚴禁以其他劇情圖冒充",
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "LOC_039_深海舊水塢_concept.webp",
+      "imagePath": "/assets/scenes/sequel_v2/LOC_039_深海舊水塢_concept.webp",
+      "sha256": "4496e12d7c8d101c20b1b927e770a59fb4966525589db52494fd568271c23340",
+      "assetId": "sequel_v2__LOC_039_深海舊水塢",
+      "imageSpoilerTier": "sequel",
+      "note": "AR-06：已核對鎖定卷二第10章並通過視覺驗收，正式 WebP 上線",
       "chapterNote": "卷二第10章"
     },
     {
@@ -2413,10 +2756,15 @@
       "era": [
         "後傳"
       ],
-      "status": "CANON",
-      "filename": "白帝巡界雪線_concept.png",
-      "imagePath": "/assets/scenes/sequel_v2/白帝巡界雪線_concept.png",
-      "sha256": "694ca0a8ea7ac4b40b955d3dc12ba3b6bbeae83752ba1eb20ac470608d8253f1"
+      "entryCanonStatus": "CANON",
+      "status": "LOCATION_REFERENCE",
+      "filename": "白帝巡界雪線_concept.webp",
+      "imagePath": "/assets/scenes/sequel_v2/白帝巡界雪線_concept.webp",
+      "sha256": "659fe41d0a1ba2b8a4c55a56af917eace5622bb8f100c8aaa1b4006e3bb7d545",
+      "assetId": "sequel_v2__白帝巡界雪線",
+      "imageSpoilerTier": "sequel",
+      "artStatus": "核定場景參考（共用卷二第14章場景圖）",
+      "note": "AR-05：沿用 16:9 場景橫幅，完整顯示不裁切"
     },
     {
       "id": "LOC_041",
@@ -2426,11 +2774,14 @@
       "era": [
         "後傳"
       ],
-      "status": "MISSING",
-      "filename": null,
-      "imagePath": null,
-      "sha256": null,
-      "note": "尚未找到符合正文的正式環境圖，保留 MISSING 狀態，嚴禁以其他劇情圖冒充",
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "LOC_041_九號氣象燈房_concept.webp",
+      "imagePath": "/assets/scenes/sequel_v2/LOC_041_九號氣象燈房_concept.webp",
+      "sha256": "f5c1d033fd9ff11c7118e44fd150b07dd1b2ca67da4f7abb337a2170f102aef7",
+      "assetId": "sequel_v2__LOC_041_九號氣象燈房",
+      "imageSpoilerTier": "endgame",
+      "note": "AR-06：已核對鎖定卷二第18章並通過視覺驗收，正式 WebP 上線",
       "chapterNote": "卷二第18章"
     },
     {
@@ -2441,11 +2792,14 @@
       "era": [
         "後傳"
       ],
-      "status": "MISSING",
-      "filename": null,
-      "imagePath": null,
-      "sha256": null,
-      "note": "尚未找到符合正文的正式環境圖，保留 MISSING 狀態，嚴禁以其他劇情圖冒充",
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "LOC_042_極北冰下十柱巨殿_concept.webp",
+      "imagePath": "/assets/scenes/sequel_v2/LOC_042_極北冰下十柱巨殿_concept.webp",
+      "sha256": "3ea0cdd29d0aef454cc26f3e62128860e5c5c6d9c3201ef86280881880b243ed",
+      "assetId": "sequel_v2__LOC_042_極北冰下十柱巨殿",
+      "imageSpoilerTier": "endgame",
+      "note": "AR-06：已核對鎖定卷二第19–20章並通過視覺驗收，正式 WebP 上線",
       "chapterNote": "卷二第19–20章"
     },
     {
@@ -2458,10 +2812,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LIFE_001_龍族與龍裔_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_001_龍族與龍裔_concept.png",
-      "sha256": "7c22e9abdf355d50e7fc467a1c02e516afcc4f98ed642bce853d739e779a9436"
+      "filename": "LIFE_001_龍族與龍裔_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_001_龍族與龍裔_concept.webp",
+      "sha256": "083d923e4bc0c75a9c7b5d8219c7b0ec0d9ce3d3897a1842d9e7a18cc673213f"
     },
     {
       "id": "LIFE_002",
@@ -2473,10 +2828,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LIFE_002_鮫人_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_002_鮫人_concept.png",
-      "sha256": "72ff8862eeaca4308474710ff95c7a80979db0f73286cb5363f0312c8f83e2bc"
+      "filename": "LIFE_002_鮫人_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_002_鮫人_concept.webp",
+      "sha256": "935483db452a20ec2f40420d62485745af15a545ca0beba6e630db79fde573cb"
     },
     {
       "id": "LIFE_003",
@@ -2488,10 +2844,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LIFE_003_白虎族_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_003_白虎族_concept.png",
-      "sha256": "9a0cb463d95f45e77aabec47b03c686bf881b49c3efa3761b6f7c335c6e6186f"
+      "filename": "LIFE_003_白虎族_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_003_白虎族_concept.webp",
+      "sha256": "e1f161acbf24f7508ecf66c2f3ec1bbdf7f8f2343ba0edcafcb751066d8e6a1f"
     },
     {
       "id": "LIFE_004",
@@ -2503,10 +2860,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LIFE_004_月狐族_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_004_月狐族_concept.png",
-      "sha256": "b8f4f24386cdb76d40e0cb6a2f16e773300c338b70e3c5e3bd82331d2b62482c"
+      "filename": "LIFE_004_月狐族_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_004_月狐族_concept.webp",
+      "sha256": "b82a48cc771439c7f777ff5cc8dc02beac1df015bbc29e96d8364fb5dbe4bc89"
     },
     {
       "id": "LIFE_005",
@@ -2517,10 +2875,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LIFE_005_幽淵族_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_005_幽淵族_concept.png",
-      "sha256": "6cb8580545cb7e625dca3db74ca437fc1942813d863818f37e503291ede54c72"
+      "filename": "LIFE_005_幽淵族_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_005_幽淵族_concept.webp",
+      "sha256": "48d330c62d700c2811318c5754c7da72850b265d3349f249bfd1b8ef4be6a8e6"
     },
     {
       "id": "LIFE_006",
@@ -2530,10 +2889,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LIFE_006_幽燼與阿墨_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_006_幽燼與阿墨_concept.png",
-      "sha256": "059971972a65e0566761d12078cd9797441786c3e041eaeb3c4039e33fb2c402"
+      "filename": "LIFE_006_幽燼與阿墨_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_006_幽燼與阿墨_concept.webp",
+      "sha256": "ea47efc6911c520e2f3f85215b4a319df98d30319d55f34ba42d7ae726cf4f47"
     },
     {
       "id": "LIFE_007",
@@ -2543,10 +2903,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LIFE_007_空空與同行六小生靈總覽_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_007_空空與同行六小生靈總覽_concept.png",
-      "sha256": "b96ee3db0628b899a475cc710e135a841314dff50ed92facdc4315e761976db5"
+      "filename": "LIFE_007_空空與同行六小生靈總覽_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_007_空空與同行六小生靈總覽_concept.webp",
+      "sha256": "9300e5f9a5c333a849e8d5dd2f6b44bb26700a6c74e17d1edf714e5c5e556484"
     },
     {
       "id": "LIFE_008",
@@ -2556,10 +2917,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LIFE_008_東海裂海玄鰲與滄海生靈_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_008_東海裂海玄鰲與滄海生靈_concept.png",
-      "sha256": "4565297e61246127cf7dc56f0b3221e246ffb27ff1b2661c6e3ef917ea1dd0d9"
+      "filename": "LIFE_008_東海裂海玄鰲與滄海生靈_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_008_東海裂海玄鰲與滄海生靈_concept.webp",
+      "sha256": "bbe8a672f1e4d9aea938cd2364b900a6deb10b3cd060e0633f958c6f2d54c004"
     },
     {
       "id": "LIFE_009",
@@ -2569,10 +2931,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LIFE_009_西荒沙獸與九州凡獸總覽_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_009_西荒沙獸與九州凡獸總覽_concept.png",
-      "sha256": "fed0f543e1f8add8a1b0c4cb27242c6f65ebb30d4431f48f54cb507693e5d558"
+      "filename": "LIFE_009_西荒沙獸與九州凡獸總覽_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_009_西荒沙獸與九州凡獸總覽_concept.webp",
+      "sha256": "14c701c874f4dc0bcbdc925a4cff9646cbfedb31fd273939b874bcce67280832"
     },
     {
       "id": "LIFE_010",
@@ -2583,10 +2946,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LIFE_010_天地草木與百花本草圖志_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_010_天地草木與百花本草圖志_concept.png",
-      "sha256": "f43faf78dbf8e0122906a3cea7c089d891dc74462417aa6625e1c427a65d1d4d"
+      "filename": "LIFE_010_天地草木與百花本草圖志_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_010_天地草木與百花本草圖志_concept.webp",
+      "sha256": "523b354a7272918ab5854891b163b9f63488aaab8e3dc25336892af38fa291b6"
     },
     {
       "id": "LIFE_011",
@@ -2597,10 +2961,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LIFE_011_百花谷生命工程與特殊花木_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_011_百花谷生命工程與特殊花木_concept.png",
-      "sha256": "aa6108506aeed634cbedcc40c4c7124a23d5b89d8d8fd1332cf21c4f68214071"
+      "filename": "LIFE_011_百花谷生命工程與特殊花木_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_011_百花谷生命工程與特殊花木_concept.webp",
+      "sha256": "7bd0f1c95d08db718b0509b00680e08ddd6ae7bcd125a1fb4510531349dabb33"
     },
     {
       "id": "LIFE_012",
@@ -2612,10 +2977,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LIFE_012_天淵五域生態系統與生命五層模型_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_012_天淵五域生態系統與生命五層模型_concept.png",
-      "sha256": "488f310bb8e1d4819ed882b888011a686485b20378ec96c32df55cf394f9addc"
+      "filename": "LIFE_012_天淵五域生態系統與生命五層模型_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LIFE_012_天淵五域生態系統與生命五層模型_concept.webp",
+      "sha256": "df2461a87302ee8801d34387da00635283ab0a319613b0566fc3ae3276ad6345"
     },
     {
       "id": "SECT_001",
@@ -2625,10 +2991,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_001_大胤皇朝_emblem.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_001_大胤皇朝_emblem.png",
-      "sha256": "989359765efaca9bab44114abd19256324d9c3c3073ef3672c5d1409524cdae6"
+      "filename": "SECT_001_大胤皇朝_emblem.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_001_大胤皇朝_emblem.webp",
+      "sha256": "0335105483b2b54f735d45076f66abcce0b9f997bf613c201b57ebc1b8d118c5"
     },
     {
       "id": "SECT_002",
@@ -2638,10 +3005,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_002_北境軍府_emblem.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_002_北境軍府_emblem.png",
-      "sha256": "10cbcf0eb48ebe324029ac85712b82434536a847cd5d7cc6ae787c6ed859426e"
+      "filename": "SECT_002_北境軍府_emblem.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_002_北境軍府_emblem.webp",
+      "sha256": "e0a3f7f3ca3f3441156a865deec41750d0426cc80d943f35b7464fbded1027a9"
     },
     {
       "id": "SECT_003",
@@ -2652,10 +3020,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_003_東海龍庭_portrait.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_003_東海龍庭_portrait.png",
-      "sha256": "e38e0b2c000f22f6db25f29ca97378e1f83442d9bb85e79636198d4bf0c4f9da"
+      "filename": "SECT_003_東海龍庭_portrait.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_003_東海龍庭_portrait.webp",
+      "sha256": "7a9b9479eeddb37624c38d56123c6ef6b7cf74e54c50817d0c43dd9a642fd747"
     },
     {
       "id": "SECT_004",
@@ -2666,10 +3035,16 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_004_西荒自由城_portrait.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_004_西荒自由城_portrait.png",
-      "sha256": "5c9b66026fc741bb5bdb124cbc04d13d36d10a54e5941972429f06db78e7d329"
+      "filename": "LOC_004_自由城_portrait.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_004_自由城_portrait.webp",
+      "sha256": "a42c601073554b4cd23c54cebb96008664b21bfb6c03b3fac7e4b28eba5864f2",
+      "assetId": "ASSET_LOC_004_FREE_CITY",
+      "sharedAssetWith": [
+        "LOC_004"
+      ],
+      "note": "AR-09：與 LOC_004 共享單一 WebP 資產，移除重複二進制檔"
     },
     {
       "id": "SECT_005",
@@ -2680,10 +3055,11 @@
         "前傳",
         "太玄紀元"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_005_太玄古文明_portrait.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_005_太玄古文明_portrait.png",
-      "sha256": "d283fe0b5928ebe88d141cb15609bc4117e7ba01f358c572e0b6e482afb94e20"
+      "filename": "SECT_005_太玄古文明_portrait.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_005_太玄古文明_portrait.webp",
+      "sha256": "aef5da7354bd34e7872cfda4d92508e42ccb2787f4ea12089e9ee565608002ce"
     },
     {
       "id": "SECT_006",
@@ -2693,10 +3069,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_006_藏劍山莊_emblem.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_006_藏劍山莊_emblem.png",
-      "sha256": "170cf69ea3f9c207e8a403f2884e2bb76882dce810c7d5fc9c929bdd959f9052"
+      "filename": "SECT_006_藏劍山莊_emblem.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_006_藏劍山莊_emblem.webp",
+      "sha256": "b79dad9fd17277397cd6ebc37e45ff98af8c8518fdc1d9e37c36721dc9413008"
     },
     {
       "id": "SECT_007",
@@ -2706,10 +3083,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_007_百花谷_portrait.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_007_百花谷_portrait.png",
-      "sha256": "8e73878c721f8b696007e4a7ea84d33042bfa2dcc2db906f74fc6ea146d1e20c"
+      "filename": "SECT_007_百花谷_portrait.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_007_百花谷_portrait.webp",
+      "sha256": "01c4d1664280df02c615e941479ec881aa3765cc0481c18692d04bb8f2d47286"
     },
     {
       "id": "SECT_008",
@@ -2719,10 +3097,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_008_大梵寺_portrait.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_008_大梵寺_portrait.png",
-      "sha256": "f0c7d845839195ccc1e78fa44979c54036b75b1dbf17592dbf48a79a0faaf58e"
+      "filename": "SECT_008_大梵寺_portrait.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_008_大梵寺_portrait.webp",
+      "sha256": "7cef82c865d3a0ed1aa9a0d4f69131f458e064da8fd8f672247ba462ce982fa9"
     },
     {
       "id": "SECT_009",
@@ -2732,10 +3111,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_009_九幽殿_emblem.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_009_九幽殿_emblem.png",
-      "sha256": "84f817d5cace8bf266b5de541220b884b16d6e935eaaedc8900d9dd54447546e"
+      "filename": "SECT_009_九幽殿_emblem.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_009_九幽殿_emblem.webp",
+      "sha256": "526cd091575453be9b276ae1b8251e93c9dfc05f5468c4af610ef50b9c7d2e74"
     },
     {
       "id": "SECT_010",
@@ -2745,10 +3125,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_010_天機閣_portrait.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_010_天機閣_portrait.png",
-      "sha256": "cba1c2fac4f372c924b3b05a3283419bbc5a12ab8ebe2a3325d4188b560fa1fd"
+      "filename": "SECT_010_天機閣_portrait.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_010_天機閣_portrait.webp",
+      "sha256": "bebbf7cb802bd5542375f7e3ee19fdef958f25a772fa6940c1aba362146bda3f"
     },
     {
       "id": "SECT_011",
@@ -2759,10 +3140,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_011_人間守望者_emblem.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_011_人間守望者_emblem.png",
-      "sha256": "3ca910864c1a5216df63afc0c2d1ab431ea84cdcf3695b474cb0fb1f027aebee"
+      "filename": "SECT_011_人間守望者_emblem.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_011_人間守望者_emblem.webp",
+      "sha256": "cfe6e041f3394e34895967bf35e23e56a2811b04cd2a9599aa622bc0b1b4b7bc"
     },
     {
       "id": "SECT_012",
@@ -2772,10 +3154,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_012_商盟與民間商號_portrait.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_012_商盟與民間商號_portrait.png",
-      "sha256": "5691eee39bf9b40916391c0237d22b87c8ba5d6fb359d2ed24a031d9a6bc8059"
+      "filename": "SECT_012_商盟與民間商號_portrait.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_012_商盟與民間商號_portrait.webp",
+      "sha256": "201f4718b8dd79de2199874e0e6be691fa4547b193b930bc205b8714862a2dfc"
     },
     {
       "id": "SECT_013",
@@ -2785,10 +3168,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_013_補天軍務院_emblem.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_013_補天軍務院_emblem.png",
-      "sha256": "cee5aa2a19c81f946e680ec1ec6b36d286f69ad4bf9a770bb498f10a038db837"
+      "filename": "SECT_013_補天軍務院_emblem.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_013_補天軍務院_emblem.webp",
+      "sha256": "f85aa03591ce089090c87d0fc2a52d872ca7befdd0ad8a1581735a8cde1562ec"
     },
     {
       "id": "SECT_014",
@@ -2798,10 +3182,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_014_守夜軍_emblem.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_014_守夜軍_emblem.png",
-      "sha256": "d7f3251f4e869b7f71eb5ae33c41cd7082f85e3feae40c9b3948527ea69d3aa2"
+      "filename": "SECT_014_守夜軍_emblem.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_014_守夜軍_emblem.webp",
+      "sha256": "30719f3a63ea991b17c7e19a3df0bfe74a10ec9e71c1e7a760fc65d375468eed"
     },
     {
       "id": "SECT_015",
@@ -2811,10 +3196,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_015_鮫人學宮_emblem.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_015_鮫人學宮_emblem.png",
-      "sha256": "d7921b153c77ddf14c7c36e86bbd1b48cb039fdfe8c063581f7c4075ff22ba9f"
+      "filename": "SECT_015_鮫人學宮_emblem.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_015_鮫人學宮_emblem.webp",
+      "sha256": "86ffda083ce8af9e9c091511f7e84cb912a0f1786c38a25d182e807cc42f7d7d"
     },
     {
       "id": "SECT_016",
@@ -2824,10 +3210,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_016_北城醫署_emblem.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_016_北城醫署_emblem.png",
-      "sha256": "7b28639a760f1c8dee34475c9b1f18f9b8adc96122c9411100b6c1327516d7bb"
+      "filename": "SECT_016_北城醫署_emblem.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_016_北城醫署_emblem.webp",
+      "sha256": "b500f504f5e957dc823143d3faf73e5967115c79336804929e0d6add702d81a1"
     },
     {
       "id": "SECT_017",
@@ -2837,10 +3224,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_017_東海商盟_emblem.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_017_東海商盟_emblem.png",
-      "sha256": "54bd93abc3bda683a076d798267ff8feaa39228f74830234a9283be8671a2470"
+      "filename": "SECT_017_東海商盟_emblem.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_017_東海商盟_emblem.webp",
+      "sha256": "56cdfee09856d4e50e0af591af36ebc981ad4732987dadc0ff6f814ceca1409f"
     },
     {
       "id": "SECT_018",
@@ -2850,10 +3238,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_018_嶺南藥盟_emblem.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_018_嶺南藥盟_emblem.png",
-      "sha256": "e56b9766a66302c81f3935f9758db21389448e71f54f2f371e1d13c4f868a5ba"
+      "filename": "SECT_018_嶺南藥盟_emblem.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_018_嶺南藥盟_emblem.webp",
+      "sha256": "b687574c6e9ff77be835ce5c52d1ff330c507003b47477c923fb078546fdb40e"
     },
     {
       "id": "SECT_019",
@@ -2864,10 +3253,11 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_019_太玄天律院_emblem.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_019_太玄天律院_emblem.png",
-      "sha256": "4ad09b65176bca51f143c38c787d96e2b6bad58adf7148dae2bfaf4eac3ce0c9"
+      "filename": "SECT_019_太玄天律院_emblem.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_019_太玄天律院_emblem.webp",
+      "sha256": "04ab38ef2636b441f389a9a372fc6c929c58b0c3d8a0d2ffb603d63f6a4da4c3"
     },
     {
       "id": "SECT_020",
@@ -2878,10 +3268,15 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_030_河城大議堂與財賦院_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_030_河城大議堂與財賦院_concept.png",
-      "sha256": "a49cf0cf1b334cf8465c1dd99458f6788b2c243f99433c2ad9abdb18b9280085"
+      "filename": "LOC_030_河城大議堂與財賦院_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_030_河城大議堂與財賦院_concept.webp",
+      "sha256": "0a6c70ceef460028bb4036937a7e4f7d4be6e5df06823df893895a465f5eb598",
+      "assetId": "ASSET_LOC_030_HECHENG",
+      "sharedAssetWith": [
+        "LOC_030"
+      ]
     },
     {
       "id": "SECT_021",
@@ -2892,10 +3287,15 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_029_太玄史錄庫_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_029_太玄史錄庫_concept.png",
-      "sha256": "2ab8a160cb04f5eee9bb4ad53688190fd494ea3d50c4f6571877ede471f5f1e1"
+      "filename": "LOC_029_太玄史錄庫_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_029_太玄史錄庫_concept.webp",
+      "sha256": "340891eae013541f2ace790174c2aa74ee367a9b07536c230fe63a9fc23e2d06",
+      "assetId": "ASSET_LOC_029_SHILUKU",
+      "sharedAssetWith": [
+        "LOC_029"
+      ]
     },
     {
       "id": "SECT_022",
@@ -2906,10 +3306,15 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_032_西郊天工院_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_032_西郊天工院_concept.png",
-      "sha256": "e32bd31be834f21db3e46c1b65f5715b81d82b1f3fddaf9c7308f68ef3bb2eea"
+      "filename": "LOC_032_西郊天工院_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_032_西郊天工院_concept.webp",
+      "sha256": "438c4a6a6bd766b4914d17e690ff71773e91e58fc6b97dfb7c1abfb614028d11",
+      "assetId": "ASSET_LOC_032_TIANGONG",
+      "sharedAssetWith": [
+        "LOC_032"
+      ]
     },
     {
       "id": "SECT_023",
@@ -2920,10 +3325,11 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "SECT_023_太玄軍務院_emblem.png",
-      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_023_太玄軍務院_emblem.png",
-      "sha256": "81082154a058351a0ba6401c7ebe749be6932191bb76a34eb3106b77eccfad9a"
+      "filename": "SECT_023_太玄軍務院_emblem.webp",
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_023_太玄軍務院_emblem.webp",
+      "sha256": "0d147392ca1cd44bb75217317b5555987a37fa160e6766db56a53da604d0bf6f"
     },
     {
       "id": "SECT_024",
@@ -2934,10 +3340,15 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "LOC_031_城南四城共醫舍_concept.png",
-      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_031_城南四城共醫舍_concept.png",
-      "sha256": "c0e354fe67f102f87cd2464f3a30d2b460edd5bf74194d7bc4249d46723ee7ad"
+      "filename": "LOC_031_城南四城共醫舍_concept.webp",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_031_城南四城共醫舍_concept.webp",
+      "sha256": "d39b9d4c5e6a4fadceeb2e4a48f55ed86a6988af1ef8407f9bc34a6192b9f1e6",
+      "assetId": "ASSET_LOC_031_YISHE",
+      "sharedAssetWith": [
+        "LOC_031"
+      ]
     },
     {
       "id": "ITEM_001",
@@ -2947,10 +3358,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_001_蒼瀾劍_portrait.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_001_蒼瀾劍_portrait.png",
-      "sha256": "5f57b46e08b6816c7cf7885fc3ee91a1d95c0f30f9664bc66ac0d7a85f757aac"
+      "filename": "ITEM_001_蒼瀾劍_portrait.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_001_蒼瀾劍_portrait.webp",
+      "sha256": "64b9b6651ba85bb5d6d6a117c05bc7a0435c749822d6e296f5c7f64b906fbfd9"
     },
     {
       "id": "ITEM_002",
@@ -2960,10 +3372,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_002_開山刀_portrait.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_002_開山刀_portrait.png",
-      "sha256": "05f7422d3ee4739f5eddb8f58ab477c354ef009927a4acfcf5498068b19bb97e"
+      "filename": "ITEM_002_開山刀_portrait.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_002_開山刀_portrait.webp",
+      "sha256": "41066b72c8aec0c6da5597f6eece2315eb93274aa21abfcbe4cbb687e4ca33ac"
     },
     {
       "id": "ITEM_003",
@@ -2974,10 +3387,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_003_白虎鎮天刀_portrait.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_003_白虎鎮天刀_portrait.png",
-      "sha256": "0ca65f64362932198d872ee56736f78c35d625f747ad233446b1ba26376f1c4d"
+      "filename": "ITEM_003_白虎鎮天刀_portrait.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_003_白虎鎮天刀_portrait.webp",
+      "sha256": "3abb96caff4ccfcbb808dd2ec08fad3c45a8432fcfbfcb6b5d31131576f4f2b2"
     },
     {
       "id": "ITEM_004",
@@ -2987,10 +3401,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_004_滄溟戟_portrait.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_004_滄溟戟_portrait.png",
-      "sha256": "92c4b2beb8a5c9aef672ec2f05c320df14b44c109ee0a3ed5175eed304790523"
+      "filename": "ITEM_004_滄溟戟_portrait.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_004_滄溟戟_portrait.webp",
+      "sha256": "63c30e2178239161b5b36f9fff36426c4281c8cccc7faa262768ee95ea5ede59"
     },
     {
       "id": "ITEM_005",
@@ -3001,10 +3416,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_005_重劍破軍_portrait.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_005_重劍破軍_portrait.png",
-      "sha256": "a6669880c09f4b13350b64f1a528b02573329f9be7ff82149c0c8b6ba3a8ccb3"
+      "filename": "ITEM_005_重劍破軍_portrait.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_005_重劍破軍_portrait.webp",
+      "sha256": "22b73fe5bbf82549e7dc9ab9936d3386c897c55482783ba654b4fe19a94ed590"
     },
     {
       "id": "ITEM_006",
@@ -3014,10 +3430,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_006_夢璃珠_portrait.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_006_夢璃珠_portrait.png",
-      "sha256": "a4febcdfb855f6d23abea1c6b9baf0c220298803572e63f644f2b854f202b7b3"
+      "filename": "ITEM_006_夢璃珠_portrait.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_006_夢璃珠_portrait.webp",
+      "sha256": "8e2225eedd36a0f46c308fbc2c252e45dfe7612d5d532752f0498c6bbf21619c"
     },
     {
       "id": "ITEM_007",
@@ -3029,10 +3446,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_007_萬靈古約與古印_portrait.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_007_萬靈古約與古印_portrait.png",
-      "sha256": "1c06b7dd77b09392cebc1d82eaaee0fbdeb4bc3c595f6473eb12bf006d2bf4e1"
+      "filename": "ITEM_007_萬靈古約與古印_portrait.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_007_萬靈古約與古印_portrait.webp",
+      "sha256": "8267442c2f642dc1956aaf29c6ee134afde52ab642e851583a7c5c67642d56b8"
     },
     {
       "id": "ITEM_008",
@@ -3043,10 +3461,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_008_地脈晶石與麒麟古燈_portrait.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_008_地脈晶石與麒麟古燈_portrait.png",
-      "sha256": "1df4e2df2443cbf191f5f00df03e836926f110d8e2eb39e7ef13ce243930c507"
+      "filename": "ITEM_008_地脈晶石與麒麟古燈_portrait.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_008_地脈晶石與麒麟古燈_portrait.webp",
+      "sha256": "d3be3e559258e8715cf8a40f88c1bd1b8cf7d1b4ea77c8a03d52acd99c1ae092"
     },
     {
       "id": "ITEM_009",
@@ -3058,10 +3477,11 @@
         "太玄紀元",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_009_太玄神兵譜_portrait.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_009_太玄神兵譜_portrait.png",
-      "sha256": "a2655011542653f5bb7a4d5fe78f6dd73e00b0ce85ea7ddfb8dd42b09cd13577"
+      "filename": "ITEM_009_太玄神兵譜_portrait.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_009_太玄神兵譜_portrait.webp",
+      "sha256": "cec6bc6cc5e791892a253aabca0ba7a18166e09ae0097d1e1897d078d8d24e49"
     },
     {
       "id": "ITEM_011",
@@ -3071,10 +3491,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_011_長夜白花與疑似白花種子_item.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_011_長夜白花與疑似白花種子_item.png",
-      "sha256": "1b9b459cc5d33a3e562d815c0a1942dc557cc4d0d103a07bd3c367dbb403fa3f"
+      "filename": "ITEM_011_長夜白花與疑似白花種子_item.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_011_長夜白花與疑似白花種子_item.webp",
+      "sha256": "c6565be0bc81784fc86c4e547b58a7535fe5ee0597533252ce4eab7fe40311ba"
     },
     {
       "id": "ITEM_012",
@@ -3084,10 +3505,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_012_補天軍務院五席任命原簿_item.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_012_補天軍務院五席任命原簿_item.png",
-      "sha256": "b79b4c76d38385c7ae014695618477bfd6964c021600895c59ae69cfceb88759"
+      "filename": "ITEM_012_補天軍務院五席任命原簿_item.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_012_補天軍務院五席任命原簿_item.webp",
+      "sha256": "472972a2c2055dab1921b601627c7859ee692934a3f72363d6ffc1944026b829"
     },
     {
       "id": "ITEM_013",
@@ -3097,10 +3519,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_013_北境照護冊與守路冊_item.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_013_北境照護冊與守路冊_item.png",
-      "sha256": "196992bcc28e108a6d5e5f5efc575baed95361564c32479c6f1317a785b50640"
+      "filename": "ITEM_013_北境照護冊與守路冊_item.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_013_北境照護冊與守路冊_item.webp",
+      "sha256": "66b0e8440739dfe792e7be8116b7ffef95ff13a6f926d3fa414ff66aa8e30970"
     },
     {
       "id": "ITEM_014",
@@ -3110,10 +3533,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_014_東海祭本與共同看帳制度_item.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_014_東海祭本與共同看帳制度_item.png",
-      "sha256": "ba3b30c2da8c9b8f8ef5ac4f3156a5a4adc1ad7266dd59d1864de5c31c71903b"
+      "filename": "ITEM_014_東海祭本與共同看帳制度_item.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_014_東海祭本與共同看帳制度_item.webp",
+      "sha256": "1a3667f90f7bff165245b299663c72fbd5da829e0fc74b0932d87ebe0d3a64c9"
     },
     {
       "id": "ITEM_015",
@@ -3124,10 +3548,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_015_麒麟古燈與第十觀測站_item.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_015_麒麟古燈與第十觀測站_item.png",
-      "sha256": "bbc32a8ca626708b55bbd14daba43309d670571e09b5bc6f643384ef3308830c"
+      "filename": "ITEM_015_麒麟古燈與第十觀測站_item.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_015_麒麟古燈與第十觀測站_item.webp",
+      "sha256": "c3daf8d4923f7815485c8ca548a19036bd43002bb381ce05d87fed497c0271f4"
     },
     {
       "id": "ITEM_016",
@@ -3137,10 +3562,11 @@
       "era": [
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_016_北境石殿記憶構件_item.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_016_北境石殿記憶構件_item.png",
-      "sha256": "efd162f043e7ad52dcb21fa608ab9908afe40d60f144ffceef4bc6f6bbeaf354"
+      "filename": "ITEM_016_北境石殿記憶構件_item.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_016_北境石殿記憶構件_item.webp",
+      "sha256": "ab476df6aa81d3afe358869fb84676451857cff33617182f1fcd3a36022f1c74"
     },
     {
       "id": "ITEM_017",
@@ -3151,10 +3577,11 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_017_皇極甲乙雙卷與烏木暗鎖重匣_item.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_017_皇極甲乙雙卷與烏木暗鎖重匣_item.png",
-      "sha256": "2ac10b1a420a35e9b16eae112edafafb7dd04ae1d647599017af720c925932db"
+      "filename": "ITEM_017_皇極甲乙雙卷與烏木暗鎖重匣_item.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_017_皇極甲乙雙卷與烏木暗鎖重匣_item.webp",
+      "sha256": "0c298af24b8d092852ccc533cc277839a5296d3e949d29792e7583b7b74ca0c6"
     },
     {
       "id": "ITEM_018",
@@ -3165,10 +3592,11 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_018_太玄開國原冊_item.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_018_太玄開國原冊_item.png",
-      "sha256": "ca75f06629606fccdecc25f7bb0979d43206e3e932b13d6dc491bb62d94ef0db"
+      "filename": "ITEM_018_太玄開國原冊_item.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_018_太玄開國原冊_item.webp",
+      "sha256": "9226aa5764e78e5242c9fb4ce0cf1ab57a11fd78464a2153f79d4430b3da6cba"
     },
     {
       "id": "ITEM_019",
@@ -3179,10 +3607,11 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_019_青玄公匣與北境青玉公璽_item.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_019_青玄公匣與北境青玉公璽_item.png",
-      "sha256": "557caf16e0a7b9a607b82ff374344fc5e2d5b59650571bf495cc607c4ced1e4b"
+      "filename": "ITEM_019_青玄公匣與北境青玉公璽_item.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_019_青玄公匣與北境青玉公璽_item.webp",
+      "sha256": "3530b198f6e9423f2173d43fb299617d8d90c688dfc821c494026fda2b1e5cf3"
     },
     {
       "id": "ITEM_020",
@@ -3193,10 +3622,11 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_020_聯席審議叫停規_item.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_020_聯席審議叫停規_item.png",
-      "sha256": "8312801be298cbf107a3b8471476c07080694fc5afea72cd40e17a904c493a53"
+      "filename": "ITEM_020_聯席審議叫停規_item.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_020_聯席審議叫停規_item.webp",
+      "sha256": "db38bd853fbfc885e6e2c27b8dc33b32dce6b1b9486deb32960e0c733b80a96e"
     },
     {
       "id": "ITEM_021",
@@ -3207,10 +3637,11 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_021_十等分短尺_item.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_021_十等分短尺_item.png",
-      "sha256": "a98447cd54e9aa8c3289706b4c87d756ad090fe0937c99dc8d496e6be5a7c3cc"
+      "filename": "ITEM_021_十等分短尺_item.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_021_十等分短尺_item.webp",
+      "sha256": "5b9999178689baa8fbf55ce1e0e8d548429938da32fec1dac2fb18dcf89483b1"
     },
     {
       "id": "ITEM_022",
@@ -3221,10 +3652,11 @@
         "太玄紀元",
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_022_沉音銅鐘破陣車與水力連發絞車_item.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_022_沉音銅鐘破陣車與水力連發絞車_item.png",
-      "sha256": "2a6ec6e561dd8e54bf6ea6ce499c385f4fa2ecfc065b5251054638ba718032ba"
+      "filename": "ITEM_022_沉音銅鐘破陣車與水力連發絞車_item.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_022_沉音銅鐘破陣車與水力連發絞車_item.webp",
+      "sha256": "abbeb458d745e4dedf1c162809a5d50541c0103017c2711545a15c251e29b40d"
     },
     {
       "id": "ITEM_010",
@@ -3235,10 +3667,11 @@
         "前傳",
         "正傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ITEM_010_九霄武道六境與核心絕學_concept.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_010_九霄武道六境與核心絕學_concept.png",
-      "sha256": "d049d0453f5e2ecfb0d6be3daf9a49c3395922d810709007837ba769b7bf65b6"
+      "filename": "ITEM_010_九霄武道六境與核心絕學_concept.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ITEM_010_九霄武道六境與核心絕學_concept.webp",
+      "sha256": "9363c42a97e84714fce6d262cd16d20dbf6f4df8eda849f4cebf63c72a47a98f"
     },
     {
       "id": "ERA_001",
@@ -3249,10 +3682,11 @@
         "古史 P 軸",
         "太玄之前"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ERA_001_自然深時與萬靈各居_concept.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_001_自然深時與萬靈各居_concept.png",
-      "sha256": "d9cc2fb0ac8fa81c67dcfc9c6e54f5a0b85b27bb049edda17f6965e1ceb6e274"
+      "filename": "ERA_001_自然深時與萬靈各居_concept.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_001_自然深時與萬靈各居_concept.webp",
+      "sha256": "d43b8a4d7e4eb50abac05fbe69e6a525ab938d0c915b26d76a6d59938412ea18"
     },
     {
       "id": "ERA_002",
@@ -3264,10 +3698,11 @@
         "太玄紀元",
         "古史 P 軸"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ERA_002_太玄盛世_concept.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_002_太玄盛世_concept.png",
-      "sha256": "bf980693d9df8f3a4282cc65dac8a496db021efce82fd02d98d60d757cc19c00"
+      "filename": "ERA_002_太玄盛世_concept.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_002_太玄盛世_concept.webp",
+      "sha256": "2d4745743d9f8386e1b4fe71aa91dc425abe56d966fd5afd78467c7fb31db7fb"
     },
     {
       "id": "ERA_003",
@@ -3278,10 +3713,11 @@
         "前傳",
         "古史 P 軸"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ERA_003_冬季分歧與文明長夜_concept.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_003_冬季分歧與文明長夜_concept.png",
-      "sha256": "b163fb6af3fde889a980af6615182be1eceb181e42531ecdc7a2491bcd0a01af"
+      "filename": "ERA_003_冬季分歧與文明長夜_concept.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_003_冬季分歧與文明長夜_concept.webp",
+      "sha256": "c1d76355321203bd3879523e46f69bf984111e853db3fc6bf4df84ea8c4d832f"
     },
     {
       "id": "ERA_004",
@@ -3292,10 +3728,11 @@
         "中古",
         "古史 P 軸"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ERA_004_百宗爭鳴與七國歸一_concept.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_004_百宗爭鳴與七國歸一_concept.png",
-      "sha256": "e2a256b3485892778bee1433c5ca93b4ab80a6ac7866fa6b201cd18d5a702291"
+      "filename": "ERA_004_百宗爭鳴與七國歸一_concept.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_004_百宗爭鳴與七國歸一_concept.webp",
+      "sha256": "e9d019538e9d85f8afe8e65c034ed60cf7751e8dbf38c415cb980d34d7621653"
     },
     {
       "id": "ERA_005",
@@ -3306,10 +3743,11 @@
         "正傳前夕",
         "當世 M 軸"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ERA_005_承元十七年舊案與守望者盟約_concept.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_005_承元十七年舊案與守望者盟約_concept.png",
-      "sha256": "01a52cdc5180a5ded4ef6ffe99a1a1e683a2f5be8bbb26f2f4f1089688cfbf8a"
+      "filename": "ERA_005_承元十七年舊案與守望者盟約_concept.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_005_承元十七年舊案與守望者盟約_concept.webp",
+      "sha256": "5851dd8c03464d0b65ec884391c212be0648ab1f5caa19da26eeb9d88549f0ad"
     },
     {
       "id": "ERA_006",
@@ -3320,10 +3758,11 @@
         "正傳",
         "當世 M 軸"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ERA_006_承元二十九年江湖初逢至東海問天_concept.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_006_承元二十九年江湖初逢至東海問天_concept.png",
-      "sha256": "a76ad036570401df6f6a2aa70c4c6827253390da1522c4bc0ea243bb844bbaf2"
+      "filename": "ERA_006_承元二十九年江湖初逢至東海問天_concept.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_006_承元二十九年江湖初逢至東海問天_concept.webp",
+      "sha256": "269baced1ca6bf3daea340543a6dbffb9fb1fa94b671ee5a0c840abb78eff700"
     },
     {
       "id": "ERA_007",
@@ -3334,10 +3773,11 @@
         "正傳",
         "當世 M 軸"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ERA_007_承元三十年北境悲歌至佛魔一念_concept.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_007_承元三十年北境悲歌至佛魔一念_concept.png",
-      "sha256": "d92d20aa7c6edc5156b25b37f8d85f56e0d11131861a5a1767f0776a2aac7b37"
+      "filename": "ERA_007_承元三十年北境悲歌至佛魔一念_concept.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_007_承元三十年北境悲歌至佛魔一念_concept.webp",
+      "sha256": "ff49ac2b329fa0f23d9926b840bfd11d1cfdf92a58d529131a4aa3b662874e51"
     },
     {
       "id": "ERA_008",
@@ -3349,10 +3789,11 @@
         "戰後紀元",
         "當世 M 軸"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "ERA_008_九天無相至人間長明_concept.png",
-      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_008_九天無相至人間長明_concept.png",
-      "sha256": "aebb87f7aa7ac3a816f97d35edfdececea01c99c1c412cf97c06b38a531ccdd9"
+      "filename": "ERA_008_九天無相至人間長明_concept.webp",
+      "imagePath": "/assets/canon/06_ITEM_兵器器物/ERA_008_九天無相至人間長明_concept.webp",
+      "sha256": "4223b1bde616eee195780f5496f9427090f9fb13eeef8226a0cf155fc9dea4ce"
     },
     {
       "id": "CONSTRUCT_001",
@@ -3362,11 +3803,13 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANDIDATE",
-      "filename": "M01_冷油影衛_原生圖.png",
-      "imagePath": "/assets/canon/08_CONSTRUCT_機關暗衛/M01_冷油影衛_原生圖.png",
-      "sha256": "327b4d22728e33a6afb81d4b4fea26e29963b5cc1295b0daf9b46b234261f814",
-      "artStatus": "造型候選／待作者裁決"
+      "filename": null,
+      "imagePath": null,
+      "sha256": null,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
     },
     {
       "id": "CONSTRUCT_002",
@@ -3376,11 +3819,13 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANDIDATE",
-      "filename": "M02_無骨與雙骨暗傀_原生圖.png",
-      "imagePath": "/assets/canon/08_CONSTRUCT_機關暗衛/M02_無骨與雙骨暗傀_原生圖.png",
-      "sha256": "7f518e5c3621d299cb2d6e3270d37d1a087353ff3b2888a3fc81f2b7f27a1de6",
-      "artStatus": "造型候選／待作者裁決"
+      "filename": null,
+      "imagePath": null,
+      "sha256": null,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
     },
     {
       "id": "CONSTRUCT_003",
@@ -3390,11 +3835,13 @@
       "era": [
         "前傳"
       ],
+      "entryCanonStatus": "CANON",
       "status": "CANDIDATE",
-      "filename": "M04_暗鐵死士_原生圖.png",
-      "imagePath": "/assets/canon/08_CONSTRUCT_機關暗衛/M04_暗鐵死士_原生圖.png",
-      "sha256": "17c11f7084e4bab253742ff673f9ae6db9e10f0fee3263de3118de8a7741598b",
-      "artStatus": "造型候選／待作者裁決"
+      "filename": null,
+      "imagePath": null,
+      "sha256": null,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
     }
   ],
   "covers": [
@@ -3402,198 +3849,198 @@
       "id": "MAIN_01",
       "title": "江湖初逢",
       "volumeLabel": "正傳卷一",
-      "filename": "COVER_MAIN_01_江湖初逢.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_MAIN_01_江湖初逢.png",
-      "sha256": "25476986ba979008e65a9cdb3f0e5230ae662e582aa88c49a3ce8aeb63c99d63",
+      "filename": "MAIN_01_front.webp",
+      "imagePath": "/assets/book-preview/editions/MAIN_01_front.webp",
+      "sha256": "88d6af293fb1aad68b31461f9baecc825d846d73ae20bb933acde5d2f8017896",
       "status": "CANON"
     },
     {
       "id": "MAIN_02",
       "title": "暗影皇城",
       "volumeLabel": "正傳卷二",
-      "filename": "COVER_MAIN_02_暗影皇城.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_MAIN_02_暗影皇城.png",
-      "sha256": "9334c4a82d21136a1c3f1755673e78f9dc2aa26f0eb516c299b94d6b89bea772",
+      "filename": "MAIN_02_front.webp",
+      "imagePath": "/assets/book-preview/editions/MAIN_02_front.webp",
+      "sha256": "0558b3aff8377126cad26db4273d42898b8ee0846ca2cb39c4dc7c599b85440b",
       "status": "CANON"
     },
     {
       "id": "MAIN_03",
       "title": "滄海問天",
       "volumeLabel": "正傳卷三",
-      "filename": "COVER_MAIN_03_滄海問天.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_MAIN_03_滄海問天.png",
-      "sha256": "aa722c10942c68d9afb678e647fdc7353f9c07efd38635acf29e5b95e77f5625",
+      "filename": "MAIN_03_front.webp",
+      "imagePath": "/assets/book-preview/editions/MAIN_03_front.webp",
+      "sha256": "6ff1736cb45320cfbdbd40c39d50767282319216370e074e38656132c4123db4",
       "status": "CANON"
     },
     {
       "id": "MAIN_04",
       "title": "北境悲歌",
       "volumeLabel": "正傳卷四",
-      "filename": "COVER_MAIN_04_北境悲歌.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_MAIN_04_北境悲歌.png",
-      "sha256": "014e6693f9db6c18289d08e00dffdb2a6f45b2ebb7368d1e5999a77fc27df141",
+      "filename": "MAIN_04_front.webp",
+      "imagePath": "/assets/book-preview/editions/MAIN_04_front.webp",
+      "sha256": "d66121a4517c0b23a16f1bc7bfe2d0036455522d02fd40c9ca3462e1c629d0d8",
       "status": "CANON"
     },
     {
       "id": "MAIN_05",
       "title": "百花凋零",
       "volumeLabel": "正傳卷五",
-      "filename": "COVER_MAIN_05_百花凋零.jpg",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_MAIN_05_百花凋零.jpg",
-      "sha256": "0328edbe2065c696aa750a9b33c039fe7d4d9c9242f6822141306ce6968d3c3a",
+      "filename": "MAIN_05_front.webp",
+      "imagePath": "/assets/book-preview/editions/MAIN_05_front.webp",
+      "sha256": "126c650d7f6306f341b81b5201718c2631b513441fdbc6cb023f5faa2074e529",
       "status": "CANON"
     },
     {
       "id": "MAIN_06",
       "title": "天機弈局",
       "volumeLabel": "正傳卷六",
-      "filename": "COVER_MAIN_06_天機弈局.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_MAIN_06_天機弈局.png",
-      "sha256": "610656ce60557937a991a5b3f56ea01634ffdca19b25a1bfa99b14754fdb0d9e",
+      "filename": "MAIN_06_front.webp",
+      "imagePath": "/assets/book-preview/editions/MAIN_06_front.webp",
+      "sha256": "699dcd0aca5b5c78c75d47a27593882216b4d11e0109f65c79ed1befe4d48aea",
       "status": "CANON"
     },
     {
       "id": "MAIN_07",
       "title": "佛魔一念",
       "volumeLabel": "正傳卷七",
-      "filename": "COVER_MAIN_07_佛魔一念.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_MAIN_07_佛魔一念.png",
-      "sha256": "3bd3da13094c954d6f09dde1564a53f779b62c71cd3450610c6d6f2162ac250e",
+      "filename": "MAIN_07_front.webp",
+      "imagePath": "/assets/book-preview/editions/MAIN_07_front.webp",
+      "sha256": "27a6e4bea8c8062a631c80be3564ac12c4cd2cc50d6e5531cfc73c1db108ef05",
       "status": "CANON"
     },
     {
       "id": "MAIN_08",
       "title": "九天無相",
       "volumeLabel": "正傳卷八",
-      "filename": "COVER_MAIN_08_九天無相.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_MAIN_08_九天無相.png",
-      "sha256": "cdec7fe5f33baabb4dda814ee469e40369c74c93a619016e153e6c31896ca605",
+      "filename": "MAIN_08_front.webp",
+      "imagePath": "/assets/book-preview/editions/MAIN_08_front.webp",
+      "sha256": "3e4cc9966324e46b94c3cb17ca120ff5d37a95ec4ad2d2c49f004f90ad2d3bcc",
       "status": "CANON"
     },
     {
       "id": "MAIN_09",
       "title": "人間問天",
       "volumeLabel": "正傳卷九",
-      "filename": "COVER_MAIN_09_人間問天.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_MAIN_09_人間問天.png",
-      "sha256": "6e9c2070f1592aa5fde246dfaafc36c5b8ebd27133eb10d9be6a3fa9e468d65f",
+      "filename": "MAIN_09_front.webp",
+      "imagePath": "/assets/book-preview/editions/MAIN_09_front.webp",
+      "sha256": "c117e40259447272c85a039463e87cd120c7c26a860029d4c484c5bb354eb97c",
       "status": "CANON"
     },
     {
       "id": "PREQUEL_00",
       "title": "雨城",
       "volumeLabel": "外傳・卷零",
-      "filename": "COVER_PRE_00_雨城.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_PRE_00_雨城.png",
-      "sha256": "12e95dd40ce9cdadc57807235c259c92a51e9d3762ed1c43909f7aea05527c4a",
+      "filename": "PRE_00_front.webp",
+      "imagePath": "/assets/book-preview/editions/PRE_00_front.webp",
+      "sha256": "6948df3a0a6bafe21c07d9dbbc42c58e870578b7f7781723bb36b17d4ca221e7",
       "status": "CANON"
     },
     {
       "id": "PREQUEL_01",
       "title": "山河未定",
       "volumeLabel": "前傳卷一",
-      "filename": "COVER_PRE_01_山河未定.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_PRE_01_山河未定.png",
-      "sha256": "da46b9302c98783ea8d6767dda43e7260152bb997392b30df2ab117a975f36ec",
+      "filename": "PRE_01_front.webp",
+      "imagePath": "/assets/book-preview/editions/PRE_01_front.webp",
+      "sha256": "c11e3b8363180b8dcf28d517b3a1699135f1d34d5df824c6bfc1027454887d78",
       "status": "CANON"
     },
     {
       "id": "PREQUEL_02",
       "title": "天下初見",
       "volumeLabel": "前傳卷二",
-      "filename": "COVER_PRE_02_天下初見.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_PRE_02_天下初見.png",
-      "sha256": "3f44b9cac3b166b6864b15db86365fb7d2acbd6b628597963b0a46353c91142f",
+      "filename": "PRE_02_front.webp",
+      "imagePath": "/assets/book-preview/editions/PRE_02_front.webp",
+      "sha256": "ccaa63b4bc732cb8cce3163a93db112be194d93bafbf61720402f7a82fa48a94",
       "status": "CANON"
     },
     {
       "id": "PREQUEL_03",
       "title": "神話初醒",
       "volumeLabel": "前傳卷三",
-      "filename": "COVER_PRE_03_神話初醒.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_PRE_03_神話初醒.png",
-      "sha256": "c69573c761b2995f5933ce1efc48fde97037f173fb6bf8b323e76566b90d3574",
+      "filename": "PRE_03_front.webp",
+      "imagePath": "/assets/book-preview/editions/PRE_03_front.webp",
+      "sha256": "ef2bea7d5895a165cfc58991b8ca3fb6be6be6c5cfe80deb06be799cb7df8b5b",
       "status": "CANON"
     },
     {
       "id": "PREQUEL_04",
       "title": "山河易主",
       "volumeLabel": "前傳卷四",
-      "filename": "COVER_PRE_04_山河易主.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_PRE_04_山河易主.png",
-      "sha256": "60b7d26b91df3a17f0839308eeef16939f294d2d7c4c9a09f2e30c175c59c232",
+      "filename": "PRE_04_front.webp",
+      "imagePath": "/assets/book-preview/editions/PRE_04_front.webp",
+      "sha256": "4adab2613d7801a7f2f2a0dcb9fad5c9a3fa1171cfbc35f0bc30b9e41fce6ab6",
       "status": "CANON"
     },
     {
       "id": "PREQUEL_05",
       "title": "問鼎之前",
       "volumeLabel": "前傳卷五",
-      "filename": "COVER_PRE_05_問鼎之前.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_PRE_05_問鼎之前.png",
-      "sha256": "081d6ac9e990ae592d193e31027df32fb8a70934e4444e9423108a66b46d40b0",
+      "filename": "PRE_05_front.webp",
+      "imagePath": "/assets/book-preview/editions/PRE_05_front.webp",
+      "sha256": "97ece4583ff4dd2c56af4bc5cecfb71a5fbd5ebc0cee588f44a616750c28efa3",
       "status": "CANON"
     },
     {
       "id": "PREQUEL_06",
       "title": "太玄初立",
       "volumeLabel": "前傳卷六",
-      "filename": "COVER_PRE_06_太玄初立.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_PRE_06_太玄初立.png",
-      "sha256": "535fa03a4314700889b0e097efeb341ed1cee3c111b2276f30b5a2c5f96409e5",
+      "filename": "PRE_06_front.webp",
+      "imagePath": "/assets/book-preview/editions/PRE_06_front.webp",
+      "sha256": "01fd858c0fdd9f98b16770c68331176732106999cf09c8b11f7c952c522abaef",
       "status": "CANON"
     },
     {
       "id": "PREQUEL_07",
       "title": "太玄盛世",
       "volumeLabel": "前傳卷七",
-      "filename": "COVER_PRE_07_太玄盛世.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_PRE_07_太玄盛世.png",
-      "sha256": "eb26fb125a17abb7e9b7fca68841970c7d5cc8740f8e1c6e98549d7087863090",
+      "filename": "PRE_07_front.webp",
+      "imagePath": "/assets/book-preview/editions/PRE_07_front.webp",
+      "sha256": "8611a0db02f9d66a14b050ba6307723628175dca37f504364e70796a38335bff",
       "status": "CANON"
     },
     {
       "id": "PREQUEL_08",
       "title": "諸神黃昏",
       "volumeLabel": "前傳卷八",
-      "filename": "COVER_PRE_08_諸神黃昏.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_PRE_08_諸神黃昏.png",
-      "sha256": "cebd1dc9512fdf09eab94e759e26c3f3f11267863159b5bde7507116f75f426e",
+      "filename": "PRE_08_front.webp",
+      "imagePath": "/assets/book-preview/editions/PRE_08_front.webp",
+      "sha256": "75f60370f0a05a87e070e664ef8b6676701788555b6afae62083c2690ee6b4ae",
       "status": "CANON"
     },
     {
       "id": "PREQUEL_09",
       "title": "帝君之死",
       "volumeLabel": "前傳卷九",
-      "filename": "COVER_PRE_09_帝君之死.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_PRE_09_帝君之死.png",
-      "sha256": "2d8f537fc4596cc70bc7c6fed8f8a6c05f3114f293b5dcf27c9dc5e15f9ad801",
+      "filename": "PRE_09_front.webp",
+      "imagePath": "/assets/book-preview/editions/PRE_09_front.webp",
+      "sha256": "8fec06a52d98ca95a69b253ee6fc4b67dfad21ba36651c391087387d28659aca",
       "status": "CANON"
     },
     {
       "id": "PREQUEL_10",
       "title": "無名之雨",
       "volumeLabel": "前傳卷十",
-      "filename": "COVER_PRE_10_無名之雨.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_PRE_10_無名之雨.png",
-      "sha256": "2287d1129b7eec4617ccbf520a0e7190e4f7dc926767e3dd9b1459c10536a15f",
+      "filename": "PRE_10_front.webp",
+      "imagePath": "/assets/book-preview/editions/PRE_10_front.webp",
+      "sha256": "7dc219708496c42b0c65c2f36d3f71333c962b901f3c602ba31e584c560240c9",
       "status": "CANON"
     },
     {
       "id": "SEQUEL_01",
       "title": "未寄之海",
       "volumeLabel": "後傳卷一",
-      "filename": "COVER_SEQ_01_未寄之海.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_SEQ_01_未寄之海.png",
-      "sha256": "05309f523cc8371d985f22acce0cf89bd96e58c48d24fc22902d1f37baea808b",
+      "filename": "SEQ_01_front.webp",
+      "imagePath": "/assets/book-preview/editions/SEQ_01_front.webp",
+      "sha256": "a0af9a7d7037820da6f317cb77c9b87e25d0108b5859a92ebb6893917b3c7470",
       "status": "CANON"
     },
     {
       "id": "SEQUEL_02",
       "title": "無鎖極北",
       "volumeLabel": "後傳卷二",
-      "filename": "COVER_SEQ_02_無鎖極北.png",
-      "imagePath": "/assets/canon/07_COVER_書衣封面/COVER_SEQ_02_無鎖極北.png",
-      "sha256": "3503b89a51a7598b851db7a80752538591e0ea1cccea6d97bfcc332812ad1bd2",
+      "filename": "SEQ_02_front.webp",
+      "imagePath": "/assets/book-preview/editions/SEQ_02_front.webp",
+      "sha256": "41e4d01baa7343317ab44128f8ad5c54153212c53204f5be7bf50d454f27b3d5",
       "status": "CANON"
     }
   ]

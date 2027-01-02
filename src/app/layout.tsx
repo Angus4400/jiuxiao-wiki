@@ -4,14 +4,18 @@ import { SpoilerProvider } from '@/components/SpoilerProvider';
 import { SiteHeader } from '@/components/SiteHeader';
 import { SiteFooter } from '@/components/SiteFooter';
 import { wikiIndex } from '@/lib/wiki-data';
+import { buildCanonicalUrl } from '@/lib/asset-url';
 
 export const metadata: Metadata = {
   title: {
-    default: '《九霄劍錄》萬世百科全書',
+    default: '《九霄劍錄》萬世百科全書｜When Heaven Falls Silent',
     template: '%s｜《九霄劍錄》萬世百科全書',
   },
   description:
-    '《九霄劍錄》官方互動式百科全書，收錄正傳六俠、九大神獸、九大 ASI 與九大機關生命正史典籍與互動關聯圖譜。',
+    '《九霄劍錄》（When Heaven Falls Silent）官方互動式百科全書，平級收錄前傳（11卷）、正傳（9卷）、後傳《未寄之海》（Undelivered）與《無鎖極北》（Unchained North），含 22 冊四面書衣、萬世圖鑑、場景畫廊與互動關係圖譜。',
+  alternates: {
+    canonical: buildCanonicalUrl('/'),
+  },
 };
 
 const THEME_INIT_SCRIPT = `try{var s=localStorage.getItem("color-scheme");if(s==="light"||s==="dark"){var m=document.querySelector('meta[name="color-scheme"]');if(m)m.content=s;}}catch(e){}`;
@@ -25,13 +29,8 @@ export default function RootLayout({
     <html lang="zh-HK" suppressHydrationWarning>
       <head>
         <meta name="color-scheme" content="light dark" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap"
-          rel="stylesheet"
-        />
       </head>
       <body className="ink-canvas-bg flex min-h-dvh flex-col antialiased">
         <a

@@ -1,0 +1,182 @@
+{
+  "version": "2.0.0",
+  "description": "AR-09 經核對之跨條目合法共用 WebP 資產白名單（保留獨立條目 ID 與明確 assetId 關係，單檔儲存 zero duplication）",
+  "sharedPaths": [
+    {
+      "assetId": "ASSET_BEAST_001_AOXUAN",
+      "relationship": "同一存在雙軌（神獸本體／人形投影）",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_001_敖玄_portrait.webp",
+      "entries": ["BEAST_001", "CHAR_051"],
+      "reason": "同一存在雙條目（神獸敖玄／人物形態敖玄）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_BEAST_002_XUANMING",
+      "relationship": "同一存在雙軌（神獸本體／人形投影）",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_002_玄冥_portrait.webp",
+      "entries": ["BEAST_002", "CHAR_052"],
+      "reason": "同一存在雙條目（神獸玄冥／人物形態玄冥）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_BEAST_003_BAIDI",
+      "relationship": "同一存在雙軌（神獸本體／人形投影）",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_003_白帝_portrait.webp",
+      "entries": ["BEAST_003", "CHAR_053"],
+      "reason": "同一存在雙條目（神獸白帝／人物形態白帝）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_BEAST_005_KUNPENG",
+      "relationship": "同一存在雙軌（神獸本體／人形投影）",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_005_鯤鵬_portrait.webp",
+      "entries": ["BEAST_005", "CHAR_080"],
+      "reason": "同一存在雙條目（神獸鯤鵬／人物形態鯤鵬）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_BEAST_006_ZHIWEI",
+      "relationship": "同一存在雙軌（神獸本體／人形投影）",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_006_知微_portrait.webp",
+      "entries": ["BEAST_006", "CHAR_054"],
+      "reason": "同一存在雙條目（神獸知微／人物形態知微）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_BEAST_007_QINGQI",
+      "relationship": "同一存在雙軌（神獸本體／人形投影）",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_007_青祈_portrait.webp",
+      "entries": ["BEAST_007", "CHAR_065"],
+      "reason": "同一存在雙條目（神獸青祈／人物形態青祈）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_BEAST_009_ZHUJIUYIN",
+      "relationship": "同一存在雙軌（神獸本體／人形投影）",
+      "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_009_燭九陰_portrait.webp",
+      "entries": ["BEAST_009", "CHAR_082"],
+      "reason": "同一存在雙條目（神獸燭九陰／人物形態燭九陰）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_ASI_001_TIANSHU",
+      "relationship": "同一存在雙軌（ASI 核心／投影人物）",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_001_天樞_portrait.webp",
+      "entries": ["ASI_001", "CHAR_068"],
+      "reason": "同一存在雙條目（ASI 天樞／投影人物形態）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_ASI_002_TIANQUAN",
+      "relationship": "同一存在雙軌（ASI 核心／投影人物）",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_002_天權_portrait.webp",
+      "entries": ["ASI_002", "CHAR_072"],
+      "reason": "同一存在雙條目（ASI 天權／投影人物形態）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_ASI_003_TIANJI",
+      "relationship": "同一存在雙軌（ASI 核心／投影人物）",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_003_天璣_portrait.webp",
+      "entries": ["ASI_003", "CHAR_069"],
+      "reason": "同一存在雙條目（ASI 天璣／投影人物形態）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_ASI_004_TIANXUAN",
+      "relationship": "同一存在雙軌（ASI 核心／投影人物）",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_004_天璇_portrait.webp",
+      "entries": ["ASI_004", "CHAR_070"],
+      "reason": "同一存在雙條目（ASI 天璇／投影人物形態）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_ASI_008_YOUHENG",
+      "relationship": "同一存在雙軌（ASI 核心／投影人物）",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_008_幽衡_portrait.webp",
+      "entries": ["ASI_008", "CHAR_071"],
+      "reason": "同一存在雙條目（ASI 幽衡／投影人物形態）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_ASI_009_GUIXU",
+      "relationship": "同一存在雙軌（ASI 核心／投影人物）",
+      "imagePath": "/assets/canon/03_ASI_機關/ASI_009_歸墟_portrait.webp",
+      "entries": ["ASI_009", "CHAR_086"],
+      "reason": "同一存在雙條目（ASI 歸墟／投影人物形態）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_MECH_001_ZERO",
+      "relationship": "同一存在雙軌（機關生命本體／人物條目）",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_001_天工零號_portrait.webp",
+      "entries": ["MECH_001", "CHAR_046"],
+      "reason": "同一存在雙條目（九大機關生命天工・零號／人物零號）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_MECH_002_LIULI",
+      "relationship": "同一存在雙軌（機關生命本體／人物條目）",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_002_琉璃_portrait.webp",
+      "entries": ["MECH_002", "CHAR_047"],
+      "reason": "同一存在雙條目（機關生命琉璃／人物條目琉璃）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_MECH_003_XINGTIAN",
+      "relationship": "同一存在雙軌（機關生命本體／人物條目）",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_003_刑天_portrait.webp",
+      "entries": ["MECH_003", "CHAR_048"],
+      "reason": "同一存在雙條目（機關生命刑天／人物條目刑天）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_MECH_005_YAORI",
+      "relationship": "同一存在雙軌（機關生命本體／人物條目）",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_005_曜日_portrait.webp",
+      "entries": ["MECH_005", "CHAR_064"],
+      "reason": "同一存在雙條目（機關生命曜日／人物條目曜日）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_MECH_007_WUSHEN",
+      "relationship": "同一存在雙軌（機關生命本體／人物條目）",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_007_武神無名_portrait.webp",
+      "entries": ["MECH_007", "CHAR_050"],
+      "reason": "同一存在雙條目（機關生命武神無名／人物條目武神無名）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_MECH_008_CIBEI",
+      "relationship": "同一存在雙軌（機關生命本體／人物條目）",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_008_慈悲_portrait.webp",
+      "entries": ["MECH_008", "CHAR_073"],
+      "reason": "同一存在雙條目（機關生命慈悲／人物條目慈悲醫療智能）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_MECH_009_XUNSHOU",
+      "relationship": "同一存在雙軌（機關生命本體／人物條目）",
+      "imagePath": "/assets/canon/03_ASI_機關/MECH_009_銀河巡狩者_portrait.webp",
+      "entries": ["MECH_009", "CHAR_063"],
+      "reason": "同一存在雙條目（機關生命銀河巡狩者／人物條目銀河巡狩者）合法共用單一 WebP"
+    },
+    {
+      "assetId": "ASSET_LOC_029_SHILUKU",
+      "relationship": "場域駐地共用",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_029_太玄史錄庫_concept.webp",
+      "entries": ["LOC_029", "SECT_021"],
+      "reason": "同一機關駐地（太玄史錄庫／太玄史錄院）合法共用場域概念圖"
+    },
+    {
+      "assetId": "ASSET_LOC_030_HECHENG",
+      "relationship": "場域駐地共用",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_030_河城大議堂與財賦院_concept.webp",
+      "entries": ["LOC_030", "SECT_020"],
+      "reason": "同一機關駐地（河城大議堂與財賦院／太玄財賦院）合法共用場域概念圖"
+    },
+    {
+      "assetId": "ASSET_LOC_031_YISHE",
+      "relationship": "場域駐地共用",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_031_城南四城共醫舍_concept.webp",
+      "entries": ["LOC_031", "SECT_024"],
+      "reason": "同一機關駐地（城南四城共醫舍／四城共醫舍與青松學舍網絡）合法共用場域概念圖"
+    },
+    {
+      "assetId": "ASSET_LOC_032_TIANGONG",
+      "relationship": "場域駐地共用",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_032_西郊天工院_concept.webp",
+      "entries": ["LOC_032", "SECT_022"],
+      "reason": "同一機關駐地（西郊天工院／太玄工務院）合法共用場域概念圖"
+    },
+    {
+      "assetId": "ASSET_LOC_004_FREE_CITY",
+      "relationship": "地點與勢力合併單檔（AR-09 去重）",
+      "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_004_自由城_portrait.webp",
+      "entries": ["LOC_004", "SECT_004"],
+      "reason": "原檔案 SHA 相同；AR-09 已移除重複 SECT_004_西荒自由城_portrait 並改為單一 WebP 共用"
+    }
+  ],
+  "duplicateBinaryAllowlist": []
+}

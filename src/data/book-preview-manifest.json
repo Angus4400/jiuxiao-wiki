@@ -1,0 +1,1485 @@
+{
+  "version": "1.1.0",
+  "totalVolumes": 22,
+  "editions": [
+    {
+      "volumeId": "PRE_00",
+      "editionId": "PRE_00_R03_P16",
+      "series": "prequel",
+      "seriesLabel": "前傳（卷零–卷十）",
+      "volumeNumber": 0,
+      "volumeLabel": "前傳卷零",
+      "volumeSlug": "vol-00",
+      "title": "雨城",
+      "chapterCount": 7,
+      "sourceVersion": "R03_P16",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_00_front.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "12e95dd40ce9cdadc57807235c259c92a51e9d3762ed1c43909f7aea05527c4a",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_00_spine.webp",
+        "width": 286,
+        "height": 3000,
+        "sourceSha256": "de2a7ead7406e979c21b1e040875eaed9e6a75e85ac1089c64fad3e896a6c43d",
+        "quality": 95,
+        "cropBox": {
+          "left": 2100,
+          "top": 0,
+          "width": 286,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_00_back.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "de2a7ead7406e979c21b1e040875eaed9e6a75e85ac1089c64fad3e896a6c43d",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 2100,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_00_full.webp",
+        "width": 4486,
+        "height": 3000,
+        "sourceSha256": "de2a7ead7406e979c21b1e040875eaed9e6a75e85ac1089c64fad3e896a6c43d",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展書衣"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.0953
+    },
+    {
+      "volumeId": "PRE_01",
+      "editionId": "PRE_01_R03_P16",
+      "series": "prequel",
+      "seriesLabel": "前傳（卷零–卷十）",
+      "volumeNumber": 1,
+      "volumeLabel": "前傳卷一",
+      "volumeSlug": "vol-01",
+      "title": "山河未定",
+      "chapterCount": 29,
+      "sourceVersion": "R03_P16",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_01_front.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "da46b9302c98783ea8d6767dda43e7260152bb997392b30df2ab117a975f36ec",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_01_spine.webp",
+        "width": 286,
+        "height": 3000,
+        "sourceSha256": "3fd1b4d76ff1e10486f6d3307ccbd07cd7bb75b08dcf70beb7943d55c7181288",
+        "quality": 95,
+        "cropBox": {
+          "left": 2100,
+          "top": 0,
+          "width": 286,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_01_back.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "3fd1b4d76ff1e10486f6d3307ccbd07cd7bb75b08dcf70beb7943d55c7181288",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 2100,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_01_full.webp",
+        "width": 4486,
+        "height": 3000,
+        "sourceSha256": "3fd1b4d76ff1e10486f6d3307ccbd07cd7bb75b08dcf70beb7943d55c7181288",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展書衣"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.0953
+    },
+    {
+      "volumeId": "PRE_02",
+      "editionId": "PRE_02_R03_P16",
+      "series": "prequel",
+      "seriesLabel": "前傳（卷零–卷十）",
+      "volumeNumber": 2,
+      "volumeLabel": "前傳卷二",
+      "volumeSlug": "vol-02",
+      "title": "天下初見",
+      "chapterCount": 20,
+      "sourceVersion": "R03_P16",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_02_front.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "3f44b9cac3b166b6864b15db86365fb7d2acbd6b628597963b0a46353c91142f",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_02_spine.webp",
+        "width": 286,
+        "height": 3000,
+        "sourceSha256": "fc9180a793cd2b60777f6ffa6242978fa04da7c96ba58ea2587b38be2ea65888",
+        "quality": 95,
+        "cropBox": {
+          "left": 2100,
+          "top": 0,
+          "width": 286,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_02_back.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "fc9180a793cd2b60777f6ffa6242978fa04da7c96ba58ea2587b38be2ea65888",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 2100,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_02_full.webp",
+        "width": 4486,
+        "height": 3000,
+        "sourceSha256": "fc9180a793cd2b60777f6ffa6242978fa04da7c96ba58ea2587b38be2ea65888",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展書衣"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.0953
+    },
+    {
+      "volumeId": "PRE_03",
+      "editionId": "PRE_03_R03_P16",
+      "series": "prequel",
+      "seriesLabel": "前傳（卷零–卷十）",
+      "volumeNumber": 3,
+      "volumeLabel": "前傳卷三",
+      "volumeSlug": "vol-03",
+      "title": "神話初醒",
+      "chapterCount": 36,
+      "sourceVersion": "R03_P16",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_03_front.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "c69573c761b2995f5933ce1efc48fde97037f173fb6bf8b323e76566b90d3574",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_03_spine.webp",
+        "width": 286,
+        "height": 3000,
+        "sourceSha256": "c67f2caa4c7c732d80ab919aa38db573df7f2c014936c36bc3641396e15e5e9b",
+        "quality": 95,
+        "cropBox": {
+          "left": 2100,
+          "top": 0,
+          "width": 286,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_03_back.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "c67f2caa4c7c732d80ab919aa38db573df7f2c014936c36bc3641396e15e5e9b",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 2100,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_03_full.webp",
+        "width": 4486,
+        "height": 3000,
+        "sourceSha256": "c67f2caa4c7c732d80ab919aa38db573df7f2c014936c36bc3641396e15e5e9b",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展書衣"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.0953
+    },
+    {
+      "volumeId": "PRE_04",
+      "editionId": "PRE_04_R03_P16",
+      "series": "prequel",
+      "seriesLabel": "前傳（卷零–卷十）",
+      "volumeNumber": 4,
+      "volumeLabel": "前傳卷四",
+      "volumeSlug": "vol-04",
+      "title": "山河易主",
+      "chapterCount": 36,
+      "sourceVersion": "R03_P16",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_04_front.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "60b7d26b91df3a17f0839308eeef16939f294d2d7c4c9a09f2e30c175c59c232",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_04_spine.webp",
+        "width": 286,
+        "height": 3000,
+        "sourceSha256": "92bc1c193ec5098b9aca7e39feafd430750ae79120e56d59cdddf986f24dbdec",
+        "quality": 95,
+        "cropBox": {
+          "left": 2100,
+          "top": 0,
+          "width": 286,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_04_back.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "92bc1c193ec5098b9aca7e39feafd430750ae79120e56d59cdddf986f24dbdec",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 2100,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_04_full.webp",
+        "width": 4486,
+        "height": 3000,
+        "sourceSha256": "92bc1c193ec5098b9aca7e39feafd430750ae79120e56d59cdddf986f24dbdec",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展書衣"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.0953
+    },
+    {
+      "volumeId": "PRE_05",
+      "editionId": "PRE_05_R03_P16",
+      "series": "prequel",
+      "seriesLabel": "前傳（卷零–卷十）",
+      "volumeNumber": 5,
+      "volumeLabel": "前傳卷五",
+      "volumeSlug": "vol-05",
+      "title": "問鼎之前",
+      "chapterCount": 31,
+      "sourceVersion": "R03_P16",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_05_front.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "081d6ac9e990ae592d193e31027df32fb8a70934e4444e9423108a66b46d40b0",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_05_spine.webp",
+        "width": 286,
+        "height": 3000,
+        "sourceSha256": "89ee45ed1fda5ea1fe94a10794ded738d80fab4db705342d3105552f48bd184f",
+        "quality": 95,
+        "cropBox": {
+          "left": 2100,
+          "top": 0,
+          "width": 286,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_05_back.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "89ee45ed1fda5ea1fe94a10794ded738d80fab4db705342d3105552f48bd184f",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 2100,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_05_full.webp",
+        "width": 4486,
+        "height": 3000,
+        "sourceSha256": "89ee45ed1fda5ea1fe94a10794ded738d80fab4db705342d3105552f48bd184f",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展書衣"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.0953
+    },
+    {
+      "volumeId": "PRE_06",
+      "editionId": "PRE_06_R03_P16",
+      "series": "prequel",
+      "seriesLabel": "前傳（卷零–卷十）",
+      "volumeNumber": 6,
+      "volumeLabel": "前傳卷六",
+      "volumeSlug": "vol-06",
+      "title": "太玄初立",
+      "chapterCount": 32,
+      "sourceVersion": "R03_P16",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_06_front.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "535fa03a4314700889b0e097efeb341ed1cee3c111b2276f30b5a2c5f96409e5",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_06_spine.webp",
+        "width": 286,
+        "height": 3000,
+        "sourceSha256": "781ea6496289dbe1c326dbf83d70295b9e99846305350d29560f16983b1fe54e",
+        "quality": 95,
+        "cropBox": {
+          "left": 2100,
+          "top": 0,
+          "width": 286,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_06_back.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "781ea6496289dbe1c326dbf83d70295b9e99846305350d29560f16983b1fe54e",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 2100,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_06_full.webp",
+        "width": 4486,
+        "height": 3000,
+        "sourceSha256": "781ea6496289dbe1c326dbf83d70295b9e99846305350d29560f16983b1fe54e",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展書衣"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.0953
+    },
+    {
+      "volumeId": "PRE_07",
+      "editionId": "PRE_07_R03_P16",
+      "series": "prequel",
+      "seriesLabel": "前傳（卷零–卷十）",
+      "volumeNumber": 7,
+      "volumeLabel": "前傳卷七",
+      "volumeSlug": "vol-07",
+      "title": "太玄盛世",
+      "chapterCount": 32,
+      "sourceVersion": "R03_P16",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_07_front.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "eb26fb125a17abb7e9b7fca68841970c7d5cc8740f8e1c6e98549d7087863090",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_07_spine.webp",
+        "width": 286,
+        "height": 3000,
+        "sourceSha256": "94af9bf4cfb1a56482b24899b739d288cc7e87bc26c37c430e383f6981cb431b",
+        "quality": 95,
+        "cropBox": {
+          "left": 2100,
+          "top": 0,
+          "width": 286,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_07_back.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "94af9bf4cfb1a56482b24899b739d288cc7e87bc26c37c430e383f6981cb431b",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 2100,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_07_full.webp",
+        "width": 4486,
+        "height": 3000,
+        "sourceSha256": "94af9bf4cfb1a56482b24899b739d288cc7e87bc26c37c430e383f6981cb431b",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展書衣"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.0953
+    },
+    {
+      "volumeId": "PRE_08",
+      "editionId": "PRE_08_R02_P12_P16",
+      "series": "prequel",
+      "seriesLabel": "前傳（卷零–卷十）",
+      "volumeNumber": 8,
+      "volumeLabel": "前傳卷八",
+      "volumeSlug": "vol-08",
+      "title": "諸神黃昏",
+      "chapterCount": 32,
+      "sourceVersion": "R02_P12/P16",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_08_front.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "cebd1dc9512fdf09eab94e759e26c3f3f11267863159b5bde7507116f75f426e",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_08_spine.webp",
+        "width": 286,
+        "height": 3000,
+        "sourceSha256": "e9adee7a48df10662ff59b1f3dc51c2dda2d68fd8937581f8e71c8d86ac78046",
+        "quality": 95,
+        "cropBox": {
+          "left": 2100,
+          "top": 0,
+          "width": 286,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_08_back.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "e9adee7a48df10662ff59b1f3dc51c2dda2d68fd8937581f8e71c8d86ac78046",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 2100,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_08_full.webp",
+        "width": 4486,
+        "height": 3000,
+        "sourceSha256": "e9adee7a48df10662ff59b1f3dc51c2dda2d68fd8937581f8e71c8d86ac78046",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展書衣"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.0953
+    },
+    {
+      "volumeId": "PRE_09",
+      "editionId": "PRE_09_R03_P16",
+      "series": "prequel",
+      "seriesLabel": "前傳（卷零–卷十）",
+      "volumeNumber": 9,
+      "volumeLabel": "前傳卷九",
+      "volumeSlug": "vol-09",
+      "title": "帝君之死",
+      "chapterCount": 32,
+      "sourceVersion": "R03_P16",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_09_front.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "2d8f537fc4596cc70bc7c6fed8f8a6c05f3114f293b5dcf27c9dc5e15f9ad801",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": false,
+        "imagePath": null,
+        "status": "missing",
+        "statusLabel": "待補正式裝幀（缺書脊母檔）"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_09_back.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "49ecf40a1928abfc1e9f24bac3c3c708626a4201768da5b09e1047f6ea43506c",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": false,
+        "imagePath": null,
+        "status": "missing",
+        "statusLabel": "待補正式裝幀（缺全展母檔）"
+      },
+      "shelfAspectRatio": 0.705
+    },
+    {
+      "volumeId": "PRE_10",
+      "editionId": "PRE_10_R03_P28",
+      "series": "prequel",
+      "seriesLabel": "前傳（卷零–卷十）",
+      "volumeNumber": 10,
+      "volumeLabel": "前傳卷十",
+      "volumeSlug": "vol-10",
+      "title": "無名之雨",
+      "chapterCount": 32,
+      "sourceVersion": "R03_P28",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_10_front.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "efb869be6fb19e1326c6483eb02ef2e19f2079b91b1399b2d41d260cdb05087a",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_10_spine.webp",
+        "width": 286,
+        "height": 3000,
+        "sourceSha256": "72ad892b8b9e654a5d50e1724b7ccb3d5b47808f4d36bdd0332bfb19d45bc56d",
+        "quality": 95,
+        "cropBox": {
+          "left": 2100,
+          "top": 0,
+          "width": 286,
+          "height": 3000
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_10_back.webp",
+        "width": 2100,
+        "height": 3000,
+        "sourceSha256": "e6cce7b6d68579525ef24463c75528667a5142f4c2f76d756f7780fda3461cca",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/PRE_10_full.webp",
+        "width": 4486,
+        "height": 3000,
+        "sourceSha256": "72ad892b8b9e654a5d50e1724b7ccb3d5b47808f4d36bdd0332bfb19d45bc56d",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展書衣"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.0953
+    },
+    {
+      "volumeId": "MAIN_01",
+      "editionId": "MAIN_01_Final_R2_R24",
+      "series": "main",
+      "seriesLabel": "正傳（卷一–卷九）",
+      "volumeNumber": 1,
+      "volumeLabel": "正傳卷一",
+      "volumeSlug": "vol-01",
+      "title": "江湖初逢",
+      "chapterCount": 21,
+      "sourceVersion": "Final R2 / R24",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_01_front.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "25476986ba979008e65a9cdb3f0e5230ae662e582aa88c49a3ce8aeb63c99d63",
+        "quality": 95,
+        "cropBox": {
+          "left": 1720,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_01_spine.webp",
+        "width": 240,
+        "height": 2100,
+        "sourceSha256": "25476986ba979008e65a9cdb3f0e5230ae662e582aa88c49a3ce8aeb63c99d63",
+        "quality": 95,
+        "cropBox": {
+          "left": 1480,
+          "top": 0,
+          "width": 240,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_01_back.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "25476986ba979008e65a9cdb3f0e5230ae662e582aa88c49a3ce8aeb63c99d63",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_01_full.webp",
+        "width": 3200,
+        "height": 2100,
+        "sourceSha256": "25476986ba979008e65a9cdb3f0e5230ae662e582aa88c49a3ce8aeb63c99d63",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展母稿"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.1143
+    },
+    {
+      "volumeId": "MAIN_02",
+      "editionId": "MAIN_02_Final_R2_R27",
+      "series": "main",
+      "seriesLabel": "正傳（卷一–卷九）",
+      "volumeNumber": 2,
+      "volumeLabel": "正傳卷二",
+      "volumeSlug": "vol-02",
+      "title": "暗影皇城",
+      "chapterCount": 16,
+      "sourceVersion": "Final R2 / R27",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_02_front.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "9334c4a82d21136a1c3f1755673e78f9dc2aa26f0eb516c299b94d6b89bea772",
+        "quality": 95,
+        "cropBox": {
+          "left": 1720,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_02_spine.webp",
+        "width": 240,
+        "height": 2100,
+        "sourceSha256": "9334c4a82d21136a1c3f1755673e78f9dc2aa26f0eb516c299b94d6b89bea772",
+        "quality": 95,
+        "cropBox": {
+          "left": 1480,
+          "top": 0,
+          "width": 240,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_02_back.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "9334c4a82d21136a1c3f1755673e78f9dc2aa26f0eb516c299b94d6b89bea772",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_02_full.webp",
+        "width": 3200,
+        "height": 2100,
+        "sourceSha256": "9334c4a82d21136a1c3f1755673e78f9dc2aa26f0eb516c299b94d6b89bea772",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展母稿"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.1143
+    },
+    {
+      "volumeId": "MAIN_03",
+      "editionId": "MAIN_03_Final_R2_R25",
+      "series": "main",
+      "seriesLabel": "正傳（卷一–卷九）",
+      "volumeNumber": 3,
+      "volumeLabel": "正傳卷三",
+      "volumeSlug": "vol-03",
+      "title": "滄海問天",
+      "chapterCount": 18,
+      "sourceVersion": "Final R2 / R25",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_03_front.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "aa722c10942c68d9afb678e647fdc7353f9c07efd38635acf29e5b95e77f5625",
+        "quality": 95,
+        "cropBox": {
+          "left": 1720,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_03_spine.webp",
+        "width": 240,
+        "height": 2100,
+        "sourceSha256": "aa722c10942c68d9afb678e647fdc7353f9c07efd38635acf29e5b95e77f5625",
+        "quality": 95,
+        "cropBox": {
+          "left": 1480,
+          "top": 0,
+          "width": 240,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_03_back.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "aa722c10942c68d9afb678e647fdc7353f9c07efd38635acf29e5b95e77f5625",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_03_full.webp",
+        "width": 3200,
+        "height": 2100,
+        "sourceSha256": "aa722c10942c68d9afb678e647fdc7353f9c07efd38635acf29e5b95e77f5625",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展母稿"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.1143
+    },
+    {
+      "volumeId": "MAIN_04",
+      "editionId": "MAIN_04_Final_R2_R27",
+      "series": "main",
+      "seriesLabel": "正傳（卷一–卷九）",
+      "volumeNumber": 4,
+      "volumeLabel": "正傳卷四",
+      "volumeSlug": "vol-04",
+      "title": "北境悲歌",
+      "chapterCount": 20,
+      "sourceVersion": "Final R2 / R27",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_04_front.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "014e6693f9db6c18289d08e00dffdb2a6f45b2ebb7368d1e5999a77fc27df141",
+        "quality": 95,
+        "cropBox": {
+          "left": 1720,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_04_spine.webp",
+        "width": 240,
+        "height": 2100,
+        "sourceSha256": "014e6693f9db6c18289d08e00dffdb2a6f45b2ebb7368d1e5999a77fc27df141",
+        "quality": 95,
+        "cropBox": {
+          "left": 1480,
+          "top": 0,
+          "width": 240,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_04_back.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "014e6693f9db6c18289d08e00dffdb2a6f45b2ebb7368d1e5999a77fc27df141",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_04_full.webp",
+        "width": 3200,
+        "height": 2100,
+        "sourceSha256": "014e6693f9db6c18289d08e00dffdb2a6f45b2ebb7368d1e5999a77fc27df141",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展母稿"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.1143
+    },
+    {
+      "volumeId": "MAIN_05",
+      "editionId": "MAIN_05_Final_R2_R24",
+      "series": "main",
+      "seriesLabel": "正傳（卷一–卷九）",
+      "volumeNumber": 5,
+      "volumeLabel": "正傳卷五",
+      "volumeSlug": "vol-05",
+      "title": "百花凋零",
+      "chapterCount": 14,
+      "sourceVersion": "Final R2 / R24",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_05_front.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "0328edbe2065c696aa750a9b33c039fe7d4d9c9242f6822141306ce6968d3c3a",
+        "quality": 95,
+        "cropBox": {
+          "left": 1720,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_05_spine.webp",
+        "width": 240,
+        "height": 2100,
+        "sourceSha256": "0328edbe2065c696aa750a9b33c039fe7d4d9c9242f6822141306ce6968d3c3a",
+        "quality": 95,
+        "cropBox": {
+          "left": 1480,
+          "top": 0,
+          "width": 240,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_05_back.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "0328edbe2065c696aa750a9b33c039fe7d4d9c9242f6822141306ce6968d3c3a",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_05_full.webp",
+        "width": 3200,
+        "height": 2100,
+        "sourceSha256": "0328edbe2065c696aa750a9b33c039fe7d4d9c9242f6822141306ce6968d3c3a",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展母稿"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.1143
+    },
+    {
+      "volumeId": "MAIN_06",
+      "editionId": "MAIN_06_Final_R2_R27",
+      "series": "main",
+      "seriesLabel": "正傳（卷一–卷九）",
+      "volumeNumber": 6,
+      "volumeLabel": "正傳卷六",
+      "volumeSlug": "vol-06",
+      "title": "天機弈局",
+      "chapterCount": 16,
+      "sourceVersion": "Final R2 / R27",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_06_front.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "610656ce60557937a991a5b3f56ea01634ffdca19b25a1bfa99b14754fdb0d9e",
+        "quality": 95,
+        "cropBox": {
+          "left": 1720,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_06_spine.webp",
+        "width": 240,
+        "height": 2100,
+        "sourceSha256": "610656ce60557937a991a5b3f56ea01634ffdca19b25a1bfa99b14754fdb0d9e",
+        "quality": 95,
+        "cropBox": {
+          "left": 1480,
+          "top": 0,
+          "width": 240,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_06_back.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "610656ce60557937a991a5b3f56ea01634ffdca19b25a1bfa99b14754fdb0d9e",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_06_full.webp",
+        "width": 3200,
+        "height": 2100,
+        "sourceSha256": "610656ce60557937a991a5b3f56ea01634ffdca19b25a1bfa99b14754fdb0d9e",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展母稿"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.1143
+    },
+    {
+      "volumeId": "MAIN_07",
+      "editionId": "MAIN_07_Final_R2_R27",
+      "series": "main",
+      "seriesLabel": "正傳（卷一–卷九）",
+      "volumeNumber": 7,
+      "volumeLabel": "正傳卷七",
+      "volumeSlug": "vol-07",
+      "title": "佛魔一念",
+      "chapterCount": 16,
+      "sourceVersion": "Final R2 / R27",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_07_front.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "3bd3da13094c954d6f09dde1564a53f779b62c71cd3450610c6d6f2162ac250e",
+        "quality": 95,
+        "cropBox": {
+          "left": 1720,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_07_spine.webp",
+        "width": 240,
+        "height": 2100,
+        "sourceSha256": "3bd3da13094c954d6f09dde1564a53f779b62c71cd3450610c6d6f2162ac250e",
+        "quality": 95,
+        "cropBox": {
+          "left": 1480,
+          "top": 0,
+          "width": 240,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_07_back.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "3bd3da13094c954d6f09dde1564a53f779b62c71cd3450610c6d6f2162ac250e",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_07_full.webp",
+        "width": 3200,
+        "height": 2100,
+        "sourceSha256": "3bd3da13094c954d6f09dde1564a53f779b62c71cd3450610c6d6f2162ac250e",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展母稿"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.1143
+    },
+    {
+      "volumeId": "MAIN_08",
+      "editionId": "MAIN_08_Final_R2_R26",
+      "series": "main",
+      "seriesLabel": "正傳（卷一–卷九）",
+      "volumeNumber": 8,
+      "volumeLabel": "正傳卷八",
+      "volumeSlug": "vol-08",
+      "title": "九天無相",
+      "chapterCount": 20,
+      "sourceVersion": "Final R2 / R26",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_08_front.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "cdec7fe5f33baabb4dda814ee469e40369c74c93a619016e153e6c31896ca605",
+        "quality": 95,
+        "cropBox": {
+          "left": 1720,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_08_spine.webp",
+        "width": 240,
+        "height": 2100,
+        "sourceSha256": "cdec7fe5f33baabb4dda814ee469e40369c74c93a619016e153e6c31896ca605",
+        "quality": 95,
+        "cropBox": {
+          "left": 1480,
+          "top": 0,
+          "width": 240,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_08_back.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "cdec7fe5f33baabb4dda814ee469e40369c74c93a619016e153e6c31896ca605",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_08_full.webp",
+        "width": 3200,
+        "height": 2100,
+        "sourceSha256": "cdec7fe5f33baabb4dda814ee469e40369c74c93a619016e153e6c31896ca605",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展母稿"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.1143
+    },
+    {
+      "volumeId": "MAIN_09",
+      "editionId": "MAIN_09_Final_R2_R24",
+      "series": "main",
+      "seriesLabel": "正傳（卷一–卷九）",
+      "volumeNumber": 9,
+      "volumeLabel": "正傳卷九",
+      "volumeSlug": "vol-09",
+      "title": "人間問天",
+      "chapterCount": 20,
+      "sourceVersion": "Final R2 / R24",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_09_front.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "6e9c2070f1592aa5fde246dfaafc36c5b8ebd27133eb10d9be6a3fa9e468d65f",
+        "quality": 95,
+        "cropBox": {
+          "left": 1720,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_09_spine.webp",
+        "width": 240,
+        "height": 2100,
+        "sourceSha256": "6e9c2070f1592aa5fde246dfaafc36c5b8ebd27133eb10d9be6a3fa9e468d65f",
+        "quality": 95,
+        "cropBox": {
+          "left": 1480,
+          "top": 0,
+          "width": 240,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_09_back.webp",
+        "width": 1480,
+        "height": 2100,
+        "sourceSha256": "6e9c2070f1592aa5fde246dfaafc36c5b8ebd27133eb10d9be6a3fa9e468d65f",
+        "quality": 95,
+        "cropBox": {
+          "left": 0,
+          "top": 0,
+          "width": 1480,
+          "height": 2100
+        },
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/MAIN_09_full.webp",
+        "width": 3200,
+        "height": 2100,
+        "sourceSha256": "6e9c2070f1592aa5fde246dfaafc36c5b8ebd27133eb10d9be6a3fa9e468d65f",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展母稿"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.1143
+    },
+    {
+      "volumeId": "SEQ_01",
+      "editionId": "SEQ_01_v3_P09",
+      "series": "sequel",
+      "seriesLabel": "後傳（卷一–卷二）",
+      "volumeNumber": 1,
+      "volumeLabel": "後傳卷一",
+      "volumeSlug": "vol-01",
+      "title": "未寄之海",
+      "englishTitle": "Undelivered",
+      "chapterCount": 28,
+      "sourceVersion": "v3_P09",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/SEQ_01_front.webp",
+        "width": 1748,
+        "height": 2480,
+        "sourceSha256": "05309f523cc8371d985f22acce0cf89bd96e58c48d24fc22902d1f37baea808b",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/SEQ_01_spine.webp",
+        "width": 213,
+        "height": 2480,
+        "sourceSha256": "d8c6fffdb1e6ee458d2fc9b5699ce006b49458f1fa0d29425fbe1394b3fce709",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/SEQ_01_back.webp",
+        "width": 1748,
+        "height": 2480,
+        "sourceSha256": "f290cdfa1fe397c369091d213c52f26ecc5a205b45f6a8ab3f74c6c8b0585299",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/SEQ_01_full.webp",
+        "width": 3709,
+        "height": 2480,
+        "sourceSha256": "c53dc237b162d58216acf6f28b0bbb82644c6bdb053ebf46f7cce789be98997d",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展書衣"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.0859
+    },
+    {
+      "volumeId": "SEQ_02",
+      "editionId": "SEQ_02_v2_",
+      "series": "sequel",
+      "seriesLabel": "後傳（卷一–卷二）",
+      "volumeNumber": 2,
+      "volumeLabel": "後傳卷二",
+      "volumeSlug": "vol-02",
+      "title": "無鎖極北",
+      "englishTitle": "Unchained North",
+      "chapterCount": 26,
+      "sourceVersion": "v2_霜界精修",
+      "approved": true,
+      "coverFront": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/SEQ_02_front.webp",
+        "width": 2622,
+        "height": 3721,
+        "sourceSha256": "3503b89a51a7598b851db7a80752538591e0ea1cccea6d97bfcc332812ad1bd2",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式前封"
+      },
+      "coverSpine": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/SEQ_02_spine.webp",
+        "width": 337,
+        "height": 3721,
+        "sourceSha256": "0dd0400335a7200abdfb8c82d64dfcb91e25fa30f8e07c00835f51f5083a932e",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式書脊"
+      },
+      "coverBack": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/SEQ_02_back.webp",
+        "width": 2622,
+        "height": 3721,
+        "sourceSha256": "857f713c13c5687e223b9670a667b2b2672314a3c5a4480802414a20e640b587",
+        "quality": 95,
+        "status": "approved",
+        "statusLabel": "正式封底"
+      },
+      "coverFullWrap": {
+        "available": true,
+        "imagePath": "/assets/book-preview/editions/SEQ_02_full.webp",
+        "width": 5581,
+        "height": 3721,
+        "sourceSha256": "839d00da35808669acd735e624d10d84e9f829c6197c3c9a2049d2324f07e954",
+        "quality": 92,
+        "status": "approved",
+        "statusLabel": "正式全展書衣"
+      },
+      "shelfAspectRatio": 0.705,
+      "spineRatio": 0.0906
+    }
+  ]
+}

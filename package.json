@@ -4,17 +4,26 @@
   "private": true,
   "description": "《九霄劍錄》萬世百科全書 — 官方互動式知識庫",
   "scripts": {
-    "sync:drive": "tsx scripts/sync-drive-content.ts",
+    "sync:webp": "node scripts/sync-webp-masters.mjs",
     "sync:sequel": "node scripts/sync_sequel_entries.mjs",
+    "sync:overrides": "tsx scripts/apply-canon-overrides.ts",
     "sync:images": "node scripts/audit_and_backfill_images.mjs",
     "sync:scenes": "node scripts/sync_scenes.mjs",
-    "sync:all": "npm run sync:images && npm run sync:scenes",
+    "sync:books": "node scripts/sync_books.mjs",
+    "sync:media": "node scripts/generate-image-derivatives.mjs",
+    "sync:chapters": "node scripts/sync_chapters_and_search.mjs",
+    "sync:all": "npm run sync:webp && npm run build:index && npm run sync:sequel && npm run sync:overrides && npm run sync:images && npm run sync:scenes && npm run sync:books && npm run sync:media && npm run sync:chapters",
     "build:index": "tsx scripts/build-wiki-index.ts",
-    "predev": "npm run build:index && npm run sync:scenes",
+    "predev": "npm run sync:all",
     "dev": "next dev",
-    "prebuild": "npm run build:index && npm run sync:scenes",
+    "prebuild": "npm run sync:all",
     "build": "next build",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "audit:privacy": "node scripts/audit-privacy.mjs",
+    "audit:data": "node scripts/audit-data-integrity.mjs",
+    "audit:out": "node scripts/audit-out-links.mjs",
+    "audit:all": "npm run typecheck && npm run audit:data && npm run audit:privacy && npm run audit:out",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "fuse.js": "^7.1.0",
@@ -25,6 +34,8 @@
     "react-force-graph-2d": "1.29.4"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/hast": "^3.0.4",
     "@types/node": "^22.15.0",
@@ -36,6 +47,7 @@
     "remark-gfm": "^4.0.1",
     "remark-parse": "^11.0.0",
     "remark-rehype": "^11.1.2",
+    "sharp": "^0.35.6",
     "tailwindcss": "4.3.5",
     "tsx": "^4.20.6",
     "typescript": "^5.9.2",

@@ -1,255 +1,253 @@
 'use client';
 
-import { useMemo, useState, useRef, useEffect, useId, type KeyboardEvent } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
-import Fuse from 'fuse.js';
-import { Search, X } from 'lucide-react';
-import type { WikiEntry } from '@/lib/wiki-types';
-import { PillarIcon, getPillarCssColor } from './PillarIcon';
+import Link from 'next/link';
+import { Search, X, ArrowRight, EyeOff } from 'lucide-react';
+import { resolveAssetUrl } from '@/lib/asset-url';
+import { isTierLockedForLevel, useSpoilerShield } from './SpoilerProvider';
+import {
+  getSearchKindLabel,
+  searchAndRankItems,
+  type SearchIndexItem,
+  type SearchIndexManifest,
+} from '@/lib/search-utils';
 
-interface SearchEntryLite {
-  id: string;
-  name: string;
-  aliases: string[];
-  codename?: string;
-  englishName?: string;
-  personaChineseName?: string;
-  category: WikiEntry['category'];
-  group: string;
-  faction?: string;
-  tags: string[];
-  attributes: string[];
-  era: string[];
-  summary: string;
-  plainText: string;
+let cachedIndexPromise: Promise<SearchIndexItem[]> | null = null;
+
+function loadSearchIndex(): Promise<SearchIndexItem[]> {
+  if (!cachedIndexPromise) {
+    const url = resolveAssetUrl('/data/search-index.json');
+    cachedIndexPromise = fetch(url)
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json() as Promise<SearchIndexManifest>;
+      })
+      .then((data) => data.items ?? [])
+      .catch(() => {
+        cachedIndexPromise = null;
+        return [];
+      });
+  }
+  return cachedIndexPromise;
 }
 
 interface WikiSearchProps {
-  entries: SearchEntryLite[];
   placeholder?: string;
+  initialQuery?: string;
   onQueryChange?: (q: string) => void;
-  compact?: boolean;
+  className?: string;
 }
 
 export function WikiSearch({
-  entries,
-  placeholder = '搜尋角色、神獸、ASI、機關生命、別稱或關鍵詞…',
+  placeholder = '搜尋人物、代號（如 XT-001、DEEP-07）、卷冊、章節、場景…',
+  initialQuery = '',
   onQueryChange,
-  compact = false,
+  className = '',
 }: WikiSearchProps) {
   const router = useRouter();
-  const listboxId = useId();
+  const { level } = useSpoilerShield();
   const containerRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
-
-  const [query, setQuery] = useState('');
+  const [query, setQuery] = useState(initialQuery);
+  const [items, setItems] = useState<SearchIndexItem[]>([]);
+  const [loading, setLoading] = useState(false);
   const [open, setOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(-1);
+  const [composing, setComposing] = useState(false);
 
-  const fuse = useMemo(() => {
-    return new Fuse(entries, {
-      includeScore: true,
-      includeMatches: true,
-      threshold: 0.35,
-      ignoreLocation: true,
-      minMatchCharLength: 1,
-      keys: [
-        { name: 'name', weight: 3.0 },
-        { name: 'aliases', weight: 2.2 },
-        { name: 'id', weight: 2.0 },
-        { name: 'codename', weight: 1.8 },
-        { name: 'englishName', weight: 1.6 },
-        { name: 'personaChineseName', weight: 1.8 },
-        { name: 'tags', weight: 1.5 },
-        { name: 'attributes', weight: 1.3 },
-        { name: 'faction', weight: 1.3 },
-        { name: 'summary', weight: 1.2 },
-        { name: 'plainText', weight: 0.7 },
-      ],
+  // Sync controlled clear / external updates
+  useEffect(() => {
+    setQuery(initialQuery);
+  }, [initialQuery]);
+
+  const ensureLoaded = () => {
+    if (items.length > 0 || loading) return;
+    setLoading(true);
+    loadSearchIndex().then((loaded) => {
+      setItems(loaded);
+      setLoading(false);
     });
-  }, [entries]);
-
-  const results = useMemo(() => {
-    const trimmed = query.trim();
-    if (!trimmed) return [];
-    const fuseHits = fuse.search(trimmed, { limit: 8 });
-    if (fuseHits.length > 0) {
-      return fuseHits.map((hit) => hit.item);
-    }
-    // Strict substring fallback for Traditional Chinese phrases
-    const lower = trimmed.toLowerCase();
-    return entries
-      .filter((e) => {
-        const hay = [
-          e.id,
-          e.name,
-          ...e.aliases,
-          e.codename ?? '',
-          e.englishName ?? '',
-          e.personaChineseName ?? '',
-          e.faction ?? '',
-          ...e.tags,
-          ...e.attributes,
-          e.summary,
-          e.plainText,
-        ]
-          .join(' ')
-          .toLowerCase();
-        return hay.includes(lower);
-      })
-      .slice(0, 8);
-  }, [fuse, query, entries]);
+  };
 
   useEffect(() => {
-    const handleOutside = (event: MouseEvent) => {
-      if (containerRef.current && !containerRef.current.contains(event.target as Node)) {
+    const onPointerDown = (e: PointerEvent) => {
+      if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
         setOpen(false);
       }
     };
-    document.addEventListener('mousedown', handleOutside);
-    return () => document.removeEventListener('mousedown', handleOutside);
+    document.addEventListener('pointerdown', onPointerDown);
+    return () => document.removeEventListener('pointerdown', onPointerDown);
   }, []);
 
-  const handleChange = (val: string) => {
-    setQuery(val);
-    setOpen(val.trim().length > 0);
-    setActiveIndex(-1);
-    onQueryChange?.(val);
-  };
+  const allMatches = useMemo(() => {
+    if (!query.trim()) return [];
+    return searchAndRankItems(items, { query, level });
+  }, [items, query, level]);
 
-  const navigateTo = (id: string) => {
+  const suggestions = useMemo(() => allMatches.slice(0, 8), [allMatches]);
+
+  const goFullResults = (q: string) => {
+    const clean = q.trim();
     setOpen(false);
-    router.push(`/entry/${id}/`);
+    if (clean) router.push(`/codex/?q=${encodeURIComponent(clean)}`);
+    else router.push('/codex/');
   };
 
-  const handleKeyDown = (e: KeyboardEvent<HTMLInputElement>) => {
-    if (!open && e.key === 'ArrowDown' && results.length > 0) {
+  const handleChange = (next: string) => {
+    setQuery(next);
+    setActiveIndex(-1);
+    onQueryChange?.(next);
+    if (next.trim()) {
+      ensureLoaded();
       setOpen(true);
-      setActiveIndex(0);
-      e.preventDefault();
-      return;
-    }
-    if (e.key === 'Escape') {
+    } else {
       setOpen(false);
-      setActiveIndex(-1);
-      return;
-    }
-    if (!open || results.length === 0) return;
-
-    if (e.key === 'ArrowDown') {
-      e.preventDefault();
-      setActiveIndex((prev) => (prev + 1) % results.length);
-    } else if (e.key === 'ArrowUp') {
-      e.preventDefault();
-      setActiveIndex((prev) => (prev <= 0 ? results.length - 1 : prev - 1));
-    } else if (e.key === 'Enter' && activeIndex >= 0 && results[activeIndex]) {
-      e.preventDefault();
-      navigateTo(results[activeIndex].id);
     }
   };
-
-  const showDropdown = open && query.trim().length > 0;
 
   return (
-    <div ref={containerRef} className="relative w-full">
-      <label htmlFor={`${listboxId}-input`} className="sr-only">
-        搜尋《九霄劍錄》萬世百科全書條目
-      </label>
-      <div className="relative flex items-center">
+    <div ref={containerRef} className={`relative w-full ${className}`}>
+      <form
+        role="search"
+        onSubmit={(e) => {
+          e.preventDefault();
+          if (composing) return;
+          if (activeIndex >= 0 && suggestions[activeIndex]) {
+            setOpen(false);
+            router.push(suggestions[activeIndex].href);
+          } else {
+            goFullResults(query);
+          }
+        }}
+        className="relative flex items-center"
+      >
         <Search
-          className="pointer-events-none absolute left-4 h-5 w-5 text-[var(--accent-gold)]"
+          className="pointer-events-none absolute left-3.5 h-4 w-4 text-[var(--fg-muted)]"
           strokeWidth={1.75}
           aria-hidden="true"
         />
         <input
           ref={inputRef}
-          id={`${listboxId}-input`}
           type="search"
-          role="combobox"
-          aria-expanded={showDropdown}
-          aria-controls={listboxId}
-          aria-autocomplete="list"
-          aria-activedescendant={
-            showDropdown && activeIndex >= 0 ? `${listboxId}-opt-${activeIndex}` : undefined
-          }
           value={query}
           onChange={(e) => handleChange(e.target.value)}
           onFocus={() => {
-            if (query.trim().length > 0) setOpen(true);
+            ensureLoaded();
+            if (query.trim()) setOpen(true);
           }}
-          onKeyDown={handleKeyDown}
+          onCompositionStart={() => setComposing(true)}
+          onCompositionEnd={() => setComposing(false)}
+          onKeyDown={(e) => {
+            if (composing || e.nativeEvent.isComposing) return;
+            if (e.key === 'ArrowDown') {
+              e.preventDefault();
+              setOpen(true);
+              setActiveIndex((i) => Math.min(i + 1, suggestions.length - 1));
+            } else if (e.key === 'ArrowUp') {
+              e.preventDefault();
+              setActiveIndex((i) => Math.max(i - 1, -1));
+            } else if (e.key === 'Escape') {
+              setOpen(false);
+              setActiveIndex(-1);
+            }
+          }}
           placeholder={placeholder}
+          role="combobox"
+          aria-autocomplete="list"
+          aria-label="搜尋全站百科條目、卷冊、章節與場景"
+          aria-expanded={open && Boolean(query.trim())}
+          aria-controls="wiki-search-suggestions"
           autoComplete="off"
-          className={`transition-surface w-full rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] pr-12 pl-12 text-base text-[var(--fg-primary)] placeholder:text-[var(--fg-muted)] focus:border-[var(--accent-gold)] focus:outline-none ${
-            compact ? 'min-h-11 py-2.5' : 'min-h-13 py-3.5 shadow-sm'
-          }`}
+          className="min-h-12 w-full rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] py-2.5 pr-20 pl-10 text-sm text-[var(--fg-primary)] placeholder:text-[var(--fg-muted)] focus:border-[var(--border-strong)] focus:outline-none focus:ring-2 focus:ring-[var(--accent-gold)]/30"
         />
-        {query && (
+        <div className="absolute right-1.5 flex items-center gap-1">
+          {query && (
+            <button
+              type="button"
+              onClick={() => {
+                handleChange('');
+                inputRef.current?.focus();
+              }}
+              aria-label="清除搜尋文字"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-lg text-[var(--fg-muted)] hover:bg-[var(--bg-elevated)] hover:text-[var(--fg-primary)]"
+            >
+              <X className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+            </button>
+          )}
           <button
-            type="button"
-            onClick={() => {
-              handleChange('');
-              inputRef.current?.focus();
-            }}
-            className="absolute right-2 inline-flex h-10 w-10 items-center justify-center rounded-lg text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--fg-primary)]"
-            aria-label="清除搜尋字詞"
+            type="submit"
+            className="inline-flex min-h-9 items-center rounded-lg bg-[var(--accent-gold-soft)] px-3 text-xs font-medium text-[var(--accent-gold)] hover:opacity-90"
           >
-            <X className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+            搜尋
           </button>
-        )}
-      </div>
+        </div>
+      </form>
 
-      {showDropdown && (
+      {/* Dropdown Suggestions (max 8 + Full Results link) */}
+      {open && query.trim() && (
         <div
-          id={listboxId}
-          role="listbox"
-          aria-label="搜尋結果清單"
-          className="absolute top-full right-0 left-0 z-30 mt-2 max-h-[min(65dvh,440px)] overflow-y-auto rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] p-1.5 shadow-2xl"
+          id="wiki-search-suggestions"
+          className="absolute top-full right-0 left-0 z-50 mt-2 overflow-hidden rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] shadow-2xl"
         >
-          {results.length === 0 ? (
-            <div className="px-4 py-6 text-center text-sm text-[var(--fg-secondary)]">
-              找不到符合「<span className="font-medium text-[var(--fg-primary)]">{query}</span>」的公開正史條目。
+          <div aria-live="polite" className="border-b border-[var(--border-subtle)] px-3.5 py-2 text-[0.7rem] text-[var(--fg-muted)]">
+            {loading ? '正在載入全站索引…' : `找到 ${allMatches.length} 筆公開結果（依目前劇透設定篩選）`}
+          </div>
+
+          {!loading && suggestions.length === 0 ? (
+            <div className="px-4 py-5 text-center text-xs text-[var(--fg-secondary)]">
+              <p>找不到符合「{query}」的內容。</p>
+              <p className="mt-1 text-[var(--fg-muted)]">若搜尋後期人物或章節，請檢查右上角劇透防護級別。</p>
             </div>
           ) : (
-            results.map((item, idx) => {
-              const active = idx === activeIndex;
-              const accent = getPillarCssColor(item.category);
-              return (
-                <button
-                  key={item.id}
-                  id={`${listboxId}-opt-${idx}`}
-                  role="option"
-                  type="button"
-                  aria-selected={active}
-                  onMouseEnter={() => setActiveIndex(idx)}
-                  onClick={() => navigateTo(item.id)}
-                  className={`transition-surface flex w-full items-start gap-3 rounded-lg px-3 py-2.5 text-left ${
-                    active ? 'bg-[var(--bg-elevated)]' : 'hover:bg-[var(--bg-elevated)]'
-                  }`}
-                >
-                  <span
-                    className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-md border border-[var(--border-subtle)] bg-[var(--bg-canvas)]"
-                    style={{ color: accent }}
-                  >
-                    <PillarIcon category={item.category} className="h-4 w-4" />
-                  </span>
-                  <div className="min-w-0 flex-1">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="font-display text-base font-bold text-[var(--fg-primary)]">
-                        {item.name}
-                      </span>
-                      <span className="font-mono-id text-xs text-[var(--fg-muted)]">{item.id}</span>
-                      <span className="text-xs" style={{ color: accent }}>
-                        {item.group}
-                      </span>
-                    </div>
-                    <p className="mt-0.5 line-clamp-1 text-sm text-[var(--fg-secondary)]">
-                      {item.summary}
-                    </p>
-                  </div>
-                </button>
-              );
-            })
+            <ul className="divide-y divide-[var(--border-subtle)]">
+              {suggestions.map((item, idx) => {
+                const locked = isTierLockedForLevel(level, item.spoilerTier);
+                const active = idx === activeIndex;
+                return (
+                  <li key={`${item.kind}-${item.id}`}>
+                    <Link
+                      href={item.href}
+                      onClick={() => setOpen(false)}
+                      className={`flex items-center justify-between gap-3 px-3.5 py-2.5 text-left transition-colors ${
+                        active
+                          ? 'bg-[var(--accent-gold-soft)]'
+                          : 'hover:bg-[var(--bg-elevated)]'
+                      }`}
+                    >
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center gap-2">
+                          <span className="shrink-0 rounded border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-1.5 py-0.5 text-[0.65rem] font-medium text-[var(--accent-gold)]">
+                            {getSearchKindLabel(item.kind)}
+                          </span>
+                          <span className="truncate text-sm font-medium text-[var(--fg-primary)]">
+                            {locked && item.kind !== 'entry' && item.kind !== 'volume' ? '（劇情遮蔽項目）' : item.title}
+                          </span>
+                          {locked && (
+                            <EyeOff className="h-3.5 w-3.5 shrink-0 text-[var(--fg-muted)]" strokeWidth={1.75} aria-label="依劇透設定遮蔽" />
+                          )}
+                        </div>
+                        <p className="mt-0.5 truncate text-xs text-[var(--fg-secondary)]">
+                          {locked ? `代號：${item.id}` : item.subtitle}
+                        </p>
+                      </div>
+                      <ArrowRight className="h-4 w-4 shrink-0 text-[var(--fg-muted)]" strokeWidth={1.75} aria-hidden="true" />
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+
+          {allMatches.length > 0 && (
+            <button
+              type="button"
+              onClick={() => goFullResults(query)}
+              className="flex min-h-11 w-full items-center justify-center gap-1.5 border-t border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-4 text-xs font-medium text-[var(--accent-gold)] hover:opacity-90"
+            >
+              <span>查看全部 {allMatches.length} 筆結果（萬世圖鑑）</span>
+              <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
+            </button>
           )}
         </div>
       )}

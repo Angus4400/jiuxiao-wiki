@@ -1,136 +1,343 @@
 {
-  "version": "1.0.0",
-  "description": "《九霄劍錄》Wiki 權威 ID-to-Asset 映射表（區分 CANON / CANDIDATE / LEGACY / MISSING）",
+  "version": "2.0.0",
+  "description": "《九霄劍錄》Wiki 權威 ID-to-Asset 映射表（AR-01..AR-12 終修版；公開站 WebP-only、角色正史與圖片核准分離）",
   "entries": [
+    {
+      "id": "CHAR_055",
+      "expectedName": "白髮蕭寒舟",
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "CHAR_055_白髮蕭寒舟_portrait.webp",
+      "webPath": "/assets/canon/01_CHAR_人物/CHAR_055_白髮蕭寒舟_portrait.webp",
+      "storycardWebPath": "/assets/canon/01_CHAR_人物/CHAR_055_白髮蕭寒舟_storycard.webp",
+      "note": "AR-07：保留 MASTER 立繪 + 00_CANON_PUBLISHED 核准 CANON 故事卡"
+    },
+    {
+      "id": "CHAR_057",
+      "expectedName": "蕭小舟",
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "CHAR_057_蕭小舟_portrait.webp",
+      "webPath": "/assets/canon/01_CHAR_人物/CHAR_057_蕭小舟_portrait.webp",
+      "storycardWebPath": "/assets/canon/01_CHAR_人物/CHAR_057_蕭小舟_storycard.webp",
+      "note": "AR-07：保留 MASTER 立繪 + 00_CANON_PUBLISHED 核准 CANON 故事卡"
+    },
     {
       "id": "CHAR_095",
       "expectedName": "維克多・斯特林",
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "WHFS_UND_CHAR_U01_ViktorSterling_portrait.png",
-      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U01_ViktorSterling_portrait.png",
-      "driveFileId": "1pLdENkVvumb3PRelbtv7CtWyFJGhbsJI"
+      "filename": "WHFS_UND_CHAR_U01_ViktorSterling_portrait.webp",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U01_ViktorSterling_portrait.webp"
     },
     {
       "id": "CHAR_096",
       "expectedName": "艾琳娜・卡森",
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "WHFS_UND_CHAR_U06_ElenaCarson_portrait.png",
-      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U06_ElenaCarson_portrait.png",
-      "driveFileId": "1oFEhMk9ljvAygNmAhVPgj_qtW_b9ORZD",
-      "forbiddenFilenamePatterns": ["U06B"],
-      "note": "嚴禁以 U06B 劇情反轉變體取代主立繪"
+      "filename": "WHFS_UND_CHAR_U06_ElenaCarson_portrait.webp",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U06_ElenaCarson_portrait.webp",
+      "note": "正式主立繪已鎖定（嚴禁以劇情反轉變體覆蓋）"
     },
     {
       "id": "CHAR_097",
       "expectedName": "普里雅・梅農",
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "WHFS_UND_CHAR_U02_PriyaMenon_portrait.png",
-      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U02_PriyaMenon_portrait.png",
-      "driveFileId": "1p7p-gfxdkq5BBAjrjPYwA_F6QgODRE4u"
+      "filename": "WHFS_UND_CHAR_U02_PriyaMenon_portrait.webp",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U02_PriyaMenon_portrait.webp"
     },
     {
       "id": "CHAR_098",
       "expectedName": "高崎健司",
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "WHFS_UND_CHAR_U03_KenjiTakasaki_portrait.png",
-      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U03_KenjiTakasaki_portrait.png",
-      "driveFileId": "1UiZq5W1wvpWtkoxX8ZKdpLu0JYczihAW"
+      "filename": "WHFS_UND_CHAR_U03_KenjiTakasaki_portrait.webp",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U03_KenjiTakasaki_portrait.webp"
     },
     {
       "id": "CHAR_099",
       "expectedName": "克萊爾・斯特林",
+      "entryCanonStatus": "CANON",
       "status": "CANON",
-      "filename": "WHFS_UND_CHAR_U04_ClaireSterling_portrait.png",
-      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U04_ClaireSterling_portrait.png",
-      "driveFileId": "1wDDLAph4DoE3g-AID7Irn43G-xCpJD0B"
-    },
-    {
-      "id": "CHAR_105",
-      "expectedName": "馬泰奧・羅西",
-      "status": "CANON",
-      "filename": "WHFS_UND_CHAR_M03_MatteoRossi_portrait.png",
-      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_M03_MatteoRossi_portrait.png",
-      "driveFileId": "1EyL-ZUQn6DbYn-p4qg3KIJQC_9i6XZ7h"
-    },
-    {
-      "id": "CHAR_106",
-      "expectedName": "漢娜・奧卡福",
-      "status": "CANON",
-      "filename": "WHFS_UND_CHAR_L04_HannahOkafor_portrait.png",
-      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_L04_HannahOkafor_portrait.png",
-      "driveFileId": "1QQEH4v4yC5VN1CV0cWmdb4dB_Ch8WU5i"
-    },
-    {
-      "id": "CHAR_107",
-      "expectedName": "卡洛斯・門多薩",
-      "status": "CANON",
-      "filename": "WHFS_UND_CHAR_L02_CarlosMendoza_portrait.png",
-      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_L02_CarlosMendoza_portrait.png",
-      "driveFileId": "1xbqwxB6ASaEAV5OH_j7yRenOzYL8eQXJ"
+      "filename": "WHFS_UND_CHAR_U04_ClaireSterling_portrait.webp",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U04_ClaireSterling_portrait.webp"
     },
     {
       "id": "CHAR_104",
       "expectedName": "陳國棟",
-      "status": "CANDIDATE",
-      "filename": "WHFS_UN_CHAR_ChenGuodong_portrait.png",
-      "webPath": "/assets/canon/01_CHAR_人物/candidates/WHFS_UN_CHAR_ChenGuodong_portrait.png",
-      "driveFileId": "1D3eW1R3q6T9-apvUzq4dxGc55Z8bdbpg",
-      "artStatus": "候選預覽／待作者批准",
-      "note": "暫列候選預覽；未經作者批准不升格正式正史主圖"
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "WHFS_UN_CHAR_ChenGuodong_portrait.webp",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UN_CHAR_ChenGuodong_portrait.webp",
+      "note": "AR-03 驗收通過升格（純血肉、右機械義腿、廉價薄荷鐵盒、舊港碼頭）"
+    },
+    {
+      "id": "CHAR_105",
+      "expectedName": "馬泰奧・羅西",
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "WHFS_UND_CHAR_M03_MatteoRossi_portrait.webp",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_M03_MatteoRossi_portrait.webp"
+    },
+    {
+      "id": "CHAR_106",
+      "expectedName": "漢娜・奧卡福",
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "WHFS_UND_CHAR_L04_HannahOkafor_portrait.webp",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_L04_HannahOkafor_portrait.webp"
+    },
+    {
+      "id": "CHAR_107",
+      "expectedName": "卡洛斯・門多薩",
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "WHFS_UND_CHAR_L02_CarlosMendoza_portrait.webp",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_L02_CarlosMendoza_portrait.webp"
     },
     {
       "id": "CHAR_108",
       "expectedName": "馬格納斯",
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "WHFS_UN_COUNCIL_03_Magnus_portrait.webp",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UN_COUNCIL_03_Magnus_portrait.webp",
+      "imageSpoilerTier": "endgame",
+      "note": "AR-03 驗收通過升格（純自然人形，無嵌體裝甲，戰甲外置）"
+    },
+    {
+      "id": "CHAR_109",
+      "expectedName": "娜迪亞",
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "WHFS_UND_CHAR_L05_Nadia_portrait.webp",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_L05_Nadia_portrait.webp",
+      "note": "AR-02 獨立正史條目（五年前外海失蹤未歸，狀態未定；不與阿晴或海事聯絡員合併）"
+    },
+    {
+      "id": "CHAR_060",
+      "expectedName": "敖絕海",
+      "entryCanonStatus": "CANON",
       "status": "CANDIDATE",
-      "filename": "WHFS_UN_COUNCIL_03_Magnus_portrait.png",
-      "webPath": "/assets/canon/01_CHAR_人物/candidates/WHFS_UN_COUNCIL_03_Magnus_portrait.png",
-      "driveFileId": "1z33ze_Ak-t07XJzSlcrnGFVdm_R88A_R",
-      "artStatus": "候選預覽／待作者批准",
-      "note": "暫列候選預覽；未經作者批准不升格正式正史主圖"
+      "clearPublicImage": true,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
+    },
+    {
+      "id": "CHAR_066",
+      "expectedName": "林惜花",
+      "entryCanonStatus": "CANON",
+      "status": "CANDIDATE",
+      "clearPublicImage": true,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
+    },
+    {
+      "id": "CHAR_075",
+      "expectedName": "景承璟",
+      "entryCanonStatus": "CANON",
+      "status": "CANDIDATE",
+      "clearPublicImage": true,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
+    },
+    {
+      "id": "CHAR_076",
+      "expectedName": "Adrian",
+      "entryCanonStatus": "CANON",
+      "status": "CANDIDATE",
+      "clearPublicImage": true,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
+    },
+    {
+      "id": "CHAR_077",
+      "expectedName": "阿滿",
+      "entryCanonStatus": "CANON",
+      "status": "CANDIDATE",
+      "clearPublicImage": true,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
+    },
+    {
+      "id": "CHAR_078",
+      "expectedName": "趙大勇",
+      "entryCanonStatus": "CANON",
+      "status": "CANDIDATE",
+      "clearPublicImage": true,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
+    },
+    {
+      "id": "CHAR_101",
+      "expectedName": "陸靜儀",
+      "entryCanonStatus": "CANON",
+      "status": "CANDIDATE",
+      "clearPublicImage": true,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
+    },
+    {
+      "id": "CHAR_102",
+      "expectedName": "阿晏",
+      "entryCanonStatus": "CANON",
+      "status": "CANDIDATE",
+      "clearPublicImage": true,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
+    },
+    {
+      "id": "CHAR_103",
+      "expectedName": "荀度",
+      "entryCanonStatus": "CANON",
+      "status": "CANDIDATE",
+      "clearPublicImage": true,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
+    },
+    {
+      "id": "CONSTRUCT_001",
+      "expectedName": "冷油影衛",
+      "entryCanonStatus": "CANON",
+      "status": "CANDIDATE",
+      "clearPublicImage": true,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
+    },
+    {
+      "id": "CONSTRUCT_002",
+      "expectedName": "無骨與雙骨暗傀",
+      "entryCanonStatus": "CANON",
+      "status": "CANDIDATE",
+      "clearPublicImage": true,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
+    },
+    {
+      "id": "CONSTRUCT_003",
+      "expectedName": "暗鐵死士",
+      "entryCanonStatus": "CANON",
+      "status": "CANDIDATE",
+      "clearPublicImage": true,
+      "artStatus": "造型候選留存私人庫／待作者核准",
+      "note": "AR-12：未核准候選圖已移出 public 與公開 Git，保留條目文字"
     },
     {
       "id": "CHAR_100",
       "expectedName": "梁警探",
+      "entryCanonStatus": "LEGACY",
       "status": "LEGACY",
-      "filename": "WHFS_UND_CHAR_L01_DetectiveLeung_portrait.png",
-      "webPath": "/assets/canon/01_CHAR_人物/legacy/WHFS_UND_CHAR_L01_DetectiveLeung_portrait.png",
-      "driveFileId": "1-cXvlYrjp70k6N7qgr3Ki7ubTGKubrXv",
-      "artStatus": "LEGACY／非現行正史（卷一 v3 已淘汰）",
+      "removeFromPublic": true,
       "excludeFromMissing": true,
       "forbidCrossBinding": true,
-      "note": "卷一 v3 已淘汰原有職能及稱謂；保留舊圖與歷史條目，排除於現行缺圖清單之外，嚴禁錯配給其他角色"
+      "note": "AR-01：保留於內部封存，已自公開站、公開圖譜、搜尋及 sitemap 剔除"
+    },
+    {
+      "id": "SECT_004",
+      "expectedName": "西荒自由城",
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "LOC_004_自由城_portrait.webp",
+      "webPath": "/assets/canon/04_LOC_場景與地圖/LOC_004_自由城_portrait.webp",
+      "assetId": "ASSET_LOC_004_FREE_CITY",
+      "note": "AR-09：與 LOC_004 共享單一 WebP 資產，移除重複二進制檔"
+    },
+    {
+      "id": "LOC_035",
+      "expectedName": "潮下舊港",
+      "entryCanonStatus": "CANON",
+      "status": "LOCATION_REFERENCE",
+      "filename": "下城舊港與雲幕塔群_concept.webp",
+      "webPath": "/assets/scenes/sequel_v1/下城舊港與雲幕塔群_concept.webp",
+      "assetId": "sequel_v1__下城舊港與雲幕塔群",
+      "imageSpoilerTier": "sequel",
+      "artStatus": "核定場景參考（共用卷一第01章場景圖）",
+      "note": "AR-04：鎖定正史確認「潮下舊港＝下城舊港」，共用單一 WebP"
+    },
+    {
+      "id": "LOC_036",
+      "expectedName": "雲幕塔群",
+      "entryCanonStatus": "CANON",
+      "status": "LOCATION_REFERENCE",
+      "filename": "雲幕塔群百零八樓董事會_concept.webp",
+      "webPath": "/assets/scenes/sequel_v1/雲幕塔群百零八樓董事會_concept.webp",
+      "assetId": "sequel_v1__雲幕塔群百零八樓董事會",
+      "imageSpoilerTier": "sequel",
+      "artStatus": "核定場景參考（共用卷一第14章場景圖）",
+      "note": "AR-05：沿用 16:9 場景橫幅，完整顯示不裁切"
+    },
+    {
+      "id": "LOC_037",
+      "expectedName": "DEEP-07 球形主控殿",
+      "entryCanonStatus": "CANON",
+      "status": "LOCATION_REFERENCE",
+      "filename": "深海主控巨殿_concept.webp",
+      "webPath": "/assets/scenes/sequel_v1/深海主控巨殿_concept.webp",
+      "assetId": "sequel_v1__深海主控巨殿",
+      "imageSpoilerTier": "endgame",
+      "artStatus": "核定場景參考（共用卷一第25章場景圖）",
+      "note": "AR-04：鎖定正史確認匹配，共用單一 WebP，依章節劇透級別保護"
     },
     {
       "id": "LOC_038",
       "expectedName": "新自由城海上自治群島",
-      "status": "MISSING",
-      "lockMissing": true,
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "LOC_038_新自由城海上自治群島_concept.webp",
+      "webPath": "/assets/scenes/sequel_v2/LOC_038_新自由城海上自治群島_concept.webp",
+      "assetId": "sequel_v2__LOC_038_新自由城海上自治群島",
+      "imageSpoilerTier": "sequel",
       "chapterNote": "卷二第02章",
-      "note": "尚未找到符合正文的正式環境圖，保留 MISSING 狀態，嚴禁以其他劇情圖冒充"
+      "note": "AR-06：已核對鎖定卷二第02章並通過視覺驗收，正式 WebP 上線"
     },
     {
       "id": "LOC_039",
       "expectedName": "深海舊水塢",
-      "status": "MISSING",
-      "lockMissing": true,
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "LOC_039_深海舊水塢_concept.webp",
+      "webPath": "/assets/scenes/sequel_v2/LOC_039_深海舊水塢_concept.webp",
+      "assetId": "sequel_v2__LOC_039_深海舊水塢",
+      "imageSpoilerTier": "sequel",
       "chapterNote": "卷二第10章",
-      "note": "尚未找到符合正文的正式環境圖，保留 MISSING 狀態，嚴禁以其他劇情圖冒充"
+      "note": "AR-06：已核對鎖定卷二第10章並通過視覺驗收，正式 WebP 上線"
+    },
+    {
+      "id": "LOC_040",
+      "expectedName": "白帝巡界雪線",
+      "entryCanonStatus": "CANON",
+      "status": "LOCATION_REFERENCE",
+      "filename": "白帝巡界雪線_concept.webp",
+      "webPath": "/assets/scenes/sequel_v2/白帝巡界雪線_concept.webp",
+      "assetId": "sequel_v2__白帝巡界雪線",
+      "imageSpoilerTier": "sequel",
+      "artStatus": "核定場景參考（共用卷二第14章場景圖）",
+      "note": "AR-05：沿用 16:9 場景橫幅，完整顯示不裁切"
     },
     {
       "id": "LOC_041",
       "expectedName": "九號氣象燈房",
-      "status": "MISSING",
-      "lockMissing": true,
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "LOC_041_九號氣象燈房_concept.webp",
+      "webPath": "/assets/scenes/sequel_v2/LOC_041_九號氣象燈房_concept.webp",
+      "assetId": "sequel_v2__LOC_041_九號氣象燈房",
+      "imageSpoilerTier": "endgame",
       "chapterNote": "卷二第18章",
-      "note": "尚未找到符合正文的正式環境圖，保留 MISSING 狀態，嚴禁以其他劇情圖冒充"
+      "note": "AR-06：已核對鎖定卷二第18章並通過視覺驗收，正式 WebP 上線"
     },
     {
       "id": "LOC_042",
       "expectedName": "極北冰下十柱巨殿",
-      "status": "MISSING",
-      "lockMissing": true,
+      "entryCanonStatus": "CANON",
+      "status": "CANON",
+      "filename": "LOC_042_極北冰下十柱巨殿_concept.webp",
+      "webPath": "/assets/scenes/sequel_v2/LOC_042_極北冰下十柱巨殿_concept.webp",
+      "assetId": "sequel_v2__LOC_042_極北冰下十柱巨殿",
+      "imageSpoilerTier": "endgame",
       "chapterNote": "卷二第19–20章",
-      "note": "尚未找到符合正文的正式環境圖，保留 MISSING 狀態，嚴禁以其他劇情圖冒充"
+      "note": "AR-06：已核對鎖定卷二第19–20章並通過視覺驗收，正式 WebP 上線"
     }
   ]
 }

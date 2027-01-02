@@ -1,245 +1,121 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { BookMarked, ChevronLeft, ChevronRight, Grid2x2, Maximize2, Rows3, X } from 'lucide-react';
-import type { BookCover } from '@/lib/wiki-types';
-
-const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
-
-type SeriesFilter = 'all' | 'main' | 'prequel' | 'sequel';
+import { useMemo, useState } from 'react';
+import Link from 'next/link';
+import { ArrowRight, BookOpen } from 'lucide-react';
+import type { BookEdition, ImageDerivativeRecord } from '@/lib/wiki-types';
+import { ResponsiveImage } from './ResponsiveImage';
+import { ImageLightbox, type LightboxSurfaceTab } from './ImageLightbox';
 
 interface CoverGalleryProps {
-  covers: BookCover[];
+  editions: BookEdition[];
+  derivatives?: Record<string, ImageDerivativeRecord>;
+  initialFilter?: 'all' | 'prequel' | 'main' | 'sequel';
+  hideFilterBar?: boolean;
+  title?: string;
 }
 
-function resolveCoverSrc(imagePath: string): string {
-  const raw = imagePath.startsWith('/') ? `${BASE_PATH}${imagePath}` : imagePath;
-  return encodeURI(raw);
-}
+const SERIES_TABS: Array<{ key: 'all' | 'prequel' | 'main' | 'sequel'; label: string }> = [
+  { key: 'all', label: '全部 22 冊' },
+  { key: 'prequel', label: '前傳（11 冊）' },
+  { key: 'main', label: '正傳（9 冊）' },
+  { key: 'sequel', label: '後傳（2 冊）' },
+];
 
-export function CoverGallery({ covers }: CoverGalleryProps) {
-  const [seriesFilter, setSeriesFilter] = useState<SeriesFilter>('all');
-  const [mobileLayout, setMobileLayout] = useState<'scroll' | 'grid'>('scroll');
-  const [activeCoverIndex, setActiveCoverIndex] = useState<number | null>(null);
-  const dialogRef = useRef<HTMLDialogElement>(null);
+export function CoverGallery({
+  editions,
+  derivatives = {},
+  initialFilter = 'all',
+  hideFilterBar = false,
+  title = '全系列 22 冊統一書架',
+}: CoverGalleryProps) {
+  const [filter, setFilter] = useState<'all' | 'prequel' | 'main' | 'sequel'>(initialFilter);
+  const [activeCoverId, setActiveCoverId] = useState<string | null>(null);
+  const [activeSurfaceKey, setActiveSurfaceKey] = useState<string>('front');
 
-  const mainCovers = useMemo(() => covers.filter((c) => c.series === 'main'), [covers]);
-  const prequelCovers = useMemo(() => covers.filter((c) => c.series === 'prequel'), [covers]);
-  const sequelCovers = useMemo(() => covers.filter((c) => c.series === 'sequel'), [covers]);
+  const visibleEditions = useMemo(() => {
+    if (filter === 'all') return editions;
+    return editions.filter((e) => e.series === filter);
+  }, [editions, filter]);
 
-  const orderedVisible = useMemo(() => {
-    if (seriesFilter === 'main') return mainCovers;
-    if (seriesFilter === 'prequel') return prequelCovers;
-    if (seriesFilter === 'sequel') return sequelCovers;
-    return [...mainCovers, ...prequelCovers, ...sequelCovers];
-  }, [seriesFilter, mainCovers, prequelCovers, sequelCovers]);
+  const activeIdx = useMemo(
+    () => (activeCoverId ? visibleEditions.findIndex((e) => e.volumeId === activeCoverId) : -1),
+    [visibleEditions, activeCoverId],
+  );
+  const activeEdition = activeIdx >= 0 ? visibleEditions[activeIdx] : null;
 
-  const activeCover = activeCoverIndex !== null ? orderedVisible[activeCoverIndex] ?? null : null;
+  const surfaceTabs: LightboxSurfaceTab[] = useMemo(() => {
+    if (!activeEdition) return [];
+    return [
+      {
+        key: 'front',
+        label: '封面',
+        imagePath: activeEdition.coverFront.imagePath,
+        width: activeEdition.coverFront.width,
+        height: activeEdition.coverFront.height,
+        statusLabel: activeEdition.coverFront.statusLabel,
+      },
+      {
+        key: 'spine',
+        label: '書脊',
+        imagePath: activeEdition.coverSpine.imagePath,
+        width: activeEdition.coverSpine.width,
+        height: activeEdition.coverSpine.height,
+        statusLabel: activeEdition.coverSpine.statusLabel,
+        aspectHint: activeEdition.spineRatio,
+      },
+      {
+        key: 'back',
+        label: '封底',
+        imagePath: activeEdition.coverBack.imagePath,
+        width: activeEdition.coverBack.width,
+        height: activeEdition.coverBack.height,
+        statusLabel: activeEdition.coverBack.statusLabel,
+      },
+      {
+        key: 'fullWrap',
+        label: '全展書衣',
+        imagePath: activeEdition.coverFullWrap.imagePath,
+        width: activeEdition.coverFullWrap.width,
+        height: activeEdition.coverFullWrap.height,
+        statusLabel: activeEdition.coverFullWrap.statusLabel,
+      },
+    ];
+  }, [activeEdition]);
 
-  // Open/close native modal <dialog>
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog) return;
-    if (activeCoverIndex !== null && activeCover) {
-      if (!dialog.open) {
-        dialog.showModal();
-      }
-    } else if (dialog.open) {
-      dialog.close();
-    }
-  }, [activeCoverIndex, activeCover]);
-
-  // Safari fallback for closedby="any" light dismiss (modern-web-guidance dialog)
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog) return;
-
-    const handleClose = () => {
-      dialog.returnValue = '';
-      setActiveCoverIndex(null);
-    };
-    dialog.addEventListener('close', handleClose);
-
-    let cleanupPointer: (() => void) | undefined;
-    if (!('closedBy' in HTMLDialogElement.prototype)) {
-      const outside = (e: PointerEvent) => {
-        const r = dialog.getBoundingClientRect();
-        return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
-      };
-      let pressedOutside = false;
-      const onDown = (e: PointerEvent) => {
-        pressedOutside = outside(e);
-      };
-      const onUp = (e: PointerEvent) => {
-        if (pressedOutside && outside(e)) dialog.close();
-      };
-      dialog.addEventListener('pointerdown', onDown);
-      dialog.addEventListener('pointerup', onUp);
-      cleanupPointer = () => {
-        dialog.removeEventListener('pointerdown', onDown);
-        dialog.removeEventListener('pointerup', onUp);
-      };
-    }
-
-    return () => {
-      dialog.removeEventListener('close', handleClose);
-      cleanupPointer?.();
-    };
-  }, []);
-
-  // Keyboard left/right navigation inside lightbox
-  useEffect(() => {
-    if (activeCoverIndex === null) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'ArrowLeft') {
-        setActiveCoverIndex((prev) =>
-          prev === null ? null : (prev - 1 + orderedVisible.length) % orderedVisible.length,
-        );
-      } else if (e.key === 'ArrowRight') {
-        setActiveCoverIndex((prev) => (prev === null ? null : (prev + 1) % orderedVisible.length));
-      }
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [activeCoverIndex, orderedVisible.length]);
-
-  if (covers.length === 0) return null;
-
-  const openCover = (cover: BookCover) => {
-    const idx = orderedVisible.findIndex((c) => c.id === cover.id);
-    if (idx >= 0) setActiveCoverIndex(idx);
+  const openEdition = (volumeId: string) => {
+    setActiveCoverId(volumeId);
+    setActiveSurfaceKey('front');
   };
 
-  const renderGroup = (
-    title: string,
-    subtitle: string,
-    items: BookCover[],
-    series: 'main' | 'prequel' | 'sequel',
-  ) => (
-    <div className="space-y-3">
-      <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <h3 className="font-display text-lg font-bold text-[var(--fg-primary)]">{title}</h3>
-        <span className="tabular-nums text-xs text-[var(--fg-muted)]">{subtitle}</span>
-      </div>
-      <div
-        className={
-          series === 'main'
-            ? mobileLayout === 'scroll'
-              ? 'flex gap-3 overflow-x-auto pb-2 snap-x snap-mandatory sm:grid sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:pb-0 lg:grid-cols-3'
-              : 'grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3'
-            : mobileLayout === 'scroll'
-              ? 'flex gap-3 overflow-x-auto pb-2 snap-x snap-mandatory sm:grid sm:grid-cols-3 sm:gap-4 sm:overflow-visible sm:pb-0 md:grid-cols-4 lg:grid-cols-5'
-              : 'grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 md:grid-cols-4 lg:grid-cols-5'
-        }
-      >
-        {items.map((cover) => {
-          const src = resolveCoverSrc(cover.imagePath);
-          return (
-            <button
-              key={cover.id}
-              type="button"
-              onClick={() => openCover(cover)}
-              className={`transition-surface group flex flex-col overflow-hidden rounded-xl border text-left ${
-                series === 'sequel'
-                  ? 'border-[var(--scifi-border)] bg-[var(--scifi-surface)] hover:border-[var(--scifi-border-strong)] hover:bg-[var(--scifi-elevated)]'
-                  : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)]'
-              } ${
-                mobileLayout === 'scroll'
-                  ? series === 'main'
-                    ? 'w-72 shrink-0 snap-start sm:w-auto'
-                    : 'w-40 shrink-0 snap-start sm:w-auto'
-                  : 'w-full'
-              }`}
-              aria-label={`放大檢視 ${cover.volumeLabel}《${cover.title}》書衣封面`}
-            >
-              <div
-                className={`relative w-full overflow-hidden bg-[var(--bg-canvas)] ${
-                  series === 'main' ? 'aspect-[32/21]' : 'aspect-[7/10]'
-                }`}
-              >
-                <img
-                  src={src}
-                  alt={`${cover.volumeLabel}《${cover.title}》官方書衣封面`}
-                  className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.02]"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div className="flex flex-col gap-0.5 px-3 py-2.5">
-                <span
-                  className={`text-xs font-medium ${
-                    series === 'sequel' ? 'text-[var(--scifi-accent)]' : 'text-[var(--accent-gold)]'
-                  }`}
-                >
-                  {cover.volumeLabel}
-                </span>
-                <span
-                  className={`truncate font-display text-sm font-bold ${
-                    series === 'sequel' ? 'text-[var(--scifi-fg)]' : 'text-[var(--fg-primary)]'
-                  }`}
-                >
-                  《{cover.title}》
-                </span>
-              </div>
-            </button>
-          );
-        })}
-      </div>
-    </div>
-  );
-
   return (
-    <section
-      id="cover-gallery"
-      aria-labelledby="cover-gallery-heading"
-      className="mt-14 scroll-mt-24 border-t border-[var(--border-subtle)] pt-10"
-    >
-      <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+    <section aria-label={title} className="space-y-4">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <h2
-            id="cover-gallery-heading"
-            className="inline-flex items-center gap-2 font-display text-xl font-bold text-[var(--fg-primary)] sm:text-2xl"
-          >
-            <BookMarked className="h-5 w-5 text-[var(--accent-gold)]" strokeWidth={1.75} aria-hidden="true" />
-            <span>全系列書衣封面牆</span>
+          <h2 className="font-display text-xl font-bold text-[var(--fg-primary)] sm:text-2xl">
+            {title}
           </h2>
-          <p className="mt-1 text-sm text-[var(--fg-secondary)]">
-            典藏收錄正傳 {mainCovers.length} 卷、前傳 {prequelCovers.length} 卷
-            {sequelCovers.length > 0 ? `與後傳 ${sequelCovers.length} 卷` : ''}
-            官方書衣，點擊任意封面即可開啟高畫質放大預覽。
+          <p className="mt-1 text-xs leading-relaxed text-[var(--fg-secondary)]">
+            書架統一以近 A5 直式前封比例陳列；點擊任何一冊即可於燈箱切換「封面｜書脊｜封底｜全展書衣」高倍檢視，或前往卷冊詳頁。
           </p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
-          <div
-            role="tablist"
-            aria-label="篩選書衣系列"
-            className="inline-flex flex-wrap items-center rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-0.5"
-          >
-            {(
-              [
-                { key: 'all', label: `全部（${covers.length}）` },
-                { key: 'main', label: `正傳 ${mainCovers.length} 卷` },
-                { key: 'prequel', label: `前傳 ${prequelCovers.length} 卷` },
-                ...(sequelCovers.length > 0
-                  ? [{ key: 'sequel' as const, label: `後傳 ${sequelCovers.length} 卷` }]
-                  : []),
-              ] as const
-            ).map((tab) => {
-              const active = seriesFilter === tab.key;
+        {!hideFilterBar && (
+          <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="書架系列篩選">
+            {SERIES_TABS.map((tab) => {
+              const active = filter === tab.key;
               return (
                 <button
                   key={tab.key}
                   type="button"
-                  role="tab"
-                  aria-selected={active}
-                  onClick={() => setSeriesFilter(tab.key)}
-                  className={`transition-surface min-h-9 rounded-md px-3 text-xs font-medium whitespace-nowrap ${
+                  aria-pressed={active}
+                  onClick={() => setFilter(tab.key)}
+                  className={`transition-surface inline-flex min-h-10 items-center rounded-lg border px-3 text-xs font-medium whitespace-nowrap ${
                     active
                       ? tab.key === 'sequel'
-                        ? 'bg-[var(--scifi-accent-soft)] text-[var(--scifi-accent)] ring-1 ring-[var(--scifi-border-strong)]'
-                        : 'bg-[var(--accent-gold-soft)] text-[var(--accent-gold)] ring-1 ring-[var(--border-strong)]'
-                      : 'text-[var(--fg-secondary)] hover:text-[var(--fg-primary)]'
+                        ? 'border-[var(--scifi-border-strong)] bg-[var(--scifi-accent-soft)] text-[var(--scifi-accent)]'
+                        : 'border-[var(--border-strong)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]'
+                      : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--fg-secondary)] hover:text-[var(--fg-primary)]'
                   }`}
                 >
                   {tab.label}
@@ -247,119 +123,140 @@ export function CoverGallery({ covers }: CoverGalleryProps) {
               );
             })}
           </div>
-
-          <button
-            type="button"
-            onClick={() => setMobileLayout((prev) => (prev === 'scroll' ? 'grid' : 'scroll'))}
-            className="transition-surface inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 text-xs font-medium text-[var(--fg-primary)] hover:border-[var(--border-strong)] sm:hidden"
-            aria-label={mobileLayout === 'scroll' ? '切換為手機雙欄網格檢視' : '切換為手機橫向滑動檢視'}
-          >
-            {mobileLayout === 'scroll' ? (
-              <>
-                <Grid2x2 className="h-3.5 w-3.5 text-[var(--accent-gold)]" strokeWidth={1.75} aria-hidden="true" />
-                <span>網格</span>
-              </>
-            ) : (
-              <>
-                <Rows3 className="h-3.5 w-3.5 text-[var(--accent-gold)]" strokeWidth={1.75} aria-hidden="true" />
-                <span>滑動</span>
-              </>
-            )}
-          </button>
-        </div>
-      </div>
-
-      <div className="space-y-8">
-        {(seriesFilter === 'all' || seriesFilter === 'main') &&
-          renderGroup(`正傳 ${mainCovers.length} 卷`, '《九霄劍錄》正傳完整全展書衣典藏', mainCovers, 'main')}
-        {(seriesFilter === 'all' || seriesFilter === 'prequel') &&
-          renderGroup(`前傳 ${prequelCovers.length} 卷`, '含外傳卷零《雨城》及前傳卷一至卷十書衣', prequelCovers, 'prequel')}
-        {sequelCovers.length > 0 &&
-          (seriesFilter === 'all' || seriesFilter === 'sequel') &&
-          renderGroup(
-            `後傳 ${sequelCovers.length} 卷`,
-            '卷一《未寄之海》（Undelivered）與卷二《無鎖極北》（Unchained North）定稿封面',
-            sequelCovers,
-            'sequel',
-          )}
-      </div>
-
-      {/* Native Modal Lightbox */}
-      <dialog
-        ref={dialogRef}
-        aria-labelledby="cover-lightbox-title"
-        className="cover-lightbox"
-        {...({ closedby: 'any' } as Record<string, string>)}
-      >
-        {activeCover && activeCoverIndex !== null && (
-          <div className="flex max-h-[92dvh] flex-col overflow-hidden">
-            <div className="flex items-center justify-between gap-3 border-b border-[var(--border-subtle)] px-4 py-3 sm:px-5">
-              <div className="min-w-0">
-                <p className="text-xs font-medium text-[var(--accent-gold)]">{activeCover.volumeLabel}</p>
-                <h3
-                  id="cover-lightbox-title"
-                  className="truncate font-display text-lg font-bold text-[var(--fg-primary)]"
-                >
-                  《{activeCover.title}》
-                </h3>
-              </div>
-              <div className="flex shrink-0 items-center gap-2">
-                <a
-                  href={resolveCoverSrc(activeCover.imagePath)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="transition-surface inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 text-xs font-medium text-[var(--fg-primary)] hover:border-[var(--border-strong)] hover:text-[var(--accent-gold)]"
-                >
-                  <Maximize2 className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
-                  <span className="hidden sm:inline">開啟原圖</span>
-                </a>
-                <form method="dialog">
-                  <button
-                    type="submit"
-                    autoFocus
-                    aria-label="關閉封面預覽"
-                    className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-[var(--border-subtle)] text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--fg-primary)]"
-                  >
-                    <X className="h-5 w-5" strokeWidth={1.75} aria-hidden="true" />
-                  </button>
-                </form>
-              </div>
-            </div>
-
-            <div className="relative flex flex-1 items-center justify-center overflow-y-auto bg-[var(--bg-canvas)] p-3 sm:p-5">
-              <img
-                src={resolveCoverSrc(activeCover.imagePath)}
-                alt={`${activeCover.volumeLabel}《${activeCover.title}》官方書衣封面`}
-                className="max-h-[68dvh] w-auto max-w-full rounded-lg object-contain shadow-lg"
-              />
-            </div>
-
-            <div className="flex items-center justify-between gap-2 border-t border-[var(--border-subtle)] px-4 py-3 sm:px-5">
-              <button
-                type="button"
-                onClick={() =>
-                  setActiveCoverIndex((activeCoverIndex - 1 + orderedVisible.length) % orderedVisible.length)
-                }
-                className="transition-surface inline-flex min-h-11 items-center gap-1 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3.5 text-sm font-medium text-[var(--fg-primary)] hover:border-[var(--border-strong)]"
-              >
-                <ChevronLeft className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
-                <span>上一卷</span>
-              </button>
-              <span className="tabular-nums text-xs text-[var(--fg-muted)]">
-                {activeCoverIndex + 1} ／ {orderedVisible.length}
-              </span>
-              <button
-                type="button"
-                onClick={() => setActiveCoverIndex((activeCoverIndex + 1) % orderedVisible.length)}
-                className="transition-surface inline-flex min-h-11 items-center gap-1 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3.5 text-sm font-medium text-[var(--fg-primary)] hover:border-[var(--border-strong)]"
-              >
-                <span>下一卷</span>
-                <ChevronRight className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
-              </button>
-            </div>
-          </div>
         )}
-      </dialog>
+      </div>
+
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6">
+        {visibleEditions.map((ed) => {
+          const isScifi = ed.series === 'sequel';
+          const frontPath = ed.coverFront.imagePath;
+          const missingAnySurface =
+            !ed.coverSpine.available || !ed.coverBack.available || !ed.coverFullWrap.available;
+          return (
+            <article
+              key={ed.volumeId}
+              className={`group flex flex-col overflow-hidden rounded-xl border bg-[var(--bg-surface)] transition-surface ${
+                isScifi
+                  ? 'border-[var(--scifi-border)] hover:border-[var(--scifi-border-strong)]'
+                  : 'border-[var(--border-subtle)] hover:border-[var(--border-strong)]'
+              }`}
+            >
+              <button
+                type="button"
+                onClick={() => openEdition(ed.volumeId)}
+                aria-label={`檢視 ${ed.volumeLabel}《${ed.title}》四面裝幀`}
+                className="relative block aspect-[7/10] w-full overflow-hidden bg-[var(--bg-elevated)] text-left"
+              >
+                {frontPath ? (
+                  <ResponsiveImage
+                    src={frontPath}
+                    derivative={derivatives[frontPath] ?? null}
+                    alt={`${ed.volumeLabel}《${ed.title}》正式封面`}
+                    sizes="(max-width: 640px) 46vw, (max-width: 1024px) 23vw, 210px"
+                    className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]"
+                  />
+                ) : (
+                  <div className="flex h-full w-full items-center justify-center p-3 text-center text-xs text-[var(--fg-muted)]">
+                    待補正式封面
+                  </div>
+                )}
+                <span
+                  className={`absolute top-2 left-2 rounded border px-1.5 py-0.5 text-[0.65rem] font-medium backdrop-blur-xs ${
+                    isScifi
+                      ? 'border-[var(--scifi-border-strong)] bg-[#0e1318]/80 text-[#d8ebf7]'
+                      : 'border-[var(--border-strong)] bg-[#14110c]/80 text-[#f3e5c7]'
+                  }`}
+                >
+                  {ed.volumeLabel}
+                </span>
+              </button>
+
+              <div className="flex flex-1 flex-col justify-between gap-2 p-2.5 sm:p-3">
+                <div className="min-w-0">
+                  <h3 className="cjk-wrap font-display text-sm font-bold leading-snug text-[var(--fg-primary)]">
+                    《{ed.title}》
+                  </h3>
+                  {ed.englishTitle && (
+                    <p className="mt-0.5 text-[0.7rem] leading-tight text-[var(--scifi-accent)]">
+                      {ed.englishTitle}
+                    </p>
+                  )}
+                  <p className="mt-1 text-[0.7rem] text-[var(--fg-muted)] tabular-nums">
+                    共 {ed.chapterCount} 章
+                    {missingAnySurface ? ' · 缺部分裝幀' : ' · 四面齊備'}
+                  </p>
+                </div>
+
+                <div className="flex items-center justify-between gap-1 border-t border-[var(--border-subtle)] pt-2">
+                  <button
+                    type="button"
+                    onClick={() => openEdition(ed.volumeId)}
+                    className="inline-flex min-h-9 items-center gap-1 text-xs font-medium text-[var(--fg-secondary)] hover:text-[var(--accent-gold)]"
+                  >
+                    <BookOpen className="h-3.5 w-3.5 shrink-0" strokeWidth={1.75} aria-hidden="true" />
+                    <span>裝幀</span>
+                  </button>
+                  <Link
+                    href={`/${ed.series}/${ed.volumeSlug}/`}
+                    className={`inline-flex min-h-9 items-center gap-0.5 text-xs font-medium ${
+                      isScifi ? 'text-[var(--scifi-accent)]' : 'text-[var(--accent-gold)]'
+                    } hover:underline underline-offset-4`}
+                  >
+                    <span>卷冊</span>
+                    <ArrowRight className="h-3 w-3 shrink-0" strokeWidth={1.75} aria-hidden="true" />
+                  </Link>
+                </div>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+
+      <ImageLightbox
+        open={Boolean(activeEdition)}
+        onClose={() => setActiveCoverId(null)}
+        title={
+          activeEdition
+            ? `${activeEdition.volumeLabel}《${activeEdition.title}》${activeEdition.englishTitle ? ` (${activeEdition.englishTitle})` : ''}`
+            : ''
+        }
+        subtitle={activeEdition ? `版本：${activeEdition.sourceVersion}｜共 ${activeEdition.chapterCount} 章` : undefined}
+        badges={activeEdition ? [activeEdition.seriesLabel] : []}
+        imagePath={null}
+        surfaces={surfaceTabs}
+        activeSurfaceKey={activeSurfaceKey}
+        onSurfaceChange={setActiveSurfaceKey}
+        assetStatus="CANON"
+        allowDownload
+        downloadFilename={activeEdition ? `${activeEdition.volumeId}_${activeSurfaceKey}.webp` : undefined}
+        theme={activeEdition?.series === 'sequel' ? 'scifi' : 'wuxia'}
+        hasPrev={activeIdx > 0}
+        hasNext={activeIdx >= 0 && activeIdx < visibleEditions.length - 1}
+        onPrev={() => {
+          if (activeIdx > 0) {
+            setActiveCoverId(visibleEditions[activeIdx - 1].volumeId);
+            setActiveSurfaceKey('front');
+          }
+        }}
+        onNext={() => {
+          if (activeIdx >= 0 && activeIdx < visibleEditions.length - 1) {
+            setActiveCoverId(visibleEditions[activeIdx + 1].volumeId);
+            setActiveSurfaceKey('front');
+          }
+        }}
+        footerAction={
+          activeEdition ? (
+            <Link
+              href={`/${activeEdition.series}/${activeEdition.volumeSlug}/`}
+              onClick={() => setActiveCoverId(null)}
+              className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-white/25 bg-white/10 px-3.5 text-xs font-medium text-white hover:bg-white/20"
+            >
+              <span>開啟卷冊目錄</span>
+              <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
+            </Link>
+          ) : null
+        }
+      />
     </section>
   );
 }

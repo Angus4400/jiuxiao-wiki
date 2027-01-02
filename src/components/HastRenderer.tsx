@@ -10,6 +10,13 @@ interface HastRendererProps {
   entryMap: Record<string, EntrySummaryLite>;
 }
 
+const TIER_LABELS: Record<string, string> = {
+  prequel: '含前傳劇情細節（已收合）',
+  main: '含正傳劇情細節（已收合）',
+  sequel: '含後傳劇情細節（已收合）',
+  endgame: '含終卷關鍵細節（已收合）',
+};
+
 function renderNode(
   node: WikiHastNode,
   key: string,
@@ -32,14 +39,15 @@ function renderNode(
 
   if (tag === 'li') {
     const itemTier = props.dataSpoilerTier as SpoilerTier | undefined;
-    if (itemTier === 'endgame' || itemTier === 'main') {
+    if (
+      itemTier === 'prequel' ||
+      itemTier === 'main' ||
+      itemTier === 'sequel' ||
+      itemTier === 'endgame'
+    ) {
       return (
         <li key={key}>
-          <SpoilerVeil
-            tier={itemTier}
-            inline
-            label={itemTier === 'endgame' ? '含終卷關鍵細節（已遮蔽）' : '含正傳劇情細節（已遮蔽）'}
-          >
+          <SpoilerVeil tier={itemTier} inline label={TIER_LABELS[itemTier]}>
             {children}
           </SpoilerVeil>
         </li>
@@ -70,7 +78,11 @@ function renderNode(
     case 'ul':
       return <ul key={key}>{children}</ul>;
     case 'ol':
-      return <ol key={key} className="my-3 list-decimal space-y-2 pl-6">{children}</ol>;
+      return (
+        <ol key={key} className="my-3 list-decimal space-y-2 pl-6">
+          {children}
+        </ol>
+      );
     case 'strong':
       return <strong key={key}>{children}</strong>;
     case 'em':
@@ -79,7 +91,10 @@ function renderNode(
       return <code key={key}>{children}</code>;
     case 'pre':
       return (
-        <pre key={key} className="my-4 overflow-x-auto rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-3 text-sm">
+        <pre
+          key={key}
+          className="my-4 overflow-x-auto rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-3 text-sm"
+        >
           {children}
         </pre>
       );
@@ -88,7 +103,11 @@ function renderNode(
     case 'h3':
       return <h3 key={key}>{children}</h3>;
     case 'h4':
-      return <h4 key={key} className="mt-4 font-display text-base font-bold">{children}</h4>;
+      return (
+        <h4 key={key} className="mt-4 font-display text-base font-bold">
+          {children}
+        </h4>
+      );
     case 'hr':
       return <hr key={key} className="my-6 border-[var(--border-subtle)]" />;
     case 'br':
@@ -100,15 +119,31 @@ function renderNode(
         </div>
       );
     case 'thead':
-      return <thead key={key} className="bg-[var(--bg-elevated)]">{children}</thead>;
+      return (
+        <thead key={key} className="bg-[var(--bg-elevated)]">
+          {children}
+        </thead>
+      );
     case 'tbody':
       return <tbody key={key}>{children}</tbody>;
     case 'tr':
-      return <tr key={key} className="border-t border-[var(--border-subtle)]">{children}</tr>;
+      return (
+        <tr key={key} className="border-t border-[var(--border-subtle)]">
+          {children}
+        </tr>
+      );
     case 'th':
-      return <th key={key} className="px-3 py-2 font-medium text-[var(--fg-primary)]">{children}</th>;
+      return (
+        <th key={key} className="px-3 py-2 font-medium text-[var(--fg-primary)]">
+          {children}
+        </th>
+      );
     case 'td':
-      return <td key={key} className="px-3 py-2 text-[var(--fg-secondary)]">{children}</td>;
+      return (
+        <td key={key} className="px-3 py-2 text-[var(--fg-secondary)]">
+          {children}
+        </td>
+      );
     default:
       return <span key={key}>{children}</span>;
   }

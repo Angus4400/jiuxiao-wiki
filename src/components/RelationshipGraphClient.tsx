@@ -1,498 +1,439 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState, useCallback } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
-import { Maximize2, Search, X, ArrowRight, RotateCcw } from 'lucide-react';
+import { ArrowRight, List, Maximize2, Network, RotateCcw, Search, X } from 'lucide-react';
 import type { ForceGraphMethods } from 'react-force-graph-2d';
-import type { GraphData, GraphNode, PillarMeta, WikiCategoryKey } from '@/lib/wiki-types';
+import type {
+  GraphLink,
+  GraphNode,
+  PillarMeta,
+  SpoilerTier,
+  WikiAssetStatus,
+  WikiCategoryKey,
+} from '@/lib/wiki-types';
+import { resolveAssetUrl } from '@/lib/asset-url';
 import { MonogramCard } from './MonogramCard';
 import { PillarIcon, getPillarCssColor } from './PillarIcon';
+import { isTierLockedForLevel, useSpoilerShield } from './SpoilerProvider';
 
 const ForceGraph2D = dynamic(() => import('react-force-graph-2d'), {
   ssr: false,
   loading: () => (
-    <div className="flex h-full w-full items-center justify-center text-sm text-[var(--fg-secondary)]">
+    <div className="flex h-full min-h-[420px] w-full items-center justify-center text-sm text-[var(--fg-secondary)]">
       正在載入星圖關聯網路…
     </div>
   ),
 });
 
-interface RelationshipGraphClientProps {
-  graph: GraphData;
-  pillars: PillarMeta[];
+interface PublicGraphNode extends GraphNode {
+  faction?: string;
+  assetStatus?: WikiAssetStatus;
+  spoilerTier?: SpoilerTier;
 }
 
-type SimNode = GraphNode & {
-  x?: number;
-  y?: number;
-  vx?: number;
-  vy?: number;
-};
-
-type SimLink = {
-  source: string | SimNode;
-  target: string | SimNode;
-  kind: 'wikilink' | 'frontmatter';
-};
-
-function resolveEndpointId(endpoint: string | SimNode): string {
-  return typeof endpoint === 'string' ? endpoint : endpoint.id;
+interface PublicGraphPayload {
+  version: string;
+  nodes: PublicGraphNode[];
+  links: GraphLink[];
 }
 
-export function RelationshipGraphClient({ graph, pillars }: RelationshipGraphClientProps) {
+type SimNode = PublicGraphNode & { x?: number; y?: number; vx?: number; vy?: number };
+type SimLink = { source: string | SimNode; target: string | SimNode; kind: 'wikilink' | 'frontmatter' };
+
+export function RelationshipGraphClient({ pillars }: { pillars: PillarMeta[] }) {
+  const { level } = useSpoilerShield();
   const containerRef = useRef<HTMLDivElement>(null);
   const fgRef = useRef<ForceGraphMethods | undefined>(undefined);
-  const dialogRef = useRef<HTMLDialogElement>(null);
+  const centeredFocusRef = useRef<string | null>(null);
 
-  const [dimensions, setDimensions] = useState({ width: 900, height: 600 });
+  const [graph, setGraph] = useState<PublicGraphPayload | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [viewMode, setViewMode] = useState<'canvas' | 'list'>('canvas');
+  const [dimensions, setDimensions] = useState({ width: 900, height: 580 });
   const [visibleCategories, setVisibleCategories] = useState<Set<string>>(
     () => new Set(pillars.map((p) => p.key)),
   );
-  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [eraFilter, setEraFilter] = useState<'all' | '前傳' | '正傳' | '後傳'>('all');
+  const [relationFilter, setRelationFilter] = useState<'all' | 'wikilink' | 'frontmatter'>('all');
   const [query, setQuery] = useState('');
+  const [selectedId, setSelectedId] = useState<string | null>(null);
   const [isDark, setIsDark] = useState(true);
 
-  // Read active theme from meta tag or prefers-color-scheme for crisp canvas labels
+  // Default mobile viewports to accessible List view
+  useEffect(() => {
+    if (window.innerWidth < 768) {
+      setViewMode('list');
+    }
+    const p = new URLSearchParams(window.location.search);
+    const focus = p.get('focus');
+    if (focus) {
+      setSelectedId(focus.toUpperCase());
+      centeredFocusRef.current = null;
+    }
+  }, []);
+
+  // Load graph-public.json on demand
+  useEffect(() => {
+    fetch(resolveAssetUrl('/data/graph-public.json'))
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json() as Promise<PublicGraphPayload>;
+      })
+      .then((data) => {
+        setGraph(data);
+        setLoading(false);
+      })
+      .catch((err) => {
+        setError(err instanceof Error ? err.message : '無法載入關係圖譜資料');
+        setLoading(false);
+      });
+  }, []);
+
   useEffect(() => {
     const syncTheme = () => {
       const meta = document.querySelector('meta[name="color-scheme"]');
       const content = meta?.getAttribute('content');
-      if (content === 'dark') {
-        setIsDark(true);
-      } else if (content === 'light') {
-        setIsDark(false);
-      } else {
-        setIsDark(window.matchMedia('(prefers-color-scheme: dark)').matches);
-      }
+      if (content === 'dark') setIsDark(true);
+      else if (content === 'light') setIsDark(false);
+      else setIsDark(window.matchMedia('(prefers-color-scheme: dark)').matches);
     };
     syncTheme();
-
     const meta = document.querySelector('meta[name="color-scheme"]');
     const observer = new MutationObserver(syncTheme);
     if (meta) observer.observe(meta, { attributes: true, attributeFilter: ['content'] });
-
-    const mq = window.matchMedia('(prefers-color-scheme: dark)');
-    mq.addEventListener('change', syncTheme);
-    return () => {
-      observer.disconnect();
-      mq.removeEventListener('change', syncTheme);
-    };
+    return () => observer.disconnect();
   }, []);
 
-  // Measure canvas container cleanly with ResizeObserver
   useEffect(() => {
+    if (viewMode !== 'canvas') return;
     const el = containerRef.current;
     if (!el) return;
-    const update = () => {
-      const rect = el.getBoundingClientRect();
-      if (rect.width > 0 && rect.height > 0) {
-        setDimensions({ width: Math.floor(rect.width), height: Math.floor(rect.height) });
-      }
+    const updateSize = () => {
+      setDimensions({
+        width: Math.max(300, el.clientWidth),
+        height: Math.max(460, Math.min(680, window.innerHeight - 250)),
+      });
     };
-    update();
-    const ro = new ResizeObserver(update);
+    updateSize();
+    const ro = new ResizeObserver(updateSize);
     ro.observe(el);
     return () => ro.disconnect();
-  }, []);
-
-  // Read ?focus=<ID> in client effect so static export stays warning-free
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    const focus = params.get('focus')?.toUpperCase();
-    if (focus && graph.nodes.some((n) => n.id === focus)) {
-      setSelectedId(focus);
-    }
-  }, [graph.nodes]);
+  }, [viewMode]);
 
   const filteredData = useMemo(() => {
-    const nodes: SimNode[] = graph.nodes
-      .filter((n) => visibleCategories.has(n.category))
-      .map((n) => ({ ...n }));
+    if (!graph) return { nodes: [] as SimNode[], links: [] as SimLink[] };
+    const q = query.trim().toLowerCase();
+    const nodes = graph.nodes.filter((n) => {
+      if (!visibleCategories.has(n.category)) return false;
+      if (eraFilter !== 'all' && !(n.era ?? []).some((e) => e.includes(eraFilter))) return false;
+      if (q) {
+        const locked = isTierLockedForLevel(level, n.spoilerTier ?? 'safe');
+        const hay = `${n.id} ${n.name} ${n.group} ${n.faction ?? ''} ${locked ? (n.safeSummary ?? '') : n.summary}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
     const nodeIds = new Set(nodes.map((n) => n.id));
     const links: SimLink[] = graph.links
-      .filter((l) => nodeIds.has(l.source) && nodeIds.has(l.target))
-      .map((l) => ({ source: l.source, target: l.target, kind: l.kind }));
-    return { nodes, links };
-  }, [graph, visibleCategories]);
-
-  // Precompute 1-hop neighbors for highlighting
-  const neighborMap = useMemo(() => {
-    const map = new Map<string, Set<string>>();
-    for (const node of graph.nodes) {
-      map.set(node.id, new Set());
-    }
-    for (const link of graph.links) {
-      map.get(link.source)?.add(link.target);
-      map.get(link.target)?.add(link.source);
-    }
-    return map;
-  }, [graph]);
+      .filter((l) => {
+        if (relationFilter !== 'all' && l.kind !== relationFilter) return false;
+        return nodeIds.has(String(l.source)) && nodeIds.has(String(l.target));
+      })
+      .map((l) => ({ source: String(l.source), target: String(l.target), kind: l.kind }));
+    const simNodes: SimNode[] = nodes.map((n): SimNode => ({ ...n }));
+    return { nodes: simNodes, links };
+  }, [graph, visibleCategories, eraFilter, relationFilter, query, level]);
 
   const selectedNode = useMemo(
-    () => (selectedId ? graph.nodes.find((n) => n.id === selectedId) ?? null : null),
-    [selectedId, graph.nodes],
+    () => (selectedId && graph ? graph.nodes.find((n) => n.id === selectedId) ?? null : null),
+    [selectedId, graph],
   );
 
   const selectedNeighbors = useMemo(() => {
-    if (!selectedId) return [];
-    const ids = neighborMap.get(selectedId);
-    if (!ids) return [];
+    if (!selectedId || !graph) return [];
+    const ids = new Set<string>();
+    for (const l of graph.links) {
+      const s = String(l.source);
+      const t = String(l.target);
+      if (s === selectedId) ids.add(t);
+      if (t === selectedId) ids.add(s);
+    }
     return graph.nodes.filter((n) => ids.has(n.id));
-  }, [selectedId, neighborMap, graph.nodes]);
+  }, [selectedId, graph]);
 
-  const matchingSearchNodes = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) return [];
-    return filteredData.nodes
-      .filter(
-        (n) =>
-          n.name.toLowerCase().includes(q) ||
-          n.id.toLowerCase().includes(q) ||
-          n.group.toLowerCase().includes(q),
-      )
-      .slice(0, 6);
-  }, [query, filteredData.nodes]);
-
-  // Sync dialog open/close state with selectedNode
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog) return;
-    if (selectedNode) {
-      if (!dialog.open) {
-        // Non-modal show() keeps the force graph canvas clickable to switch nodes smoothly
-        dialog.show();
-      }
-    } else if (dialog.open) {
-      dialog.close();
+  const centerOnNode = useCallback((id: string) => {
+    const target: SimNode | undefined = filteredData.nodes.find((n) => n.id === id);
+    if (target && fgRef.current && target.x !== undefined && target.y !== undefined) {
+      fgRef.current.centerAt(target.x, target.y, 600);
+      fgRef.current.zoom(2.6, 600);
+      centeredFocusRef.current = id;
     }
-  }, [selectedNode]);
-
-  // Gently center graph & keep isolated nodes inside view
-  useEffect(() => {
-    const fg = fgRef.current;
-    if (!fg) return;
-    const charge = fg.d3Force('charge') as unknown as { strength?: (n: number) => void } | undefined;
-    if (charge && typeof charge.strength === 'function') {
-      charge.strength(-175);
-    }
-    const linkForce = fg.d3Force('link') as unknown as { distance?: (n: number) => void } | undefined;
-    if (linkForce && typeof linkForce.distance === 'function') {
-      linkForce.distance(78);
-    }
-    const timer = setTimeout(() => {
-      fgRef.current?.zoomToFit(450, 56);
-    }, 350);
-    return () => clearTimeout(timer);
-  }, [filteredData.nodes.length, dimensions.width, dimensions.height]);
-
-  const handleFocusNode = useCallback((nodeId: string) => {
-    setSelectedId(nodeId);
-    const target = filteredData.nodes.find((n) => n.id === nodeId);
-    if (target && typeof target.x === 'number' && typeof target.y === 'number') {
-      fgRef.current?.centerAt(target.x, target.y, 400);
-      fgRef.current?.zoom(2.1, 400);
-    }
-    setQuery('');
   }, [filteredData.nodes]);
 
   const toggleCategory = (key: string) => {
     setVisibleCategories((prev) => {
       const next = new Set(prev);
-      if (next.has(key)) {
-        next.delete(key);
-        if (selectedNode && selectedNode.category === key) {
-          setSelectedId(null);
-        }
-      } else {
-        next.add(key);
-      }
+      if (next.has(key)) next.delete(key);
+      else next.add(key);
       return next;
     });
   };
 
-  const resetAll = () => {
-    setVisibleCategories(new Set(pillars.map((p) => p.key)));
-    setSelectedId(null);
-    setQuery('');
-    setTimeout(() => fgRef.current?.zoomToFit(400, 72), 120);
-  };
-
-  // Close drawer on Escape
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' && selectedId) {
-        setSelectedId(null);
-      }
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [selectedId]);
-
   return (
-    <div className="mx-auto flex max-w-[1400px] flex-col gap-4 px-4 py-5 sm:px-6">
-      {/* Header & Controls */}
-      <div className="flex flex-col gap-4 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4">
-        <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
-          <div>
-            <h1 className="font-display text-2xl font-black text-[var(--fg-primary)] sm:text-3xl">
-              互動關聯圖譜
-            </h1>
-            <p className="mt-1 text-sm text-[var(--fg-secondary)]">
-              由公開條目內文雙括號連結與關聯欄位自動生成。點擊節點即可高亮一跳鄰居並開啟摘要抽屜。
-            </p>
-          </div>
-          <div className="flex flex-wrap items-center gap-2 text-xs tabular-nums text-[var(--fg-secondary)]">
-            <span className="rounded-md border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2.5 py-1.5">
-              可見節點：{filteredData.nodes.length} ／ {graph.nodes.length}
-            </span>
-            <span className="rounded-md border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2.5 py-1.5">
-              關聯連線：{filteredData.links.length} ／ {graph.links.length}
-            </span>
-          </div>
+    <div className="mx-auto max-w-[1440px] space-y-5 px-4 py-7 sm:px-6">
+      {/* Header */}
+      <header className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+        <div className="space-y-1">
+          <h1 className="font-display text-2xl font-bold text-[var(--fg-primary)] sm:text-3xl">
+            全景關係圖譜
+          </h1>
+          <p className="text-xs text-[var(--fg-secondary)] sm:text-sm">
+            按需載入公開關聯網路；支援年代、分類、關係類型篩選，手機與鍵盤讀者可直接切換清單總覽。
+          </p>
         </div>
 
-        <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
-          {/* Category Filter Toggles */}
-          <div role="group" aria-label="篩選圖譜分類" className="flex flex-wrap items-center gap-2">
-            {pillars.map((pillar) => {
-              const active = visibleCategories.has(pillar.key);
-              const accent = getPillarCssColor(pillar.key);
-              return (
+        <div className="flex items-center gap-1.5" role="group" aria-label="檢視模式切換">
+          <button
+            type="button"
+            aria-pressed={viewMode === 'canvas'}
+            onClick={() => setViewMode('canvas')}
+            className={`transition-surface inline-flex min-h-10 items-center gap-1.5 rounded-lg border px-3 text-xs font-medium ${
+              viewMode === 'canvas'
+                ? 'border-[var(--border-strong)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]'
+                : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--fg-secondary)]'
+            }`}
+          >
+            <Network className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
+            <span>星圖畫布</span>
+          </button>
+          <button
+            type="button"
+            aria-pressed={viewMode === 'list'}
+            onClick={() => setViewMode('list')}
+            className={`transition-surface inline-flex min-h-10 items-center gap-1.5 rounded-lg border px-3 text-xs font-medium ${
+              viewMode === 'list'
+                ? 'border-[var(--border-strong)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]'
+                : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--fg-secondary)]'
+            }`}
+          >
+            <List className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
+            <span>清單總覽</span>
+          </button>
+        </div>
+      </header>
+
+      {/* Filters */}
+      <div className="space-y-3 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4">
+        <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+          <div className="relative flex-1 max-w-md">
+            <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-[var(--fg-muted)]" strokeWidth={1.75} aria-hidden="true" />
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="搜尋節點名稱、ID 或勢力…"
+              aria-label="搜尋關係圖譜節點"
+              className="min-h-10 w-full rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] py-1.5 pr-3 pl-9 text-xs text-[var(--fg-primary)] focus:border-[var(--border-strong)] focus:outline-none"
+            />
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2 text-xs">
+            <div className="flex items-center gap-1" role="group" aria-label="圖譜時代篩選">
+              {(['all', '前傳', '正傳', '後傳'] as const).map((er) => (
                 <button
-                  key={pillar.key}
+                  key={er}
                   type="button"
-                  onClick={() => toggleCategory(pillar.key)}
-                  aria-pressed={active}
-                  className={`transition-surface inline-flex min-h-10 items-center gap-2 rounded-lg border px-3 text-sm font-medium ${
-                    active
-                      ? 'border-[var(--border-strong)] bg-[var(--bg-elevated)] text-[var(--fg-primary)]'
-                      : 'border-[var(--border-subtle)] bg-transparent text-[var(--fg-muted)] opacity-65'
+                  aria-pressed={eraFilter === er}
+                  onClick={() => setEraFilter(er)}
+                  className={`min-h-9 rounded-lg border px-2.5 font-medium ${
+                    eraFilter === er
+                      ? 'border-[var(--border-strong)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]'
+                      : 'border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-[var(--fg-secondary)]'
                   }`}
                 >
-                  <span
-                    className="h-2.5 w-2.5 rounded-full"
-                    style={{ backgroundColor: active ? pillar.accentHex : 'var(--fg-muted)' }}
-                    aria-hidden="true"
-                  />
-                  <span>{pillar.label}</span>
-                  <span className="tabular-nums text-xs" style={{ color: active ? accent : 'var(--fg-muted)' }}>
-                    {pillar.count}
-                  </span>
+                  {er === 'all' ? '全部時代' : er}
                 </button>
-              );
-            })}
-          </div>
-
-          {/* Search & Fit Controls */}
-          <div className="flex flex-wrap items-center gap-2">
-            <div className="relative min-w-52 flex-1 sm:flex-none">
-              <Search
-                className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-[var(--fg-muted)]"
-                strokeWidth={1.75}
-                aria-hidden="true"
-              />
-              <input
-                type="search"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                placeholder="定位節點…"
-                aria-label="在圖譜中定位節點"
-                className="min-h-10 w-full rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] pr-3 pl-9 text-sm text-[var(--fg-primary)] placeholder:text-[var(--fg-muted)] focus:border-[var(--accent-gold)] focus:outline-none"
-              />
-              {matchingSearchNodes.length > 0 && (
-                <div className="absolute top-full right-0 left-0 z-30 mt-1 overflow-hidden rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] shadow-xl">
-                  {matchingSearchNodes.map((n) => (
-                    <button
-                      key={n.id}
-                      type="button"
-                      onClick={() => handleFocusNode(n.id)}
-                      className="flex w-full items-center justify-between gap-2 px-3 py-2 text-left text-sm hover:bg-[var(--bg-elevated)]"
-                    >
-                      <span className="font-medium text-[var(--fg-primary)]">{n.name}</span>
-                      <span className="font-mono-id text-xs text-[var(--fg-muted)]">{n.id}</span>
-                    </button>
-                  ))}
-                </div>
-              )}
+              ))}
             </div>
 
-            <button
-              type="button"
-              onClick={() => fgRef.current?.zoomToFit(450, 72)}
-              className="transition-surface inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-3 text-sm font-medium text-[var(--fg-primary)] hover:border-[var(--border-strong)]"
-            >
-              <Maximize2 className="h-4 w-4 text-[var(--accent-gold)]" strokeWidth={1.75} aria-hidden="true" />
-              <span>置中</span>
-            </button>
-            <button
-              type="button"
-              onClick={resetAll}
-              className="transition-surface inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-3 text-sm font-medium text-[var(--fg-primary)] hover:border-[var(--border-strong)]"
-            >
-              <RotateCcw className="h-4 w-4 text-[var(--accent-gold)]" strokeWidth={1.75} aria-hidden="true" />
-              <span>重設</span>
-            </button>
+            <div className="flex items-center gap-1" role="group" aria-label="連線類型篩選">
+              {[
+                { k: 'all' as const, l: '全部連線' },
+                { k: 'wikilink' as const, l: '正文引用' },
+                { k: 'frontmatter' as const, l: '屬性關聯' },
+              ].map((rel) => (
+                <button
+                  key={rel.k}
+                  type="button"
+                  aria-pressed={relationFilter === rel.k}
+                  onClick={() => setRelationFilter(rel.k)}
+                  className={`min-h-9 rounded-lg border px-2.5 ${
+                    relationFilter === rel.k
+                      ? 'border-[var(--border-strong)] bg-[var(--bg-elevated)] text-[var(--fg-primary)] font-medium'
+                      : 'border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-[var(--fg-secondary)]'
+                  }`}
+                >
+                  {rel.l}
+                </button>
+              ))}
+            </div>
           </div>
         </div>
+
+        {/* Category Filter Pills */}
+        <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="分類節點開關">
+          {pillars.map((p) => {
+            const active = visibleCategories.has(p.key);
+            return (
+              <button
+                key={p.key}
+                type="button"
+                aria-pressed={active}
+                onClick={() => toggleCategory(p.key)}
+                className={`inline-flex min-h-9 items-center gap-1 rounded-full border px-2.5 text-[0.7rem] font-medium transition-opacity ${
+                  active
+                    ? 'border-[var(--border-strong)] bg-[var(--bg-elevated)] text-[var(--fg-primary)]'
+                    : 'border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-[var(--fg-muted)] opacity-60'
+                }`}
+              >
+                <span style={{ color: getPillarCssColor(p.key) }}>
+                  <PillarIcon category={p.key} className="h-3 w-3" />
+                </span>
+                <span>{p.shortLabel}</span>
+              </button>
+            );
+          })}
+          <button
+            type="button"
+            onClick={() => {
+              setVisibleCategories(new Set(pillars.map((p) => p.key)));
+              setEraFilter('all');
+              setRelationFilter('all');
+              setQuery('');
+            }}
+            className="inline-flex min-h-9 items-center gap-1 rounded-full border border-[var(--border-subtle)] px-2.5 text-[0.7rem] text-[var(--accent-gold)]"
+          >
+            <RotateCcw className="h-3 w-3" strokeWidth={1.75} aria-hidden="true" />
+            <span>重設</span>
+          </button>
+        </div>
+
+        <p aria-live="polite" className="text-xs text-[var(--fg-muted)] tabular-nums">
+          {loading ? '正在載入圖譜資料…' : error ? `載入失敗：${error}` : `目前顯示 ${filteredData.nodes.length} 個節點、${filteredData.links.length} 條關聯`}
+        </p>
       </div>
 
-      {/* Main Graph Viewport + Slide-Over Drawer */}
-      <div className="relative overflow-hidden rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-        <div ref={containerRef} className="h-[min(68dvh,640px)] min-h-[420px] w-full">
-          {filteredData.nodes.length === 0 ? (
-            <div className="flex h-full flex-col items-center justify-center gap-3 p-6 text-center">
-              <p className="font-display text-lg font-bold text-[var(--fg-primary)]">目前已隱藏所有分類節點</p>
-              <button
-                type="button"
-                onClick={resetAll}
-                className="inline-flex min-h-10 items-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-4 text-sm font-medium text-[var(--accent-gold)]"
-              >
-                顯示全部分類節點
-              </button>
+      {/* Main Content Grid (Canvas or List + Optional Selected Node Summary Panel) */}
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-[1fr_320px]">
+        <div ref={containerRef} className="min-w-0 overflow-hidden rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
+          {loading ? (
+            <div className="flex min-h-[420px] items-center justify-center text-sm text-[var(--fg-secondary)]">
+              正在讀取星圖…
+            </div>
+          ) : error ? (
+            <div className="flex min-h-[300px] items-center justify-center p-6 text-sm text-[var(--private-crimson)]">
+              無法載入關係圖譜：{error}
+            </div>
+          ) : viewMode === 'list' ? (
+            <div className="max-h-[680px] divide-y divide-[var(--border-subtle)] overflow-y-auto">
+              {filteredData.nodes.length === 0 ? (
+                <p className="p-8 text-center text-sm text-[var(--fg-muted)]">無符合篩選條件的節點</p>
+              ) : (
+                filteredData.nodes.map((node) => {
+                  const locked = isTierLockedForLevel(level, node.spoilerTier ?? 'safe');
+                  const active = selectedId === node.id;
+                  return (
+                    <button
+                      key={node.id}
+                      type="button"
+                      onClick={() => setSelectedId(node.id)}
+                      className={`flex w-full items-center justify-between gap-3 px-4 py-3 text-left transition-colors ${
+                        active ? 'bg-[var(--accent-gold-soft)]' : 'hover:bg-[var(--bg-elevated)]'
+                      }`}
+                    >
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center gap-2">
+                          <span className="font-mono-id text-[0.68rem] text-[var(--fg-muted)]">{node.id}</span>
+                          <span className="text-[0.68rem]" style={{ color: getPillarCssColor(node.category as WikiCategoryKey) }}>
+                            {node.group}
+                          </span>
+                        </div>
+                        <p className="mt-0.5 font-display text-sm font-bold text-[var(--fg-primary)]">
+                          {node.name}
+                        </p>
+                        <p className="truncate text-xs text-[var(--fg-secondary)]">
+                          {locked ? (node.safeSummary ?? '依閱讀進度遮蔽') : node.summary}
+                        </p>
+                      </div>
+                      <span className="shrink-0 rounded bg-[var(--bg-canvas)] px-2 py-0.5 font-mono-id text-[0.68rem] text-[var(--fg-muted)]">
+                        {node.degree}
+                      </span>
+                    </button>
+                  );
+                })
+              )}
             </div>
           ) : (
-            <ForceGraph2D
-              ref={fgRef}
-              width={dimensions.width}
-              height={dimensions.height}
-              graphData={filteredData}
-              backgroundColor={isDark ? '#0D1117' : '#F5F1E8'}
-              nodeId="id"
-              cooldownTicks={120}
-              onEngineStop={() => {
-                if (!selectedId) {
-                  fgRef.current?.zoomToFit(350, 72);
-                }
-              }}
-              onBackgroundClick={() => setSelectedId(null)}
-              onNodeClick={(node) => {
-                const n = node as SimNode;
-                setSelectedId(n.id);
-              }}
-              linkColor={(link) => {
-                const s = resolveEndpointId((link as SimLink).source);
-                const t = resolveEndpointId((link as SimLink).target);
-                if (selectedId) {
-                  if (s === selectedId || t === selectedId) {
-                    return isDark ? 'rgba(197, 160, 89, 0.92)' : 'rgba(143, 106, 35, 0.92)';
+            <div className="relative">
+              <ForceGraph2D
+                ref={fgRef}
+                width={dimensions.width}
+                height={dimensions.height}
+                graphData={filteredData}
+                backgroundColor={isDark ? '#11161e' : '#f7f3ea'}
+                nodeLabel={(n) => {
+                  const node = n as SimNode;
+                  return `${node.name} (${node.id})`;
+                }}
+                nodeColor={(n) => (n as SimNode).color}
+                nodeVal={(n) => Math.max(3, Math.sqrt(((n as SimNode).degree || 1) * 4))}
+                linkColor={() => (isDark ? 'rgba(197,160,89,0.28)' : 'rgba(120,90,40,0.25)')}
+                linkWidth={(l) => ((l as SimLink).kind === 'wikilink' ? 1.4 : 0.8)}
+                onNodeClick={(n) => {
+                  const node = n as SimNode;
+                  setSelectedId(node.id);
+                  if (fgRef.current && node.x !== undefined && node.y !== undefined) {
+                    fgRef.current.centerAt(node.x, node.y, 450);
+                    fgRef.current.zoom(2.4, 450);
                   }
-                  return isDark ? 'rgba(236, 230, 216, 0.06)' : 'rgba(28, 25, 23, 0.08)';
-                }
-                return isDark ? 'rgba(197, 160, 89, 0.34)' : 'rgba(143, 106, 35, 0.34)';
-              }}
-              linkWidth={(link) => {
-                const s = resolveEndpointId((link as SimLink).source);
-                const t = resolveEndpointId((link as SimLink).target);
-                if (selectedId && (s === selectedId || t === selectedId)) return 2.2;
-                return 1.1;
-              }}
-              nodeCanvasObject={(rawNode, ctx, globalScale) => {
-                const node = rawNode as SimNode;
-                const x = node.x ?? 0;
-                const y = node.y ?? 0;
-                const isSelected = node.id === selectedId;
-                const isNeighbor = selectedId ? Boolean(neighborMap.get(selectedId)?.has(node.id)) : false;
-                const dimmed = Boolean(selectedId && !isSelected && !isNeighbor);
-                const radius = 5.5 + Math.min(node.degree, 6) * 1.15;
-
-                ctx.save();
-                ctx.globalAlpha = dimmed ? 0.18 : 1;
-
-                // Selected outer gold halo ring
-                if (isSelected) {
-                  ctx.beginPath();
-                  ctx.arc(x, y, radius + 5, 0, Math.PI * 2);
-                  ctx.strokeStyle = isDark ? '#C5A059' : '#8F6A23';
-                  ctx.lineWidth = 2 / Math.max(globalScale, 0.6);
-                  ctx.stroke();
-                } else if (isNeighbor) {
-                  ctx.beginPath();
-                  ctx.arc(x, y, radius + 3, 0, Math.PI * 2);
-                  ctx.strokeStyle = node.color;
-                  ctx.lineWidth = 1.4 / Math.max(globalScale, 0.6);
-                  ctx.stroke();
-                }
-
-                // Node body
-                ctx.beginPath();
-                ctx.arc(x, y, radius, 0, Math.PI * 2);
-                ctx.fillStyle = node.color;
-                ctx.fill();
-                ctx.lineWidth = 1.2 / Math.max(globalScale, 0.6);
-                ctx.strokeStyle = isDark ? '#0D1117' : '#FBF9F4';
-                ctx.stroke();
-
-                // Always draw legible Traditional Chinese label beneath node
-                const fontSize = Math.max(9.5 / Math.sqrt(Math.max(globalScale, 0.55)), 4.2);
-                const label = node.name.includes('・') && dimensions.width < 520 ? node.name.split('・').at(-1) ?? node.name : node.name;
-                ctx.font = `${isSelected ? '700 ' : '500 '}${fontSize}px "Noto Sans TC", "PingFang HK", sans-serif`;
-                const textWidth = ctx.measureText(label).width;
-                const padX = fontSize * 0.34;
-                const padY = fontSize * 0.16;
-                const labelY = y + radius + fontSize * 0.92;
-
-                ctx.fillStyle = isDark ? 'rgba(13, 17, 23, 0.78)' : 'rgba(251, 249, 244, 0.85)';
-                ctx.fillRect(
-                  x - textWidth / 2 - padX,
-                  labelY - fontSize * 0.62 - padY,
-                  textWidth + padX * 2,
-                  fontSize + padY * 1.4,
-                );
-
-                ctx.textAlign = 'center';
-                ctx.textBaseline = 'middle';
-                ctx.fillStyle = isSelected
-                  ? isDark
-                    ? '#F5DC9B'
-                    : '#6B4E14'
-                  : isDark
-                    ? '#ECE6D8'
-                    : '#1C1917';
-                ctx.fillText(label, x, labelY - fontSize * 0.05);
-
-                ctx.restore();
-              }}
-              nodePointerAreaPaint={(rawNode, color, ctx) => {
-                const node = rawNode as SimNode;
-                const x = node.x ?? 0;
-                const y = node.y ?? 0;
-                ctx.fillStyle = color;
-                ctx.beginPath();
-                ctx.arc(x, y, 14, 0, Math.PI * 2);
-                ctx.fill();
-              }}
-            />
+                }}
+                onEngineStop={() => {
+                  if (selectedId && centeredFocusRef.current !== selectedId) {
+                    centerOnNode(selectedId);
+                  }
+                }}
+              />
+              <button
+                type="button"
+                onClick={() => fgRef.current?.zoomToFit(450, 48)}
+                aria-label="重設視角（縮放至全圖可見）"
+                className="absolute right-3 bottom-3 inline-flex min-h-10 items-center gap-1 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)]/92 px-3 text-xs font-medium text-[var(--fg-primary)] backdrop-blur-xs hover:text-[var(--accent-gold)]"
+              >
+                <Maximize2 className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
+                <span>重設視角</span>
+              </button>
+            </div>
           )}
         </div>
 
-        {/* Slide-Over Summary Drawer */}
-        <dialog
-          ref={dialogRef}
-          aria-label={selectedNode ? `${selectedNode.name} 節點摘要` : '節點摘要'}
-          className="graph-drawer pointer-events-none"
-        >
-          {selectedNode && (
-            <div className="pointer-events-auto absolute right-0 bottom-0 left-0 max-h-[62dvh] overflow-y-auto rounded-t-2xl border-t border-[var(--border-strong)] bg-[var(--bg-surface)] p-5 shadow-2xl sm:top-0 sm:left-auto sm:max-h-none sm:w-[360px] sm:rounded-t-none sm:rounded-l-2xl sm:border-t-0 sm:border-l">
-              <div className="mb-3 flex items-start justify-between gap-2">
-                <div>
-                  <span
-                    className="inline-flex items-center gap-1.5 text-xs font-medium"
-                    style={{ color: getPillarCssColor(selectedNode.category as WikiCategoryKey) }}
-                  >
-                    <PillarIcon category={selectedNode.category as WikiCategoryKey} className="h-3.5 w-3.5" />
-                    <span>{selectedNode.group}</span>
-                  </span>
-                  <span className="ml-2 font-mono-id text-xs text-[var(--fg-muted)]">{selectedNode.id}</span>
-                  <h2 className="mt-1 font-display text-xl font-bold text-[var(--fg-primary)]">
-                    {selectedNode.name}
-                  </h2>
+        {/* Selected Node Summary Panel */}
+        <aside aria-label="節點摘要面板" className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4">
+          {selectedNode ? (
+            <div className="space-y-4">
+              <div className="flex items-start justify-between gap-2">
+                <div className="min-w-0">
+                  <p className="font-mono-id text-xs text-[var(--accent-gold)]">{selectedNode.id}</p>
+                  <h2 className="font-display text-lg font-bold text-[var(--fg-primary)]">{selectedNode.name}</h2>
+                  <p className="text-xs text-[var(--fg-secondary)]">{selectedNode.group}</p>
                 </div>
                 <button
                   type="button"
                   onClick={() => setSelectedId(null)}
-                  aria-label="關閉節點摘要"
-                  className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[var(--border-subtle)] text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--fg-primary)]"
+                  aria-label="清除選取節點"
+                  className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-[var(--border-subtle)] text-[var(--fg-secondary)] hover:text-[var(--fg-primary)]"
                 >
                   <X className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
                 </button>
@@ -502,64 +443,57 @@ export function RelationshipGraphClient({ graph, pillars }: RelationshipGraphCli
                 id={selectedNode.id}
                 name={selectedNode.name}
                 monogram={selectedNode.monogram}
-                category={selectedNode.category as WikiCategoryKey}
+                category={selectedNode.category}
                 group={selectedNode.group}
                 imagePath={selectedNode.imagePath}
+                assetStatus={selectedNode.assetStatus}
+                spoilerLocked={isTierLockedForLevel(level, selectedNode.spoilerTier ?? 'safe')}
                 variant="drawer"
               />
 
-              <p className="mt-3 text-sm leading-relaxed text-[var(--fg-secondary)]">
-                {selectedNode.summary}
+              <p className="text-xs leading-relaxed text-[var(--fg-secondary)]">
+                {isTierLockedForLevel(level, selectedNode.spoilerTier ?? 'safe')
+                  ? (selectedNode.safeSummary ?? '此條目含較後劇情，已依閱讀進度收合詳細摘要。')
+                  : selectedNode.summary}
               </p>
-
-              {selectedNode.era.length > 0 && (
-                <div className="mt-3 flex flex-wrap gap-1.5">
-                  {selectedNode.era.map((e) => (
-                    <span key={e} className="rounded bg-[var(--bg-elevated)] px-2 py-0.5 text-xs text-[var(--fg-secondary)]">
-                      {e}
-                    </span>
-                  ))}
-                </div>
-              )}
 
               <Link
                 href={`/entry/${selectedNode.id}/`}
-                prefetch={false}
-                className="transition-surface mt-4 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-4 text-sm font-bold text-[var(--accent-gold)] hover:opacity-90"
+                className="transition-surface flex min-h-11 w-full items-center justify-center gap-1.5 rounded-lg border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-4 text-xs font-medium text-[var(--accent-gold)] hover:opacity-90"
               >
-                <span>閱讀完整條目</span>
-                <ArrowRight className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+                <span>開啟完整條目頁面</span>
+                <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
               </Link>
 
-              <div className="mt-5 border-t border-[var(--border-subtle)] pt-4">
-                <p className="mb-2 text-xs font-medium text-[var(--fg-muted)]">
-                  一跳關聯條目（{selectedNeighbors.length}）
-                </p>
-                {selectedNeighbors.length === 0 ? (
-                  <p className="text-xs text-[var(--fg-muted)]">此節點目前於公開正史內文無直接連結。</p>
-                ) : (
+              {selectedNeighbors.length > 0 && (
+                <div className="space-y-2 border-t border-[var(--border-subtle)] pt-3">
+                  <p className="text-xs font-medium text-[var(--fg-muted)]">一跳關聯（{selectedNeighbors.length}）</p>
                   <div className="flex flex-wrap gap-1.5">
-                    {selectedNeighbors.map((nb) => (
+                    {selectedNeighbors.slice(0, 16).map((nb) => (
                       <button
                         key={nb.id}
                         type="button"
-                        onClick={() => handleFocusNode(nb.id)}
-                        className="transition-surface inline-flex min-h-9 items-center gap-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2.5 text-xs text-[var(--fg-primary)] hover:border-[var(--border-strong)]"
+                        onClick={() => {
+                          setSelectedId(nb.id);
+                          centeredFocusRef.current = null;
+                          if (viewMode === 'canvas') centerOnNode(nb.id);
+                        }}
+                        className="rounded-md border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-2 py-1 text-[0.7rem] text-[var(--fg-primary)] hover:border-[var(--border-strong)]"
                       >
-                        <span
-                          className="h-2 w-2 rounded-full"
-                          style={{ backgroundColor: nb.color }}
-                          aria-hidden="true"
-                        />
-                        <span>{nb.name}</span>
+                        {nb.name}
                       </button>
                     ))}
                   </div>
-                )}
-              </div>
+                </div>
+              )}
+            </div>
+          ) : (
+            <div className="flex h-full min-h-[200px] flex-col items-center justify-center gap-2 text-center text-xs text-[var(--fg-muted)]">
+              <Network className="h-6 w-6 opacity-50" strokeWidth={1.5} aria-hidden="true" />
+              <p>點選星圖節點或清單項目，即可檢視摘要與一跳關聯。</p>
             </div>
           )}
-        </dialog>
+        </aside>
       </div>
     </div>
   );

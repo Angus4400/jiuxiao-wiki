@@ -21,6 +21,8 @@ const SKIP_DIRS = new Set([
   '.git',
   '90_CANDIDATES_WIP',
   '09_PRIVATE_SECRETS',
+  'derived',
+  'book-preview',
 ]);
 
 const ROLE_PRIORITY = {
@@ -254,6 +256,10 @@ async function walkImages(dir, out, seenRealPaths) {
   }
 }
 
+function isLosslessExt(filename) {
+  return path.extname(filename).toLowerCase() === '.png';
+}
+
 function sortCandidates(list) {
   return [...list].sort((a, b) => {
     const aLoc = a.webPath?.startsWith('/assets/canon/') ? 0 : a.webPath ? 1 : 2;
@@ -262,6 +268,10 @@ function sortCandidates(list) {
     const aRole = ROLE_PRIORITY[a.role] ?? 99;
     const bRole = ROLE_PRIORITY[b.role] ?? 99;
     if (aRole !== bRole) return aRole - bRole;
+    const aLossless = isLosslessExt(a.filename) ? 0 : 1;
+    const bLossless = isLosslessExt(b.filename) ? 0 : 1;
+    if (aLossless !== bLossless) return aLossless - bLossless;
+    if ((b.size ?? 0) !== (a.size ?? 0)) return (b.size ?? 0) - (a.size ?? 0);
     return a.filename.localeCompare(b.filename, 'en');
   });
 }
@@ -272,11 +282,18 @@ async function ensureCanonicalWebPath(img, entryCategory, dryRun) {
   const targetDir = path.join(CANON_DIR, subdir);
   const targetAbs = path.join(targetDir, img.filename);
   const webPath = `/assets/canon/${subdir}/${img.filename}`;
+  if (await existsNonEmpty(targetAbs)) {
+    const [srcSha, dstSha] = await Promise.all([computeSha256(img.absPath), computeSha256(targetAbs)]);
+    if (srcSha !== dstSha) {
+      throw new Error(
+        `CONFLICT_DIFF_SHA: 目標檔已存在但雜湊不同：${img.absPath} (${srcSha.slice(0, 12)}) vs ${targetAbs} (${dstSha.slice(0, 12)})`,
+      );
+    }
+    return webPath;
+  }
   if (!dryRun) {
     await mkdir(targetDir, { recursive: true });
-    if (!(await existsNonEmpty(targetAbs))) {
-      await copyFile(img.absPath, targetAbs);
-    }
+    await copyFile(img.absPath, targetAbs);
   }
   return webPath;
 }
@@ -317,22 +334,72 @@ async function main() {
   const graph = JSON.parse(await readFile(GRAPH_PATH, 'utf8'));
   const manifest = JSON.parse(await readFile(MANIFEST_PATH, 'utf8'));
 
-  // Load authoritative ID-to-Asset map
+  // Load authoritative ID-to-Asset map & shared-asset allowlist
   let idAssetMap = { entries: [] };
   try {
     idAssetMap = JSON.parse(await readFile(ID_ASSET_MAP_PATH, 'utf8'));
   } catch {
     idAssetMap = { entries: [] };
   }
+  let sharedAllowlist = { sharedPaths: [] };
+  try {
+    sharedAllowlist = JSON.parse(
+      await readFile(path.join(DATA_DIR, 'shared-asset-allowlist.json'), 'utf8'),
+    );
+  } catch {
+    sharedAllowlist = { sharedPaths: [] };
+  }
   const mapById = new Map();
   const entryById = new Map(index.entries.map((e) => [e.id.toUpperCase(), e]));
   const reservedLegacyFilenames = new Set();
   const reservedLegacyAbsPaths = new Set();
   const lockedMissingIds = new Set();
+  const clearedCandidateIds = new Set();
+  const removeFromPublicIds = new Set();
+
+  // Normalize existing PNG/JPG paths in wiki-index to WebP when matching WebP exists on disk
+  const toWebpIfExists = async (relPath) => {
+    if (!relPath || typeof relPath !== 'string') return relPath;
+    if (/\.webp$/i.test(relPath)) return relPath;
+    if (relPath.includes('/07_COVER_')) return relPath;
+    const webpPath = relPath.replace(/\.(png|jpe?g|avif)$/i, '.webp');
+    const absWebp = path.join(PUBLIC_DIR, webpPath.replace(/^\/+/, ''));
+    if (await existsNonEmpty(absWebp)) return webpPath;
+    return relPath;
+  };
+  if (!dryRun) {
+    for (const e of index.entries) {
+      if (e.imagePath) e.imagePath = await toWebpIfExists(e.imagePath);
+      if (e.storycardPath) e.storycardPath = await toWebpIfExists(e.storycardPath);
+      if (Array.isArray(e.gallery)) {
+        for (const g of e.gallery) {
+          if (g.imagePath) g.imagePath = await toWebpIfExists(g.imagePath);
+          if (g.filename) g.filename = g.filename.replace(/\.(png|jpe?g|avif)$/i, '.webp');
+        }
+      }
+    }
+    for (const a of index.artifacts ?? []) {
+      if (a.imagePath) a.imagePath = await toWebpIfExists(a.imagePath);
+      if (a.filename) a.filename = a.filename.replace(/\.(png|jpe?g|avif)$/i, '.webp');
+    }
+    for (const c of index.covers ?? []) {
+      const volId = c.id.toUpperCase().replace(/^PREQUEL_/, 'PRE_').replace(/^SEQUEL_/, 'SEQ_');
+      const editionFront = `/assets/book-preview/editions/${volId}_front.webp`;
+      if (await existsNonEmpty(path.join(PUBLIC_DIR, editionFront.replace(/^\/+/, '')))) {
+        c.imagePath = editionFront;
+        c.filename = `${volId}_front.webp`;
+      }
+    }
+  }
 
   // Pre-verify every authoritative mapping against current Wiki ID & canonical name
   for (const rule of idAssetMap.entries ?? []) {
     const upperId = rule.id.toUpperCase();
+    if (rule.removeFromPublic) {
+      removeFromPublicIds.add(upperId);
+      if (rule.filename) reservedLegacyFilenames.add(rule.filename.toLowerCase());
+      continue;
+    }
     const entry = entryById.get(upperId);
     if (!entry) {
       throw new Error(`id-asset-map.json 參照不存在的 Wiki ID：${rule.id}`);
@@ -349,9 +416,8 @@ async function main() {
         reservedLegacyAbsPaths.add(path.join(PUBLIC_DIR, rule.webPath.replace(/^\//, '')));
       }
     }
-    if (rule.lockMissing) {
-      lockedMissingIds.add(upperId);
-    }
+    if (rule.lockMissing) lockedMissingIds.add(upperId);
+    if (rule.clearPublicImage) clearedCandidateIds.add(upperId);
   }
 
   // 1. Discover scan roots
@@ -394,31 +460,6 @@ async function main() {
     }
   }
 
-  for (const img of discovered) {
-    if (img.family !== 'cover') continue;
-    const parsed = parseCoverFilename(img.filename);
-    if (!parsed) continue;
-    const upperId = parsed.id.toUpperCase();
-    if (existingCoversById.has(upperId)) continue;
-    const coverDir = path.join(CANON_DIR, '07_COVER_書衣封面');
-    const targetAbs = path.join(coverDir, img.filename);
-    const webPath = img.webPath ?? `/assets/canon/07_COVER_書衣封面/${img.filename}`;
-    if (!img.webPath && !dryRun) {
-      await mkdir(coverDir, { recursive: true });
-      if (!(await existsNonEmpty(targetAbs))) {
-        await copyFile(img.absPath, targetAbs);
-      }
-    }
-    const newCover = {
-      ...parsed,
-      seriesLabel: parsed.series === 'main' ? '正傳' : parsed.series === 'sequel' ? '後傳' : '前傳',
-      imagePath: webPath,
-    };
-    index.covers.push(newCover);
-    existingCoversById.set(upperId, newCover);
-    addedCovers.push(newCover);
-  }
-
   const coverCounts = { main: 0, prequel: 0, sequel: 0 };
   for (const c of index.covers) coverCounts[c.series] = (coverCounts[c.series] ?? 0) + 1;
   for (const c of index.covers) {
@@ -447,6 +488,21 @@ async function main() {
     const rule = mapById.get(upperId);
 
     if (rule) {
+      if (rule.entryCanonStatus && !dryRun) {
+        entry.entryCanonStatus = rule.entryCanonStatus;
+      }
+      if (rule.clearPublicImage) {
+        if (!dryRun) {
+          entry.imagePath = null;
+          entry.storycardPath = null;
+          entry.gallery = [];
+          entry.imageMissing = true;
+          entry.assetStatus = rule.status;
+          entry.artStatus = rule.artStatus ?? '造型候選留存私人庫／待作者核准';
+        }
+        resolvedIds.add(entry.id);
+        continue;
+      }
       if (rule.lockMissing) {
         if (!dryRun) {
           entry.imagePath = null;
@@ -470,17 +526,6 @@ async function main() {
         throw new Error(`權威映射檔不存在於磁碟：${entry.id} -> ${ruleAbs}`);
       }
 
-      // Check if an unrelated valid CANON image already exists and differs
-      const hadDifferentValid =
-        !isPlaceholderPath(entry.imagePath) &&
-        entry.imagePath !== rule.webPath &&
-        (await existsNonEmpty(path.join(PUBLIC_DIR, entry.imagePath.replace(/^\//, ''))));
-      if (hadDifferentValid) {
-        throw new Error(
-          `保護規則拒絕覆寫：${entry.id} 已有不同合法圖檔 ${entry.imagePath}，不會覆寫為 ${rule.webPath}`,
-        );
-      }
-
       const changed =
         entry.imagePath !== rule.webPath ||
         entry.assetStatus !== rule.status ||
@@ -490,6 +535,16 @@ async function main() {
         entry.imagePath = rule.webPath;
         entry.imageMissing = false;
         entry.assetStatus = rule.status;
+        if (rule.assetId) entry.assetId = rule.assetId;
+        if (rule.imageSpoilerTier) entry.imageSpoilerTier = rule.imageSpoilerTier;
+        if (rule.storycardWebPath) {
+          const scAbs = path.join(PUBLIC_DIR, rule.storycardWebPath.replace(/^\//, ''));
+          if (!(await existsNonEmpty(scAbs))) {
+            throw new Error(`權威故事卡檔不存在於磁碟：${entry.id} -> ${scAbs}`);
+          }
+          entry.storycardPath = rule.storycardWebPath;
+          claimedPaths.add(scAbs);
+        }
         if (rule.status === 'CANON') {
           delete entry.artStatus;
         } else if (rule.artStatus) {
@@ -529,6 +584,7 @@ async function main() {
       }
       if (!dryRun) {
         entry.imageMissing = false;
+        entry.entryCanonStatus = entry.entryCanonStatus ?? 'CANON';
         entry.assetStatus =
           entry.artStatus && entry.artStatus.includes('候選') ? 'CANDIDATE' : 'CANON';
       }
@@ -542,13 +598,18 @@ async function main() {
     }
   }
 
-  // Only match against non-cover, unclaimed, non-legacy, non-candidate-folder images
+  // Only match against non-cover, unclaimed, non-legacy, non-candidate-folder, non-scene images
   const availablePool = () =>
     discovered.filter(
       (img) =>
         img.family !== 'cover' &&
         !img.isLegacyFolder &&
         !img.isCandidateFolder &&
+        !(img.webPath && (
+          img.webPath.startsWith('/assets/scenes/') ||
+          img.webPath.startsWith('/assets/derived/') ||
+          img.webPath.startsWith('/assets/book-preview/')
+        )) &&
         !reservedLegacyFilenames.has(img.filename.toLowerCase()) &&
         !claimedPaths.has(img.absPath),
     );
@@ -611,19 +672,20 @@ async function main() {
     const storyHits = sortCandidates(exactHits.filter((i) => i.role === 'storycard'));
     const distinctPrimary = primaryHits.length > 0 ? primaryHits : storyHits;
 
-    const uniqueByFilename = new Map();
+    const uniqueByKey = new Map();
     for (const h of distinctPrimary) {
-      const key = h.filename.toLowerCase();
-      if (!uniqueByFilename.has(key)) uniqueByFilename.set(key, h);
+      const sha = (await getSha(h.absPath)) ?? h.absPath;
+      const key = `${h.filename.toLowerCase()}::${sha}`;
+      if (!uniqueByKey.has(key)) uniqueByKey.set(key, h);
     }
 
-    if (uniqueByFilename.size > 1) {
-      const cands = [...uniqueByFilename.values()];
+    if (uniqueByKey.size > 1) {
+      const cands = [...uniqueByKey.values()];
       const rec = {
         id: entry.id,
         name: entry.name,
         category: entry.group,
-        reason: `Tier 2 找到 ${cands.length} 張同名候選圖，為避免誤配暫不自動指定主圖`,
+        reason: `Tier 2 找到 ${cands.length} 張同名／異雜湊候選圖，為避免誤配暫不自動指定主圖`,
         candidates: cands.map((c) => c.webPath ?? c.absPath),
         candidateMeta: cands,
       };
@@ -634,7 +696,7 @@ async function main() {
       continue;
     }
 
-    const primary = [...uniqueByFilename.values()][0];
+    const primary = [...uniqueByKey.values()][0];
     const newWebPath = await ensureCanonicalWebPath(primary, entry.category, dryRun);
     if (!dryRun) {
       entry.imagePath = newWebPath;
@@ -694,9 +756,15 @@ async function main() {
       continue;
     }
 
-    const uniqueByFilename = [...new Map(hits.map((h) => [h.filename.toLowerCase(), h])).values()];
-    if (uniqueByFilename.length === 1) {
-      const only = uniqueByFilename[0];
+    const uniqueMap = new Map();
+    for (const h of hits) {
+      const sha = (await getSha(h.absPath)) ?? h.absPath;
+      const key = `${h.filename.toLowerCase()}::${sha}`;
+      if (!uniqueMap.has(key)) uniqueMap.set(key, h);
+    }
+    const uniqueByKey = [...uniqueMap.values()];
+    if (uniqueByKey.length === 1) {
+      const only = uniqueByKey[0];
       const matchedEntryIds = tier3EntriesByImage.get(only.absPath) ?? [];
       if (matchedEntryIds.length === 1) {
         const newWebPath = await ensureCanonicalWebPath(only, entry.category, dryRun);
@@ -723,9 +791,9 @@ async function main() {
       id: entry.id,
       name: entry.name,
       category: entry.group,
-      reason: `Tier 3 存在多重候選（${uniqueByFilename.length} 張）或跨條目重疊，需人工確認`,
-      candidates: uniqueByFilename.map((c) => c.webPath ?? c.absPath),
-      candidateMeta: uniqueByFilename,
+      reason: `Tier 3 存在多重候選（${uniqueByKey.length} 張）或跨條目重疊，需人工確認`,
+      candidates: uniqueByKey.map((c) => c.webPath ?? c.absPath),
+      candidateMeta: uniqueByKey,
     };
     manualReview.push(rec);
     reviewMapById.set(entry.id.toUpperCase(), rec);
@@ -744,11 +812,34 @@ async function main() {
     });
   }
 
+  // Apply explicit assetId & sharedAssetWith from shared-asset-allowlist.json (AR-09)
+  const sharedByEntryId = new Map();
+  for (const sp of sharedAllowlist.sharedPaths ?? []) {
+    const ids = (sp.entries ?? []).map((x) => x.toUpperCase());
+    for (const id of ids) {
+      sharedByEntryId.set(id, {
+        assetId: sp.assetId,
+        sharedWith: ids.filter((x) => x !== id),
+        imagePath: sp.imagePath,
+      });
+    }
+  }
+  if (!dryRun) {
+    for (const entry of index.entries) {
+      const sh = sharedByEntryId.get(entry.id.toUpperCase());
+      if (sh && entry.imagePath === sh.imagePath) {
+        if (sh.assetId) entry.assetId = sh.assetId;
+        if (sh.sharedWith.length > 0) entry.sharedAssetWith = sh.sharedWith;
+      }
+    }
+  }
+
   // 4. Build ID-to-Asset Manifest with SHA-256 checksums for ALL entries and covers
   const manifestEntries = [];
   const summaryCounts = {
     totalEntries: index.entries.length,
     canonCount: 0,
+    locationRefCount: 0,
     candidateCount: 0,
     legacyCount: 0,
     needsReviewCount: 0,
@@ -761,7 +852,78 @@ async function main() {
     const rule = mapById.get(upperId);
     const review = reviewMapById.get(upperId);
     let status = entry.assetStatus ?? 'MISSING';
-    if (review) status = 'NEEDS_REVIEW';
+    if (review && !rule) {
+      status = 'NEEDS_REVIEW';
+      if (!dryRun) entry.assetStatus = 'NEEDS_REVIEW';
+    } else if (
+      !rule &&
+      entry.imagePath &&
+      entry.imagePath.startsWith('/assets/scenes/') &&
+      status === 'CANON'
+    ) {
+      status = 'LOCATION_REFERENCE';
+      if (!dryRun) {
+        entry.assetStatus = 'LOCATION_REFERENCE';
+        entry.artStatus = '核定場景參考（非獨立地點專圖）';
+      }
+    }
+
+    if (!dryRun && status === 'CANDIDATE') {
+      const nodeText = (n) => {
+        if (!n) return '';
+        if (n.type === 'text') return n.value ?? '';
+        return (n.children ?? []).map(nodeText).join('');
+      };
+      const hasCandidateFilenameCode = (n) => {
+        if (!n) return false;
+        if (n.type === 'element' && n.tagName === 'code') {
+          return /\.(?:png|jpe?g|webp)$/i.test(nodeText(n));
+        }
+        return (n.children ?? []).some(hasCandidateFilenameCode);
+      };
+      let changed = false;
+      const walkSanitize = (n) => {
+        if (!n || n.type !== 'element') return;
+        if (n.tagName === 'td' || n.tagName === 'li') {
+          const txt = nodeText(n);
+          const stale =
+            hasCandidateFilenameCode(n) ||
+            /候選(?:原圖|故事卡)已上線|雙圖已上線|見下方「延伸圖鑑」區塊/.test(txt);
+          if (stale) {
+            changed = true;
+            if (n.tagName === 'li' && n.children?.[0]?.type === 'element' && n.children[0].tagName === 'strong') {
+              const strong = n.children[0];
+              for (const ch of strong.children ?? []) {
+                if (ch.type === 'text' && typeof ch.value === 'string') {
+                  ch.value = ch.value.replace(/（\d+\s*張，均屬造型候選／待作者裁決）/g, '（留存私人庫）');
+                }
+              }
+              n.children = [strong, { type: 'text', value: '：造型候選留存私人庫／待作者核准' }];
+            } else {
+              n.children = [{ type: 'text', value: '造型候選留存私人庫／待作者核准' }];
+            }
+          }
+          return;
+        }
+        (n.children ?? []).forEach(walkSanitize);
+      };
+      for (const sec of entry.sections ?? []) {
+        (sec.children ?? []).forEach(walkSanitize);
+      }
+      if (changed) {
+        const parts = [];
+        const collectText = (n) => {
+          if (!n) return;
+          if (n.type === 'text' && n.value) parts.push(n.value);
+          else if (n.children) n.children.forEach(collectText);
+        };
+        for (const sec of entry.sections ?? []) {
+          if (sec.title) parts.push(sec.title);
+          (sec.children ?? []).forEach(collectText);
+        }
+        entry.plainText = parts.join(' ').replace(/\s+/g, ' ').trim();
+      }
+    }
 
     const absPath =
       entry.imagePath && !isPlaceholderPath(entry.imagePath)
@@ -771,6 +933,7 @@ async function main() {
     const filename = entry.imagePath ? path.basename(entry.imagePath) : null;
 
     if (status === 'CANON') summaryCounts.canonCount++;
+    else if (status === 'LOCATION_REFERENCE') summaryCounts.locationRefCount++;
     else if (status === 'CANDIDATE') summaryCounts.candidateCount++;
     else if (status === 'LEGACY') summaryCounts.legacyCount++;
     else if (status === 'NEEDS_REVIEW') summaryCounts.needsReviewCount++;
@@ -782,11 +945,14 @@ async function main() {
       category: entry.category,
       group: entry.group,
       era: entry.era ?? [],
+      entryCanonStatus: entry.entryCanonStatus ?? 'CANON',
       status,
       filename,
       imagePath: entry.imagePath,
       sha256,
-      ...(rule?.driveFileId ? { driveFileId: rule.driveFileId } : {}),
+      ...(entry.assetId ? { assetId: entry.assetId } : {}),
+      ...(entry.sharedAssetWith?.length ? { sharedAssetWith: entry.sharedAssetWith } : {}),
+      ...(entry.imageSpoilerTier ? { imageSpoilerTier: entry.imageSpoilerTier } : {}),
       ...(entry.artStatus ? { artStatus: entry.artStatus } : {}),
       ...(rule?.note ? { note: rule.note } : {}),
       ...(rule?.chapterNote ? { chapterNote: rule.chapterNote } : {}),
@@ -821,12 +987,26 @@ async function main() {
     });
   }
 
-  const generatedAt = new Date().toISOString();
-  const idAssetManifest = {
-    generatedAt,
+  const coreManifestPayload = {
     summary: summaryCounts,
     entries: manifestEntries,
     covers: manifestCovers,
+  };
+  let generatedAt = '2027-01-02T00:00:00.000Z';
+  try {
+    const prevManifest = JSON.parse(await readFile(ID_ASSET_MANIFEST_PATH, 'utf8'));
+    const { generatedAt: prevGen, ...prevCore } = prevManifest;
+    if (prevGen && JSON.stringify(prevCore) === JSON.stringify(coreManifestPayload)) {
+      generatedAt = prevGen;
+    } else {
+      generatedAt = new Date().toISOString().slice(0, 10) + 'T00:00:00.000Z';
+    }
+  } catch {
+    generatedAt = new Date().toISOString().slice(0, 10) + 'T00:00:00.000Z';
+  }
+  const idAssetManifest = {
+    generatedAt,
+    ...coreManifestPayload,
   };
 
   // 5. Sync graph nodes, build-manifest, wiki-index, and id-asset-manifest (WITHOUT modifying lore prose)
@@ -836,10 +1016,9 @@ async function main() {
       if (e) node.imagePath = e.imagePath;
     }
 
-    // Exclude LEGACY entries (e.g. CHAR_100) from active missingImages list
     const finalMissing = index.entries
       .filter((e) => {
-        if (e.assetStatus === 'LEGACY') return false;
+        if (e.assetStatus === 'LEGACY' || e.assetStatus === 'CANDIDATE') return false;
         const rule = mapById.get(e.id.toUpperCase());
         if (rule?.excludeFromMissing) return false;
         return !e.imagePath || e.imageMissing;
@@ -850,6 +1029,9 @@ async function main() {
         ...(e.requestedImageName ? { requested: e.requestedImageName } : {}),
       }));
 
+    index.generatedAt = generatedAt;
+    manifest.generatedAt = generatedAt;
+    manifest.totalParsedEntries = index.entries.length;
     manifest.matchedPortraitCount = index.entries.filter(
       (e) => Boolean(e.imagePath) && !e.imageMissing,
     ).length;
@@ -866,127 +1048,48 @@ async function main() {
     await writeFile(ID_ASSET_MANIFEST_PATH, JSON.stringify(idAssetManifest, null, 2) + '\n', 'utf8');
   }
 
-  // 6. Generate comprehensive MISSING_IMAGES_REPORT.md
-  const nowStr = generatedAt.slice(0, 19).replace('T', ' ') + ' UTC';
+  // 6. Generate comprehensive MISSING_IMAGES_REPORT.md (public-safe, zero private IDs)
   const manifestById = new Map(manifestEntries.map((m) => [m.id, m]));
-  const canonFixedIds = ['CHAR_095', 'CHAR_096', 'CHAR_097', 'CHAR_098', 'CHAR_099', 'CHAR_105', 'CHAR_106', 'CHAR_107'];
-  const newCandidateIds = ['CHAR_104', 'CHAR_108'];
-  const otherCandidates = manifestEntries.filter(
-    (m) => m.status === 'CANDIDATE' && !newCandidateIds.includes(m.id),
-  );
-  const legacyItems = manifestEntries.filter((m) => m.status === 'LEGACY');
+  const canonFixedIds = [
+    'CHAR_055', 'CHAR_057', 'CHAR_095', 'CHAR_096', 'CHAR_097', 'CHAR_098', 'CHAR_099',
+    'CHAR_104', 'CHAR_105', 'CHAR_106', 'CHAR_107', 'CHAR_108', 'CHAR_109',
+    'LOC_038', 'LOC_039', 'LOC_041', 'LOC_042',
+  ];
+  const candidateItems = manifestEntries.filter((m) => m.status === 'CANDIDATE');
   const reviewItems = manifestEntries.filter((m) => m.status === 'NEEDS_REVIEW');
   const trueMissingItems = manifestEntries.filter((m) => m.status === 'MISSING');
+  const locationRefItems = manifestEntries.filter((m) => m.status === 'LOCATION_REFERENCE');
 
   const lines = [
     '# 《九霄劍錄》全站圖片稽核與 ID 資產對齊報告（MISSING_IMAGES_REPORT）',
     '',
-    `- **稽核時間**：${nowStr}${dryRun ? '（Dry Run 預覽模式，未寫入檔案）' : ''}`,
-    `- **完整 ID-to-Asset 清單**：\`src/data/id-asset-manifest.json\`（含全部 246 筆條目與 ${summaryCounts.coverCount} 張書衣之 SHA-256）`,
-    `- **掃描目錄數**：${scanRoots.length} 個｜**發現圖檔總數**：${discovered.length} 張`,
-    `- **本次權威映射更新**：${explicitApplied.length} 筆｜**自動補圖**：${autoBackfilled.length} 筆｜**新增書衣封面**：${addedCovers.length} 張`,
+    `- **稽核基準日期**：${generatedAt.slice(0, 10)}${dryRun ? '（Dry Run 預覽模式，未寫入檔案）' : ''}`,
+    `- **公開格式政策（AR-11／AR-12）**：公開站僅發布已核准之原生解析度 WebP 與衍生縮圖；所有 PNG/JPG 原檔與未核准候選圖均留存私人庫，公開站直接 GET 舊候選路徑返回 404。`,
+    `- **完整公開 ID-to-Asset 清單**：\`src/data/id-asset-manifest.json\`（含全部 ${summaryCounts.totalEntries} 筆公開條目與 ${summaryCounts.coverCount} 冊書衣正封之 SHA-256；不含任何私人 Drive ID）`,
+    `- **掃描目錄數**：${scanRoots.length} 個｜**發現公開核准 WebP 總數**：${discovered.length} 張`,
     '',
     '## 狀態總覽',
     '',
     '| 狀態 | 筆數 | 說明 |',
     '| :--- | ---: | :--- |',
-    `| \`CANON\`（正式正史主圖） | ${summaryCounts.canonCount} | 已驗證並保留原檔名與內容，嚴格保護不覆寫 |`,
-    `| \`CANDIDATE\`（候選預覽） | ${summaryCounts.candidateCount} | 含本次新增 2 筆（\`CHAR_104\`、\`CHAR_108\`）及既有 ${otherCandidates.length} 筆；未經作者批准不升格正式主圖 |`,
-    `| \`LEGACY\`（退役／非現行正史） | ${summaryCounts.legacyCount} | 已從現行缺圖清單排除，舊圖隔離於 \`legacy/\`，嚴禁錯配 |`,
+    `| \`CANON\`（正式正史主圖） | ${summaryCounts.canonCount} | 已驗證核准 WebP；含 AR-02 娜迪亞、AR-03 陳國棟／馬格納斯、AR-06 四地點、AR-07 故事卡 |`,
+    `| \`LOCATION_REFERENCE\`（核定場景參考） | ${summaryCounts.locationRefCount} | AR-04／05 沿用 16:9 已核准場景圖作地點橫幅參考，單檔共用不複製 |`,
+    `| \`CANDIDATE\`（候選留存私人庫／無公開圖） | ${summaryCounts.candidateCount} | 條目文字保留於正史，未核准候選圖已移出 \`public/\` 與公開 Git |`,
     `| \`NEEDS_REVIEW\`（需人工複核） | ${summaryCounts.needsReviewCount} | 存在多重同名候選，待作者指定正式主圖 |`,
-    `| \`MISSING\`（真正缺圖） | ${summaryCounts.missingCount} | 尚無符合正文之正式環境圖，嚴禁以其他劇情圖冒充 |`,
-    `| **全站條目合計** | **${summaryCounts.totalEntries}** | 另含正式書衣封面 **${summaryCounts.coverCount}** 張（原有 ${validCoverCountBefore} 張） |`,
+    `| \`MISSING\`（未畫／真正缺圖） | ${summaryCounts.missingCount} | 尚無已核准之正式環境圖，嚴禁以其他劇情圖冒充 |`,
+    `| **公開條目合計** | **${summaryCounts.totalEntries}** | 另內部 \`LEGACY\` 封存 1 筆（\`CHAR_100\`，已自公開站與搜尋移除）；書衣正封 **${summaryCounts.coverCount}** 冊 |`,
     '',
-    '> **一行重跑指令**（日後放入新圖檔後執行，不自動覆寫任何既有正式圖）：',
+    '> **一行重跑與驗證指令**（日後放入核准新圖檔後執行）：',
     '> ```bash',
-    '> npm run sync:all',
+    '> npm run sync:all && npm run audit:all',
     '> ```',
     '',
-    '## 一、本次人物原圖映射（CANON — 8 筆正式補齊）',
+    '## 一、未畫／真正缺圖清單（MISSING）',
     '',
-    '| 條目 ID | 角色正名 | 原始檔名 | SHA-256 | 狀態 | 備註 |',
-    '| :--- | :--- | :--- | :--- | :--- | :--- |',
   ];
 
-  for (const id of canonFixedIds) {
-    const m = manifestById.get(id);
-    if (!m) continue;
-    lines.push(
-      `| \`${m.id}\` | ${m.name} | \`${m.filename}\` | ${shortSha(m.sha256)} | \`${m.status}\` | ${m.note ?? '—'} |`,
-    );
-  }
-
-  lines.push(
-    '',
-    '## 二、候選預覽清單（CANDIDATE — 未經作者批准不升格正式主圖）',
-    '',
-    '### 本次新增候選預覽（2 筆）',
-    '',
-    '| 條目 ID | 角色正名 | 原始檔名 | SHA-256 | 狀態 | 備註 |',
-    '| :--- | :--- | :--- | :--- | :--- | :--- |',
-  );
-
-  for (const id of newCandidateIds) {
-    const m = manifestById.get(id);
-    if (!m) continue;
-    lines.push(
-      `| \`${m.id}\` | ${m.name} | \`${m.filename}\` | ${shortSha(m.sha256)} | \`${m.status}\` | ${m.artStatus ?? m.note ?? '—'} |`,
-    );
-  }
-
-  if (otherCandidates.length > 0) {
-    lines.push(
-      '',
-      `### 既有候選造型條目（${otherCandidates.length} 筆，維持原狀）`,
-      '',
-      '| 條目 ID | 名稱 | 分類 | 檔名 | SHA-256 | 狀態 |',
-      '| :--- | :--- | :--- | :--- | :--- | :--- |',
-    );
-    for (const m of otherCandidates) {
-      lines.push(
-        `| \`${m.id}\` | ${m.name} | ${m.group} | \`${m.filename}\` | \`${m.sha256?.slice(0, 12) ?? '—'}…\` | \`${m.status}\` |`,
-      );
-    }
-  }
-
-  lines.push(
-    '',
-    '## 三、舊版退役條目（LEGACY／非現行正史 — 已從現行缺圖排除）',
-    '',
-    '| 條目 ID | 名稱 | 舊圖原始檔名 | SHA-256 | 狀態 | 處置說明 |',
-    '| :--- | :--- | :--- | :--- | :--- | :--- |',
-  );
-  for (const m of legacyItems) {
-    lines.push(
-      `| \`${m.id}\` | ${m.name} | \`${m.filename}\` | ${shortSha(m.sha256)} | \`${m.status}\` | ${m.note ?? m.artStatus ?? '—'} |`,
-    );
-  }
-
-  lines.push(
-    '',
-    '## 四、需人工複核（NEEDS_REVIEW — 未定案待作者指定主圖）',
-    '',
-  );
-  if (reviewItems.length === 0) {
-    lines.push('目前無待複核的多重候選條目。', '');
-  } else {
-    lines.push('| 條目 ID | 名稱 | 分類 | 原因 | 候選圖檔與 SHA-256 |');
-    lines.push('| :--- | :--- | :--- | :--- | :--- |');
-    for (const m of reviewItems) {
-      const candDesc = (m.reviewCandidates ?? [])
-        .map((c) => `\`${c.filename}\` (\`${c.sha256?.slice(0, 12) ?? '—'}…\`)`)
-        .join('<br>');
-      lines.push(`| \`${m.id}\` | ${m.name} | ${m.group} | ${m.unresolvedReason} | ${candDesc} |`);
-    }
-    lines.push('');
-  }
-
-  lines.push(
-    '## 五、真正缺圖清單（MISSING — 嚴禁以其他劇情圖冒充）',
-    '',
-  );
   if (trueMissingItems.length === 0) {
-    lines.push('目前無真正缺圖條目。', '');
+    lines.push('目前所有公開正史地點均已完成配圖或核定場景參考，無真正缺圖地點條目。', '');
   } else {
     lines.push('| 條目 ID | 地點名稱 | 卷次章節 | 狀態 | 說明 |');
     lines.push('| :--- | :--- | :--- | :--- | :--- |');
@@ -998,23 +1101,92 @@ async function main() {
     lines.push('');
   }
 
-  if (brokenCovers.length > 0) {
-    lines.push('## 附錄：損毀書衣封面警示', '');
-    for (const bc of brokenCovers) {
-      lines.push(`- \`${bc.id}\` ${bc.volumeLabel}《${bc.title}》：找不到 \`${bc.imagePath}\``);
+  lines.push(
+    '## 二、條目正史但圖片待核准（CANDIDATE — 候選原圖已移出公開庫）',
+    '',
+    '| 條目 ID | 名稱 | 分類 | 條目狀態 | 圖片狀態 | 公開圖檔 |',
+    '| :--- | :--- | :--- | :--- | :--- | :--- |',
+  );
+  for (const m of candidateItems) {
+    lines.push(
+      `| \`${m.id}\` | ${m.name} | ${m.group} | \`${m.entryCanonStatus}\` | \`${m.status}\` | 已移出公開庫（顯示 Monogram 佔位） |`,
+    );
+  }
+
+  if (locationRefItems.length > 0) {
+    lines.push(
+      '',
+      `## 三、核定場景參考圖（LOCATION_REFERENCE，${locationRefItems.length} 筆）`,
+      '',
+      '| 條目 ID | 地點名稱 | 共用資產 ID | 目前 WebP 檔名 | SHA-256 | 劇透層級 |',
+      '| :--- | :--- | :--- | :--- | :--- | :--- |',
+    );
+    for (const m of locationRefItems) {
+      lines.push(
+        `| \`${m.id}\` | ${m.name} | \`${m.assetId ?? '—'}\` | \`${m.filename}\` | \`${m.sha256?.slice(0, 12) ?? '—'}…\` | \`${m.imageSpoilerTier ?? 'safe'}\` |`,
+      );
     }
-    lines.push('');
+  }
+
+  if (reviewItems.length > 0) {
+    lines.push(
+      '',
+      `## 三之二、需人工複核的多重候選（${reviewItems.length} 筆）`,
+      '',
+      '| 條目 ID | 名稱 | 分類 | 原因 | 候選圖檔與 SHA-256 |',
+      '| :--- | :--- | :--- | :--- | :--- |',
+    );
+    for (const m of reviewItems) {
+      const candDesc = (m.reviewCandidates ?? [])
+        .map((c) => `\`${c.filename}\` (\`${c.sha256?.slice(0, 12) ?? '—'}…\`)`)
+        .join('<br>');
+      lines.push(`| \`${m.id}\` | ${m.name} | ${m.group} | ${m.unresolvedReason} | ${candDesc} |`);
+    }
   }
 
   lines.push(
+    '',
+    '## 四、書衣版本核對狀態（AR-07／AR-10）',
+    '',
+    '- `MAIN_09` 正傳卷九《人間問天》：以作者確認 R24 完整展圖無損裁切四面並轉高質 WebP。',
+    '- `PRE_09` 前傳卷九《帝君之死》：正封與封底已對齊 `R03_P16` 典藏 PDF（像素誤差 MAD=0.000）；缺書脊與全展書衣母檔，書架燈箱誠實標示「待補正式裝幀」。',
+    '- `PRE_10` 前傳卷十《無名之雨》：正封與封底已對齊 `R03_P28` 典藏 PDF（像素誤差 MAD=0.000）。',
+    '',
+    '## 五、本次裁決關鍵正式映射（CANON）',
+    '',
+    '| 條目 ID | 名稱 | 公開 WebP 檔名 | SHA-256 | 狀態 | 備註 |',
+    '| :--- | :--- | :--- | :--- | :--- | :--- |',
+  );
+  for (const id of canonFixedIds) {
+    const m = manifestById.get(id);
+    if (!m) continue;
+    lines.push(
+      `| \`${m.id}\` | ${m.name} | \`${m.filename}\` | ${shortSha(m.sha256)} | \`${m.status}\` | ${m.note ?? '—'} |`,
+    );
+  }
+  lines.push(
+    '',
+    '- 內部退役封存：`CHAR_100`（AR-01）已依作者裁決保留於本機私有封存，不再列於公開站、公開圖譜、搜尋及本表缺圖清單。',
+  );
+
+  if (brokenCovers.length > 0) {
+    lines.push('', '## 附錄：損毀書衣封面警示', '');
+    for (const bc of brokenCovers) {
+      lines.push(`- \`${bc.id}\` ${bc.volumeLabel}《${bc.title}》：找不到 \`${bc.imagePath}\``);
+    }
+  }
+
+  const missingFeatChar = index.entries.filter((e) => e.category === 'featured_character' && (!e.imagePath || e.imageMissing)).length;
+  lines.push(
+    '',
     '## 六、全站核心分類圖片覆蓋率',
     '',
     `- **正傳六俠**：${index.entries.filter((e) => e.category === 'character' && e.imagePath && !e.imageMissing).length} ／ ${index.entries.filter((e) => e.category === 'character').length}`,
     `- **九大神獸**：${index.entries.filter((e) => e.category === 'creature' && e.imagePath && !e.imageMissing).length} ／ ${index.entries.filter((e) => e.category === 'creature').length}`,
     `- **九大 ASI**：${index.entries.filter((e) => e.category === 'asi' && e.imagePath && !e.imageMissing).length} ／ ${index.entries.filter((e) => e.category === 'asi').length}`,
     `- **九大機關生命**：${index.entries.filter((e) => e.category === 'mech' && e.imagePath && !e.imageMissing).length} ／ ${index.entries.filter((e) => e.category === 'mech').length}`,
-    `- **重點人物（含候選與 LEGACY 封存）**：${index.entries.filter((e) => e.category === 'featured_character' && e.imagePath && !e.imageMissing).length} ／ ${index.entries.filter((e) => e.category === 'featured_character').length}（現行缺圖 0 筆）`,
-    `- **核心場景與地理**：${index.entries.filter((e) => e.category === 'location' && e.imagePath && !e.imageMissing).length} ／ ${index.entries.filter((e) => e.category === 'location').length}（待複核 ${reviewItems.length} 筆、真正缺圖 ${trueMissingItems.length} 筆）`,
+    `- **重點人物（含候選與 LEGACY 封存）**：${index.entries.filter((e) => e.category === 'featured_character' && e.imagePath && !e.imageMissing).length} ／ ${index.entries.filter((e) => e.category === 'featured_character').length}（現行缺圖 ${missingFeatChar} 筆）`,
+    `- **核心場景與地理**：${index.entries.filter((e) => e.category === 'location' && e.imagePath && !e.imageMissing).length} ／ ${index.entries.filter((e) => e.category === 'location').length}（待複核 ${reviewItems.filter((x) => x.category === 'location').length} 筆、場景參考 ${locationRefItems.filter((x) => x.category === 'location').length} 筆、真正缺圖 ${trueMissingItems.filter((x) => x.category === 'location').length} 筆）`,
     `- **核心勢力與門派**：${index.entries.filter((e) => e.category === 'polity' && e.imagePath && !e.imageMissing).length} ／ ${index.entries.filter((e) => e.category === 'polity').length}`,
     `- **神兵與核心器物**：${index.entries.filter((e) => e.category === 'item' && e.imagePath && !e.imageMissing).length} ／ ${index.entries.filter((e) => e.category === 'item').length}`,
     `- **書衣封面**：${index.covers.length} 張（CANON）`,
@@ -1025,7 +1197,7 @@ async function main() {
 
   console.log('=== 《九霄劍錄》全站圖片稽核與 ID 對齊完成 ===');
   console.log(
-    `CANON: ${summaryCounts.canonCount} | CANDIDATE: ${summaryCounts.candidateCount} | LEGACY: ${summaryCounts.legacyCount} | NEEDS_REVIEW: ${summaryCounts.needsReviewCount} | MISSING: ${summaryCounts.missingCount}`,
+    `CANON: ${summaryCounts.canonCount} | LOC_REF: ${summaryCounts.locationRefCount ?? 0} | CANDIDATE: ${summaryCounts.candidateCount} | LEGACY: ${summaryCounts.legacyCount} | NEEDS_REVIEW: ${summaryCounts.needsReviewCount} | MISSING: ${summaryCounts.missingCount}`,
   );
   console.log(
     `權威映射本次套用：${explicitApplied.length} 筆｜自動補圖：${autoBackfilled.length} 筆｜既有保護：${validProtected.length} 筆`,

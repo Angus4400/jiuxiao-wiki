@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:56:00.325Z",
+  "generatedAt": "2027-01-02T00:00:00.000Z",
   "authorMode": false,
   "totalParsedEntries": 246,
   "countsByPillar": {
@@ -19,40 +19,15 @@
   "skippedPrivateFilesCount": 0,
   "skippedFolders": [],
   "strippedPrivateSectionsCount": 6,
-  "matchedPortraitCount": 240,
+  "matchedPortraitCount": 234,
   "matchedStorycardCount": 127,
   "coverCount": 22,
   "artifactGalleryCount": 16,
-  "missingImageCount": 6,
-  "missingImages": [
-    {
-      "id": "LOC_035",
-      "name": "潮下舊港"
-    },
-    {
-      "id": "LOC_037",
-      "name": "DEEP-07 球形主控殿"
-    },
-    {
-      "id": "LOC_038",
-      "name": "新自由城海上自治群島"
-    },
-    {
-      "id": "LOC_039",
-      "name": "深海舊水塢"
-    },
-    {
-      "id": "LOC_041",
-      "name": "九號氣象燈房"
-    },
-    {
-      "id": "LOC_042",
-      "name": "極北冰下十柱巨殿"
-    }
-  ],
+  "missingImageCount": 0,
+  "missingImages": [],
   "layer2MatchedImages": [],
   "orphanImageCount": 0,
   "orphanImages": [],
   "missingLinkTargets": [],
-  "canonArtFileCount": 344
+  "canonArtFileCount": 294
 }

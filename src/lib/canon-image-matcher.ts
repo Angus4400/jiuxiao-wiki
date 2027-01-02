@@ -115,9 +115,9 @@ export function extractCanonicalNameKeys(name: string, category: string): string
 
 function sortCanonFilesDeterministic(files: CanonImageFile[]): CanonImageFile[] {
   return [...files].sort((a, b) => {
-    const aPng = a.filename.toLowerCase().endsWith('.png') ? 0 : 1;
-    const bPng = b.filename.toLowerCase().endsWith('.png') ? 0 : 1;
-    if (aPng !== bPng) return aPng - bPng;
+    const aPreferred = /\.(webp|png)$/i.test(a.filename) ? 0 : 1;
+    const bPreferred = /\.(webp|png)$/i.test(b.filename) ? 0 : 1;
+    if (aPreferred !== bPreferred) return aPreferred - bPreferred;
     return a.filename.localeCompare(b.filename, 'en');
   });
 }

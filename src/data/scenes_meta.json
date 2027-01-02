@@ -1,904 +1,1232 @@
 {
   "byFilename": {
-    "雪寂承天殿_concept.png": {
+    "雪寂承天殿_concept.webp": {
       "title": "雪寂承天殿",
       "volume": "正傳卷一・江湖初逢",
       "chapter": "序章 三十年後，最後一人",
       "chapterOrder": 1000,
       "caption": "雪覆白階、碎琉璃瓦、十二酒杯、斷羽扇、九輪破月",
-      "spoilerTier": "safe"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "雨中浮生客棧_concept.png": {
+    "雨中浮生客棧_concept.webp": {
       "title": "雨中浮生客棧",
       "volume": "正傳卷一・江湖初逢",
       "chapter": "第一章 江湖有雨",
       "chapterOrder": 1001,
       "caption": "漏雨木盆、半壺酒、六銅錢、雨中青石鎮",
-      "spoilerTier": "safe"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "永夜村假月喜宴_concept.png": {
+    "永夜村假月喜宴_concept.webp": {
       "title": "永夜村假月喜宴",
       "volume": "正傳卷一・江湖初逢",
       "chapter": "第三章 永夜村沒有黎明",
       "chapterOrder": 1003,
       "caption": "褪色紙燈籠、石橋、老槐樹、不動白月、沈家喜宴",
-      "spoilerTier": "safe"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "永夜村井下零號初醒_concept.png": {
+    "永夜村井下零號初醒_concept.webp": {
       "title": "永夜村井下零號初醒",
       "volume": "正傳卷一・江湖初逢",
       "chapter": "第五章 活人不拜死人",
       "chapterOrder": 1005,
       "caption": "油燈石室、石臺青銅人、銀線及青藍晶石",
-      "spoilerTier": "safe"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "洗劍池下蒼龍囚殿_concept.png": {
+    "洗劍池下蒼龍囚殿_concept.webp": {
       "title": "洗劍池下蒼龍囚殿",
       "volume": "正傳卷一・江湖初逢",
       "chapter": "第九章 洗劍池下有蒼龍",
       "chapterOrder": 1009,
       "caption": "水分兩壁、青苔石階、九玄鐵鏈、蒼青巨龍",
-      "spoilerTier": "safe"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "萬人之墓祭酒_concept.png": {
+    "萬人之墓祭酒_concept.webp": {
       "title": "萬人之墓祭酒",
       "volume": "正傳卷一・江湖初逢",
       "chapter": "第二十章 落日歸山，三百七十九壇酒",
       "chapterOrder": 1020,
       "caption": "雪山碑列、木車379酒壇、洪烈碑前一碗、紅布殘絲",
-      "spoilerTier": "safe"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "嵩陽峰三十六擂臺_concept.png": {
+    "嵩陽峰三十六擂臺_concept.webp": {
       "title": "嵩陽峰三十六擂臺",
       "volume": "正傳卷二・暗影皇城",
       "chapter": "第二十一章 天下五榜",
       "chapterOrder": 2021,
       "caption": "晨霧山腰、三十六擂臺、赤旗蒼旗黑幡、山腳市集",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "問天碑下銀白戰軀_concept.png": {
+    "問天碑下銀白戰軀_concept.webp": {
       "title": "問天碑下銀白戰軀",
       "volume": "正傳卷二・暗影皇城",
       "chapter": "第二十四章 武神無名",
       "chapterOrder": 2024,
       "caption": "古碑半入山腹、九輪青銅環、銀白戰軀",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "夢璃珠青梧月影_concept.png": {
+    "夢璃珠青梧月影_concept.webp": {
       "title": "夢璃珠青梧月影",
       "volume": "正傳卷二・暗影皇城",
       "chapter": "第二十八章 月下有故人",
       "chapterOrder": 2028,
       "caption": "回憶：白牆銀瓦、木橋、紙鳶、食盒、暖冷月光",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "天璇開蓮九瓣蓮座_concept.png": {
+    "天璇開蓮九瓣蓮座_concept.webp": {
       "title": "天璇開蓮九瓣蓮座",
       "volume": "正傳卷二・暗影皇城",
       "chapter": "第三十章 天璇開蓮",
       "chapterOrder": 2030,
       "caption": "地底九瓣蓮座、銀髮金瞳、六輪光翼、門前白無垢",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "冥宗黑樹地宮_concept.png": {
+    "冥宗黑樹地宮_concept.webp": {
       "title": "冥宗黑樹地宮",
       "volume": "正傳卷二・暗影皇城",
       "chapter": "第三十三章 幽淵之門",
       "chapterOrder": 2033,
       "caption": "無窗紫晶長廊、無葉黑樹、環列容器；避開胎兒細節",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "皇城地下審理大殿_concept.png": {
+    "皇城地下審理大殿_concept.webp": {
       "title": "皇城地下審理大殿",
       "volume": "正傳卷二・暗影皇城",
       "chapter": "第三十六章 天權開審",
       "chapterOrder": 2036,
       "caption": "高穹、地面金線、黑金無面冠、空天平、黑杖",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "海淵九鎖蒼龍_concept.png": {
+    "海淵九鎖蒼龍_concept.webp": {
       "title": "海淵九鎖蒼龍",
       "volume": "正傳卷三・滄海問天",
       "chapter": "第三十七章 東海孤龍",
       "chapterOrder": 3037,
       "caption": "三千丈海淵、崖壁能源通道、石室晶幕顯九鏈蒼龍；與卷一水下囚殿區分",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_03",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "黑石礦場與TX017_concept.png": {
+    "黑石礦場與TX017_concept.webp": {
       "title": "黑石礦場與TX017",
       "volume": "正傳卷三・滄海問天",
       "chapter": "第三十八章 黑石礦場",
       "chapterOrder": 3038,
       "caption": "十二熔爐、煤灰赤黃太陽、梯臺、機關推黑石車",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_03",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "自由城風塔市集_concept.png": {
+    "自由城風塔市集_concept.webp": {
       "title": "自由城風塔市集",
       "volume": "正傳卷三・滄海問天",
       "chapter": "第三十九章 自由之城",
       "chapterOrder": 3039,
       "caption": "風塔、無城門、不同身形的居民與多高度桌凳",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_03",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "第十觀測站星辰消失_concept.png": {
+    "第十觀測站星辰消失_concept.webp": {
       "title": "第十觀測站星辰消失",
       "volume": "正傳卷三・滄海問天",
       "chapter": "第四十二章 月宮斬星",
       "chapterOrder": 3042,
       "caption": "白色自發光廊道、醫療觀測窗、星逐顆消失",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_03",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "LOC_024_東海龍庭與九龍殿_concept.png": {
+    "LOC_024_東海龍庭與九龍殿_concept.webp": {
       "title": "東海龍庭與九龍殿",
       "volume": "正傳卷三・滄海問天",
       "chapter": "第四十七章 萬靈古約",
       "chapterOrder": 3047,
       "caption": "九盤龍石柱、海藍石、柱下議席、珊瑚林",
       "spoilerTier": "main",
-      "linkedId": "LOC_024"
+      "linkedId": "LOC_024",
+      "volumeId": "MAIN_03",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "曜日甦醒九日焚海_concept.png": {
+    "曜日甦醒九日焚海_concept.webp": {
       "title": "曜日甦醒九日焚海",
       "volume": "正傳卷三・滄海問天",
       "chapter": "第五十一章 九日焚海",
       "chapterOrder": 3051,
       "caption": "天宮石壁崩裂、赤金古械輪廓、九圓環光照深海",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_03",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "白帝踏雪出石殿_concept.png": {
+    "白帝踏雪出石殿_concept.webp": {
       "title": "白帝踏雪出石殿",
       "volume": "正傳卷四・北境悲歌",
       "chapter": "第五十六章 白虎鎮天",
       "chapterOrder": 4056,
       "caption": "雪中墓碑、石殿門、銀白巨虎額前黑王紋",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_04",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "黑雪裂隙與幽淵流民_concept.png": {
+    "黑雪裂隙與幽淵流民_concept.webp": {
       "title": "黑雪裂隙與幽淵流民",
       "volume": "正傳卷四・北境悲歌",
       "chapter": "第五十七章 黑雪長夜",
       "chapterOrder": 4057,
       "caption": "雪山裂口、逃難者、短角幼兒與救護，人物小景",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_04",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "鎮北堡赤龍舊部歸隊_concept.png": {
+    "鎮北堡赤龍舊部歸隊_concept.webp": {
       "title": "鎮北堡赤龍舊部歸隊",
       "volume": "正傳卷四・北境悲歌",
       "chapter": "第六十三章 赤龍軍最後的旗幟",
       "chapterOrder": 4063,
       "caption": "雪中門燈、老兵、殘破赤龍將令，自願歸隊",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_04",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "第六堡城地下黑蓮工場_concept.png": {
+    "第六堡城地下黑蓮工場_concept.webp": {
       "title": "第六堡城地下黑蓮工場",
       "volume": "正傳卷四・北境悲歌",
       "chapter": "第六十五章 黑蓮工場",
       "chapterOrder": 4065,
       "caption": "地下石室、未完成黑甲、數百透明容器，遮霧非傷情特寫",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_04",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "蚩尤破開地下第四層_concept.png": {
+    "蚩尤破開地下第四層_concept.webp": {
       "title": "蚩尤破開地下第四層",
       "volume": "正傳卷四・北境悲歌",
       "chapter": "第六十七章 戰神蚩尤",
       "chapterOrder": 4067,
       "caption": "崩塌石壁、十五丈漆黑六臂古械，九暗紅核心、人物比例極小",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_04",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "百花第九禁地白花囚室_concept.png": {
+    "百花第九禁地白花囚室_concept.webp": {
       "title": "百花第九禁地白花囚室",
       "volume": "正傳卷四・北境悲歌",
       "chapter": "第七十四章 花謝之時",
       "chapterOrder": 4074,
       "caption": "白花凋零重生、青燈、無根石地、石椅、白髮人物",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_04",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "LOC_014_萬生之都_concept.png": {
+    "LOC_014_萬生之都_concept.webp": {
       "title": "萬生之都",
       "volume": "正傳卷五・百花凋零",
       "chapter": "第七十六章 萬生古城，千年一日",
       "chapterOrder": 5076,
       "caption": "山腹洞口雨與人工晴天分界、寬街、玉質樓壁、白色醫學院",
       "spoilerTier": "main",
-      "linkedId": "LOC_014"
+      "linkedId": "LOC_014",
+      "volumeId": "MAIN_05",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "萬生之都黑樹無名石棺_concept.png": {
+    "萬生之都黑樹無名石棺_concept.webp": {
       "title": "萬生之都黑樹無名石棺",
       "volume": "正傳卷五・百花凋零",
       "chapter": "第七十七章 明日之城，萬花寂滅",
       "chapterOrder": 5077,
       "caption": "暗地下廊、彎金屬管、無葉黑樹、石棺花眼黑月三符",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_05",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "海天之界逆流水珠石道_concept.png": {
+    "海天之界逆流水珠石道_concept.webp": {
       "title": "海天之界逆流水珠石道",
       "volume": "正傳卷五・百花凋零",
       "chapter": "第八十一章 海天無岸，萬里尋親",
       "chapterOrder": 5081,
       "caption": "四尺石道、雙鏽軌、逆流水珠、懸木珠與油燈",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_05",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "百花谷舊曬藥場群雄問道_concept.png": {
+    "百花谷舊曬藥場群雄問道_concept.webp": {
       "title": "百花谷舊曬藥場群雄問道",
       "volume": "正傳卷五・百花凋零",
       "chapter": "第八十四章 群雄問道，花落誰家",
       "chapterOrder": 5084,
       "caption": "水井、竹藥棚、長凳、兩大茶鍋、平等座位",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_05",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "皇城西市秋雨_concept.png": {
+    "皇城西市秋雨_concept.webp": {
       "title": "皇城西市秋雨",
       "volume": "正傳卷六・天機弈局",
       "chapter": "第八十九章 故城秋雨，天機再開",
       "chapterOrder": 6089,
       "caption": "濕石巷、賣傘舖、簷下挑夫、草鞋",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_06",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "永濟棧水道暮火_concept.png": {
+    "永濟棧水道暮火_concept.webp": {
       "title": "永濟棧水道暮火",
       "volume": "正傳卷六・天機弈局",
       "chapter": "第九十二章 舊卷生煙，夜刃無聲",
       "chapterOrder": 6092,
       "caption": "秋汛石階、狹水道、木樓、庫窗火光、原木和篙船",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_06",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "青梧桂花婚日舊夢_concept.png": {
+    "青梧桂花婚日舊夢_concept.webp": {
       "title": "青梧桂花婚日舊夢",
       "volume": "正傳卷六・天機弈局",
       "chapter": "第九十三章 青梧花落，誰負此生",
       "chapterOrder": 6093,
       "caption": "回憶：老桂樹、落花、喜堂紅燭、花簪，兩人笑靠樹幹",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_06",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "LOC_005_無相鏡城外廊_concept.png": {
+    "LOC_005_無相鏡城外廊_concept.webp": {
       "title": "無相鏡城外廊",
       "volume": "正傳卷六・天機弈局",
       "chapter": "第九十六章 無相西風，鏡外故人",
       "chapterOrder": 6096,
       "caption": "沙丘下窄廊、鏡石裂紋、半掩石門、夕照",
       "spoilerTier": "main",
-      "linkedId": "LOC_005"
+      "linkedId": "LOC_005",
+      "volumeId": "MAIN_06",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "天機閣地下寄房_concept.png": {
+    "天機閣地下寄房_concept.webp": {
       "title": "天機閣地下寄房",
       "volume": "正傳卷六・天機弈局",
       "chapter": "第一百零三章 棋外有棋，天機何歸",
       "chapterOrder": 6103,
       "caption": "十二石階、潮濕石廊、蒙塵木櫃、空銅箱、辨向石珠",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_06",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "天機閣外院八石陣_concept.png": {
+    "天機閣外院八石陣_concept.webp": {
       "title": "天機閣外院八石陣",
       "volume": "正傳卷六・天機弈局",
       "chapter": "第一百零四章 天機落子，人間自弈",
       "chapterOrder": 6104,
       "caption": "八塊青石淺槽積水、淡光繞柱、水窪錯影、雪後清冷",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_06",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "大梵寺山門_concept.png": {
+    "大梵寺山門_concept.webp": {
       "title": "大梵寺山門",
       "volume": "正傳卷七・佛魔一念",
       "chapter": "第一百零七章 大梵山門，故人問罪",
       "chapterOrder": 7107,
       "caption": "松林迴旋石階、黃牆、熏黑石獸、老松殘根與新松",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_07",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "北坡別院石門_concept.png": {
+    "北坡別院石門_concept.webp": {
       "title": "北坡別院石門",
       "volume": "正傳卷七・佛魔一念",
       "chapter": "第一百零九章 荒院無聲，故紙藏魂",
       "chapterOrder": 7109,
       "caption": "無匾門、兩歪柏、倒牆枯草、銅片、灰氣微光刻紋",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_07",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "鎮北堡南幽淵族照護所_concept.png": {
+    "鎮北堡南幽淵族照護所_concept.webp": {
       "title": "鎮北堡南幽淵族照護所",
       "volume": "正傳卷七・佛魔一念",
       "chapter": "第一百一十一章 長夜白花，異鄉故土",
       "chapterOrder": 7111,
       "caption": "床簾、熱水桶、分放晶石、未發芽花盆",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_07",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "萬魂古陣大石室_concept.png": {
+    "萬魂古陣大石室_concept.webp": {
       "title": "萬魂古陣大石室",
       "volume": "正傳卷七・佛魔一念",
       "chapter": "第一百一十八章 佛魔一念，苦海無邊",
       "chapterOrder": 7118,
       "caption": "十幾高矮石臺、高壁、傾倒木架、拱門濕水",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_07",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "十九盞燈_concept.png": {
+    "十九盞燈_concept.webp": {
       "title": "十九盞燈",
       "volume": "正傳卷七・佛魔一念",
       "chapter": "第一百一十九章 十九盞燈，各有其名",
       "chapterOrder": 7119,
       "caption": "兩長案、十九油碟、暮鐘後偏室、家屬自願寫名",
-      "spoilerTier": "main"
+      "spoilerTier": "main",
+      "volumeId": "MAIN_07",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "西荒岳家客店_concept.png": {
+    "西荒岳家客店_concept.webp": {
       "title": "西荒岳家客店",
       "volume": "正傳卷八・九天無相",
       "chapter": "第一百二十一章 西風客棧，白髮故人",
       "chapterOrder": 8121,
       "caption": "黃麻繫白瓷壺蓋、灰驢槽、矮牆鍋蓋三枚雞蛋",
-      "spoilerTier": "endgame"
+      "spoilerTier": "endgame",
+      "volumeId": "MAIN_08",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "榆溝村前沙暴商隊_concept.png": {
+    "榆溝村前沙暴商隊_concept.webp": {
       "title": "榆溝村前沙暴商隊",
       "volume": "正傳卷八・九天無相",
       "chapter": "第一百二十四章 萬里黃沙，一刀護路",
       "chapterOrder": 8124,
       "caption": "低嶺沙牆、車篷、陷溝左輪、青灰岩石",
-      "spoilerTier": "endgame"
+      "spoilerTier": "endgame",
+      "volumeId": "MAIN_08",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "無相鏡城外區萬鏡廊與石橋_concept.png": {
+    "無相鏡城外區萬鏡廊與石橋_concept.webp": {
       "title": "無相鏡城外區萬鏡廊與石橋",
       "volume": "正傳卷八・九天無相",
       "chapter": "第一百二十六章 無相古城，萬鏡藏身",
       "chapterOrder": 8126,
       "caption": "泛青暗銀鏡石、窄黑石、反向燈焰及延遲影像",
-      "spoilerTier": "endgame"
+      "spoilerTier": "endgame",
+      "volumeId": "MAIN_08",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "舊風井廳_concept.png": {
+    "舊風井廳_concept.webp": {
       "title": "舊風井廳",
       "volume": "正傳卷八・九天無相",
       "chapter": "第一百三十五章 九天震動，一念補天",
       "chapterOrder": 8135,
       "caption": "弧石井、古廳上下環、車槽、壁三方框",
-      "spoilerTier": "endgame"
+      "spoilerTier": "endgame",
+      "volumeId": "MAIN_08",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "封界山腹長形石廳_concept.png": {
+    "封界山腹長形石廳_concept.webp": {
       "title": "封界山腹長形石廳",
       "volume": "正傳卷八・九天無相",
       "chapter": "第一百三十九章 雙劍問天，萬象歸流",
       "chapterOrder": 8139,
       "caption": "九根巨梁、部分斷裂、北梁雙圓框及細白光、深裂隙",
-      "spoilerTier": "endgame"
+      "spoilerTier": "endgame",
+      "volumeId": "MAIN_08",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "天月失序_concept.png": {
+    "天月失序_concept.webp": {
       "title": "天月失序",
       "volume": "正傳卷九・人間問天",
       "chapter": "第一百四十五章 天月失序，萬里告急",
       "chapterOrder": 9145,
       "caption": "皇城夜街、月緣一小段暗缺、星仍可見、低房燈火",
-      "spoilerTier": "endgame"
+      "spoilerTier": "endgame",
+      "volumeId": "MAIN_09",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "九環白塔外泊觀測_concept.png": {
+    "九環白塔外泊觀測_concept.webp": {
       "title": "九環白塔外泊觀測",
       "volume": "正傳卷九・人間問天",
       "chapter": "第一百四十六章 天外白塔，第十觀測",
       "chapterOrder": 9146,
       "caption": "海霧、礁石石臺與金屬柱、七環清楚、第八半藏、第九不明",
-      "spoilerTier": "endgame"
+      "spoilerTier": "endgame",
+      "volumeId": "MAIN_09",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "白虎尋女照護院窗前_concept.png": {
+    "白虎尋女照護院窗前_concept.webp": {
       "title": "白虎尋女照護院窗前",
       "volume": "正傳卷九・人間問天",
       "chapter": "第一百四十七章 白虎尋女，山河有家",
       "chapterOrder": 9147,
       "caption": "西荒照護房、父女床邊、草坡、矮水渠、舊冊和暖石",
-      "spoilerTier": "endgame"
+      "spoilerTier": "endgame",
+      "volumeId": "MAIN_09",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "甲乙帝君獨立問事_concept.png": {
+    "甲乙帝君獨立問事_concept.webp": {
       "title": "甲乙帝君獨立問事",
       "volume": "正傳卷九・人間問天",
       "chapter": "第一百四十八章 兩帝同冠，誰執天命",
       "chapterOrder": 9148,
       "caption": "薄光面先後亮起、同貌九星冠冕、天平與法典、小書吏案",
-      "spoilerTier": "endgame"
+      "spoilerTier": "endgame",
+      "volumeId": "MAIN_09",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "回送石廳人間停送_concept.png": {
+    "回送石廳人間停送_concept.webp": {
       "title": "回送石廳人間停送",
       "volume": "正傳卷九・人間問天",
       "chapter": "第一百五十七章 九天歸墟，人間問天",
       "chapterOrder": 9157,
       "caption": "九梁旁石廳、半段石階、白線木架、素旗、局部失光",
-      "spoilerTier": "endgame"
+      "spoilerTier": "endgame",
+      "volumeId": "MAIN_09",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "洛川雪夜人間長明_concept.png": {
+    "洛川雪夜人間長明_concept.webp": {
       "title": "洛川雪夜人間長明",
       "volume": "正傳卷九・人間問天",
       "chapter": "第一百六十章 九霄有盡，人間長明",
       "chapterOrder": 9160,
       "caption": "終章雪落萬家屋瓦、半輪月、河橋、小船、暖燈",
-      "spoilerTier": "endgame"
+      "spoilerTier": "endgame",
+      "volumeId": "MAIN_09",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "下城舊港與雲幕塔群_concept.png": {
+    "下城舊港與雲幕塔群_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 01 章〈拒收〉",
       "chapterOrder": 10001,
       "caption": "開場酸雨、支撐柱、高架磁浮與雲上銀白巨塔",
-      "spoilerTier": "safe",
-      "linkedId": "LOC_035"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_035",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "三婆夜茶檔_concept.png": {
+    "三婆夜茶檔_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 02 章〈仍有人〉",
       "chapterOrder": 10002,
       "caption": "南閘對街鐵皮棚、半落鐵捲簾、鎢絲燈、灶後銅線電話、黑色聽筒、乾工靴",
-      "spoilerTier": "safe",
-      "linkedId": "LOC_035"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_035",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "失語廊_concept.png": {
+    "失語廊_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 03 章〈失語廊〉",
       "chapterOrder": 10003,
       "caption": "廢候船廳、拆凳螺絲、暗銅靜音幕、低照度",
-      "spoilerTier": "safe",
-      "linkedId": "LOC_035"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_035",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "港工維養所底層修理舖_concept.png": {
+    "港工維養所底層修理舖_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 04 章〈抵修帳〉",
       "chapterOrder": 10004,
       "caption": "貨運碼頭北側鐵皮棚、泛黃膠簾、檢修台、機油、紙本抵修帳",
-      "spoilerTier": "safe",
-      "linkedId": "LOC_035"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_035",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "南簷聲匣老舖_concept.png": {
+    "南簷聲匣老舖_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 05 章〈南簷〉",
       "chapterOrder": 10005,
       "caption": "高架橋底暗綠木門、吊掛舊離線外耳、綠玻璃檯燈、刮花黑膠",
-      "spoilerTier": "safe",
-      "linkedId": "LOC_035"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_035",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "雨夜慢渡船尾_concept.png": {
+    "雨夜慢渡船尾_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 06 章〈冷茶與熱鐵〉",
       "chapterOrder": 10006,
       "caption": "老式柴油慢渡、濕鐵凳、海霧、濃茶紙杯；不重複三婆茶檔",
-      "spoilerTier": "safe",
-      "linkedId": "LOC_035"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_035",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "白沙埠舊碼頭_concept.png": {
+    "白沙埠舊碼頭_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 07 章〈不飛〉",
       "chapterOrder": 10007,
       "caption": "退潮發黑海苔木樁、霧、漆皮剝落柴油慢渡與三號引橋",
-      "spoilerTier": "safe",
-      "linkedId": "LOC_035"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_035",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "七十二樓合規聽證廳_concept.png": {
+    "七十二樓合規聽證廳_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 08 章〈合規邊界〉",
       "chapterOrder": 10008,
       "caption": "弧形落地窗、雲海、深灰石方桌、純白門、空曠而冷",
-      "spoilerTier": "safe",
-      "linkedId": "LOC_036"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_036",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "第七懸道維修斷橋_concept.png": {
+    "第七懸道維修斷橋_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 09 章〈零偏誤〉",
       "chapterOrder": 10009,
       "caption": "三十公尺露天鋼網橋、鋼欄斷口、下方磁浮貨運與冷藍雨景",
-      "spoilerTier": "safe",
-      "linkedId": "LOC_036"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_036",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "B07外海分庫熱熔組_concept.png": {
+    "B07外海分庫熱熔組_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 10 章〈未簽收的物件〉",
       "chapterOrder": 10010,
       "caption": "十公尺銀灰自動貨架、應急綠燈、防爆玻璃內銀白爐體及暗紅爐口",
-      "spoilerTier": "safe"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "百二十公尺懸空觀景廊_concept.png": {
+    "百二十公尺懸空觀景廊_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 11 章〈光學盲區〉",
       "chapterOrder": 10011,
       "caption": "長五十公尺三面四公尺玻璃、地燈、雨夜貨軌、遠端塔群底座",
-      "spoilerTier": "safe",
-      "linkedId": "LOC_036"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_036",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "十三號懸空接駁橋_concept.png": {
+    "十三號懸空接駁橋_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 12 章〈中層圍獵〉",
       "chapterOrder": 10012,
       "caption": "270公尺貨運樞紐、暗灰工字鋼樑鉚釘、吊索、雨幕，廣角空間",
-      "spoilerTier": "safe",
-      "linkedId": "LOC_036"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_036",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "七號防波堤舊拆船塢_concept.png": {
+    "七號防波堤舊拆船塢_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 13 章〈應力破甲〉",
       "chapterOrder": 10013,
       "caption": "濃海霧、舊船塢鋼骨、濕滑堤頂、廢船與鏽鐵；外部廣景",
-      "spoilerTier": "safe",
-      "linkedId": "LOC_035"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_035",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "雲幕塔群百零八樓董事會_concept.png": {
+    "雲幕塔群百零八樓董事會_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 14 章〈雲幕暗桌〉",
       "chapterOrder": 10014,
       "caption": "晨光、玄武岩長桌、雲海",
-      "spoilerTier": "main",
-      "linkedId": "LOC_036"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_036",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "無痛院四零二號休養廊_concept.png": {
+    "無痛院四零二號休養廊_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 15 章〈無痛院・四零二號休養廊〉",
       "chapterOrder": 10015,
       "caption": "六椅六杯、掛鐘4:10、假綠蘿",
-      "spoilerTier": "main",
-      "linkedId": "LOC_036"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_036",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "南簷黑膠茶室與盲波工作檯_concept.png": {
+    "南簷黑膠茶室與盲波工作檯_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 16 章〈南簷黑膠與冷銀肌〉",
       "chapterOrder": 10016,
       "caption": "中層三十六號後巷地下盲波桌、紫銅線圈、舊示波器、微縮膠片、不連網終端",
-      "spoilerTier": "main",
-      "linkedId": "LOC_035"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_035",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "七號外海浮標站_concept.png": {
+    "七號外海浮標站_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 17 章〈七號外海浮標站・永遠六點的茶桌〉",
       "chapterOrder": 10017,
       "caption": "站體外景及永遠六點的茶桌兩幅",
-      "spoilerTier": "main"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "南簷離線手術室_concept.png": {
+    "南簷離線手術室_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 18 章〈拔鎖之夜〉",
       "chapterOrder": 10018,
       "caption": "無影冷光、深灰診療台、玻璃藥櫃、三袋冷卻液；無傷口特寫",
-      "spoilerTier": "main",
-      "linkedId": "LOC_035"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_035",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "港區警署防爆總閘_concept.png": {
+    "港區警署防爆總閘_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 19 章〈防爆總閘〉",
       "chapterOrder": 10019,
       "caption": "防彈玻璃門、日光管、接警台、掉漆搪瓷杯、沉重防爆閘；空景",
-      "spoilerTier": "main",
-      "linkedId": "LOC_035"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_035",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "港工維養所地下核心中樞室_concept.png": {
+    "港工維養所地下核心中樞室_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 20 章〈同室六影〉",
       "chapterOrder": 10020,
       "caption": "地下40公尺圓形30公尺室、8公尺柱狀主機矩陣、粗光纜、報廢義體回收陣列",
-      "spoilerTier": "main",
-      "linkedId": "LOC_035"
+      "spoilerTier": "sequel",
+      "linkedId": "LOC_035",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "中樞室十二枚採樣探頭_concept.png": {
+    "中樞室十二枚採樣探頭_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 21 章〈鎖骨下的銀絲〉",
       "chapterOrder": 10021,
       "caption": "八公尺穹頂、十二冷藍光學探頭、封閉閘、積水，仰視構圖；與20章全景區別",
-      "spoilerTier": "main"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "ARCHIVE05零聯網深冷隔離室_concept.png": {
+    "ARCHIVE05零聯網深冷隔離室_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 22 章〈真痛破界〉",
       "chapterOrder": 10022,
       "caption": "半公尺鉛鋼氣密門、黃銅機械拉桿、黑圓柱槽、三物理光纖、單色顯示；不畫可讀文字",
       "spoilerTier": "endgame",
-      "linkedId": "LOC_037"
+      "linkedId": "LOC_037",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "退役散貨輪底艙暗渠水塢_concept.png": {
+    "退役散貨輪底艙暗渠水塢_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 23 章〈拆船塢的裂縫〉",
       "chapterOrder": 10023,
       "caption": "三盞防爆提燈、鏽蝕鋼肋、倒扣木箱及防潮油布、八公尺黑色改裝潛艇半浮",
       "spoilerTier": "endgame",
-      "linkedId": "LOC_035"
+      "linkedId": "LOC_035",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "DEEP07水下接駁巨廳_concept.png": {
+    "DEEP07水下接駁巨廳_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 24 章〈深海十海里〉",
       "chapterOrder": 10024,
       "caption": "水下350公尺、長80高25公尺乾塢、十二鈦鋼拱樑、觀測窗、中央鋼質天橋與接駁池",
       "spoilerTier": "endgame",
-      "linkedId": "LOC_037"
+      "linkedId": "LOC_037",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "深海主控巨殿_concept.png": {
+    "深海主控巨殿_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 25 章〈深海核心與破鎖之餌〉",
       "chapterOrder": 10025,
       "caption": "球形玻璃觀測廳、六公尺潮汐核心柱、控制台",
       "spoilerTier": "endgame",
-      "linkedId": "LOC_037"
+      "linkedId": "LOC_037",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "深淵古械素衛先遣衛體_concept.png": {
+    "深淵古械素衛先遣衛體_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 26 章〈深淵古械〉",
       "chapterOrder": 10026,
       "caption": "三十餘公尺玄黑象牙白古械探入破損巨殿，暗金菱形陣列；純視覺非技術圖",
       "spoilerTier": "endgame",
-      "linkedId": "LOC_037"
+      "linkedId": "LOC_037",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "盲波破曉的下城舊港_concept.png": {
+    "盲波破曉的下城舊港_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 27 章〈盲波破曉〉",
       "chapterOrder": 10027,
       "caption": "酸雨止、全息廣告熄滅、真實淡金晨光穿過高架、濕石板；與01夜景對照",
       "spoilerTier": "endgame",
-      "linkedId": "LOC_035"
+      "linkedId": "LOC_035",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "外堤紀念碑與未寄之海_concept.png": {
+    "外堤紀念碑與未寄之海_concept.webp": {
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 28 章〈未寄之海〉",
       "chapterOrder": 10028,
       "caption": "冬日海面、藤壺防波塊、舊石碑、薄荷鐵盒與白野菊；無可讀字",
       "spoilerTier": "endgame",
-      "linkedId": "LOC_035"
+      "linkedId": "LOC_035",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "永遠六點的茶桌_concept.png": {
+    "永遠六點的茶桌_concept.webp": {
       "title": "永遠六點的茶桌",
       "volume": "後傳卷一《未寄之海》",
       "chapter": "第 17 章〈七號外海浮標站・永遠六點的茶桌〉",
       "chapterOrder": 10017.5,
       "caption": "七號外海浮標站內停格於六點的茶桌與靜止光影，映照被時間留下的信件與記憶。",
       "linkedId": "LOC_035",
-      "spoilerTier": "main"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_01",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "北碼頭臨時配藥站_concept.png": {
+    "北碼頭臨時配藥站_concept.webp": {
       "title": "北碼頭臨時配藥站",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 01 章〈戒斷之冬〉",
       "chapterOrder": 20001,
       "caption": "鉛灰旱冬雲層下，鐵柵門外三百戒斷工人、生鏽貨櫃與防波堤冷風。",
       "linkedId": "LOC_035",
-      "spoilerTier": "safe"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "新自由城海上自治群島_concept.png": {
+    "新自由城海上自治群島_concept.webp": {
       "title": "新自由城海上自治群島",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 02 章〈甜橙航路〉",
       "chapterOrder": 20002,
       "caption": "四座廢棄深海鑽井平台與萬噸貨輪焊成的孤城，千盞暖黃玻璃風燈與巨型風力發電輪。",
       "linkedId": "LOC_038",
-      "spoilerTier": "safe"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "新自由城舊件茶樓與義肢當舖_concept.png": {
+    "新自由城舊件茶樓與義肢當舖_concept.webp": {
       "title": "新自由城舊件茶樓與義肢當舖",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 05–06 章〈無名義肢當舖／謝身晚宴〉",
       "chapterOrder": 20005,
       "caption": "海霧浮橋盡頭兩排暖黃紙燈籠、黑底白漆木招牌與四號冷庫記憶罐。",
       "linkedId": "LOC_038",
-      "spoilerTier": "safe"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "零號廢棄乾塢雨夜對決_concept.png": {
+    "零號廢棄乾塢雨夜對決_concept.webp": {
       "title": "零號廢棄乾塢雨夜對決",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 07 章〈不補的左臂〉",
       "chapterOrder": 20007,
       "caption": "兩百公尺露天乾塢冰雨積水、油輪殘骸鋼板、龍門吊陰影與重劍交鳴白霧。",
       "linkedId": "LOC_035",
-      "spoilerTier": "main"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "七十二樓聽證廳日光水杯_concept.png": {
+    "七十二樓聽證廳日光水杯_concept.webp": {
       "title": "七十二樓聽證廳日光水杯",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 09 章〈日光水杯〉",
       "chapterOrder": 20009,
       "caption": "十公尺無框落地玻璃冬陽、深灰玄武岩長桌與六隻排成絕對直線的透明水杯。",
       "linkedId": "LOC_036",
-      "spoilerTier": "main"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "深海禁忌舊水塢_concept.png": {
+    "深海禁忌舊水塢_concept.webp": {
       "title": "深海禁忌舊水塢",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 10 章〈深海舊塢〉",
       "chapterOrder": 20010,
       "caption": "海面下四百二十公尺幽暗舊水塢、沉眠古戰神蚩尤巨構與聲納低頻波紋。",
       "linkedId": "LOC_039",
-      "spoilerTier": "main"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "零號泊位濃白海霧與提燈_concept.png": {
+    "零號泊位濃白海霧與提燈_concept.webp": {
       "title": "零號泊位濃白海霧與提燈",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 12 章〈白霧北航〉",
       "chapterOrder": 20012,
       "caption": "氣溫驟降蒸發海霧、破冰輪「北渡號」雙層撞角，與碼頭盡頭靜止雪花中的孤燈。",
       "linkedId": "LOC_035",
-      "spoilerTier": "main"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "白帝巡界雪線_concept.png": {
+    "白帝巡界雪線_concept.webp": {
       "title": "白帝巡界雪線",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 14 章〈冰原白毛風〉",
       "chapterOrder": 20014,
       "caption": "百公尺萬年冰川斷崖下，連特大白毛風都無聲繞開的森白禁越界線。",
       "linkedId": "LOC_040",
-      "spoilerTier": "main"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "極北九號氣象燈房_concept.png": {
+    "極北九號氣象燈房_concept.webp": {
       "title": "極北九號氣象燈房",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 18–19 章〈九號燈房／撤站回條〉",
       "chapterOrder": 20018,
       "caption": "零下四十二度暖黃鎢絲吊燈木石燈房、十二具百年考察隊員與胸口亮燈的銅綠老服務機。",
       "linkedId": "LOC_041",
-      "spoilerTier": "endgame"
+      "spoilerTier": "endgame",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "極北冰下八百公尺十柱巨殿_concept.png": {
+    "極北冰下八百公尺十柱巨殿_concept.webp": {
       "title": "極北冰下八百公尺十柱巨殿",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 20–24 章〈無鎖第五席／真痛無序〉",
       "chapterOrder": 20020,
       "caption": "十根五公尺粗玄黑巨柱、三道十公尺懸浮暗金巨環與二十公尺算力中繼柱。",
       "linkedId": "LOC_042",
-      "spoilerTier": "endgame"
+      "spoilerTier": "endgame",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "刑天斷臂卡門_concept.png": {
+    "刑天斷臂卡門_concept.webp": {
       "title": "刑天斷臂卡門",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 25 章〈借界雪線與斷臂卡門〉",
       "chapterOrder": 20025,
       "caption": "漆黑玄冰大裂谷六公尺玄鐵古閘、暴雪中刑天（XT-001）持重劍「破軍」死卡閘門，終局選擇長留極北裂谷古閘（不復活）。",
       "linkedId": "LOC_042",
-      "spoilerTier": "endgame"
+      "spoilerTier": "endgame",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     },
-    "北洋冰海極光破冰返航_concept.png": {
+    "北洋冰海極光破冰返航_concept.webp": {
       "title": "北洋冰海極光破冰返航",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 26 章〈未寄之雪〉",
       "chapterOrder": 20026,
       "caption": "銀綠極光下「北渡號」與「鎮海號」並肩劈開浮冰南航，後甲板舷窗微光。",
       "linkedId": "LOC_040",
-      "spoilerTier": "endgame"
+      "spoilerTier": "endgame",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
+    },
+    "LOC_038_新自由城海上自治群島_concept.webp": {
+      "title": "新自由城海上自治群島",
+      "volume": "後傳卷二《無鎖極北》",
+      "volumeId": "SEQ_02",
+      "chapter": "第 02 章〈甜橙航路〉",
+      "chapterNumber": 2,
+      "chapterOrder": 20002,
+      "caption": "四座廢棄半潛式深海鑽井平台與焊死貨輪構築的海上脫網自治群島，四座備援塔冒著微弱白汽，千盞暖黃風燈亮起。",
+      "linkedId": "LOC_038",
+      "spoilerTier": "sequel",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
+    },
+    "LOC_039_深海舊水塢_concept.webp": {
+      "title": "深海舊水塢",
+      "volume": "後傳卷二《無鎖極北》",
+      "volumeId": "SEQ_02",
+      "chapter": "第 10 章〈深海舊塢〉",
+      "chapterNumber": 10,
+      "chapterOrder": 20010,
+      "caption": "東海斷裂帶下之天然玄武岩圓形舊水塢，古戰神蚩尤六臂九核屈坐於死水鎖鏈之中，鐵錨號停泊棧道側畔。",
+      "linkedId": "LOC_039",
+      "spoilerTier": "sequel",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
+    },
+    "LOC_041_九號氣象燈房_concept.webp": {
+      "title": "九號氣象燈房",
+      "volume": "後傳卷二《無鎖極北》",
+      "volumeId": "SEQ_02",
+      "chapter": "第 18 章〈九號燈房〉",
+      "chapterNumber": 18,
+      "chapterOrder": 20018,
+      "caption": "零下四十二度極地木屋內懸著四盞暖黃吊燈，圓肩銅綠舊勤務機九號端著藍色防凍液熱湯，守候長桌十二具百年考察隊員。",
+      "linkedId": "LOC_041",
+      "spoilerTier": "endgame",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
+    },
+    "LOC_042_極北冰下十柱巨殿_concept.webp": {
+      "title": "極北冰下十柱巨殿",
+      "volume": "後傳卷二《無鎖極北》",
+      "volumeId": "SEQ_02",
+      "chapter": "第 19–20 章〈撤站回條／無鎖第五席〉",
+      "chapterNumber": 20,
+      "chapterOrder": 20020,
+      "caption": "極北冰下八百公尺的玄黑十柱巨殿，中央三道暗金巨環懸浮、北壁高聳空凹龕靜默無聲，石桌上置兩隻白瓷茶杯。",
+      "linkedId": "LOC_042",
+      "spoilerTier": "endgame",
+      "role": "primary",
+      "approvalStatus": "approved_story_scene"
     }
   },
   "byLinkedId": {
     "ERA_001": {
       "volume": "前傳・紀元總覽",
       "chapterOrder": 10,
-      "spoilerTier": "safe"
+      "spoilerTier": "safe",
+      "role": "location_ref",
+      "approvalStatus": "location_reference"
     },
     "ERA_002": {
       "volume": "前傳卷七・太玄紀元",
       "chapterOrder": 70,
-      "spoilerTier": "safe"
+      "spoilerTier": "prequel",
+      "volumeId": "PRE_07",
+      "role": "location_ref",
+      "approvalStatus": "location_reference"
     },
     "ERA_003": {
       "volume": "前傳卷八–卷九・轉折",
       "chapterOrder": 85,
-      "spoilerTier": "safe"
+      "spoilerTier": "prequel",
+      "volumeId": "PRE_08",
+      "role": "location_ref",
+      "approvalStatus": "location_reference"
     },
     "LOC_029": {
       "volume": "前傳卷七・太玄史錄庫",
       "chapterOrder": 71,
-      "spoilerTier": "safe"
+      "spoilerTier": "prequel",
+      "role": "location_ref",
+      "approvalStatus": "location_reference"
     },
     "LOC_030": {
       "volume": "前傳卷六–卷九・太玄中樞",
       "chapterOrder": 65,
-      "spoilerTier": "safe"
+      "spoilerTier": "prequel",
+      "role": "location_ref",
+      "approvalStatus": "location_reference"
     },
     "LOC_031": {
       "volume": "前傳卷七・民間網絡",
       "chapterOrder": 72,
-      "spoilerTier": "safe"
+      "spoilerTier": "prequel",
+      "role": "location_ref",
+      "approvalStatus": "location_reference"
     },
     "LOC_032": {
       "volume": "前傳卷七・太玄工務",
       "chapterOrder": 73,
-      "spoilerTier": "safe"
+      "spoilerTier": "prequel",
+      "role": "location_ref",
+      "approvalStatus": "location_reference"
     },
     "LOC_033": {
       "volume": "前傳卷八・諸神黃昏",
       "chapterOrder": 81,
-      "spoilerTier": "safe"
+      "spoilerTier": "prequel",
+      "role": "location_ref",
+      "approvalStatus": "location_reference"
     },
     "LOC_034": {
       "volume": "前傳卷七・民間學舍",
       "chapterOrder": 74,
-      "spoilerTier": "safe"
+      "spoilerTier": "prequel",
+      "role": "location_ref",
+      "approvalStatus": "location_reference"
+    },
+    "ERA_004": {
+      "era": "prequel",
+      "volume": "前傳卷十・無名之雨",
+      "volumeId": "PRE_10",
+      "chapterOrder": 95,
+      "spoilerTier": "prequel",
+      "role": "location_ref",
+      "approvalStatus": "location_reference"
     }
   },
   "pendingCatalog": [
     {
       "era": "sequel_v2",
-      "filename": "北碼頭臨時配藥站_concept.png",
+      "filename": "北碼頭臨時配藥站_concept.webp",
       "title": "北碼頭臨時配藥站",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 01 章〈戒斷之冬〉",
       "chapterOrder": 20001,
       "caption": "鉛灰旱冬雲層下，鐵柵門外三百戒斷工人、生鏽貨櫃與防波堤冷風。",
       "linkedId": "LOC_035",
-      "spoilerTier": "safe"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "missing"
     },
     {
       "era": "sequel_v2",
-      "filename": "新自由城海上自治群島_concept.png",
-      "title": "新自由城海上自治群島",
-      "volume": "後傳卷二《無鎖極北》",
-      "chapter": "第 02 章〈甜橙航路〉",
-      "chapterOrder": 20002,
-      "caption": "四座廢棄深海鑽井平台與萬噸貨輪焊成的孤城，千盞暖黃玻璃風燈與巨型風力發電輪。",
-      "linkedId": "LOC_038",
-      "spoilerTier": "safe"
-    },
-    {
-      "era": "sequel_v2",
-      "filename": "新自由城舊件茶樓與義肢當舖_concept.png",
+      "filename": "新自由城舊件茶樓與義肢當舖_concept.webp",
       "title": "新自由城舊件茶樓與義肢當舖",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 05–06 章〈無名義肢當舖／謝身晚宴〉",
       "chapterOrder": 20005,
       "caption": "海霧浮橋盡頭兩排暖黃紙燈籠、黑底白漆木招牌與四號冷庫記憶罐。",
       "linkedId": "LOC_038",
-      "spoilerTier": "safe"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "missing"
     },
     {
       "era": "sequel_v2",
-      "filename": "零號廢棄乾塢雨夜對決_concept.png",
+      "filename": "零號廢棄乾塢雨夜對決_concept.webp",
       "title": "零號廢棄乾塢雨夜對決",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 07 章〈不補的左臂〉",
       "chapterOrder": 20007,
       "caption": "兩百公尺露天乾塢冰雨積水、油輪殘骸鋼板、龍門吊陰影與重劍交鳴白霧。",
       "linkedId": "LOC_035",
-      "spoilerTier": "main"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "missing"
     },
     {
       "era": "sequel_v2",
-      "filename": "七十二樓聽證廳日光水杯_concept.png",
+      "filename": "七十二樓聽證廳日光水杯_concept.webp",
       "title": "七十二樓聽證廳日光水杯",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 09 章〈日光水杯〉",
       "chapterOrder": 20009,
       "caption": "十公尺無框落地玻璃冬陽、深灰玄武岩長桌與六隻排成絕對直線的透明水杯。",
       "linkedId": "LOC_036",
-      "spoilerTier": "main"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "missing"
     },
     {
       "era": "sequel_v2",
-      "filename": "深海禁忌舊水塢_concept.png",
-      "title": "深海禁忌舊水塢",
-      "volume": "後傳卷二《無鎖極北》",
-      "chapter": "第 10 章〈深海舊塢〉",
-      "chapterOrder": 20010,
-      "caption": "海面下四百二十公尺幽暗舊水塢、沉眠古戰神蚩尤巨構與聲納低頻波紋。",
-      "linkedId": "LOC_039",
-      "spoilerTier": "main"
-    },
-    {
-      "era": "sequel_v2",
-      "filename": "零號泊位濃白海霧與提燈_concept.png",
+      "filename": "零號泊位濃白海霧與提燈_concept.webp",
       "title": "零號泊位濃白海霧與提燈",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 12 章〈白霧北航〉",
       "chapterOrder": 20012,
       "caption": "氣溫驟降蒸發海霧、破冰輪「北渡號」雙層撞角，與碼頭盡頭靜止雪花中的孤燈。",
       "linkedId": "LOC_035",
-      "spoilerTier": "main"
+      "spoilerTier": "sequel",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "missing"
     },
     {
       "era": "sequel_v2",
-      "filename": "極北九號氣象燈房_concept.png",
-      "title": "極北九號氣象燈房",
-      "volume": "後傳卷二《無鎖極北》",
-      "chapter": "第 18–19 章〈九號燈房／撤站回條〉",
-      "chapterOrder": 20018,
-      "caption": "零下四十二度暖黃鎢絲吊燈木石燈房、十二具百年考察隊員與胸口亮燈的銅綠老服務機。",
-      "linkedId": "LOC_041",
-      "spoilerTier": "endgame"
-    },
-    {
-      "era": "sequel_v2",
-      "filename": "極北冰下八百公尺十柱巨殿_concept.png",
-      "title": "極北冰下八百公尺十柱巨殿",
-      "volume": "後傳卷二《無鎖極北》",
-      "chapter": "第 20–24 章〈無鎖第五席／真痛無序〉",
-      "chapterOrder": 20020,
-      "caption": "十根五公尺粗玄黑巨柱、三道十公尺懸浮暗金巨環與二十公尺算力中繼柱。",
-      "linkedId": "LOC_042",
-      "spoilerTier": "endgame"
-    },
-    {
-      "era": "sequel_v2",
-      "filename": "北洋冰海極光破冰返航_concept.png",
+      "filename": "北洋冰海極光破冰返航_concept.webp",
       "title": "北洋冰海極光破冰返航",
       "volume": "後傳卷二《無鎖極北》",
       "chapter": "第 26 章〈未寄之雪〉",
       "chapterOrder": 20026,
       "caption": "銀綠極光下「北渡號」與「鎮海號」並肩劈開浮冰南航，後甲板舷窗微光。",
       "linkedId": "LOC_040",
-      "spoilerTier": "endgame"
+      "spoilerTier": "endgame",
+      "volumeId": "SEQ_02",
+      "role": "primary",
+      "approvalStatus": "missing"
     }
   ]
 }

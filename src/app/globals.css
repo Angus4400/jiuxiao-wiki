@@ -17,17 +17,17 @@
   --fg-primary-dark: #ece6d8;
   --fg-secondary-light: #574f44;
   --fg-secondary-dark: #b3aa99;
-  --fg-muted-light: #6b6154;
-  --fg-muted-dark: #8e8677;
+  --fg-muted-light: #5c5347;
+  --fg-muted-dark: #9a9284;
 
   --border-subtle-light: rgba(28, 25, 23, 0.14);
   --border-subtle-dark: rgba(197, 160, 89, 0.22);
-  --border-strong-light: rgba(143, 106, 35, 0.42);
+  --border-strong-light: rgba(112, 80, 20, 0.44);
   --border-strong-dark: rgba(197, 160, 89, 0.48);
 
-  --accent-gold-light: #8f6a23;
+  --accent-gold-light: #705014;
   --accent-gold-dark: #c5a059;
-  --accent-gold-soft-light: rgba(143, 106, 35, 0.12);
+  --accent-gold-soft-light: rgba(112, 80, 20, 0.1);
   --accent-gold-soft-dark: rgba(197, 160, 89, 0.14);
 
   /* Four Pillar accents (calibrated for WCAG AA text readability on both surfaces) */
@@ -648,3 +648,32 @@ dialog.scene-lightbox::backdrop {
   overflow: hidden;
   overscroll-behavior: contain;
 }
+
+/* Global native dialog scroll-containment & stable fallback typography */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog:modal::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+html {
+  font-size-adjust: from-font;
+}
+
+.safe-area-px {
+  padding-inline-start: max(1rem, env(safe-area-inset-left));
+  padding-inline-end: max(1rem, env(safe-area-inset-right));
+}
+
+.safe-area-pb {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+/* Ensure long CJK book titles wrap cleanly without horizontal clipping at 320px */
+.cjk-wrap {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+

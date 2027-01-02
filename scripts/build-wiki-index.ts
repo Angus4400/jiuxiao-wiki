@@ -157,7 +157,12 @@ async function walkCanonImages(dir: string, publicRoot: string): Promise<Array<{
   for (const entry of entries) {
     const fullPath = path.join(dir, entry.name);
     if (entry.isDirectory()) {
-      if (entry.name.startsWith('.') || entry.name.includes('90_CANDIDATES_WIP')) continue;
+      if (
+        entry.name.startsWith('.') ||
+        entry.name.includes('90_CANDIDATES_WIP') ||
+        entry.name === 'derived' ||
+        entry.name === 'book-preview'
+      ) continue;
       const nested = await walkCanonImages(fullPath, publicRoot);
       files.push(...nested);
     } else if (entry.isFile()) {
@@ -362,9 +367,8 @@ function splitPrivateBody(body: string): { publicBody: string; privateBody: stri
     }
 
     if (inPrivate) {
-      if (PUBLIC_APPENDED_H2_ALLOWLIST_RE.test(line)) {
+      if (/<!--\s*visibility\s*:\s*public\s*-->/i.test(line)) {
         inPrivate = false;
-        publicLines.push(line);
         continue;
       }
       privateLines.push(line);
@@ -462,9 +466,16 @@ function splitMarkdownSections(markdown: string): Array<{ title: string; body: s
   return sections;
 }
 
-function classifySectionSpoilerTier(title: string, body: string): SpoilerTier {
-  if (/(?:永久代價|紅線（A｜不可撤銷）|結局|終局|終卷)/.test(title)) {
+function classifySectionSpoilerTier(title: string, body: string, defaultTier: SpoilerTier = 'safe'): SpoilerTier {
+  const dirMatch = body.match(/<!--\s*spoiler\s*:\s*(safe|prequel|main|sequel|endgame)\s*-->/i);
+  if (dirMatch) {
+    return dirMatch[1].toLowerCase() as SpoilerTier;
+  }
+  if (/(?:永久代價|紅線（A｜不可撤銷）|結局|終局|終卷|斷臂卡門|第三席|撤站秘密)/.test(title)) {
     return 'endgame';
+  }
+  if (/(?:後傳|卷一|卷二|未寄之海|無鎖極北|方案甲|方案乙|鎖骨|拔鎖|第四代生體|去向|清算|北航|探查揭示|跨紀元聯繫)/.test(title)) {
+    return 'sequel';
   }
   if (/(?:前傳|太玄紀元)/.test(title)) {
     return 'prequel';
@@ -475,7 +486,7 @@ function classifySectionSpoilerTier(title: string, body: string): SpoilerTier {
   if (ENDGAME_TEXT_RE.test(body) && /紅線|警告|定案/.test(title)) {
     return 'endgame';
   }
-  return 'safe';
+  return defaultTier;
 }
 
 function slugifySectionId(title: string, idx: number): string {
@@ -1025,7 +1036,7 @@ async function main(): Promise<void> {
     try {
       await access(path.join(outDataDir, 'wiki-index.json'));
       await access(path.join(outDataDir, 'graph-data.json'));
-      console.log('未偵測到本地 content/ 來源，沿用已淨化公開 JSON 索引（CI 模式）。');
+      console.log('未偵測到本地 content/ 來源，沿用已淨化公開 JSON 索引（CI 模式）並套用 data/canon-overrides/。');
       return;
     } catch {
       // No pre-built JSON found; fall through to normal empty build
@@ -1035,6 +1046,7 @@ async function main(): Promise<void> {
   const canonImages = await walkCanonImages(canonArtDir, publicRoot);
 
   let skippedPrivateFilesCount = 0;
+  let heldVisibilityCount = 0;
   let strippedPrivateSectionsCount = 0;
 
   interface TempEntryRecord {
@@ -1052,9 +1064,15 @@ async function main(): Promise<void> {
     const parsed = matter(preprocessed);
     const data = parsed.data as Record<string, unknown>;
 
-    const visibility = (asString(data.visibility) ?? 'public').toLowerCase();
+    const rawVis = asString(data.visibility);
+    const visibility = rawVis ? rawVis.trim().toLowerCase() : '';
     if (visibility === 'private') {
       skippedPrivateFilesCount++;
+      continue;
+    }
+    if (visibility !== 'public') {
+      heldVisibilityCount++;
+      console.warn(`[HOLD] 未明確標記 visibility: public，已扣留不發布：${path.relative(rootDir, filePath)} (visibility=${rawVis ?? 'missing'})`);
       continue;
     }
 
@@ -1461,6 +1479,7 @@ async function main(): Promise<void> {
     totalParsedEntries: entries.length,
     countsByPillar,
     skippedPrivateFilesCount,
+    heldVisibilityCount,
     skippedFolders: [...skippedFolders],
     strippedPrivateSectionsCount,
     matchedPortraitCount,

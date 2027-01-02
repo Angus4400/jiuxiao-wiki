@@ -1,31 +1,37 @@
 'use client';
 
+import { useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, Film, Images, Link2, Lock, Maximize2, Network, Swords } from 'lucide-react';
-import type { ArtifactVisual, GraphData, SceneItem, WikiCategoryKey, WikiEntry } from '@/lib/wiki-types';
+import { ArrowLeft, EyeOff, Film, Images, Link2, Lock, Maximize2, Network, Swords } from 'lucide-react';
+import type {
+  ArtifactVisual,
+  ImageDerivativeRecord,
+  SceneItem,
+  WikiCategoryKey,
+  WikiEntry,
+} from '@/lib/wiki-types';
+import type { LocalGraphDTO } from '@/lib/wiki-dto';
 import { EntryInfobox } from './EntryInfobox';
 import { HastRenderer } from './HastRenderer';
 import { SpoilerVeil } from './SpoilerVeil';
 import { LocalMiniGraph } from './LocalMiniGraph';
 import { PillarIcon, getPillarCssColor } from './PillarIcon';
 import { getCategoryQueryValue } from '@/lib/wiki-constants';
+import { ResponsiveImage } from './ResponsiveImage';
+import { ImageLightbox } from './ImageLightbox';
+import { BookmarkButton } from './BookmarkButton';
+import { isTierLockedForLevel, useSpoilerShield } from './SpoilerProvider';
 import type { EntrySummaryLite } from './WikiLinkChip';
 
-const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
-
-function resolveAssetSrc(imagePath: string): string {
-  const raw = imagePath.startsWith('/') ? `${BASE_PATH}${imagePath}` : imagePath;
-  return encodeURI(raw);
-}
-
 interface EntryViewProps {
-  entry: WikiEntry;
+  entry: Omit<WikiEntry, 'plainText'>;
   siblings: Array<{ id: string; name: string; seat?: number }>;
   entryMap: Record<string, EntrySummaryLite>;
-  graph: GraphData;
+  graph: LocalGraphDTO;
   authorMode: boolean;
   relatedArtifacts?: ArtifactVisual[];
   relatedScenes?: SceneItem[];
+  derivatives?: Record<string, ImageDerivativeRecord>;
 }
 
 export function EntryView({
@@ -36,19 +42,35 @@ export function EntryView({
   authorMode,
   relatedArtifacts = [],
   relatedScenes = [],
+  derivatives = {},
 }: EntryViewProps) {
+  const { level } = useSpoilerShield();
+  const [galleryLightbox, setGalleryLightbox] = useState<{
+    title: string;
+    caption?: string;
+    imagePath: string;
+    allowDownload: boolean;
+    badge: string;
+  } | null>(null);
+
   const accent = getPillarCssColor(entry.category);
+  const isScifi = entry.era.some((e) => e.includes('後傳'));
+  const badgeFallback =
+    entry.assetStatus === 'CANDIDATE'
+      ? '造型候選留存私人庫／待作者核准'
+      : entry.assetStatus === 'LEGACY'
+        ? '歷史封存舊圖'
+        : entry.assetStatus === 'LOCATION_REFERENCE'
+          ? '核定場景參考'
+          : '造型延伸圖鑑';
 
   return (
-    <div className="mx-auto max-w-[1400px] px-4 py-6 sm:px-6 lg:py-8">
+    <div data-era-theme={isScifi ? 'scifi' : 'wuxia'} className="mx-auto max-w-[1400px] px-4 py-6 sm:px-6 lg:py-8">
       {/* Breadcrumb */}
-      <nav aria-label="麵包屑導覽" className="mb-5 flex flex-wrap items-center gap-2 text-sm text-[var(--fg-secondary)]">
-        <Link
-          href="/"
-          className="inline-flex min-h-9 items-center gap-1.5 rounded-md pr-2 text-[var(--fg-secondary)] hover:text-[var(--accent-gold)]"
-        >
+      <nav aria-label="麵包屑導覽" className="mb-5 flex flex-wrap items-center gap-2 text-xs text-[var(--fg-secondary)] sm:text-sm">
+        <Link href="/" className="inline-flex min-h-9 items-center gap-1 rounded-md pr-1 hover:text-[var(--accent-gold)]">
           <ArrowLeft className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
-          <span>返回萬世藏經閣</span>
+          <span>首頁</span>
         </Link>
         <span aria-hidden="true" className="text-[var(--fg-muted)]">/</span>
         <Link
@@ -62,9 +84,9 @@ export function EntryView({
         <span className="font-medium text-[var(--fg-primary)]">{entry.name}</span>
       </nav>
 
-      {/* Desktop 3-Column Encyclopedia Layout / Mobile Single Column */}
-      <div className="grid grid-cols-1 gap-8 xl:grid-cols-[240px_minmax(0,1fr)_320px]">
-        {/* Left Rail: TOC & Pillar Index (Desktop only) */}
+      {/* Single-mount responsive 3-column layout (zero duplicate EntryInfobox or LocalMiniGraph!) */}
+      <div className="grid grid-cols-1 gap-8 xl:grid-cols-[230px_minmax(0,1fr)_320px]">
+        {/* Left Rail: TOC & Pillar Index (Desktop) */}
         <aside aria-label="條目導覽與同組索引" className="hidden xl:block">
           <div className="sticky top-24 space-y-6">
             {entry.sections.length > 0 && (
@@ -73,29 +95,20 @@ export function EntryView({
                 <ul className="space-y-1.5 text-sm">
                   {entry.sections.map((sec) => (
                     <li key={sec.id}>
-                      <a
-                        href={`#${sec.id}`}
-                        className="block rounded px-2 py-1 text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--accent-gold)]"
-                      >
+                      <a href={`#${sec.id}`} className="block rounded px-2 py-1 text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--accent-gold)]">
                         {sec.title}
                       </a>
                     </li>
                   ))}
                   {entry.gallery && entry.gallery.length > 0 && (
                     <li>
-                      <a
-                        href="#extended-gallery"
-                        className="block rounded px-2 py-1 text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--accent-gold)]"
-                      >
+                      <a href="#extended-gallery" className="block rounded px-2 py-1 text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--accent-gold)]">
                         延伸圖鑑（{entry.gallery.length}）
                       </a>
                     </li>
                   )}
                   <li>
-                    <a
-                      href="#backlinks-section"
-                      className="block rounded px-2 py-1 text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--accent-gold)]"
-                    >
+                    <a href="#backlinks-section" className="block rounded px-2 py-1 text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--accent-gold)]">
                       反向連結（{entry.backlinks.length}）
                     </a>
                   </li>
@@ -108,7 +121,7 @@ export function EntryView({
                 <PillarIcon category={entry.category} className="h-4 w-4" />
                 <span>{entry.group}</span>
               </p>
-              <ul className="space-y-1 text-sm">
+              <ul className="max-h-[420px] space-y-1 overflow-y-auto text-sm">
                 {siblings.map((sib) => {
                   const isCurrent = sib.id === entry.id;
                   return (
@@ -136,33 +149,51 @@ export function EntryView({
           </div>
         </aside>
 
+        {/* Right Rail (single mount! Appears FIRST on mobile, col 3 on xl desktop) */}
+        <div className="order-1 xl:order-3">
+          <div className="space-y-5 xl:sticky xl:top-24">
+            <EntryInfobox entry={entry} derivatives={derivatives} />
+            <LocalMiniGraph centerId={entry.id} centerName={entry.name} graph={graph} />
+          </div>
+        </div>
+
         {/* Center Article */}
-        <article className="min-w-0">
+        <article className="order-2 min-w-0">
           <header className="mb-6 border-b border-[var(--border-subtle)] pb-5">
-            <div className="flex flex-wrap items-center gap-2.5 text-xs">
-              <span className="font-mono-id rounded bg-[var(--bg-elevated)] px-2 py-0.5 text-[var(--fg-secondary)]">
-                {entry.id}
-              </span>
-              <span className="inline-flex items-center gap-1 font-medium" style={{ color: accent }}>
-                <PillarIcon category={entry.category} className="h-3.5 w-3.5" />
-                <span>{entry.group}</span>
-              </span>
-              {entry.era.map((era) => (
-                <span key={era} className="rounded bg-[var(--bg-elevated)] px-2 py-0.5 text-[var(--fg-secondary)]">
-                  {era}
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center gap-2 text-xs">
+                <span className="font-mono-id rounded bg-[var(--bg-elevated)] px-2 py-0.5 text-[var(--fg-secondary)]">
+                  {entry.id}
                 </span>
-              ))}
-              {entry.artStatus && (
-                <span
-                  className={
-                    entry.assetStatus === 'LEGACY'
-                      ? 'rounded border border-slate-500/40 bg-slate-500/10 px-2 py-0.5 font-medium text-[var(--fg-secondary)]'
-                      : 'rounded border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-2 py-0.5 font-medium text-[var(--accent-gold)]'
-                  }
-                >
-                  {entry.artStatus}
+                <span className="inline-flex items-center gap-1 font-medium" style={{ color: accent }}>
+                  <PillarIcon category={entry.category} className="h-3.5 w-3.5" />
+                  <span>{entry.group}</span>
                 </span>
-              )}
+                {entry.era.map((era) => (
+                  <span key={era} className="rounded bg-[var(--bg-elevated)] px-2 py-0.5 text-[var(--fg-secondary)]">
+                    {era}
+                  </span>
+                ))}
+                {entry.artStatus && (
+                  <span
+                    className={
+                      entry.assetStatus === 'LEGACY'
+                        ? 'rounded border border-slate-500/40 bg-slate-500/10 px-2 py-0.5 font-medium text-[var(--fg-secondary)]'
+                        : 'rounded border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-2 py-0.5 font-medium text-[var(--accent-gold)]'
+                    }
+                  >
+                    {entry.artStatus}
+                  </span>
+                )}
+              </div>
+              <BookmarkButton
+                id={entry.id}
+                title={entry.name}
+                href={`/entry/${entry.id}/`}
+                kind="entry"
+                era={entry.era[0]}
+                trackLastRead
+              />
             </div>
 
             <h1 className="mt-3 font-display text-[clamp(1.9rem,1.5rem+1.6vw,2.75rem)] font-black leading-tight text-[var(--fg-primary)]">
@@ -189,9 +220,6 @@ export function EntryView({
             )}
           </header>
 
-          {/* Mobile collapsible Infobox */}
-          <EntryInfobox entry={entry} mobileOnly />
-
           {/* Public Sections */}
           <div className="space-y-8">
             {entry.sections.map((section) => (
@@ -201,10 +229,15 @@ export function EntryView({
                 </h2>
                 <SpoilerVeil
                   tier={section.spoilerTier}
+                  revealKey={`entry-${entry.id}-${section.id}`}
                   label={
                     section.spoilerTier === 'endgame'
                       ? `「${section.title}」含終卷或不可撤銷紅線劇透`
-                      : `「${section.title}」含正傳核心劇情資訊`
+                      : section.spoilerTier === 'sequel'
+                        ? `「${section.title}」含後傳劇情細節`
+                        : section.spoilerTier === 'main'
+                          ? `「${section.title}」含正傳核心劇情資訊`
+                          : `「${section.title}」含前傳劇情資訊`
                   }
                 >
                   <div className="wiki-prose">
@@ -215,7 +248,7 @@ export function EntryView({
             ))}
           </div>
 
-          {/* Inline Extended Gallery (e.g. 冷油影衛 M08 / M09 / M10) */}
+          {/* Inline Extended Gallery (accurate role/status labels, NO hardcoded candidate badge) */}
           {entry.gallery && entry.gallery.length > 0 && (
             <section
               id="extended-gallery"
@@ -223,67 +256,55 @@ export function EntryView({
               className="mt-10 scroll-mt-24 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 sm:p-5"
             >
               <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border-subtle)] pb-3">
-                <h2
-                  id="extended-gallery-heading"
-                  className="inline-flex items-center gap-2 font-display text-lg font-bold text-[var(--fg-primary)] sm:text-xl"
-                >
+                <h2 id="extended-gallery-heading" className="inline-flex items-center gap-2 font-display text-lg font-bold text-[var(--fg-primary)] sm:text-xl">
                   <Images className="h-5 w-5 text-[var(--accent-gold)]" strokeWidth={1.75} aria-hidden="true" />
-                  <span>延伸圖鑑</span>
+                  <span>延伸形態與造型圖鑑</span>
                 </h2>
-                <span className="rounded border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-2.5 py-0.5 text-xs font-medium text-[var(--accent-gold)]">
-                  {entry.artStatus ?? '造型候選／待作者裁決'}
+                <span className="rounded border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-2.5 py-0.5 text-xs font-medium text-[var(--fg-secondary)]">
+                  {entry.artStatus ?? badgeFallback}
                 </span>
               </div>
               <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
                 {entry.gallery.map((img) => {
-                  const src = resolveAssetSrc(img.imagePath);
-                  const altText = `${img.title}（${entry.artStatus ?? '造型候選／待作者裁決'}）`;
+                  const roleBadge = img.roleLabel ?? badgeFallback;
                   return (
-                    <figure
-                      key={img.filename}
-                      className="flex flex-col overflow-hidden rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)]"
-                    >
+                    <figure key={img.filename} className="flex flex-col overflow-hidden rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)]">
                       <div className="relative bg-[var(--bg-canvas)]">
-                        <img
-                          src={src}
-                          alt={altText}
+                        <ResponsiveImage
+                          src={img.imagePath}
+                          derivative={derivatives[img.imagePath] ?? null}
+                          alt={`${img.title}（${roleBadge}）`}
+                          sizes="(max-width: 768px) 94vw, 380px"
                           className="h-auto max-h-[460px] w-full object-contain"
-                          loading="lazy"
-                          decoding="async"
                         />
-                        <a
-                          href={src}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          aria-label={`在新分頁開啟「${img.title}」高畫質原圖`}
-                          title="檢視高畫質原圖"
-                          className="transition-surface absolute top-2 right-2 inline-flex min-h-9 items-center gap-1 rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)]/90 px-2.5 py-1 text-xs font-medium text-[var(--fg-primary)] backdrop-blur-xs hover:bg-[var(--bg-elevated)] hover:text-[var(--accent-gold)]"
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setGalleryLightbox({
+                              title: img.title,
+                              caption: img.caption,
+                              imagePath: img.imagePath,
+                              allowDownload:
+                                entry.assetStatus === 'CANON' ||
+                                entry.assetStatus === 'LOCATION_REFERENCE',
+                              badge: roleBadge,
+                            })
+                          }
+                          aria-label={`放大檢視「${img.title}」`}
+                          className="transition-surface absolute top-2 right-2 inline-flex min-h-10 items-center gap-1 rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)]/92 px-2.5 py-1 text-xs font-medium text-[var(--fg-primary)] backdrop-blur-xs hover:text-[var(--accent-gold)]"
                         >
                           <Maximize2 className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
-                          <span>檢視原圖</span>
-                        </a>
+                          <span>放大</span>
+                        </button>
                       </div>
                       <figcaption className="flex flex-1 flex-col gap-1.5 border-t border-[var(--border-subtle)] p-3.5">
                         <div className="flex flex-wrap items-center justify-between gap-2">
-                          <span className="font-display text-base font-bold text-[var(--fg-primary)]">
-                            {img.title}
+                          <span className="font-display text-base font-bold text-[var(--fg-primary)]">{img.title}</span>
+                          <span className="rounded bg-[var(--bg-elevated)] px-2 py-0.5 text-[0.7rem] text-[var(--fg-secondary)]">
+                            {roleBadge}
                           </span>
-                          <div className="flex flex-wrap items-center gap-1.5">
-                            {img.roleLabel && (
-                              <span className="rounded bg-[var(--bg-elevated)] px-2 py-0.5 text-[0.7rem] text-[var(--fg-secondary)]">
-                                {img.roleLabel}
-                              </span>
-                            )}
-                            <span className="rounded border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-2 py-0.5 text-[0.7rem] font-medium text-[var(--accent-gold)]">
-                              造型候選／待作者裁決
-                            </span>
-                          </div>
                         </div>
-                        {img.caption && (
-                          <p className="text-xs leading-relaxed text-[var(--fg-secondary)]">
-                            {img.caption}
-                          </p>
-                        )}
+                        {img.caption && <p className="text-xs leading-relaxed text-[var(--fg-secondary)]">{img.caption}</p>}
                       </figcaption>
                     </figure>
                   );
@@ -292,27 +313,19 @@ export function EntryView({
             </section>
           )}
 
-          {/* Author Private Mode Section (STRICTLY only rendered if NEXT_PUBLIC_AUTHOR_MODE=true at build time) */}
+          {/* Author Private Mode Section */}
           {authorMode && entry.privateSections && entry.privateSections.length > 0 && (
-            <section
-              aria-label="作者私密區"
-              className="mt-10 rounded-xl border border-[var(--private-crimson)] bg-[var(--private-bg)] p-5"
-            >
+            <section aria-label="作者私密區" className="mt-10 rounded-xl border border-[var(--private-crimson)] bg-[var(--private-bg)] p-5">
               <div className="mb-4 flex flex-wrap items-center gap-2">
                 <span className="inline-flex items-center gap-1.5 rounded border border-[var(--private-crimson)] px-2.5 py-0.5 text-xs font-bold text-[var(--private-crimson)]">
                   <Lock className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
                   <span>作者私密區</span>
                 </span>
-                <span className="text-xs text-[var(--fg-secondary)]">
-                  此區塊僅於本地 NEXT_PUBLIC_AUTHOR_MODE=true 時呈現，公開建置絕不輸出。
-                </span>
               </div>
               <div className="space-y-5">
                 {entry.privateSections.map((psec) => (
                   <div key={psec.id}>
-                    <h3 className="mb-2 font-display text-lg font-bold text-[var(--fg-primary)]">
-                      {psec.title}
-                    </h3>
+                    <h3 className="mb-2 font-display text-lg font-bold text-[var(--fg-primary)]">{psec.title}</h3>
                     <div className="wiki-prose">
                       <HastRenderer nodes={psec.children} entryMap={entryMap} />
                     </div>
@@ -322,146 +335,112 @@ export function EntryView({
             </section>
           )}
 
-          {/* Related Weapons & Artifacts Preview Cards */}
+          {/* Related Weapons & Artifacts */}
           {relatedArtifacts.length > 0 && (
-            <section
-              aria-labelledby="related-artifacts-heading"
-              className="mt-10 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 sm:p-5"
-            >
+            <section aria-labelledby="related-artifacts-heading" className="mt-10 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 sm:p-5">
               <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-                <h2
-                  id="related-artifacts-heading"
-                  className="inline-flex items-center gap-2 font-display text-base font-bold text-[var(--fg-primary)] sm:text-lg"
-                >
+                <h2 id="related-artifacts-heading" className="inline-flex items-center gap-2 font-display text-base font-bold text-[var(--fg-primary)] sm:text-lg">
                   <Swords className="h-4 w-4 text-[var(--accent-gold)]" strokeWidth={1.75} aria-hidden="true" />
                   <span>隨身佩兵／核心信物圖鑑</span>
                 </h2>
-                <Link
-                  href="/#artifact-gallery"
-                  className="text-xs font-medium text-[var(--accent-gold)] underline-offset-4 hover:underline"
-                >
+                <Link href="/codex/?category=artifact" className="text-xs font-medium text-[var(--accent-gold)] underline-offset-4 hover:underline">
                   瀏覽完整器物圖鑑
                 </Link>
               </div>
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                {relatedArtifacts.map((item) => {
-                  const src = resolveAssetSrc(item.imagePath);
-                  return (
-                    <div
-                      key={item.id}
-                      className="flex items-start gap-3.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3"
+                {relatedArtifacts.map((item) => (
+                  <div key={item.id} className="flex items-start gap-3.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setGalleryLightbox({
+                          title: item.title,
+                          caption: item.caption,
+                          imagePath: item.imagePath,
+                          allowDownload: true,
+                          badge: item.groupLabel,
+                        })
+                      }
+                      aria-label={`放大檢視「${item.title}」`}
+                      className="group relative aspect-square w-20 shrink-0 overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)]"
                     >
-                      <a
-                        href={src}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={`在新分頁開啟「${item.title}」高畫質原圖`}
-                        className="group relative aspect-square w-20 shrink-0 overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)]"
-                      >
-                        <img
-                          src={src}
-                          alt={`${item.title}（${item.ownerLabel}）官方器物定妝圖`}
-                          className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                        <span
-                          className="absolute right-1 bottom-1 inline-flex h-5 w-5 items-center justify-center rounded bg-[var(--bg-surface)]/85 text-[var(--fg-primary)] opacity-80 group-hover:text-[var(--accent-gold)]"
-                          aria-hidden="true"
-                        >
-                          <Maximize2 className="h-3 w-3" strokeWidth={1.75} />
-                        </span>
-                      </a>
-                      <div className="min-w-0 flex-1 space-y-1">
-                        <div className="flex flex-wrap items-center justify-between gap-1">
-                          <h3 className="font-display text-sm font-bold text-[var(--fg-primary)] sm:text-base">
-                            {item.title}
-                          </h3>
-                          <span className="rounded bg-[var(--bg-elevated)] px-1.5 py-0.5 text-[0.7rem] text-[var(--fg-secondary)]">
-                            {item.eraLabel}
-                          </span>
-                        </div>
-                        <p className="text-xs leading-relaxed text-[var(--fg-secondary)]">
-                          {item.caption}
-                        </p>
-                        <div className="flex flex-wrap items-center gap-3 pt-0.5 text-xs">
-                          <a
-                            href={src}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="font-medium text-[var(--fg-muted)] underline-offset-4 hover:text-[var(--accent-gold)] hover:underline"
-                          >
-                            檢視原圖
-                          </a>
-                          {item.linkedEntryId && item.linkedEntryId !== entry.id && (
-                            <Link
-                              href={`/entry/${item.linkedEntryId}/`}
-                              prefetch={false}
-                              className="font-medium text-[var(--accent-gold)] underline-offset-4 hover:underline"
-                            >
-                              查看器物詳情（{item.linkedEntryId}）
-                            </Link>
-                          )}
-                        </div>
+                      <ResponsiveImage
+                        src={item.imagePath}
+                        derivative={derivatives[item.imagePath] ?? null}
+                        alt={`${item.title}（${item.ownerLabel}）器物圖鑑`}
+                        sizes="80px"
+                        className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </button>
+                    <div className="min-w-0 flex-1 space-y-1">
+                      <div className="flex flex-wrap items-center justify-between gap-1">
+                        <h3 className="font-display text-sm font-bold text-[var(--fg-primary)]">{item.title}</h3>
+                        <span className="rounded bg-[var(--bg-elevated)] px-1.5 py-0.5 text-[0.7rem] text-[var(--fg-secondary)]">{item.eraLabel}</span>
                       </div>
+                      <p className="text-xs leading-relaxed text-[var(--fg-secondary)]">{item.caption}</p>
+                      {item.linkedEntryId && item.linkedEntryId !== entry.id && (
+                        <Link href={`/entry/${item.linkedEntryId}/`} prefetch={false} className="text-xs font-medium text-[var(--accent-gold)] underline-offset-4 hover:underline">
+                          查看器物詳情（{item.linkedEntryId}）
+                        </Link>
+                      )}
                     </div>
-                  );
-                })}
+                  </div>
+                ))}
               </div>
             </section>
           )}
 
-          {/* Related Cinematic Scenes Gallery Strip */}
+          {/* Related Cinematic Scenes (SHIELDED by SpoilerProvider!) */}
           {relatedScenes.length > 0 && (
-            <section
-              aria-labelledby="related-scenes-heading"
-              className="mt-10 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 sm:p-5"
-            >
+            <section aria-labelledby="related-scenes-heading" className="mt-10 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 sm:p-5">
               <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-                <h2
-                  id="related-scenes-heading"
-                  className="inline-flex items-center gap-2 font-display text-base font-bold text-[var(--fg-primary)] sm:text-lg"
-                >
+                <h2 id="related-scenes-heading" className="inline-flex items-center gap-2 font-display text-base font-bold text-[var(--fg-primary)] sm:text-lg">
                   <Film className="h-4 w-4 text-[var(--accent-gold)]" strokeWidth={1.75} aria-hidden="true" />
                   <span>關聯電影場景畫廊（{relatedScenes.length}）</span>
                 </h2>
-                <Link
-                  href="/scenes/"
-                  className="text-xs font-medium text-[var(--accent-gold)] underline-offset-4 hover:underline"
-                >
+                <Link href="/scenes/" className="text-xs font-medium text-[var(--accent-gold)] underline-offset-4 hover:underline">
                   瀏覽完整場景畫廊
                 </Link>
               </div>
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                 {relatedScenes.map((scene) => {
                   if (!scene.imagePath) return null;
-                  const src = resolveAssetSrc(scene.imagePath);
-                  const isSciFi = scene.theme === 'scifi';
+                  const locked = isTierLockedForLevel(level, scene.spoilerTier);
+                  const isSciFiScene = scene.theme === 'scifi';
                   return (
                     <Link
                       key={scene.id}
                       href={`/scenes/?era=${scene.era}&scene=${encodeURIComponent(scene.id)}`}
                       className={`transition-surface group flex flex-col overflow-hidden rounded-lg border bg-[var(--bg-canvas)] ${
-                        isSciFi
+                        isSciFiScene
                           ? 'border-[var(--scifi-border)] hover:border-[var(--scifi-border-strong)]'
                           : 'border-[var(--border-subtle)] hover:border-[var(--border-strong)]'
                       }`}
                     >
-                      <div className="aspect-video w-full overflow-hidden bg-black/20">
-                        <img
-                          src={src}
-                          alt={`${scene.title}（${scene.eraLabel}）`}
-                          className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]"
-                          loading="lazy"
-                          decoding="async"
-                        />
+                      <div className="relative aspect-video w-full overflow-hidden bg-[#0b0e14]">
+                        {locked ? (
+                          <div className="flex h-full w-full flex-col items-center justify-center gap-1.5 bg-[var(--bg-elevated)] p-3 text-center text-xs text-[var(--fg-secondary)]">
+                            <EyeOff className="h-4 w-4 text-[var(--accent-gold)]" strokeWidth={1.75} aria-hidden="true" />
+                            <span>場景畫面已依閱讀進度遮蔽</span>
+                          </div>
+                        ) : (
+                          <ResponsiveImage
+                            src={scene.imagePath}
+                            derivative={derivatives[scene.imagePath] ?? null}
+                            alt={`${scene.title}（${scene.eraLabel}）`}
+                            sizes="(max-width: 640px) 94vw, 380px"
+                            className={`h-full w-full ${
+                              scene.aspectOrientation === 'portrait' ? 'object-contain' : 'object-cover'
+                            } transition-transform duration-300 group-hover:scale-[1.03]`}
+                          />
+                        )}
                       </div>
                       <div className="space-y-0.5 p-3">
-                        <p className={`text-[0.7rem] font-medium ${isSciFi ? 'text-[var(--scifi-accent)]' : 'text-[var(--accent-gold)]'}`}>
-                          {[scene.eraLabel, scene.chapter].filter(Boolean).join(' · ')}
+                        <p className={`text-[0.7rem] font-medium ${isSciFiScene ? 'text-[var(--scifi-accent)]' : 'text-[var(--accent-gold)]'}`}>
+                          {[scene.eraLabel, locked ? '章節已遮蔽' : scene.chapter].filter(Boolean).join(' · ')}
                         </p>
                         <p className="truncate font-display text-sm font-bold text-[var(--fg-primary)]">
-                          {scene.title}
+                          {locked ? '（劇情場景已遮蔽）' : scene.title}
                         </p>
                       </div>
                     </Link>
@@ -483,21 +462,14 @@ export function EntryView({
             </section>
           )}
 
-          {/* Automatic Backlinks Section */}
-          <section
-            id="backlinks-section"
-            aria-labelledby="backlinks-heading"
-            className="mt-10 scroll-mt-24 border-t border-[var(--border-subtle)] pt-8"
-          >
+          {/* Backlinks */}
+          <section id="backlinks-section" aria-labelledby="backlinks-heading" className="mt-10 scroll-mt-24 border-t border-[var(--border-subtle)] pt-8">
             <div className="mb-4 flex items-center justify-between gap-2">
               <h2 id="backlinks-heading" className="inline-flex items-center gap-2 font-display text-xl font-bold text-[var(--fg-primary)]">
                 <Link2 className="h-5 w-5 text-[var(--accent-gold)]" strokeWidth={1.75} aria-hidden="true" />
                 <span>反向連結（誰提到此條目）</span>
               </h2>
-              <Link
-                href={`/graph/?focus=${encodeURIComponent(entry.id)}`}
-                className="inline-flex items-center gap-1 text-xs font-medium text-[var(--accent-gold)] underline-offset-4 hover:underline"
-              >
+              <Link href={`/graph/?focus=${encodeURIComponent(entry.id)}`} className="inline-flex min-h-9 items-center gap-1 text-xs font-medium text-[var(--accent-gold)] underline-offset-4 hover:underline">
                 <Network className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
                 <span>圖譜檢視</span>
               </Link>
@@ -519,37 +491,31 @@ export function EntryView({
                       className="transition-surface flex flex-col gap-1.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3.5 hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)]"
                     >
                       <div className="flex items-center justify-between gap-2">
-                        <span className="font-display text-base font-bold text-[var(--fg-primary)]">
-                          {bl.sourceName}
-                        </span>
-                        <span className="font-mono-id text-xs" style={{ color: blColor }}>
-                          {bl.sourceId}
-                        </span>
+                        <span className="font-display text-base font-bold text-[var(--fg-primary)]">{bl.sourceName}</span>
+                        <span className="font-mono-id text-xs" style={{ color: blColor }}>{bl.sourceId}</span>
                       </div>
-                      <p className="line-clamp-2 text-xs leading-relaxed text-[var(--fg-secondary)]">
-                        {bl.snippet}
-                      </p>
+                      <p className="line-clamp-2 text-xs leading-relaxed text-[var(--fg-secondary)]">{bl.snippet}</p>
                     </Link>
                   );
                 })}
               </div>
             )}
           </section>
-
-          {/* Mobile Local Mini-Graph */}
-          <div className="mt-8 xl:hidden">
-            <LocalMiniGraph centerId={entry.id} centerName={entry.name} graph={graph} />
-          </div>
         </article>
-
-        {/* Right Rail: Infobox & Local Mini-Graph (Desktop only) */}
-        <div className="hidden xl:block">
-          <div className="sticky top-24 space-y-5">
-            <EntryInfobox entry={entry} />
-            <LocalMiniGraph centerId={entry.id} centerName={entry.name} graph={graph} />
-          </div>
-        </div>
       </div>
+
+      <ImageLightbox
+        open={Boolean(galleryLightbox)}
+        onClose={() => setGalleryLightbox(null)}
+        title={galleryLightbox?.title ?? ''}
+        caption={galleryLightbox?.caption}
+        badges={galleryLightbox ? [galleryLightbox.badge] : []}
+        imagePath={galleryLightbox?.imagePath ?? null}
+        assetStatus={galleryLightbox?.allowDownload ? 'CANON' : 'CANDIDATE'}
+        allowDownload={Boolean(galleryLightbox?.allowDownload)}
+        downloadFilename={galleryLightbox?.imagePath.split('/').pop()}
+        theme={isScifi ? 'scifi' : 'wuxia'}
+      />
     </div>
   );
 }

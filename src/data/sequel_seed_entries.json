@@ -15,19 +15,36 @@
     {
       "id": "CHAR_104",
       "name": "陳國棟",
-      "aliases": ["陳總幹事", "老碼頭工會總幹事"],
+      "aliases": [
+        "陳總幹事",
+        "老碼頭工會總幹事"
+      ],
       "category": "featured_character",
       "rawCategory": "featured_character",
       "group": "重點人物",
-      "era": ["後傳"],
-      "attributes": ["純血肉", "工會", "潮下舊港"],
+      "era": [
+        "後傳"
+      ],
+      "attributes": [
+        "純血肉",
+        "工會",
+        "潮下舊港"
+      ],
       "faction": "潮下舊港老碼頭工會",
       "region": "潮下舊港",
       "firstAppearance": "後傳《未寄之海》／《無鎖極北》",
       "status": "在世",
       "palette": [],
-      "tags": ["後傳", "未寄之海", "無鎖極北", "潮下舊港", "工會"],
-      "sources": ["後傳《未寄之海》（Undelivered）與卷二《無鎖極北》（Unchained North）公開正史摘要"],
+      "tags": [
+        "後傳",
+        "未寄之海",
+        "無鎖極北",
+        "潮下舊港",
+        "工會"
+      ],
+      "sources": [
+        "後傳《未寄之海》（Undelivered）與卷二《無鎖極北》（Unchained North）公開正史摘要"
+      ],
       "updated": "2027-01-02",
       "summary": "潮下舊港老碼頭工會總幹事，長期協調底層港工配藥、停機戒斷與海上補給航線，在風雨與停網衝擊下守住碼頭人情與秩序。",
       "monogram": "國棟",
@@ -56,14 +73,20 @@
                   "type": "element",
                   "tagName": "li",
                   "children": [
-                    { "type": "text", "value": "在《未寄之海》（Undelivered）與《無鎖極北》（Unchained North）期間，負責協調港工戒斷期互助、物資分配與往返海島的民用船班。" }
+                    {
+                      "type": "text",
+                      "value": "在《未寄之海》（Undelivered）與《無鎖極北》（Unchained North）期間，負責協調港工戒斷期互助、物資分配與往返海島的民用船班。"
+                    }
                   ]
                 },
                 {
                   "type": "element",
                   "tagName": "li",
                   "children": [
-                    { "type": "text", "value": "面對上層雲幕體系與突發斷網，始終以「活人先要撐過這個冬天」作為碼頭議事原則。" }
+                    {
+                      "type": "text",
+                      "value": "面對上層雲幕體系與突發斷網，始終以「活人先要撐過這個冬天」作為碼頭議事原則。"
+                    }
                   ]
                 }
               ]
@@ -72,26 +95,48 @@
         }
       ],
       "outgoingLinks": [
-        { "targetId": "LOC_035", "label": "潮下舊港", "exists": true },
-        { "targetId": "CHAR_091", "label": "江若岑", "exists": true }
+        {
+          "targetId": "LOC_035",
+          "label": "潮下舊港",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_091",
+          "label": "江若岑",
+          "exists": true
+        }
       ]
     },
     {
       "id": "CHAR_105",
       "name": "馬泰奧・羅西",
       "englishName": "Matteo Rossi",
-      "aliases": ["Matteo Rossi", "馬泰奧"],
+      "aliases": [
+        "Matteo Rossi",
+        "馬泰奧"
+      ],
       "category": "featured_character",
       "rawCategory": "featured_character",
       "group": "重點人物",
-      "era": ["後傳"],
-      "attributes": ["後傳群像", "海港與遠洋"],
+      "era": [
+        "後傳"
+      ],
+      "attributes": [
+        "後傳群像",
+        "海港與遠洋"
+      ],
       "region": "潮下舊港／新自由城",
       "firstAppearance": "後傳《無鎖極北》",
       "status": "在世",
       "palette": [],
-      "tags": ["後傳", "無鎖極北", "關鍵群像"],
-      "sources": ["後傳卷二《無鎖極北》（Unchained North）公開正史摘要"],
+      "tags": [
+        "後傳",
+        "無鎖極北",
+        "關鍵群像"
+      ],
+      "sources": [
+        "後傳卷二《無鎖極北》（Unchained North）公開正史摘要"
+      ],
       "updated": "2027-01-02",
       "summary": "後傳《無鎖極北》（Unchained North）關鍵群像人物，活躍於舊港與海上自治群島航線，見證方案乙落地後的基層流動與信任重建。",
       "monogram": "羅西",
@@ -116,25 +161,43 @@
         }
       ],
       "outgoingLinks": [
-        { "targetId": "LOC_038", "label": "新自由城海上自治群島", "exists": true }
+        {
+          "targetId": "LOC_038",
+          "label": "新自由城海上自治群島",
+          "exists": true
+        }
       ]
     },
     {
       "id": "CHAR_106",
       "name": "漢娜・奧卡福",
       "englishName": "Hannah Okafor",
-      "aliases": ["Hannah Okafor", "漢娜"],
+      "aliases": [
+        "Hannah Okafor",
+        "漢娜"
+      ],
       "category": "featured_character",
       "rawCategory": "featured_character",
       "group": "重點人物",
-      "era": ["後傳"],
-      "attributes": ["後傳群像", "醫療與照護"],
+      "era": [
+        "後傳"
+      ],
+      "attributes": [
+        "後傳群像",
+        "醫療與照護"
+      ],
       "region": "潮下舊港／新自由城",
       "firstAppearance": "後傳《無鎖極北》",
       "status": "在世",
       "palette": [],
-      "tags": ["後傳", "無鎖極北", "關鍵群像"],
-      "sources": ["後傳卷二《無鎖極北》（Unchained North）公開正史摘要"],
+      "tags": [
+        "後傳",
+        "無鎖極北",
+        "關鍵群像"
+      ],
+      "sources": [
+        "後傳卷二《無鎖極北》（Unchained North）公開正史摘要"
+      ],
       "updated": "2027-01-02",
       "summary": "後傳《無鎖極北》（Unchained North）關鍵群像人物，於戒斷之冬與極北危機前後承擔關鍵的協作與紀錄職責。",
       "monogram": "卡福",
@@ -159,25 +222,43 @@
         }
       ],
       "outgoingLinks": [
-        { "targetId": "LOC_035", "label": "潮下舊港", "exists": true }
+        {
+          "targetId": "LOC_035",
+          "label": "潮下舊港",
+          "exists": true
+        }
       ]
     },
     {
       "id": "CHAR_107",
       "name": "卡洛斯・門多薩",
       "englishName": "Carlos Mendoza",
-      "aliases": ["Carlos Mendoza", "卡洛斯"],
+      "aliases": [
+        "Carlos Mendoza",
+        "卡洛斯"
+      ],
       "category": "featured_character",
       "rawCategory": "featured_character",
       "group": "重點人物",
-      "era": ["後傳"],
-      "attributes": ["後傳群像", "航海與後勤"],
+      "era": [
+        "後傳"
+      ],
+      "attributes": [
+        "後傳群像",
+        "航海與後勤"
+      ],
       "region": "潮下舊港／北洋航線",
       "firstAppearance": "後傳《無鎖極北》",
       "status": "在世",
       "palette": [],
-      "tags": ["後傳", "無鎖極北", "關鍵群像"],
-      "sources": ["後傳卷二《無鎖極北》（Unchained North）公開正史摘要"],
+      "tags": [
+        "後傳",
+        "無鎖極北",
+        "關鍵群像"
+      ],
+      "sources": [
+        "後傳卷二《無鎖極北》（Unchained North）公開正史摘要"
+      ],
       "updated": "2027-01-02",
       "summary": "後傳《無鎖極北》（Unchained North）關鍵群像人物，連結潮下舊港與北航遠洋線，於風暴與白霧航程中維持人情與實務判斷。",
       "monogram": "多薩",
@@ -202,26 +283,47 @@
         }
       ],
       "outgoingLinks": [
-        { "targetId": "LOC_035", "label": "潮下舊港", "exists": true }
+        {
+          "targetId": "LOC_035",
+          "label": "潮下舊港",
+          "exists": true
+        }
       ]
     },
     {
       "id": "CHAR_108",
       "name": "馬格納斯",
       "englishName": "Magnus",
-      "aliases": ["遠古十席・第三席", "第三席・馬格納斯", "Magnus"],
+      "aliases": [
+        "遠古十席・第三席",
+        "第三席・馬格納斯",
+        "Magnus"
+      ],
       "category": "featured_character",
       "rawCategory": "featured_character",
       "group": "重點人物",
-      "era": ["後傳"],
-      "attributes": ["遠古十席", "極北", "無鎖極北"],
+      "era": [
+        "後傳"
+      ],
+      "attributes": [
+        "遠古十席",
+        "極北",
+        "無鎖極北"
+      ],
       "faction": "遠古十席",
       "region": "極北冰下十柱巨殿",
       "firstAppearance": "後傳《無鎖極北》第 21 章",
       "status": "待揭曉",
       "palette": [],
-      "tags": ["後傳", "無鎖極北", "遠古十席", "極北"],
-      "sources": ["後傳卷二《無鎖極北》（Unchained North）公開正史摘要"],
+      "tags": [
+        "後傳",
+        "無鎖極北",
+        "遠古十席",
+        "極北"
+      ],
+      "sources": [
+        "後傳卷二《無鎖極北》（Unchained North）公開正史摘要"
+      ],
       "updated": "2027-01-02",
       "summary": "遠古十席之第三席，於後傳卷二《無鎖極北》（Unchained North）第 21 章正式現身，與第五席素管事及極北冰下十柱巨殿的古老議席脈絡緊密相連。",
       "monogram": "納斯",
@@ -243,8 +345,16 @@
                 {
                   "type": "element",
                   "tagName": "wikilink",
-                  "properties": { "dataId": "CHAR_017", "dataLabel": "素管事" },
-                  "children": [{ "type": "text", "value": "素管事" }]
+                  "properties": {
+                    "dataId": "CHAR_017",
+                    "dataLabel": "素管事"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "素管事"
+                    }
+                  ]
                 },
                 {
                   "type": "text",
@@ -271,8 +381,16 @@
                 {
                   "type": "element",
                   "tagName": "wikilink",
-                  "properties": { "dataId": "LOC_042", "dataLabel": "極北冰下十柱巨殿" },
-                  "children": [{ "type": "text", "value": "極北冰下十柱巨殿" }]
+                  "properties": {
+                    "dataId": "LOC_042",
+                    "dataLabel": "極北冰下十柱巨殿"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "極北冰下十柱巨殿"
+                    }
+                  ]
                 },
                 {
                   "type": "text",
@@ -284,25 +402,54 @@
         }
       ],
       "outgoingLinks": [
-        { "targetId": "CHAR_017", "label": "素管事", "exists": true },
-        { "targetId": "LOC_042", "label": "極北冰下十柱巨殿", "exists": true },
-        { "targetId": "MECH_003", "label": "刑天", "exists": true }
+        {
+          "targetId": "CHAR_017",
+          "label": "素管事",
+          "exists": true
+        },
+        {
+          "targetId": "LOC_042",
+          "label": "極北冰下十柱巨殿",
+          "exists": true
+        },
+        {
+          "targetId": "MECH_003",
+          "label": "刑天",
+          "exists": true
+        }
       ]
     },
     {
       "id": "LOC_035",
       "name": "潮下舊港",
-      "aliases": ["下城舊港", "下城舊港與雲幕塔群", "盲波破曉的下城舊港"],
+      "aliases": [
+        "下城舊港",
+        "下城舊港與雲幕塔群",
+        "盲波破曉的下城舊港"
+      ],
       "category": "location",
       "rawCategory": "location",
       "group": "核心場景與地理",
-      "era": ["後傳"],
-      "attributes": ["工業雨港", "下城區"],
+      "era": [
+        "後傳"
+      ],
+      "attributes": [
+        "工業雨港",
+        "下城區"
+      ],
       "region": "新海下城",
       "firstAppearance": "後傳《未寄之海》第 01 章",
       "palette": [],
-      "tags": ["後傳", "未寄之海", "無鎖極北", "下城舊港", "潮下舊港"],
-      "sources": ["後傳《未寄之海》（Undelivered）與卷二《無鎖極北》（Unchained North）場景圖鑑"],
+      "tags": [
+        "後傳",
+        "未寄之海",
+        "無鎖極北",
+        "下城舊港",
+        "潮下舊港"
+      ],
+      "sources": [
+        "後傳《未寄之海》（Undelivered）與卷二《無鎖極北》（Unchained North）場景圖鑑"
+      ],
       "updated": "2027-01-02",
       "summary": "長年籠罩於酸雨與雲幕陰影之下的底層港區，佈滿巨型支撐柱、高架磁浮、港工維養所與三婆夜茶檔，是江若岑與老碼頭工會紮根之地。",
       "monogram": "舊港",
@@ -331,14 +478,20 @@
                   "type": "element",
                   "tagName": "li",
                   "children": [
-                    { "type": "text", "value": "關鍵地標：三婆夜茶檔、失語廊、港工維養所、南簷黑膠茶室、白沙埠舊碼頭與外堤紀念碑。" }
+                    {
+                      "type": "text",
+                      "value": "關鍵地標：三婆夜茶檔、失語廊、港工維養所、南簷黑膠茶室、白沙埠舊碼頭與外堤紀念碑。"
+                    }
                   ]
                 },
                 {
                   "type": "element",
                   "tagName": "li",
                   "children": [
-                    { "type": "text", "value": "代表人物：江若岑（CHAR_091）、梁警探（CHAR_100）、陳國棟（CHAR_104）。" }
+                    {
+                      "type": "text",
+                      "value": "代表人物：江若岑（CHAR_091）、陳國棟（CHAR_104）。"
+                    }
                   ]
                 }
               ]
@@ -347,26 +500,52 @@
         }
       ],
       "outgoingLinks": [
-        { "targetId": "LOC_036", "label": "雲幕塔群", "exists": true },
-        { "targetId": "CHAR_091", "label": "江若岑", "exists": true },
-        { "targetId": "CHAR_100", "label": "梁警探", "exists": true },
-        { "targetId": "CHAR_104", "label": "陳國棟", "exists": true }
+        {
+          "targetId": "LOC_036",
+          "label": "雲幕塔群",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_091",
+          "label": "江若岑",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_104",
+          "label": "陳國棟",
+          "exists": true
+        }
       ]
     },
     {
       "id": "LOC_036",
       "name": "雲幕塔群",
-      "aliases": ["雲幕塔群百零八樓董事會", "雲幕高塔"],
+      "aliases": [
+        "雲幕塔群百零八樓董事會",
+        "雲幕高塔"
+      ],
       "category": "location",
       "rawCategory": "location",
       "group": "核心場景與地理",
-      "era": ["後傳"],
-      "attributes": ["上層體系", "高塔群"],
+      "era": [
+        "後傳"
+      ],
+      "attributes": [
+        "上層體系",
+        "高塔群"
+      ],
       "region": "新海上城",
       "firstAppearance": "後傳《未寄之海》第 01 章",
       "palette": [],
-      "tags": ["後傳", "未寄之海", "無鎖極北", "新海聯合董事會"],
-      "sources": ["後傳《未寄之海》（Undelivered）與卷二《無鎖極北》（Unchained North）場景圖鑑"],
+      "tags": [
+        "後傳",
+        "未寄之海",
+        "無鎖極北",
+        "新海聯合董事會"
+      ],
+      "sources": [
+        "後傳《未寄之海》（Undelivered）與卷二《無鎖極北》（Unchained North）場景圖鑑"
+      ],
       "updated": "2027-01-02",
       "summary": "穿破酸雨雲層的銀白巨塔群，為新海聯合董事會、市政合規署七十二樓聽證廳與無痛院所在地，與底層潮下舊港形成懸殊的垂直階級結構。",
       "monogram": "塔群",
@@ -391,25 +570,53 @@
         }
       ],
       "outgoingLinks": [
-        { "targetId": "CHAR_095", "label": "維克多・斯特林", "exists": true },
-        { "targetId": "CHAR_098", "label": "高崎健司", "exists": true },
-        { "targetId": "CHAR_099", "label": "克萊爾・斯特林", "exists": true }
+        {
+          "targetId": "CHAR_095",
+          "label": "維克多・斯特林",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_098",
+          "label": "高崎健司",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_099",
+          "label": "克萊爾・斯特林",
+          "exists": true
+        }
       ]
     },
     {
       "id": "LOC_037",
       "name": "DEEP-07 球形主控殿",
-      "aliases": ["DEEP-07", "深海主控巨殿", "DEEP07水下接駁巨廳"],
+      "aliases": [
+        "DEEP-07",
+        "深海主控巨殿",
+        "DEEP07水下接駁巨廳"
+      ],
       "category": "location",
       "rawCategory": "location",
       "group": "核心場景與地理",
-      "era": ["後傳"],
-      "attributes": ["深海設施", "核心機密"],
+      "era": [
+        "後傳"
+      ],
+      "attributes": [
+        "深海設施",
+        "核心機密"
+      ],
       "region": "外海深層",
       "firstAppearance": "後傳《未寄之海》第 24–25 章",
       "palette": [],
-      "tags": ["後傳", "未寄之海", "DEEP-07", "深海"],
-      "sources": ["後傳《未寄之海》（Undelivered）場景圖鑑"],
+      "tags": [
+        "後傳",
+        "未寄之海",
+        "DEEP-07",
+        "深海"
+      ],
+      "sources": [
+        "後傳《未寄之海》（Undelivered）場景圖鑑"
+      ],
       "updated": "2027-01-02",
       "summary": "隱藏於外海水下三百五十公尺的球形玻璃觀測主控巨殿，配備十二鈦鋼拱樑接駁乾塢與六公尺潮汐核心柱，是《未寄之海》終章真相揭曉之地。",
       "monogram": "主控",
@@ -452,26 +659,56 @@
         }
       ],
       "outgoingLinks": [
-        { "targetId": "CHAR_097", "label": "普里雅・梅農", "exists": true },
-        { "targetId": "CHAR_092", "label": "Vera", "exists": true },
-        { "targetId": "CHAR_093", "label": "Noah", "exists": true },
-        { "targetId": "CHAR_094", "label": "Sora", "exists": true }
+        {
+          "targetId": "CHAR_097",
+          "label": "普里雅・梅農",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_092",
+          "label": "Vera",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_093",
+          "label": "Noah",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_094",
+          "label": "Sora",
+          "exists": true
+        }
       ]
     },
     {
       "id": "LOC_038",
       "name": "新自由城海上自治群島",
-      "aliases": ["新自由城"],
+      "aliases": [
+        "新自由城"
+      ],
       "category": "location",
       "rawCategory": "location",
       "group": "核心場景與地理",
-      "era": ["後傳"],
-      "attributes": ["自治孤城", "離網"],
+      "era": [
+        "後傳"
+      ],
+      "attributes": [
+        "自治孤城",
+        "離網"
+      ],
       "region": "外海群島",
       "firstAppearance": "後傳《無鎖極北》第 02 章",
       "palette": [],
-      "tags": ["後傳", "無鎖極北", "新自由城", "逆命"],
-      "sources": ["後傳卷二《無鎖極北》（Unchained North）精選電影場景清單"],
+      "tags": [
+        "後傳",
+        "無鎖極北",
+        "新自由城",
+        "逆命"
+      ],
+      "sources": [
+        "後傳卷二《無鎖極北》（Unchained North）精選電影場景清單"
+      ],
       "updated": "2027-01-02",
       "summary": "由四座廢棄深海鑽井平台與萬噸貨輪焊接而成的離網海上自治孤城，零監控信標、無全息廣告，僅憑千盞暖黃玻璃風燈、紙燈籠與巨型風力發電輪點亮海霧。",
       "monogram": "由城",
@@ -493,8 +730,16 @@
                 {
                   "type": "element",
                   "tagName": "wikilink",
-                  "properties": { "dataId": "LOC_004", "dataLabel": "自由城" },
-                  "children": [{ "type": "text", "value": "自由城" }]
+                  "properties": {
+                    "dataId": "LOC_004",
+                    "dataLabel": "自由城"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "自由城"
+                    }
+                  ]
                 },
                 {
                   "type": "text",
@@ -503,8 +748,16 @@
                 {
                   "type": "element",
                   "tagName": "wikilink",
-                  "properties": { "dataId": "CHAR_049", "dataLabel": "逆命" },
-                  "children": [{ "type": "text", "value": "逆命" }]
+                  "properties": {
+                    "dataId": "CHAR_049",
+                    "dataLabel": "逆命"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "逆命"
+                    }
+                  ]
                 },
                 {
                   "type": "text",
@@ -516,24 +769,47 @@
         }
       ],
       "outgoingLinks": [
-        { "targetId": "LOC_004", "label": "自由城・機關自治文明", "exists": true },
-        { "targetId": "CHAR_049", "label": "逆命", "exists": true }
+        {
+          "targetId": "LOC_004",
+          "label": "自由城・機關自治文明",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_049",
+          "label": "逆命",
+          "exists": true
+        }
       ]
     },
     {
       "id": "LOC_039",
       "name": "深海舊水塢",
-      "aliases": ["深海禁忌舊水塢", "深海舊塢"],
+      "aliases": [
+        "深海禁忌舊水塢",
+        "深海舊塢"
+      ],
       "category": "location",
       "rawCategory": "location",
       "group": "核心場景與地理",
-      "era": ["後傳"],
-      "attributes": ["深海遺跡", "禁忌水塢"],
+      "era": [
+        "後傳"
+      ],
+      "attributes": [
+        "深海遺跡",
+        "禁忌水塢"
+      ],
       "region": "外海深層",
       "firstAppearance": "後傳《無鎖極北》第 10 章",
       "palette": [],
-      "tags": ["後傳", "無鎖極北", "深海舊水塢", "蚩尤"],
-      "sources": ["後傳卷二《無鎖極北》（Unchained North）精選電影場景清單"],
+      "tags": [
+        "後傳",
+        "無鎖極北",
+        "深海舊水塢",
+        "蚩尤"
+      ],
+      "sources": [
+        "後傳卷二《無鎖極北》（Unchained North）精選電影場景清單"
+      ],
       "updated": "2027-01-02",
       "summary": "位於海面下四百二十公尺的幽暗禁忌舊水塢，沉眠著太玄紀元古戰神蚩尤的龐大殘構，在聲納低頻波紋中靜默佇立。",
       "monogram": "水塢",
@@ -555,8 +831,16 @@
                 {
                   "type": "element",
                   "tagName": "wikilink",
-                  "properties": { "dataId": "MECH_004", "dataLabel": "蚩尤" },
-                  "children": [{ "type": "text", "value": "蚩尤" }]
+                  "properties": {
+                    "dataId": "MECH_004",
+                    "dataLabel": "蚩尤"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "蚩尤"
+                    }
+                  ]
                 },
                 {
                   "type": "text",
@@ -568,23 +852,41 @@
         }
       ],
       "outgoingLinks": [
-        { "targetId": "MECH_004", "label": "蚩尤", "exists": true }
+        {
+          "targetId": "MECH_004",
+          "label": "蚩尤",
+          "exists": true
+        }
       ]
     },
     {
       "id": "LOC_040",
       "name": "白帝巡界雪線",
-      "aliases": ["巡界雪線"],
+      "aliases": [
+        "巡界雪線"
+      ],
       "category": "location",
       "rawCategory": "location",
       "group": "核心場景與地理",
-      "era": ["後傳"],
-      "attributes": ["極北邊界", "白毛風"],
+      "era": [
+        "後傳"
+      ],
+      "attributes": [
+        "極北邊界",
+        "白毛風"
+      ],
       "region": "極北冰原",
       "firstAppearance": "後傳《無鎖極北》第 14 章",
       "palette": [],
-      "tags": ["後傳", "無鎖極北", "白帝", "極北"],
-      "sources": ["後傳卷二《無鎖極北》（Unchained North）精選電影場景清單"],
+      "tags": [
+        "後傳",
+        "無鎖極北",
+        "白帝",
+        "極北"
+      ],
+      "sources": [
+        "後傳卷二《無鎖極北》（Unchained North）精選電影場景清單"
+      ],
       "updated": "2027-01-02",
       "summary": "百公尺萬年冰川斷崖之下的森白禁越界線，連特大白毛風至此都會無聲繞行，為千年守望者白帝巡護北界之邊線。",
       "monogram": "雪線",
@@ -606,8 +908,16 @@
                 {
                   "type": "element",
                   "tagName": "wikilink",
-                  "properties": { "dataId": "BEAST_003", "dataLabel": "白帝" },
-                  "children": [{ "type": "text", "value": "白帝" }]
+                  "properties": {
+                    "dataId": "BEAST_003",
+                    "dataLabel": "白帝"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "value": "白帝"
+                    }
+                  ]
                 },
                 {
                   "type": "text",
@@ -619,23 +929,42 @@
         }
       ],
       "outgoingLinks": [
-        { "targetId": "BEAST_003", "label": "白虎・白帝", "exists": true }
+        {
+          "targetId": "BEAST_003",
+          "label": "白虎・白帝",
+          "exists": true
+        }
       ]
     },
     {
       "id": "LOC_041",
       "name": "九號氣象燈房",
-      "aliases": ["極北九號氣象燈房", "九號燈房"],
+      "aliases": [
+        "極北九號氣象燈房",
+        "九號燈房"
+      ],
       "category": "location",
       "rawCategory": "location",
       "group": "核心場景與地理",
-      "era": ["後傳"],
-      "attributes": ["極北燈房", "暖光木石"],
+      "era": [
+        "後傳"
+      ],
+      "attributes": [
+        "極北燈房",
+        "暖光木石"
+      ],
       "region": "極北冰原",
       "firstAppearance": "後傳《無鎖極北》第 18 章",
       "palette": [],
-      "tags": ["後傳", "無鎖極北", "九號燈房", "撤站回條"],
-      "sources": ["後傳卷二《無鎖極北》（Unchained North）精選電影場景清單"],
+      "tags": [
+        "後傳",
+        "無鎖極北",
+        "九號燈房",
+        "撤站回條"
+      ],
+      "sources": [
+        "後傳卷二《無鎖極北》（Unchained North）精選電影場景清單"
+      ],
       "updated": "2027-01-02",
       "summary": "佇立於零下四十二度極北白毛風中的復古木石燈房，暖黃鎢絲吊燈映照著十二具百年考察隊員遺骸，以及胸口仍亮著微燈的銅綠老服務機。",
       "monogram": "燈房",
@@ -664,17 +993,32 @@
     {
       "id": "LOC_042",
       "name": "極北冰下十柱巨殿",
-      "aliases": ["極北冰下八百公尺十柱巨殿", "十柱巨殿"],
+      "aliases": [
+        "極北冰下八百公尺十柱巨殿",
+        "十柱巨殿"
+      ],
       "category": "location",
       "rawCategory": "location",
       "group": "核心場景與地理",
-      "era": ["後傳"],
-      "attributes": ["極北古殿", "遠古十席"],
+      "era": [
+        "後傳"
+      ],
+      "attributes": [
+        "極北古殿",
+        "遠古十席"
+      ],
       "region": "極北冰下八百公尺",
       "firstAppearance": "後傳《無鎖極北》第 20 章",
       "palette": [],
-      "tags": ["後傳", "無鎖極北", "十柱巨殿", "遠古十席"],
-      "sources": ["後傳卷二《無鎖極北》（Unchained North）精選電影場景清單"],
+      "tags": [
+        "後傳",
+        "無鎖極北",
+        "十柱巨殿",
+        "遠古十席"
+      ],
+      "sources": [
+        "後傳卷二《無鎖極北》（Unchained North）精選電影場景清單"
+      ],
       "updated": "2027-01-02",
       "summary": "深埋極北冰下八百公尺的絕對幾何萬年古殿，由十根五公尺粗玄黑巨柱、三道十公尺懸浮暗金巨環與二十公尺算力中繼柱構成，零廢熱、無霓虹，僅刻極細暗金凹線。",
       "monogram": "巨殿",
@@ -717,9 +1061,88 @@
         }
       ],
       "outgoingLinks": [
-        { "targetId": "MECH_003", "label": "刑天", "exists": true },
-        { "targetId": "CHAR_108", "label": "馬格納斯", "exists": true },
-        { "targetId": "CHAR_017", "label": "素管事", "exists": true }
+        {
+          "targetId": "MECH_003",
+          "label": "刑天",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_108",
+          "label": "馬格納斯",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_017",
+          "label": "素管事",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "id": "CHAR_109",
+      "name": "娜迪亞",
+      "englishName": "Nadia",
+      "aliases": [
+        "Nadia"
+      ],
+      "category": "featured_character",
+      "rawCategory": "featured_character",
+      "group": "重點人物",
+      "era": [
+        "後傳"
+      ],
+      "attributes": [
+        "後傳正史",
+        "五年前外海事件"
+      ],
+      "region": "潮下舊港／外海七號浮標站舊線索",
+      "firstAppearance": "後傳《未寄之海》第 17 章（提及）",
+      "status": "五年前外海失蹤未歸（狀態未定）",
+      "entryCanonStatus": "CANON",
+      "palette": [],
+      "tags": [
+        "後傳",
+        "未寄之海",
+        "關鍵人物"
+      ],
+      "sources": [
+        "後傳卷一《未寄之海》（Undelivered）定稿"
+      ],
+      "updated": "2027-01-02",
+      "summary": "卷一《未寄之海》（Undelivered）已確認正史人物，於五年前外海巡檢事件中失蹤未歸，後續去向與狀態留白。",
+      "safeSummary": "卷一《未寄之海》（Undelivered）已確認正史人物，於五年前外海巡檢事件中失蹤未歸，後續去向與狀態留白。",
+      "monogram": "迪亞",
+      "sections": [
+        {
+          "id": "sec-1-overview",
+          "title": "人物簡介",
+          "spoilerTier": "safe",
+          "isPrivate": false,
+          "children": [
+            {
+              "type": "element",
+              "tagName": "p",
+              "children": [
+                {
+                  "type": "text",
+                  "value": "娜迪亞屬後傳卷一《未寄之海》（Undelivered）已確認之正史人物，於五年前外海巡檢事件中失蹤未歸，與阿晴及海事聯絡員互不合併。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "outgoingLinks": [
+        {
+          "targetId": "LOC_035",
+          "label": "潮下舊港",
+          "exists": true
+        },
+        {
+          "targetId": "CHAR_091",
+          "label": "江若岑",
+          "exists": true
+        }
       ]
     }
   ]
