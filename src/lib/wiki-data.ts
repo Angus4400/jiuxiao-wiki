@@ -1,9 +1,11 @@
 import wikiIndexJson from '@/data/wiki-index.json';
 import graphDataJson from '@/data/graph-data.json';
-import type { ArtifactVisual, GraphData, WikiEntry, WikiIndex } from './wiki-types';
+import scenesManifestJson from '@/data/scenes_manifest.json';
+import type { ArtifactVisual, GraphData, SceneItem, ScenesManifest, WikiEntry, WikiIndex } from './wiki-types';
 
 export const wikiIndex = wikiIndexJson as unknown as WikiIndex;
 export const graphData = graphDataJson as unknown as GraphData;
+export const scenesManifest = scenesManifestJson as unknown as ScenesManifest;
 
 const entryByIdMap = new Map<string, WikiEntry>();
 for (const entry of wikiIndex.entries) {
@@ -22,6 +24,13 @@ export function getArtifactsForEntry(entryId: string): ArtifactVisual[] {
   const upper = entryId.toUpperCase();
   return (wikiIndex.artifacts ?? []).filter((a) =>
     a.ownerIds.some((oid) => oid.toUpperCase() === upper),
+  );
+}
+
+export function getScenesForEntry(entryId: string): SceneItem[] {
+  const upper = entryId.toUpperCase();
+  return (scenesManifest.scenes ?? []).filter(
+    (s) => s.linkedId?.toUpperCase() === upper && s.status === 'available',
   );
 }
 

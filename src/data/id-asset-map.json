@@ -1,0 +1,136 @@
+{
+  "version": "1.0.0",
+  "description": "《九霄劍錄》Wiki 權威 ID-to-Asset 映射表（區分 CANON / CANDIDATE / LEGACY / MISSING）",
+  "entries": [
+    {
+      "id": "CHAR_095",
+      "expectedName": "維克多・斯特林",
+      "status": "CANON",
+      "filename": "WHFS_UND_CHAR_U01_ViktorSterling_portrait.png",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U01_ViktorSterling_portrait.png",
+      "driveFileId": "1pLdENkVvumb3PRelbtv7CtWyFJGhbsJI"
+    },
+    {
+      "id": "CHAR_096",
+      "expectedName": "艾琳娜・卡森",
+      "status": "CANON",
+      "filename": "WHFS_UND_CHAR_U06_ElenaCarson_portrait.png",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U06_ElenaCarson_portrait.png",
+      "driveFileId": "1oFEhMk9ljvAygNmAhVPgj_qtW_b9ORZD",
+      "forbiddenFilenamePatterns": ["U06B"],
+      "note": "嚴禁以 U06B 劇情反轉變體取代主立繪"
+    },
+    {
+      "id": "CHAR_097",
+      "expectedName": "普里雅・梅農",
+      "status": "CANON",
+      "filename": "WHFS_UND_CHAR_U02_PriyaMenon_portrait.png",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U02_PriyaMenon_portrait.png",
+      "driveFileId": "1p7p-gfxdkq5BBAjrjPYwA_F6QgODRE4u"
+    },
+    {
+      "id": "CHAR_098",
+      "expectedName": "高崎健司",
+      "status": "CANON",
+      "filename": "WHFS_UND_CHAR_U03_KenjiTakasaki_portrait.png",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U03_KenjiTakasaki_portrait.png",
+      "driveFileId": "1UiZq5W1wvpWtkoxX8ZKdpLu0JYczihAW"
+    },
+    {
+      "id": "CHAR_099",
+      "expectedName": "克萊爾・斯特林",
+      "status": "CANON",
+      "filename": "WHFS_UND_CHAR_U04_ClaireSterling_portrait.png",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U04_ClaireSterling_portrait.png",
+      "driveFileId": "1wDDLAph4DoE3g-AID7Irn43G-xCpJD0B"
+    },
+    {
+      "id": "CHAR_105",
+      "expectedName": "馬泰奧・羅西",
+      "status": "CANON",
+      "filename": "WHFS_UND_CHAR_M03_MatteoRossi_portrait.png",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_M03_MatteoRossi_portrait.png",
+      "driveFileId": "1EyL-ZUQn6DbYn-p4qg3KIJQC_9i6XZ7h"
+    },
+    {
+      "id": "CHAR_106",
+      "expectedName": "漢娜・奧卡福",
+      "status": "CANON",
+      "filename": "WHFS_UND_CHAR_L04_HannahOkafor_portrait.png",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_L04_HannahOkafor_portrait.png",
+      "driveFileId": "1QQEH4v4yC5VN1CV0cWmdb4dB_Ch8WU5i"
+    },
+    {
+      "id": "CHAR_107",
+      "expectedName": "卡洛斯・門多薩",
+      "status": "CANON",
+      "filename": "WHFS_UND_CHAR_L02_CarlosMendoza_portrait.png",
+      "webPath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_L02_CarlosMendoza_portrait.png",
+      "driveFileId": "1xbqwxB6ASaEAV5OH_j7yRenOzYL8eQXJ"
+    },
+    {
+      "id": "CHAR_104",
+      "expectedName": "陳國棟",
+      "status": "CANDIDATE",
+      "filename": "WHFS_UN_CHAR_ChenGuodong_portrait.png",
+      "webPath": "/assets/canon/01_CHAR_人物/candidates/WHFS_UN_CHAR_ChenGuodong_portrait.png",
+      "driveFileId": "1D3eW1R3q6T9-apvUzq4dxGc55Z8bdbpg",
+      "artStatus": "候選預覽／待作者批准",
+      "note": "暫列候選預覽；未經作者批准不升格正式正史主圖"
+    },
+    {
+      "id": "CHAR_108",
+      "expectedName": "馬格納斯",
+      "status": "CANDIDATE",
+      "filename": "WHFS_UN_COUNCIL_03_Magnus_portrait.png",
+      "webPath": "/assets/canon/01_CHAR_人物/candidates/WHFS_UN_COUNCIL_03_Magnus_portrait.png",
+      "driveFileId": "1z33ze_Ak-t07XJzSlcrnGFVdm_R88A_R",
+      "artStatus": "候選預覽／待作者批准",
+      "note": "暫列候選預覽；未經作者批准不升格正式正史主圖"
+    },
+    {
+      "id": "CHAR_100",
+      "expectedName": "梁警探",
+      "status": "LEGACY",
+      "filename": "WHFS_UND_CHAR_L01_DetectiveLeung_portrait.png",
+      "webPath": "/assets/canon/01_CHAR_人物/legacy/WHFS_UND_CHAR_L01_DetectiveLeung_portrait.png",
+      "driveFileId": "1-cXvlYrjp70k6N7qgr3Ki7ubTGKubrXv",
+      "artStatus": "LEGACY／非現行正史（卷一 v3 已淘汰）",
+      "excludeFromMissing": true,
+      "forbidCrossBinding": true,
+      "note": "卷一 v3 已淘汰原有職能及稱謂；保留舊圖與歷史條目，排除於現行缺圖清單之外，嚴禁錯配給其他角色"
+    },
+    {
+      "id": "LOC_038",
+      "expectedName": "新自由城海上自治群島",
+      "status": "MISSING",
+      "lockMissing": true,
+      "chapterNote": "卷二第02章",
+      "note": "尚未找到符合正文的正式環境圖，保留 MISSING 狀態，嚴禁以其他劇情圖冒充"
+    },
+    {
+      "id": "LOC_039",
+      "expectedName": "深海舊水塢",
+      "status": "MISSING",
+      "lockMissing": true,
+      "chapterNote": "卷二第10章",
+      "note": "尚未找到符合正文的正式環境圖，保留 MISSING 狀態，嚴禁以其他劇情圖冒充"
+    },
+    {
+      "id": "LOC_041",
+      "expectedName": "九號氣象燈房",
+      "status": "MISSING",
+      "lockMissing": true,
+      "chapterNote": "卷二第18章",
+      "note": "尚未找到符合正文的正式環境圖，保留 MISSING 狀態，嚴禁以其他劇情圖冒充"
+    },
+    {
+      "id": "LOC_042",
+      "expectedName": "極北冰下十柱巨殿",
+      "status": "MISSING",
+      "lockMissing": true,
+      "chapterNote": "卷二第19–20章",
+      "note": "尚未找到符合正文的正式環境圖，保留 MISSING 狀態，嚴禁以其他劇情圖冒充"
+    }
+  ]
+}

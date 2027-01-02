@@ -13,6 +13,8 @@ import {
   Eye,
   ChevronDown,
   LayoutGrid,
+  Film,
+  Sparkles,
 } from 'lucide-react';
 import { ThemeToggle } from './ThemeToggle';
 import { SPOILER_OPTIONS, useSpoilerShield } from './SpoilerProvider';
@@ -35,6 +37,8 @@ export function SiteHeader({ authorMode = false }: { authorMode?: boolean }) {
 
   const isHome = pathname === '/' || pathname === '';
   const isGraph = pathname.startsWith('/graph');
+  const isScenes = pathname.startsWith('/scenes');
+  const isSequel = pathname.startsWith('/sequel');
 
   useEffect(() => {
     if (!categoryMenuOpen) return;
@@ -158,8 +162,34 @@ export function SiteHeader({ authorMode = false }: { authorMode?: boolean }) {
           </div>
 
           <Link
+            href="/scenes/"
+            className={`transition-surface inline-flex min-h-11 items-center gap-1.5 rounded-lg px-3 text-sm font-medium whitespace-nowrap ${
+              isScenes
+                ? 'bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]'
+                : 'text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--fg-primary)]'
+            }`}
+            aria-current={isScenes ? 'page' : undefined}
+          >
+            <Film className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+            <span>場景畫廊</span>
+          </Link>
+
+          <Link
+            href="/sequel/"
+            className={`transition-surface inline-flex min-h-11 items-center gap-1.5 rounded-lg px-3 text-sm font-medium whitespace-nowrap ${
+              isSequel
+                ? 'bg-[var(--scifi-accent-soft)] text-[var(--scifi-accent)]'
+                : 'text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--scifi-accent)]'
+            }`}
+            aria-current={isSequel ? 'page' : undefined}
+          >
+            <Sparkles className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+            <span>後傳專區</span>
+          </Link>
+
+          <Link
             href="/graph/"
-            className={`transition-surface inline-flex min-h-11 items-center gap-1.5 rounded-lg px-3.5 text-sm font-medium ${
+            className={`transition-surface inline-flex min-h-11 items-center gap-1.5 rounded-lg px-3 text-sm font-medium whitespace-nowrap ${
               isGraph
                 ? 'bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]'
                 : 'text-[var(--fg-secondary)] hover:bg-[var(--bg-elevated)] hover:text-[var(--fg-primary)]'
@@ -240,6 +270,30 @@ export function SiteHeader({ authorMode = false }: { authorMode?: boolean }) {
               >
                 <BookOpen className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
                 <span>藏經總覽</span>
+              </Link>
+              <Link
+                href="/scenes/"
+                onClick={() => setMobileMenuOpen(false)}
+                className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border text-sm font-medium ${
+                  isScenes
+                    ? 'border-[var(--border-strong)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]'
+                    : 'border-[var(--border-subtle)] text-[var(--fg-primary)]'
+                }`}
+              >
+                <Film className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+                <span>場景畫廊</span>
+              </Link>
+              <Link
+                href="/sequel/"
+                onClick={() => setMobileMenuOpen(false)}
+                className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border text-sm font-medium ${
+                  isSequel
+                    ? 'border-[var(--scifi-border-strong)] bg-[var(--scifi-accent-soft)] text-[var(--scifi-accent)]'
+                    : 'border-[var(--border-subtle)] text-[var(--fg-primary)]'
+                }`}
+              >
+                <Sparkles className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+                <span>後傳專區</span>
               </Link>
               <Link
                 href="/graph/"

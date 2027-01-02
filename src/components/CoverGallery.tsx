@@ -6,7 +6,7 @@ import type { BookCover } from '@/lib/wiki-types';
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 
-type SeriesFilter = 'all' | 'main' | 'prequel';
+type SeriesFilter = 'all' | 'main' | 'prequel' | 'sequel';
 
 interface CoverGalleryProps {
   covers: BookCover[];
@@ -25,12 +25,14 @@ export function CoverGallery({ covers }: CoverGalleryProps) {
 
   const mainCovers = useMemo(() => covers.filter((c) => c.series === 'main'), [covers]);
   const prequelCovers = useMemo(() => covers.filter((c) => c.series === 'prequel'), [covers]);
+  const sequelCovers = useMemo(() => covers.filter((c) => c.series === 'sequel'), [covers]);
 
   const orderedVisible = useMemo(() => {
     if (seriesFilter === 'main') return mainCovers;
     if (seriesFilter === 'prequel') return prequelCovers;
-    return [...mainCovers, ...prequelCovers];
-  }, [seriesFilter, mainCovers, prequelCovers]);
+    if (seriesFilter === 'sequel') return sequelCovers;
+    return [...mainCovers, ...prequelCovers, ...sequelCovers];
+  }, [seriesFilter, mainCovers, prequelCovers, sequelCovers]);
 
   const activeCover = activeCoverIndex !== null ? orderedVisible[activeCoverIndex] ?? null : null;
 
@@ -112,7 +114,7 @@ export function CoverGallery({ covers }: CoverGalleryProps) {
     title: string,
     subtitle: string,
     items: BookCover[],
-    series: 'main' | 'prequel',
+    series: 'main' | 'prequel' | 'sequel',
   ) => (
     <div className="space-y-3">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -137,7 +139,11 @@ export function CoverGallery({ covers }: CoverGalleryProps) {
               key={cover.id}
               type="button"
               onClick={() => openCover(cover)}
-              className={`transition-surface group flex flex-col overflow-hidden rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-left hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)] ${
+              className={`transition-surface group flex flex-col overflow-hidden rounded-xl border text-left ${
+                series === 'sequel'
+                  ? 'border-[var(--scifi-border)] bg-[var(--scifi-surface)] hover:border-[var(--scifi-border-strong)] hover:bg-[var(--scifi-elevated)]'
+                  : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] hover:border-[var(--border-strong)] hover:bg-[var(--bg-elevated)]'
+              } ${
                 mobileLayout === 'scroll'
                   ? series === 'main'
                     ? 'w-72 shrink-0 snap-start sm:w-auto'
@@ -160,8 +166,18 @@ export function CoverGallery({ covers }: CoverGalleryProps) {
                 />
               </div>
               <div className="flex flex-col gap-0.5 px-3 py-2.5">
-                <span className="text-xs font-medium text-[var(--accent-gold)]">{cover.volumeLabel}</span>
-                <span className="truncate font-display text-sm font-bold text-[var(--fg-primary)]">
+                <span
+                  className={`text-xs font-medium ${
+                    series === 'sequel' ? 'text-[var(--scifi-accent)]' : 'text-[var(--accent-gold)]'
+                  }`}
+                >
+                  {cover.volumeLabel}
+                </span>
+                <span
+                  className={`truncate font-display text-sm font-bold ${
+                    series === 'sequel' ? 'text-[var(--scifi-fg)]' : 'text-[var(--fg-primary)]'
+                  }`}
+                >
                   《{cover.title}》
                 </span>
               </div>
@@ -188,7 +204,9 @@ export function CoverGallery({ covers }: CoverGalleryProps) {
             <span>全系列書衣封面牆</span>
           </h2>
           <p className="mt-1 text-sm text-[var(--fg-secondary)]">
-            典藏收錄正傳 {mainCovers.length} 卷與前傳 {prequelCovers.length} 卷官方書衣，點擊任意封面即可開啟高畫質放大預覽。
+            典藏收錄正傳 {mainCovers.length} 卷、前傳 {prequelCovers.length} 卷
+            {sequelCovers.length > 0 ? `與後傳 ${sequelCovers.length} 卷` : ''}
+            官方書衣，點擊任意封面即可開啟高畫質放大預覽。
           </p>
         </div>
 
@@ -196,13 +214,16 @@ export function CoverGallery({ covers }: CoverGalleryProps) {
           <div
             role="tablist"
             aria-label="篩選書衣系列"
-            className="inline-flex items-center rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-0.5"
+            className="inline-flex flex-wrap items-center rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-0.5"
           >
             {(
               [
                 { key: 'all', label: `全部（${covers.length}）` },
                 { key: 'main', label: `正傳 ${mainCovers.length} 卷` },
                 { key: 'prequel', label: `前傳 ${prequelCovers.length} 卷` },
+                ...(sequelCovers.length > 0
+                  ? [{ key: 'sequel' as const, label: `後傳 ${sequelCovers.length} 卷` }]
+                  : []),
               ] as const
             ).map((tab) => {
               const active = seriesFilter === tab.key;
@@ -215,7 +236,9 @@ export function CoverGallery({ covers }: CoverGalleryProps) {
                   onClick={() => setSeriesFilter(tab.key)}
                   className={`transition-surface min-h-9 rounded-md px-3 text-xs font-medium whitespace-nowrap ${
                     active
-                      ? 'bg-[var(--accent-gold-soft)] text-[var(--accent-gold)] ring-1 ring-[var(--border-strong)]'
+                      ? tab.key === 'sequel'
+                        ? 'bg-[var(--scifi-accent-soft)] text-[var(--scifi-accent)] ring-1 ring-[var(--scifi-border-strong)]'
+                        : 'bg-[var(--accent-gold-soft)] text-[var(--accent-gold)] ring-1 ring-[var(--border-strong)]'
                       : 'text-[var(--fg-secondary)] hover:text-[var(--fg-primary)]'
                   }`}
                 >
@@ -251,6 +274,14 @@ export function CoverGallery({ covers }: CoverGalleryProps) {
           renderGroup(`正傳 ${mainCovers.length} 卷`, '《九霄劍錄》正傳完整全展書衣典藏', mainCovers, 'main')}
         {(seriesFilter === 'all' || seriesFilter === 'prequel') &&
           renderGroup(`前傳 ${prequelCovers.length} 卷`, '含外傳卷零《雨城》及前傳卷一至卷十書衣', prequelCovers, 'prequel')}
+        {sequelCovers.length > 0 &&
+          (seriesFilter === 'all' || seriesFilter === 'sequel') &&
+          renderGroup(
+            `後傳 ${sequelCovers.length} 卷`,
+            '卷一《未寄之海》（Undelivered）與卷二《無鎖極北》（Unchained North）定稿封面',
+            sequelCovers,
+            'sequel',
+          )}
       </div>
 
       {/* Native Modal Lightbox */}

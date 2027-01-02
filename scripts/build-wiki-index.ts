@@ -696,23 +696,27 @@ function scanBookCovers(canonImages: Array<{ filename: string; webPath: string }
   const covers: BookCover[] = [];
   for (const img of canonImages) {
     if (!isBookCoverImage(img)) continue;
-    const m = img.filename.match(/^COVER_(MAIN|PRE)_(\d+)_(.+)\.[^.]+$/i);
+    const m = img.filename.match(/^COVER_(MAIN|PRE|SEQ)_(\d+)_(.+)\.[^.]+$/i);
     if (!m) continue;
-    const series: 'main' | 'prequel' = m[1].toUpperCase() === 'MAIN' ? 'main' : 'prequel';
+    const prefix = m[1].toUpperCase();
+    const series: 'main' | 'prequel' | 'sequel' =
+      prefix === 'MAIN' ? 'main' : prefix === 'SEQ' ? 'sequel' : 'prequel';
     const volumeNumber = Number.parseInt(m[2], 10);
     const title = m[3].trim();
     const numLabel = CHINESE_NUMS[volumeNumber] ?? String(volumeNumber);
     const volumeLabel =
       series === 'main'
         ? `正傳卷${numLabel}`
-        : volumeNumber === 0
-          ? '外傳・卷零'
-          : `前傳卷${numLabel}`;
+        : series === 'sequel'
+          ? `後傳卷${numLabel}`
+          : volumeNumber === 0
+            ? '外傳・卷零'
+            : `前傳卷${numLabel}`;
     covers.push({
       id: `${series.toUpperCase()}_${m[2]}`,
       filename: img.filename,
       series,
-      seriesLabel: series === 'main' ? '正傳 9 卷' : '前傳 10 卷',
+      seriesLabel: series === 'main' ? '正傳 9 卷' : series === 'sequel' ? '後傳 2 卷' : '前傳 11 卷',
       volumeNumber,
       volumeLabel,
       title,
@@ -721,15 +725,23 @@ function scanBookCovers(canonImages: Array<{ filename: string; webPath: string }
   }
   let mainCount = 0;
   let prequelCount = 0;
+  let sequelCount = 0;
   for (const c of covers) {
     if (c.series === 'main') mainCount++;
+    else if (c.series === 'sequel') sequelCount++;
     else prequelCount++;
   }
   for (const c of covers) {
-    c.seriesLabel = c.series === 'main' ? `正傳 ${mainCount} 卷` : `前傳 ${prequelCount} 卷`;
+    c.seriesLabel =
+      c.series === 'main'
+        ? `正傳 ${mainCount} 卷`
+        : c.series === 'sequel'
+          ? `後傳 ${sequelCount} 卷`
+          : `前傳 ${prequelCount} 卷`;
   }
+  const seriesOrder: Record<BookCover['series'], number> = { main: 0, prequel: 1, sequel: 2 };
   return covers.sort((a, b) => {
-    if (a.series !== b.series) return a.series === 'main' ? -1 : 1;
+    if (a.series !== b.series) return seriesOrder[a.series] - seriesOrder[b.series];
     return a.volumeNumber - b.volumeNumber;
   });
 }

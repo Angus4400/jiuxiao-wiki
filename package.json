@@ -5,10 +5,14 @@
   "description": "《九霄劍錄》萬世百科全書 — 官方互動式知識庫",
   "scripts": {
     "sync:drive": "tsx scripts/sync-drive-content.ts",
+    "sync:sequel": "node scripts/sync_sequel_entries.mjs",
+    "sync:images": "node scripts/audit_and_backfill_images.mjs",
+    "sync:scenes": "node scripts/sync_scenes.mjs",
+    "sync:all": "npm run sync:images && npm run sync:scenes",
     "build:index": "tsx scripts/build-wiki-index.ts",
-    "predev": "npm run build:index",
+    "predev": "npm run build:index && npm run sync:scenes",
     "dev": "next dev",
-    "prebuild": "npm run build:index",
+    "prebuild": "npm run build:index && npm run sync:scenes",
     "build": "next build",
     "typecheck": "tsc --noEmit"
   },

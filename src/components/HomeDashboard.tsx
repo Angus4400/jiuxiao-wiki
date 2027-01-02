@@ -2,14 +2,18 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
-import { RotateCcw, Network, EyeOff, BookMarked, Swords } from 'lucide-react';
+import { RotateCcw, Network, EyeOff, BookMarked, Swords, Film, Sparkles, ArrowRight } from 'lucide-react';
 import type { ArtifactVisual, BookCover, EraCount, PillarMeta, TagCount, WikiEntry } from '@/lib/wiki-types';
 import {
   type CategoryFilterKey,
+  type GlobalEraFilterKey,
+  GLOBAL_ERA_OPTIONS,
   getCategoryDescriptor,
   getCategoryQueryValue,
   matchesCategoryFilter,
+  matchesGlobalEraFilter,
   resolveCategoryQueryParam,
+  resolveEraQueryParam,
 } from '@/lib/wiki-constants';
 import { WikiSearch } from './WikiSearch';
 import { MonogramCard } from './MonogramCard';
@@ -39,7 +43,7 @@ export function HomeDashboard({
 }: HomeDashboardProps) {
   const { shouldMaskStatus } = useSpoilerShield();
   const [selectedCategory, setSelectedCategory] = useState<CategoryFilterKey>('all');
-  const [selectedEra, setSelectedEra] = useState<string>('all');
+  const [selectedEra, setSelectedEra] = useState<GlobalEraFilterKey>('all');
   const [selectedTag, setSelectedTag] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const entriesSectionRef = useRef<HTMLElement>(null);
@@ -53,12 +57,17 @@ export function HomeDashboard({
     });
   }, []);
 
-  const syncCategoryUrl = useCallback((next: CategoryFilterKey) => {
+  const syncFilterUrl = useCallback((nextCategory: CategoryFilterKey, nextEra: GlobalEraFilterKey) => {
     const url = new URL(window.location.href);
-    if (next === 'all') {
+    if (nextCategory === 'all') {
       url.searchParams.delete('category');
     } else {
-      url.searchParams.set('category', getCategoryQueryValue(next));
+      url.searchParams.set('category', getCategoryQueryValue(nextCategory));
+    }
+    if (nextEra === 'all') {
+      url.searchParams.delete('era');
+    } else {
+      url.searchParams.set('era', nextEra);
     }
     const qs = url.searchParams.toString();
     const nextUrl = `${url.pathname}${qs ? `?${qs}` : ''}${url.hash}`;
@@ -66,37 +75,46 @@ export function HomeDashboard({
   }, []);
 
   const selectCategory = useCallback(
-    (nextRaw: string, options?: { scroll?: boolean; updateUrl?: boolean }) => {
+    (nextRaw: string, options?: { scroll?: boolean; updateUrl?: boolean; preserveEra?: boolean }) => {
       const next = resolveCategoryQueryParam(nextRaw);
+      const nextEra = options?.preserveEra ? selectedEra : next !== 'all' ? 'all' : selectedEra;
       setSelectedCategory(next);
-      if (next !== 'all') {
+      if (!options?.preserveEra && next !== 'all') {
         setSelectedEra('all');
         setSelectedTag(null);
         setSearchQuery('');
       }
       if (options?.updateUrl !== false) {
-        syncCategoryUrl(next);
+        syncFilterUrl(next, nextEra);
       }
       if (options?.scroll !== false && next !== 'all') {
         scrollToEntries();
       }
     },
-    [scrollToEntries, syncCategoryUrl],
+    [scrollToEntries, syncFilterUrl, selectedEra],
   );
 
-  // Sync URL ?category= on initial load, browser back/forward, and SiteHeader quick-jump events
+  const selectEra = useCallback(
+    (nextEra: GlobalEraFilterKey) => {
+      setSelectedEra(nextEra);
+      syncFilterUrl(selectedCategory, nextEra);
+    },
+    [selectedCategory, syncFilterUrl],
+  );
+
+  // Sync URL ?category= and ?era= on initial load, browser back/forward, and SiteHeader quick-jump events
   useEffect(() => {
     const applyFromUrl = (shouldScroll: boolean) => {
       const params = new URLSearchParams(window.location.search);
-      const param = params.get('category');
-      if (param) {
-        const resolved = resolveCategoryQueryParam(param);
-        if (resolved !== 'all') {
-          selectCategory(param, { scroll: shouldScroll, updateUrl: false });
-          return;
-        }
+      const catParam = params.get('category');
+      const eraParam = params.get('era');
+      const resolvedCat = catParam ? resolveCategoryQueryParam(catParam) : 'all';
+      const resolvedEra = eraParam ? resolveEraQueryParam(eraParam) : 'all';
+      setSelectedCategory(resolvedCat);
+      setSelectedEra(resolvedEra);
+      if (shouldScroll && (resolvedCat !== 'all' || resolvedEra !== 'all')) {
+        scrollToEntries();
       }
-      setSelectedCategory('all');
     };
 
     applyFromUrl(true);
@@ -115,7 +133,7 @@ export function HomeDashboard({
       window.removeEventListener('popstate', onPopState);
       window.removeEventListener('jiuxiao:select-category', onCustomCategory);
     };
-  }, [selectCategory]);
+  }, [selectCategory, scrollToEntries]);
 
   const searchEntries = useMemo(
     () =>
@@ -140,11 +158,29 @@ export function HomeDashboard({
 
   const topTags = useMemo(() => tags.slice(0, 14), [tags]);
 
+  const globalEraCounts = useMemo(() => {
+    const counts: Record<GlobalEraFilterKey, number> = {
+      all: entries.length,
+      prequel: 0,
+      main: 0,
+      sequel: 0,
+    };
+    for (const e of entries) {
+      if (matchesGlobalEraFilter(e.era, 'prequel')) counts.prequel++;
+      if (matchesGlobalEraFilter(e.era, 'main')) counts.main++;
+      if (matchesGlobalEraFilter(e.era, 'sequel')) counts.sequel++;
+    }
+    return counts;
+  }, [entries]);
+
+  // Retain unused eras prop read so TypeScript stays satisfied
+  void eras;
+
   const filteredEntries = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return entries.filter((entry) => {
       if (!matchesCategoryFilter(entry, selectedCategory)) return false;
-      if (selectedEra !== 'all' && !entry.era.includes(selectedEra)) return false;
+      if (!matchesGlobalEraFilter(entry.era, selectedEra)) return false;
       if (selectedTag && !entry.tags.includes(selectedTag) && !entry.attributes.includes(selectedTag)) return false;
       if (q) {
         const hay = [
@@ -177,7 +213,7 @@ export function HomeDashboard({
     setSelectedEra('all');
     setSelectedTag(null);
     setSearchQuery('');
-    syncCategoryUrl('all');
+    syncFilterUrl('all', 'all');
   };
 
   const extraPillars = pillars.filter((p) => !p.isCorePillar);
@@ -234,7 +270,7 @@ export function HomeDashboard({
             《九霄劍錄》萬世百科全書
           </h1>
           <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-[var(--fg-secondary)] sm:text-lg">
-            收錄正傳、前傳、外傳《雨城》與後傳《未寄之海》公開正史檔案，檢索人物傳略、神獸形態與太玄星圖脈絡。
+            收錄正傳、前傳、外傳《雨城》與後傳《未寄之海》（Undelivered）、《無鎖極北》（Unchained North）公開正史檔案，檢索人物傳略、神獸形態與電影概念場景。
           </p>
 
           <div className="mx-auto mt-6 max-w-2xl">
@@ -243,10 +279,24 @@ export function HomeDashboard({
 
           <div className="mt-4 flex flex-wrap items-center justify-center gap-3 text-sm">
             <Link
-              href="/graph/"
-              className="transition-surface inline-flex min-h-11 items-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 py-2 font-medium text-[var(--accent-gold)] hover:bg-[var(--accent-gold-soft)]"
+              href="/scenes/"
+              className="transition-surface inline-flex min-h-11 items-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-4 py-2 font-medium text-[var(--accent-gold)] hover:opacity-90"
             >
-              <Network className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+              <Film className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+              <span>場景畫廊</span>
+            </Link>
+            <Link
+              href="/sequel/"
+              className="transition-surface inline-flex min-h-11 items-center gap-2 rounded-lg border border-[var(--scifi-border-strong)] bg-[var(--scifi-accent-soft)] px-4 py-2 font-medium text-[var(--scifi-accent)] hover:opacity-90"
+            >
+              <Sparkles className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+              <span>後傳專區</span>
+            </Link>
+            <Link
+              href="/graph/"
+              className="transition-surface inline-flex min-h-11 items-center gap-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-4 py-2 font-medium text-[var(--fg-primary)] hover:border-[var(--border-strong)] hover:text-[var(--accent-gold)]"
+            >
+              <Network className="h-4 w-4 text-[var(--accent-gold)]" strokeWidth={1.75} aria-hidden="true" />
               <span>探索互動關聯圖譜</span>
             </Link>
             <a
@@ -373,46 +423,68 @@ export function HomeDashboard({
         )}
       </section>
 
-      {/* Era & Tag Filter Pills */}
-      <section aria-label="時期與標籤篩選" className="space-y-4 border-y border-[var(--border-subtle)] py-5">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="mr-1 text-sm font-medium text-[var(--fg-secondary)]">紀元時期</span>
-          <button
-            type="button"
-            onClick={() => setSelectedEra('all')}
-            aria-pressed={selectedEra === 'all'}
-            className={`transition-surface inline-flex min-h-11 items-center gap-1.5 rounded-full border px-4 text-sm font-medium ${
-              selectedEra === 'all'
-                ? 'border-[var(--border-strong)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]'
-                : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--fg-secondary)] hover:text-[var(--fg-primary)]'
-            }`}
-          >
-            <span>全部時期</span>
-            <span className="tabular-nums text-xs">{totalEntries}</span>
-          </button>
-          {eras.map((item) => {
-            const active = selectedEra === item.era;
-            const empty = item.count === 0;
+      {/* Global 3-Era Switcher & Tag Filter Pills */}
+      <section aria-label="紀元切換與標籤篩選" className="space-y-4 border-y border-[var(--border-subtle)] py-5">
+        <div className="flex flex-wrap items-center gap-2" role="group" aria-label="全局紀元切換器">
+          <span className="mr-1 text-sm font-medium text-[var(--fg-secondary)]">全局紀元</span>
+          {GLOBAL_ERA_OPTIONS.map((item) => {
+            const active = selectedEra === item.key;
+            const isSeq = item.key === 'sequel';
             return (
               <button
-                key={item.era}
+                key={item.key}
                 type="button"
-                onClick={() => setSelectedEra(active ? 'all' : item.era)}
+                onClick={() => selectEra(active && item.key !== 'all' ? 'all' : item.key)}
                 aria-pressed={active}
                 className={`transition-surface inline-flex min-h-11 items-center gap-1.5 rounded-full border px-4 text-sm font-medium ${
                   active
-                    ? 'border-[var(--border-strong)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]'
-                    : empty
-                      ? 'border-[var(--border-subtle)] bg-transparent text-[var(--fg-muted)] hover:text-[var(--fg-secondary)]'
+                    ? isSeq
+                      ? 'border-[var(--scifi-border-strong)] bg-[var(--scifi-accent-soft)] text-[var(--scifi-accent)]'
+                      : 'border-[var(--border-strong)] bg-[var(--accent-gold-soft)] text-[var(--accent-gold)]'
+                    : isSeq
+                      ? 'border-[var(--scifi-border)] bg-[var(--bg-surface)] text-[var(--scifi-secondary)] hover:border-[var(--scifi-border-strong)] hover:text-[var(--scifi-accent)]'
                       : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--fg-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--fg-primary)]'
                 }`}
               >
-                <span>{item.era}</span>
-                <span className="tabular-nums text-xs">{item.count}</span>
+                <span>{item.label}</span>
+                <span className="tabular-nums text-xs">{globalEraCounts[item.key]}</span>
               </button>
             );
           })}
         </div>
+
+        {selectedEra === 'sequel' && (
+          <div
+            data-era-theme="scifi"
+            className="flex flex-col gap-3 rounded-xl border border-[var(--scifi-border-strong)] bg-[var(--scifi-surface)] p-4 sm:flex-row sm:items-center sm:justify-between"
+          >
+            <div className="space-y-0.5">
+              <p className="inline-flex items-center gap-1.5 text-sm font-bold text-[var(--scifi-fg)]">
+                <Sparkles className="h-4 w-4 text-[var(--scifi-accent)]" strokeWidth={1.75} aria-hidden="true" />
+                <span>後傳紀元｜《未寄之海》（Undelivered）&amp;《無鎖極北》（Unchained North）</span>
+              </p>
+              <p className="text-xs text-[var(--scifi-secondary)]">
+                前往後傳專區檢視定稿雙卷章節目錄（內建防劇透模式）、核心人物群像與 16:9 工業科幻場景。
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              <Link
+                href="/sequel/"
+                className="transition-surface inline-flex min-h-9 items-center gap-1 rounded-lg border border-[var(--scifi-border-strong)] bg-[var(--scifi-accent-soft)] px-3.5 text-xs font-medium text-[var(--scifi-accent)] hover:opacity-90"
+              >
+                <span>進入後傳專區</span>
+                <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/scenes/?era=sequel_v1"
+                className="transition-surface inline-flex min-h-9 items-center gap-1 rounded-lg border border-[var(--scifi-border)] bg-[var(--scifi-elevated)] px-3.5 text-xs font-medium text-[var(--scifi-fg)] hover:border-[var(--scifi-border-strong)]"
+              >
+                <Film className="h-3.5 w-3.5 text-[var(--scifi-accent)]" strokeWidth={1.75} aria-hidden="true" />
+                <span>後傳場景畫廊</span>
+              </Link>
+            </div>
+          </div>
+        )}
 
         <div className="flex flex-wrap items-center gap-2">
           <span className="mr-1 text-sm font-medium text-[var(--fg-secondary)]">檢索標籤</span>
@@ -581,11 +653,15 @@ export function HomeDashboard({
                           {e}
                         </span>
                       ))}
-                      {entry.artStatus && (
-                        <span className="rounded border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-2 py-0.5 text-xs font-medium text-[var(--accent-gold)]">
-                          造型候選
+                      {entry.assetStatus === 'LEGACY' ? (
+                        <span className="rounded border border-slate-500/40 bg-slate-500/10 px-2 py-0.5 text-xs font-medium text-[var(--fg-secondary)]">
+                          LEGACY／非現行正史
                         </span>
-                      )}
+                      ) : entry.artStatus ? (
+                        <span className="rounded border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-2 py-0.5 text-xs font-medium text-[var(--accent-gold)]">
+                          {entry.artStatus.includes('候選預覽') ? '候選預覽' : '造型候選'}
+                        </span>
+                      ) : null}
                     </div>
                     {entry.status && (
                       <span className="inline-flex items-center gap-1 text-xs text-[var(--fg-muted)]">

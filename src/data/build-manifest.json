@@ -1,106 +1,58 @@
 {
   "generatedAt": "2026-12-30T20:56:00.325Z",
   "authorMode": false,
-  "totalParsedEntries": 233,
+  "totalParsedEntries": 246,
   "countsByPillar": {
     "character": 6,
     "creature": 9,
-    "featured_character": 97,
     "asi": 9,
     "mech": 9,
-    "location": 34,
+    "featured_character": 102,
+    "location": 42,
+    "myriad_life": 12,
     "polity": 24,
     "item": 21,
     "martial_art": 1,
     "chronicle": 8,
-    "myriad_life": 12,
     "construct": 3
   },
   "skippedPrivateFilesCount": 0,
   "skippedFolders": [],
   "strippedPrivateSectionsCount": 6,
-  "matchedPortraitCount": 215,
+  "matchedPortraitCount": 240,
   "matchedStorycardCount": 127,
-  "coverCount": 20,
+  "coverCount": 22,
   "artifactGalleryCount": 16,
-  "missingImageCount": 18,
+  "missingImageCount": 6,
   "missingImages": [
     {
-      "id": "CHAR_091",
-      "name": "江若岑"
+      "id": "LOC_035",
+      "name": "潮下舊港"
     },
     {
-      "id": "CHAR_092",
-      "name": "Vera"
+      "id": "LOC_037",
+      "name": "DEEP-07 球形主控殿"
     },
     {
-      "id": "CHAR_093",
-      "name": "Noah"
+      "id": "LOC_038",
+      "name": "新自由城海上自治群島"
     },
     {
-      "id": "CHAR_094",
-      "name": "Sora"
+      "id": "LOC_039",
+      "name": "深海舊水塢"
     },
     {
-      "id": "CHAR_095",
-      "name": "維克多・斯特林"
+      "id": "LOC_041",
+      "name": "九號氣象燈房"
     },
     {
-      "id": "CHAR_096",
-      "name": "艾琳娜・卡森"
-    },
-    {
-      "id": "CHAR_097",
-      "name": "普里雅・梅農"
-    },
-    {
-      "id": "CHAR_098",
-      "name": "高崎健司"
-    },
-    {
-      "id": "CHAR_099",
-      "name": "克萊爾・斯特林"
-    },
-    {
-      "id": "CHAR_100",
-      "name": "梁警探"
-    },
-    {
-      "id": "SECT_013",
-      "name": "補天軍務院"
-    },
-    {
-      "id": "SECT_014",
-      "name": "守夜軍"
-    },
-    {
-      "id": "SECT_015",
-      "name": "鮫人學宮"
-    },
-    {
-      "id": "SECT_016",
-      "name": "北城醫署"
-    },
-    {
-      "id": "SECT_017",
-      "name": "東海商盟"
-    },
-    {
-      "id": "SECT_018",
-      "name": "嶺南藥盟"
-    },
-    {
-      "id": "SECT_019",
-      "name": "太玄天律院"
-    },
-    {
-      "id": "SECT_023",
-      "name": "太玄軍務院"
+      "id": "LOC_042",
+      "name": "極北冰下十柱巨殿"
     }
   ],
   "layer2MatchedImages": [],
   "orphanImageCount": 0,
   "orphanImages": [],
   "missingLinkTargets": [],
-  "canonArtFileCount": 319
+  "canonArtFileCount": 344
 }

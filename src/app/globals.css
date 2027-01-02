@@ -512,3 +512,139 @@ dialog.cover-lightbox::backdrop {
   overflow: hidden;
   overscroll-behavior: contain;
 }
+
+/* Cold Industrial Sci-Fi Era Dual-Theme (Westworld x Foundation x Dune; NO neon cyberpunk) */
+:root {
+  --scifi-bg-light: #eef2f5;
+  --scifi-bg-dark: #0e1318;
+  --scifi-surface-light: #f6f8fa;
+  --scifi-surface-dark: #151c24;
+  --scifi-elevated-light: #e2e8ee;
+  --scifi-elevated-dark: #1d2732;
+  --scifi-fg-light: #18222c;
+  --scifi-fg-dark: #e6edf3;
+  --scifi-secondary-light: #475868;
+  --scifi-secondary-dark: #9fb0c0;
+  --scifi-accent-light: #2b5f82;
+  --scifi-accent-dark: #7ab3d4;
+  --scifi-accent-soft-light: rgba(43, 95, 130, 0.11);
+  --scifi-accent-soft-dark: rgba(122, 179, 212, 0.15);
+  --scifi-border-light: rgba(24, 34, 44, 0.15);
+  --scifi-border-dark: rgba(122, 179, 212, 0.24);
+  --scifi-border-strong-light: rgba(43, 95, 130, 0.42);
+  --scifi-border-strong-dark: rgba(122, 179, 212, 0.48);
+
+  --scifi-bg: var(--scifi-bg-light);
+  --scifi-surface: var(--scifi-surface-light);
+  --scifi-elevated: var(--scifi-elevated-light);
+  --scifi-fg: var(--scifi-fg-light);
+  --scifi-secondary: var(--scifi-secondary-light);
+  --scifi-accent: var(--scifi-accent-light);
+  --scifi-accent-soft: var(--scifi-accent-soft-light);
+  --scifi-border: var(--scifi-border-light);
+  --scifi-border-strong: var(--scifi-border-strong-light);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --scifi-bg: var(--scifi-bg-dark);
+    --scifi-surface: var(--scifi-surface-dark);
+    --scifi-elevated: var(--scifi-elevated-dark);
+    --scifi-fg: var(--scifi-fg-dark);
+    --scifi-secondary: var(--scifi-secondary-dark);
+    --scifi-accent: var(--scifi-accent-dark);
+    --scifi-accent-soft: var(--scifi-accent-soft-dark);
+    --scifi-border: var(--scifi-border-dark);
+    --scifi-border-strong: var(--scifi-border-strong-dark);
+  }
+}
+
+@supports (color: light-dark(white, black)) {
+  :root {
+    --scifi-bg: light-dark(var(--scifi-bg-light), var(--scifi-bg-dark));
+    --scifi-surface: light-dark(var(--scifi-surface-light), var(--scifi-surface-dark));
+    --scifi-elevated: light-dark(var(--scifi-elevated-light), var(--scifi-elevated-dark));
+    --scifi-fg: light-dark(var(--scifi-fg-light), var(--scifi-fg-dark));
+    --scifi-secondary: light-dark(var(--scifi-secondary-light), var(--scifi-secondary-dark));
+    --scifi-accent: light-dark(var(--scifi-accent-light), var(--scifi-accent-dark));
+    --scifi-accent-soft: light-dark(var(--scifi-accent-soft-light), var(--scifi-accent-soft-dark));
+    --scifi-border: light-dark(var(--scifi-border-light), var(--scifi-border-dark));
+    --scifi-border-strong: light-dark(var(--scifi-border-strong-light), var(--scifi-border-strong-dark));
+  }
+}
+
+@supports not (color: light-dark(white, black)) {
+  :root:has(> head > meta[name="color-scheme"][content="dark"]) {
+    --scifi-bg: var(--scifi-bg-dark);
+    --scifi-surface: var(--scifi-surface-dark);
+    --scifi-elevated: var(--scifi-elevated-dark);
+    --scifi-fg: var(--scifi-fg-dark);
+    --scifi-secondary: var(--scifi-secondary-dark);
+    --scifi-accent: var(--scifi-accent-dark);
+    --scifi-accent-soft: var(--scifi-accent-soft-dark);
+    --scifi-border: var(--scifi-border-dark);
+    --scifi-border-strong: var(--scifi-border-strong-dark);
+  }
+  :root:has(> head > meta[name="color-scheme"][content="light"]) {
+    --scifi-bg: var(--scifi-bg-light);
+    --scifi-surface: var(--scifi-surface-light);
+    --scifi-elevated: var(--scifi-elevated-light);
+    --scifi-fg: var(--scifi-fg-light);
+    --scifi-secondary: var(--scifi-secondary-light);
+    --scifi-accent: var(--scifi-accent-light);
+    --scifi-accent-soft: var(--scifi-accent-soft-light);
+    --scifi-border: var(--scifi-border-light);
+    --scifi-border-strong: var(--scifi-border-strong-light);
+  }
+}
+
+[data-era-theme="scifi"] {
+  --era-accent: var(--scifi-accent);
+  --era-accent-soft: var(--scifi-accent-soft);
+  --era-surface: var(--scifi-surface);
+  --era-elevated: var(--scifi-elevated);
+  --era-border: var(--scifi-border);
+  --era-border-strong: var(--scifi-border-strong);
+  --era-fg: var(--scifi-fg);
+  --era-secondary: var(--scifi-secondary);
+}
+
+[data-era-theme="wuxia"] {
+  --era-accent: var(--accent-gold);
+  --era-accent-soft: var(--accent-gold-soft);
+  --era-surface: var(--bg-surface);
+  --era-elevated: var(--bg-elevated);
+  --era-border: var(--border-subtle);
+  --era-border-strong: var(--border-strong);
+  --era-fg: var(--fg-primary);
+  --era-secondary: var(--fg-secondary);
+}
+
+/* Native widescreen scene gallery lightbox (modern-web-guidance dialog) */
+dialog.scene-lightbox {
+  inset: 0;
+  width: min(96dvw, 1180px);
+  max-width: none;
+  max-height: 94dvh;
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: 1rem;
+  background-color: var(--bg-surface);
+  color: var(--fg-primary);
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.56);
+}
+dialog.scene-lightbox[data-era-theme="scifi"] {
+  border-color: var(--scifi-border-strong);
+  background-color: var(--scifi-surface);
+  color: var(--scifi-fg);
+}
+dialog.scene-lightbox:modal {
+  overscroll-behavior: contain;
+}
+dialog.scene-lightbox::backdrop {
+  background: rgba(7, 10, 14, 0.88);
+  backdrop-filter: blur(6px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}

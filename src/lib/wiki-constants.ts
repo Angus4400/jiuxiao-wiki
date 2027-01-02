@@ -353,6 +353,47 @@ export function getPillarAccentHex(key: WikiCategoryKey): string {
 
 export const LOCKED_ERAS = ['太玄紀元', '前傳', '正傳', '外傳', '後傳'] as const;
 
+export type GlobalEraFilterKey = 'all' | 'prequel' | 'main' | 'sequel';
+
+export const GLOBAL_ERA_GROUPS: Record<Exclude<GlobalEraFilterKey, 'all'>, readonly string[]> = {
+  prequel: ['前傳', '太玄紀元', '雨城', '外傳', '太古深時', '古史 P 軸', '太玄之前', '中古'],
+  main: ['正傳', '正傳（側面提及）', '正傳（回憶提及）', '正傳前夕', '當世 M 軸', '戰後紀元'],
+  sequel: ['後傳'],
+};
+
+export const GLOBAL_ERA_OPTIONS: ReadonlyArray<{
+  key: GlobalEraFilterKey;
+  label: string;
+  shortLabel: string;
+}> = [
+  { key: 'all', label: '全部紀元', shortLabel: '全部' },
+  { key: 'prequel', label: '前傳', shortLabel: '前傳' },
+  { key: 'main', label: '正傳', shortLabel: '正傳' },
+  { key: 'sequel', label: '後傳', shortLabel: '後傳' },
+];
+
+export function resolveEraQueryParam(raw: string | null | undefined): GlobalEraFilterKey {
+  const value = (raw ?? '').trim().toLowerCase();
+  if (value === 'prequel' || value === 'pre' || value === '前傳' || value === '太玄紀元') return 'prequel';
+  if (value === 'main' || value === '正傳') return 'main';
+  if (value === 'sequel' || value === 'seq' || value === '後傳') return 'sequel';
+  return 'all';
+}
+
+export function matchesGlobalEraFilter(eraList: readonly string[] | undefined, filter: GlobalEraFilterKey): boolean {
+  if (filter === 'all') return true;
+  if (!eraList || eraList.length === 0) return false;
+  const targets = GLOBAL_ERA_GROUPS[filter];
+  return eraList.some((era) => {
+    const trimmed = era.trim();
+    if (targets.includes(trimmed)) return true;
+    if (filter === 'sequel' && trimmed.includes('後傳')) return true;
+    if (filter === 'prequel' && (trimmed.includes('前傳') || trimmed.includes('太玄'))) return true;
+    if (filter === 'main' && trimmed.includes('正傳')) return true;
+    return false;
+  });
+}
+
 export function buildPillarsSummary(counts: Record<string, number>): PillarMeta[] {
   const keys = new Set<string>(['character', 'creature', 'asi', 'mech', ...Object.keys(counts)]);
   const list: PillarMeta[] = [];

@@ -1,8 +1,8 @@
 'use client';
 
 import Link from 'next/link';
-import { ArrowLeft, Images, Link2, Lock, Maximize2, Network, Swords } from 'lucide-react';
-import type { ArtifactVisual, GraphData, WikiCategoryKey, WikiEntry } from '@/lib/wiki-types';
+import { ArrowLeft, Film, Images, Link2, Lock, Maximize2, Network, Swords } from 'lucide-react';
+import type { ArtifactVisual, GraphData, SceneItem, WikiCategoryKey, WikiEntry } from '@/lib/wiki-types';
 import { EntryInfobox } from './EntryInfobox';
 import { HastRenderer } from './HastRenderer';
 import { SpoilerVeil } from './SpoilerVeil';
@@ -25,6 +25,7 @@ interface EntryViewProps {
   graph: GraphData;
   authorMode: boolean;
   relatedArtifacts?: ArtifactVisual[];
+  relatedScenes?: SceneItem[];
 }
 
 export function EntryView({
@@ -34,6 +35,7 @@ export function EntryView({
   graph,
   authorMode,
   relatedArtifacts = [],
+  relatedScenes = [],
 }: EntryViewProps) {
   const accent = getPillarCssColor(entry.category);
 
@@ -151,7 +153,13 @@ export function EntryView({
                 </span>
               ))}
               {entry.artStatus && (
-                <span className="rounded border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-2 py-0.5 font-medium text-[var(--accent-gold)]">
+                <span
+                  className={
+                    entry.assetStatus === 'LEGACY'
+                      ? 'rounded border border-slate-500/40 bg-slate-500/10 px-2 py-0.5 font-medium text-[var(--fg-secondary)]'
+                      : 'rounded border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-2 py-0.5 font-medium text-[var(--accent-gold)]'
+                  }
+                >
                   {entry.artStatus}
                 </span>
               )}
@@ -397,6 +405,66 @@ export function EntryView({
                         </div>
                       </div>
                     </div>
+                  );
+                })}
+              </div>
+            </section>
+          )}
+
+          {/* Related Cinematic Scenes Gallery Strip */}
+          {relatedScenes.length > 0 && (
+            <section
+              aria-labelledby="related-scenes-heading"
+              className="mt-10 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 sm:p-5"
+            >
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                <h2
+                  id="related-scenes-heading"
+                  className="inline-flex items-center gap-2 font-display text-base font-bold text-[var(--fg-primary)] sm:text-lg"
+                >
+                  <Film className="h-4 w-4 text-[var(--accent-gold)]" strokeWidth={1.75} aria-hidden="true" />
+                  <span>關聯電影場景畫廊（{relatedScenes.length}）</span>
+                </h2>
+                <Link
+                  href="/scenes/"
+                  className="text-xs font-medium text-[var(--accent-gold)] underline-offset-4 hover:underline"
+                >
+                  瀏覽完整場景畫廊
+                </Link>
+              </div>
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                {relatedScenes.map((scene) => {
+                  if (!scene.imagePath) return null;
+                  const src = resolveAssetSrc(scene.imagePath);
+                  const isSciFi = scene.theme === 'scifi';
+                  return (
+                    <Link
+                      key={scene.id}
+                      href={`/scenes/?era=${scene.era}&scene=${encodeURIComponent(scene.id)}`}
+                      className={`transition-surface group flex flex-col overflow-hidden rounded-lg border bg-[var(--bg-canvas)] ${
+                        isSciFi
+                          ? 'border-[var(--scifi-border)] hover:border-[var(--scifi-border-strong)]'
+                          : 'border-[var(--border-subtle)] hover:border-[var(--border-strong)]'
+                      }`}
+                    >
+                      <div className="aspect-video w-full overflow-hidden bg-black/20">
+                        <img
+                          src={src}
+                          alt={`${scene.title}（${scene.eraLabel}）`}
+                          className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </div>
+                      <div className="space-y-0.5 p-3">
+                        <p className={`text-[0.7rem] font-medium ${isSciFi ? 'text-[var(--scifi-accent)]' : 'text-[var(--accent-gold)]'}`}>
+                          {[scene.eraLabel, scene.chapter].filter(Boolean).join(' · ')}
+                        </p>
+                        <p className="truncate font-display text-sm font-bold text-[var(--fg-primary)]">
+                          {scene.title}
+                        </p>
+                      </div>
+                    </Link>
                   );
                 })}
               </div>

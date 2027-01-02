@@ -17,6 +17,8 @@ export type SpoilerTier = 'safe' | 'prequel' | 'main' | 'endgame';
 
 export type SpoilerLevel = 'spoiler-free' | 'prequel-read' | 'full-canon';
 
+export type WikiAssetStatus = 'CANON' | 'CANDIDATE' | 'LEGACY' | 'MISSING';
+
 export interface EntryGalleryImage {
   filename: string;
   imagePath: string;
@@ -125,6 +127,7 @@ export interface WikiEntry {
   imageMissing: boolean;
   imageFit?: 'cover' | 'contain';
   artStatus?: string;
+  assetStatus?: WikiAssetStatus;
   gallery?: EntryGalleryImage[];
   requestedImageName?: string;
   requestedStorycardName?: string;
@@ -182,12 +185,45 @@ export interface TagCount {
 export interface BookCover {
   id: string;
   filename: string;
-  series: 'main' | 'prequel';
+  series: 'main' | 'prequel' | 'sequel';
   seriesLabel: string;
   volumeNumber: number;
   volumeLabel: string;
   title: string;
   imagePath: string;
+}
+
+export type SceneEraKey = 'prequel' | 'main' | 'sequel_v1' | 'sequel_v2';
+
+export type SceneTheme = 'wuxia' | 'scifi';
+
+export interface SceneItem {
+  id: string;
+  filename: string;
+  title: string;
+  era: SceneEraKey;
+  eraLabel: string;
+  theme: SceneTheme;
+  volume?: string;
+  chapter?: string;
+  chapterOrder: number;
+  imagePath: string | null;
+  status: 'available' | 'pending';
+  caption: string;
+  linkedId?: string;
+  linkedEntryName?: string;
+  linkedCategory?: string;
+  sourceDir: string;
+  spoilerTier?: SpoilerTier;
+}
+
+export interface ScenesManifest {
+  generatedAt: string;
+  totalScenes: number;
+  availableCount: number;
+  pendingCount: number;
+  countsByEra: Record<SceneEraKey, number>;
+  scenes: SceneItem[];
 }
 
 export type ArtifactGroupKey = 'six_heroes' | 'divine_taixuan' | 'relics_prequel';

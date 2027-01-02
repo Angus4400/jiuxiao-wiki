@@ -25,9 +25,12 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
   const accent = getPillarCssColor(entry.category);
 
   const lowerImg = (entry.imagePath ?? '').toLowerCase();
-  const isCandidateArt = Boolean(entry.artStatus);
-  const primaryLabel = isCandidateArt
-    ? '候選原圖'
+  const isLegacyArt = entry.assetStatus === 'LEGACY';
+  const isCandidateArt = !isLegacyArt && (entry.assetStatus === 'CANDIDATE' || Boolean(entry.artStatus));
+  const primaryLabel = isLegacyArt
+    ? '歷史圖檔（LEGACY）'
+    : isCandidateArt
+      ? '候選原圖'
     : lowerImg.includes('_emblem.')
       ? '勢力徽記'
       : lowerImg.includes('_item.')
@@ -112,13 +115,15 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
         variant="infobox"
         fit={activeFit}
         imageAlt={
-          isCandidateArt
-            ? activeIsStorycard
-              ? `${entry.name}（${entry.group}）候選萬世人物志（${entry.artStatus}）`
-              : `${entry.name}（${entry.group}）候選原圖（${entry.artStatus}）`
-            : activeIsStorycard
-              ? `${entry.name}（${entry.group}）官方故事圖鑑卡`
-              : `${entry.name}（${entry.group}）官方${primaryLabel}`
+          isLegacyArt
+            ? `${entry.name}（${entry.group}）歷史圖檔（${entry.artStatus ?? 'LEGACY／非現行正史'}）`
+            : isCandidateArt
+              ? activeIsStorycard
+                ? `${entry.name}（${entry.group}）候選萬世人物志（${entry.artStatus}）`
+                : `${entry.name}（${entry.group}）候選原圖（${entry.artStatus}）`
+              : activeIsStorycard
+                ? `${entry.name}（${entry.group}）官方故事圖鑑卡`
+                : `${entry.name}（${entry.group}）官方${primaryLabel}`
         }
         showZoomLink={Boolean(activeImagePath)}
       />
@@ -126,9 +131,13 @@ function InfoboxBody({ entry }: { entry: WikiEntry }) {
       {entry.artStatus && (
         <div
           role="note"
-          className="rounded-lg border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-3 py-2 text-center text-xs font-medium text-[var(--accent-gold)]"
+          className={
+            isLegacyArt
+              ? 'rounded-lg border border-slate-500/40 bg-slate-500/10 px-3 py-2 text-center text-xs font-medium text-[var(--fg-secondary)]'
+              : 'rounded-lg border border-[var(--border-strong)] bg-[var(--accent-gold-soft)] px-3 py-2 text-center text-xs font-medium text-[var(--accent-gold)]'
+          }
         >
-          造型標註｜{entry.artStatus}
+          {isLegacyArt ? `歷史封存｜${entry.artStatus}` : `造型標註｜${entry.artStatus}`}
         </div>
       )}
 

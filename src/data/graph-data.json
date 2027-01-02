@@ -121,10 +121,11 @@
       "group": "九大神獸",
       "era": [
         "前傳",
-        "正傳"
+        "正傳",
+        "後傳"
       ],
       "summary": "九大神獸第三席，鎮守北境的剛毅銀白巨虎與戰場統領；正傳中與洪天霸切磋刀道，人形名定案為「凌曜」。",
-      "degree": 4,
+      "degree": 5,
       "monogram": "白帝",
       "imagePath": "/assets/canon/02_BEAST_神獸/BEAST_003_白帝_portrait.png",
       "color": "#D15244"
@@ -135,7 +136,8 @@
       "category": "creature",
       "group": "九大神獸",
       "era": [
-        "前傳"
+        "前傳",
+        "後傳"
       ],
       "summary": "九大神獸第四席，九獸中原生體最小的火系朱雀與武道家；正傳僅於敖玄回憶中提名一次，因不願無辜生命喪生而留名古約。",
       "degree": 1,
@@ -195,7 +197,8 @@
       "group": "九大神獸",
       "era": [
         "前傳",
-        "正傳（回憶提及）"
+        "正傳（回憶提及）",
+        "後傳"
       ],
       "summary": "九大神獸第八席，昔日曾常從外海帶信、與敖玄碰杯飲酒的有翼送信生靈，如今下落不明；「扶搖之門」即以其命名。",
       "degree": 0,
@@ -389,10 +392,11 @@
       "group": "九大機關生命",
       "era": [
         "太玄紀元",
-        "正傳"
+        "正傳",
+        "後傳"
       ],
       "summary": "高逾八尺的黑甲戰神兵裝，執重劍「破軍」、肩載十二件兵裝；原始任務為終結蚩尤，並拒絕移除未修復的左臂。",
-      "degree": 1,
+      "degree": 3,
       "monogram": "刑天",
       "imagePath": "/assets/canon/03_ASI_機關/MECH_003_刑天_portrait.png",
       "color": "#6BA68A"
@@ -407,7 +411,7 @@
         "正傳"
       ],
       "summary": "六臂十五丈的太玄禁忌兵裝，以九枚中央聯繫的暗紅核心驅動；太玄戰爭重創封存後，殘核仍問：「戰爭……結束了嗎？」",
-      "degree": 3,
+      "degree": 4,
       "monogram": "蚩尤",
       "imagePath": "/assets/canon/03_ASI_機關/MECH_004_蚩尤_portrait.png",
       "color": "#6BA68A"
@@ -633,10 +637,11 @@
       "category": "featured_character",
       "group": "前傳重點人物",
       "era": [
-        "前傳"
+        "前傳",
+        "後傳"
       ],
       "summary": "前傳重要管事與幕後關鍵人物，於前傳主線中承擔重要戲份。",
-      "degree": 3,
+      "degree": 5,
       "monogram": "管事",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_017_素管事_portrait.png",
       "color": "#C48F56"
@@ -1067,7 +1072,8 @@
       "category": "featured_character",
       "group": "正傳核心非人夥伴",
       "era": [
-        "正傳"
+        "正傳",
+        "後傳"
       ],
       "summary": "太玄古造物「戰神序列 XT-001」，佩持重劍「破軍」，為與天工序列零號（TX-000）截然獨立的高階戰鬥機關角色。",
       "degree": 1,
@@ -1081,10 +1087,11 @@
       "category": "featured_character",
       "group": "正傳核心非人領袖",
       "era": [
-        "正傳"
+        "正傳",
+        "後傳"
       ],
       "summary": "西荒自由城城主，黑合金軀體帶暗紅星辰意象，率領逾一萬八千四百名機關生命與四百餘名人類在西荒建立以「拒絕命令的權利」為本的自治城邦。",
-      "degree": 1,
+      "degree": 2,
       "monogram": "逆命",
       "imagePath": "/assets/canon/01_CHAR_人物/CHAR_049_逆命_portrait.png",
       "color": "#C48F56"
@@ -1140,7 +1147,8 @@
       "group": "上古神獸",
       "era": [
         "太玄紀元",
-        "正傳"
+        "正傳",
+        "後傳"
       ],
       "summary": "身具古老戰紋的銀白巨虎上古神獸，於卷二第 36 章甦醒，其戰意與北境白虎戰訣「原始鎮魂」深刻影響了洪天霸的刀道蛻變。",
       "degree": 3,
@@ -1517,7 +1525,8 @@
       "group": "上古神獸／九獸體系",
       "era": [
         "太玄紀元",
-        "正傳"
+        "正傳",
+        "後傳"
       ],
       "summary": "《九霄劍錄》上古「九獸」體系核心成員之一（與敖玄、玄冥、白帝、知微、青祈、鯤鵬、扶搖、燭九陰並列），雲端《角色美術庫》收錄多達三十件專屬設定圖檔。",
       "degree": 3,
@@ -1547,7 +1556,8 @@
       "group": "上古神獸／九獸體系（第八席）",
       "era": [
         "前傳",
-        "正傳"
+        "正傳",
+        "後傳"
       ],
       "summary": "《九霄劍錄》上古九大神獸第八席（2026-12-14 作者定案），職司風、天空、遠行與速度；昔日曾常從外海帶信、與敖玄碰杯飲酒的有翼送信生靈，如今下落不明，「扶搖之門」即以其命名。",
       "degree": 2,
@@ -1698,9 +1708,9 @@
         "後傳"
       ],
       "summary": "在全民皆可領取市政津貼更換排異舊件、濫用神經穩定劑「緩潮」以抹平精神創傷的賽博巨城體系內，江若岑具備隨時更換排異左腕、領取撫恤並淡化五年喪子記憶的一切客觀條件。然而，她選擇全面拒絕技術溫柔鄉，頑固地帶著持續隱痛的左手與這份「未寄之痛」，清醒",
-      "degree": 8,
+      "degree": 10,
       "monogram": "若岑",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_091_江若岑_portrait.png",
       "color": "#C48F56"
     },
     {
@@ -1712,9 +1722,9 @@
         "後傳"
       ],
       "summary": "Vera 作為「三層原型機」序列之首（壹型・上層治理），代表市政運作與監管算力的最高工程成就。其實際稼動年限已屆四十二年，期間依據任務迭代與機體磨損歷經兩次完整軀殼更替。長達四十餘年立於雲幕塔群之頂端，她以絕對冷靜的觀測視角，見證兩代納米改",
-      "degree": 7,
+      "degree": 8,
       "monogram": "ra",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_092_Vera_portrait.png",
       "color": "#C48F56"
     },
     {
@@ -1726,9 +1736,9 @@
         "後傳"
       ],
       "summary": "Noah 的出廠定位為「三層原型機・參」，專責執行下城極端環境之耗損監控與樣本採集。其生理構造雖具備成熟男性的外觀與心理認知，但實質運作年限僅得四至五年。在認知遮蔽與底層生活沉澱下，他長年深信自己僅是一名因過往工傷而置換廉價義體的普通夜班借",
-      "degree": 6,
+      "degree": 7,
       "monogram": "ah",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_093_Noah_portrait.png",
       "color": "#C48F56"
     },
     {
@@ -1740,9 +1750,9 @@
         "後傳"
       ],
       "summary": "Sora 為九霄末世中層體系下的「三層原型機・貳」，其接受軍規全義體改造已近十年。全軀幹與四肢均已置換完畢，體內僅存約 15% 的原始人腦組織，其餘 85% 皆為高精密度軍規金屬構件與合成神經管束。肉身痛感與舊記憶長年遭後頸的啞銀色封閉雲端",
-      "degree": 5,
+      "degree": 6,
       "monogram": "ra",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/CHAR_094_Sora_portrait.png",
       "color": "#C48F56"
     },
     {
@@ -1754,9 +1764,9 @@
         "後傳"
       ],
       "summary": "以血腥與海難起家的百歲暴君：英裔／歐陸航海舊貴族出身，實齡已達約一百一十二歲，靠頂級納米醫療長期維持五十八歲冷峻威嚴表觀。年輕時曾於真實海難與血腥奪權中覺醒「真迴響」，以此奠定新海聯合董事會的統治根基 [A]。",
-      "degree": 5,
+      "degree": 6,
       "monogram": "特林",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U01_ViktorSterling_portrait.png",
       "color": "#C48F56"
     },
     {
@@ -1770,7 +1780,7 @@
       "summary": "艾琳娜一生皆深信自己屬於生來便具備特權的上層純血肉人類精英。在機械改造與生化植入泛濫的雲幕塔群，她始終為自己「從未安裝過任何義體」維持天然之軀感到自豪。她極度珍視鎖骨處那道伴隨半生的「童年摔車淺疤」，以及一段極其溫柔、完整的「母親安樂離世記",
       "degree": 5,
       "monogram": "卡森",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U06_ElenaCarson_portrait.png",
       "color": "#C48F56"
     },
     {
@@ -1782,9 +1792,9 @@
         "後傳"
       ],
       "summary": "鄙視舊貴族的頂尖古械介面天才：南亞／印度高階精英女性，現年 39 歲，依靠頂級納米醫療維持巔峰生理狀態。不同於貪戀虛妄長生與階級特權的維克多・斯特林（CHAR_095），普里雅打從心底鄙視斯特林家族沉溺血統優越的貴族傲慢。她將全部生命投注於",
-      "degree": 6,
+      "degree": 7,
       "monogram": "梅農",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U02_PriyaMenon_portrait.png",
       "color": "#C48F56"
     },
     {
@@ -1796,9 +1806,9 @@
         "後傳"
       ],
       "summary": "實齡 62 歲的純血肉人類，嚴格恪守自然肉身邊界，僅接受最低限度的基礎醫療支持，與動輒倚賴深層活化維持顛峰、實齡高達 112 歲的納米超人維克多・斯特林（CHAR_095）構成極具諷刺意味的政治對照。其辦公桌前長年端置一杯溫熱焙茶，於議會暗",
-      "degree": 5,
+      "degree": 6,
       "monogram": "健司",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U03_KenjiTakasaki_portrait.png",
       "color": "#C48F56"
     },
     {
@@ -1810,9 +1820,9 @@
         "後傳"
       ],
       "summary": "英裔冷豔貴族青年，現年 26 歲，為新海聯合董事會主席維克多・斯特林（CHAR_095）之獨女。為克服上層納米超人因徹底隔絕苦難而陷入無痛衰退的生物悖論，她自幼便被父親親手關閉體內納米防護機制，反覆送入封閉痛覺艙中進行殘酷的神經鍛造。克萊爾",
-      "degree": 3,
+      "degree": 4,
       "monogram": "特林",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_U04_ClaireSterling_portrait.png",
       "color": "#C48F56"
     },
     {
@@ -1824,9 +1834,9 @@
         "後傳"
       ],
       "summary": "在這個底層連網訊號隨時可遭上層雲端篡改抹殺、尋常市民唯有依靠「緩潮」藥劑遺忘肉身痛楚的永夜雨港裡，梁警探始終堅守著未被網絡同化的老派準則。作為純血肉人類，他摒棄了隨時面臨後門入侵的高危神經接口，憑藉一身久經沙場的硬核偵查真功夫，在江若岑拔槍",
-      "degree": 1,
+      "degree": 2,
       "monogram": "警探",
-      "imagePath": null,
+      "imagePath": "/assets/canon/01_CHAR_人物/legacy/WHFS_UND_CHAR_L01_DetectiveLeung_portrait.png",
       "color": "#C48F56"
     },
     {
@@ -1925,7 +1935,7 @@
         "正傳"
       ],
       "summary": "以機關自治為核心的獨立文明城邦，展現《九霄劍錄》武俠與科幻交匯的獨特秩序與工藝美學。",
-      "degree": 4,
+      "degree": 5,
       "monogram": "文明",
       "imagePath": "/assets/canon/04_LOC_場景與地圖/LOC_004_自由城_portrait.png",
       "color": "#5C7FA8"
@@ -2726,7 +2736,7 @@
       "summary": "大胤皇朝體系下負責跨地軍務與工程協調的核心機構，設軍事、財政、生命、古代封鎖與最高覆核五類執行席；承元十七年後因第五席未依法補任，成為正傳核查程序合法性的關鍵焦點。",
       "degree": 7,
       "monogram": "務院",
-      "imagePath": null,
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_013_補天軍務院_emblem.png",
       "color": "#A470B8"
     },
     {
@@ -2740,7 +2750,7 @@
       "summary": "駐守北境的關鍵防衛武裝之一，隸屬北境軍府防務脈絡，與夜璃及戰後北境幽淵族安置聚落保持緊密聯繫，承擔寒地戍守與秩序護衛職責。",
       "degree": 6,
       "monogram": "夜軍",
-      "imagePath": null,
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_014_守夜軍_emblem.png",
       "color": "#A470B8"
     },
     {
@@ -2754,7 +2764,7 @@
       "summary": "代表鮫人族群獨立聲音的東海學宮與公共議事機構，於東海龍庭體系內保有獨立發言代表地位，是正傳東海篇落實「鮫人本人直接發言」與跨族共治的重要平臺。",
       "degree": 6,
       "monogram": "學宮",
-      "imagePath": null,
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_015_鮫人學宮_emblem.png",
       "color": "#A470B8"
     },
     {
@@ -2768,7 +2778,7 @@
       "summary": "負責東海龍庭周邊日常醫療與戰後照護的公共醫務機構，以恪守「患者自主」原則著稱，與南嶺百花谷共同藥棚一樣，體現了《九霄劍錄》正傳不將醫療綁定權力交換的照護倫理。",
       "degree": 10,
       "monogram": "醫署",
-      "imagePath": null,
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_016_北城醫署_emblem.png",
       "color": "#A470B8"
     },
     {
@@ -2782,7 +2792,7 @@
       "summary": "主理東海船運、物料流通與港口商貿協調的區域商業聯盟，於東海龍庭經濟基建中承擔海運、漁業與晶石轉運命脈，並參與戰後共同看帳體系。",
       "degree": 6,
       "monogram": "商盟",
-      "imagePath": null,
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_017_東海商盟_emblem.png",
       "color": "#A470B8"
     },
     {
@@ -2796,7 +2806,7 @@
       "summary": "扎根南嶺的區域藥材商業與協查聯盟，主理南嶺山區藥材流通與品質核查，並與百花谷共同藥棚及周邊村鎮保持互助協作，維繫五域醫藥供應的穩健與透明。",
       "degree": 5,
       "monogram": "藥盟",
-      "imagePath": null,
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_018_嶺南藥盟_emblem.png",
       "color": "#A470B8"
     },
     {
@@ -2811,7 +2821,7 @@
       "summary": "太玄河城五院聯席的核心律法與審查中樞，執掌「天律明尺」之印，負責守住大議堂「平視無跪禮、公器歸院」的程序界線，並與工務院共管熟鐵封存庫、與史錄及觀星合封《皇極乙卷》。",
       "degree": 10,
       "monogram": "律院",
-      "imagePath": null,
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_019_太玄天律院_emblem.png",
       "color": "#A470B8"
     },
     {
@@ -2871,7 +2881,7 @@
       "summary": "太玄河城五院聯席中專司邊關軍令協調、戰線支援與防務聯署的軍事機構，銜接北關景承霆與霍長戈等前線將領；於太玄二十年五鑰歸院後，與其餘四院共鎖青玉公璽，嚴禁私兵干政。",
       "degree": 6,
       "monogram": "務院",
-      "imagePath": null,
+      "imagePath": "/assets/canon/05_SECT_勢力徽記/SECT_023_太玄軍務院_emblem.png",
       "color": "#A470B8"
     },
     {
@@ -3375,6 +3385,188 @@
       "monogram": "死士",
       "imagePath": "/assets/canon/08_CONSTRUCT_機關暗衛/M04_暗鐵死士_原生圖.png",
       "color": "#7A8C99"
+    },
+    {
+      "id": "CHAR_104",
+      "name": "陳國棟",
+      "category": "featured_character",
+      "group": "重點人物",
+      "era": [
+        "後傳"
+      ],
+      "summary": "潮下舊港老碼頭工會總幹事，長期協調底層港工配藥、停機戒斷與海上補給航線，在風雨與停網衝擊下守住碼頭人情與秩序。",
+      "degree": 2,
+      "monogram": "國棟",
+      "imagePath": "/assets/canon/01_CHAR_人物/candidates/WHFS_UN_CHAR_ChenGuodong_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_105",
+      "name": "馬泰奧・羅西",
+      "category": "featured_character",
+      "group": "重點人物",
+      "era": [
+        "後傳"
+      ],
+      "summary": "後傳《無鎖極北》（Unchained North）關鍵群像人物，活躍於舊港與海上自治群島航線，見證方案乙落地後的基層流動與信任重建。",
+      "degree": 1,
+      "monogram": "羅西",
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_M03_MatteoRossi_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_106",
+      "name": "漢娜・奧卡福",
+      "category": "featured_character",
+      "group": "重點人物",
+      "era": [
+        "後傳"
+      ],
+      "summary": "後傳《無鎖極北》（Unchained North）關鍵群像人物，於戒斷之冬與極北危機前後承擔關鍵的協作與紀錄職責。",
+      "degree": 1,
+      "monogram": "卡福",
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_L04_HannahOkafor_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_107",
+      "name": "卡洛斯・門多薩",
+      "category": "featured_character",
+      "group": "重點人物",
+      "era": [
+        "後傳"
+      ],
+      "summary": "後傳《無鎖極北》（Unchained North）關鍵群像人物，連結潮下舊港與北航遠洋線，於風暴與白霧航程中維持人情與實務判斷。",
+      "degree": 1,
+      "monogram": "多薩",
+      "imagePath": "/assets/canon/01_CHAR_人物/WHFS_UND_CHAR_L02_CarlosMendoza_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "CHAR_108",
+      "name": "馬格納斯",
+      "category": "featured_character",
+      "group": "重點人物",
+      "era": [
+        "後傳"
+      ],
+      "summary": "遠古十席之第三席，於後傳卷二《無鎖極北》（Unchained North）第 21 章正式現身，與第五席素管事及極北冰下十柱巨殿的古老議席脈絡緊密相連。",
+      "degree": 3,
+      "monogram": "納斯",
+      "imagePath": "/assets/canon/01_CHAR_人物/candidates/WHFS_UN_COUNCIL_03_Magnus_portrait.png",
+      "color": "#C48F56"
+    },
+    {
+      "id": "LOC_035",
+      "name": "潮下舊港",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "後傳"
+      ],
+      "summary": "長年籠罩於酸雨與雲幕陰影之下的底層港區，佈滿巨型支撐柱、高架磁浮、港工維養所與三婆夜茶檔，是江若岑與老碼頭工會紮根之地。",
+      "degree": 6,
+      "monogram": "舊港",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_036",
+      "name": "雲幕塔群",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "後傳"
+      ],
+      "summary": "穿破酸雨雲層的銀白巨塔群，為新海聯合董事會、市政合規署七十二樓聽證廳與無痛院所在地，與底層潮下舊港形成懸殊的垂直階級結構。",
+      "degree": 4,
+      "monogram": "塔群",
+      "imagePath": "/assets/scenes/sequel_v1/雲幕塔群百零八樓董事會_concept.png",
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_037",
+      "name": "DEEP-07 球形主控殿",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "後傳"
+      ],
+      "summary": "隱藏於外海水下三百五十公尺的球形玻璃觀測主控巨殿，配備十二鈦鋼拱樑接駁乾塢與六公尺潮汐核心柱，是《未寄之海》終章真相揭曉之地。",
+      "degree": 4,
+      "monogram": "主控",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_038",
+      "name": "新自由城海上自治群島",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "後傳"
+      ],
+      "summary": "由四座廢棄深海鑽井平台與萬噸貨輪焊接而成的離網海上自治孤城，零監控信標、無全息廣告，僅憑千盞暖黃玻璃風燈、紙燈籠與巨型風力發電輪點亮海霧。",
+      "degree": 3,
+      "monogram": "由城",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_039",
+      "name": "深海舊水塢",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "後傳"
+      ],
+      "summary": "位於海面下四百二十公尺的幽暗禁忌舊水塢，沉眠著太玄紀元古戰神蚩尤的龐大殘構，在聲納低頻波紋中靜默佇立。",
+      "degree": 1,
+      "monogram": "水塢",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_040",
+      "name": "白帝巡界雪線",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "後傳"
+      ],
+      "summary": "百公尺萬年冰川斷崖之下的森白禁越界線，連特大白毛風至此都會無聲繞行，為千年守望者白帝巡護北界之邊線。",
+      "degree": 1,
+      "monogram": "雪線",
+      "imagePath": "/assets/scenes/sequel_v2/白帝巡界雪線_concept.png",
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_041",
+      "name": "九號氣象燈房",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "後傳"
+      ],
+      "summary": "佇立於零下四十二度極北白毛風中的復古木石燈房，暖黃鎢絲吊燈映照著十二具百年考察隊員遺骸，以及胸口仍亮著微燈的銅綠老服務機。",
+      "degree": 0,
+      "monogram": "燈房",
+      "imagePath": null,
+      "color": "#5C7FA8"
+    },
+    {
+      "id": "LOC_042",
+      "name": "極北冰下十柱巨殿",
+      "category": "location",
+      "group": "核心場景與地理",
+      "era": [
+        "後傳"
+      ],
+      "summary": "深埋極北冰下八百公尺的絕對幾何萬年古殿，由十根五公尺粗玄黑巨柱、三道十公尺懸浮暗金巨環與二十公尺算力中繼柱構成，零廢熱、無霓虹，僅刻極細暗金凹線。",
+      "degree": 3,
+      "monogram": "巨殿",
+      "imagePath": null,
+      "color": "#5C7FA8"
     }
   ],
   "links": [
@@ -6186,6 +6378,126 @@
     {
       "source": "CONSTRUCT_003",
       "target": "MECH_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_104",
+      "target": "LOC_035",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_104",
+      "target": "CHAR_091",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_105",
+      "target": "LOC_038",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_106",
+      "target": "LOC_035",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_107",
+      "target": "LOC_035",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_108",
+      "target": "CHAR_017",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_108",
+      "target": "LOC_042",
+      "kind": "wikilink"
+    },
+    {
+      "source": "CHAR_108",
+      "target": "MECH_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_035",
+      "target": "LOC_036",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_035",
+      "target": "CHAR_091",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_035",
+      "target": "CHAR_100",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_036",
+      "target": "CHAR_095",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_036",
+      "target": "CHAR_098",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_036",
+      "target": "CHAR_099",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_037",
+      "target": "CHAR_097",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_037",
+      "target": "CHAR_092",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_037",
+      "target": "CHAR_093",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_037",
+      "target": "CHAR_094",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_038",
+      "target": "LOC_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_038",
+      "target": "CHAR_049",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_039",
+      "target": "MECH_004",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_040",
+      "target": "BEAST_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_042",
+      "target": "MECH_003",
+      "kind": "wikilink"
+    },
+    {
+      "source": "LOC_042",
+      "target": "CHAR_017",
       "kind": "wikilink"
     }
   ],

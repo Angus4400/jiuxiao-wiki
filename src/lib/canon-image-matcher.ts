@@ -32,7 +32,7 @@ export interface BatchImageMatchSummary {
 export const CANON_ID_PREFIX_RE =
   /^(?:CHAR|BEAST|ASI|MECH|CONSTRUCT|LOC|SECT|ART|ITEM|ERA|LIFE)_\d{3}(?:_|\.)/i;
 
-export const BOOK_COVER_RE = /^COVER_(MAIN|PRE)_(\d+)_(.+)\.[^.]+$/i;
+export const BOOK_COVER_RE = /^COVER_(MAIN|PRE|SEQ)_(\d+)_(.+)\.[^.]+$/i;
 
 export const ARTIFACT_GALLERY_EXTRA_RE =
   /^(?:六俠|前傳)_.+_(?:portrait|concept|storycard)\.[^.]+$/i;

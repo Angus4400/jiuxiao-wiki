@@ -5,6 +5,7 @@ import {
   getAllEntrySummaries,
   getArtifactsForEntry,
   getEntryById,
+  getScenesForEntry,
   graphData,
   wikiIndex,
 } from '@/lib/wiki-data';
@@ -45,6 +46,7 @@ export default async function EntryDetailPage({ params }: PageProps) {
 
   const entryMap = getAllEntrySummaries();
   const relatedArtifacts = getArtifactsForEntry(entry.id);
+  const relatedScenes = getScenesForEntry(entry.id);
 
   return (
     <EntryView
@@ -54,6 +56,7 @@ export default async function EntryDetailPage({ params }: PageProps) {
       graph={graphData}
       authorMode={wikiIndex.authorMode}
       relatedArtifacts={relatedArtifacts}
+      relatedScenes={relatedScenes}
     />
   );
 }
